@@ -1,7 +1,9 @@
 // Service Worker - מאפשר עבודה offline מלאה
 // כל הקבצים נשמרים בקאש בביקור הראשון (כולל תמונות התמרורים)
 
-const CACHE_NAME = 'tamrurim-v2-images';
+// bump this when signs.js or the signs/ folder contents change
+// כדי שהדפדפנים יראו את הנתונים החדשים במקום ה-cache הישן.
+const CACHE_NAME = 'tamrurim-v3-wiki-data';
 const CORE_ASSETS = [
   './',
   './index.html',
