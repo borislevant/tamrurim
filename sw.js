@@ -3,7 +3,7 @@
 
 // bump this when signs.js or the signs/ folder contents change
 // כדי שהדפדפנים יראו את הנתונים החדשים במקום ה-cache הישן.
-const CACHE_NAME = 'tamrurim-v3-wiki-data';
+const CACHE_NAME = 'tamrurim-v4-publictransport';
 const CORE_ASSETS = [
   './',
   './index.html',
