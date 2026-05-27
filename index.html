@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="theme-color" content="#0f1419">
+<meta name="description" content="סימולציה אינטראקטיבית לתרגול תמרורי ישראל - לוח התמרורים הרשמי">
+
+<title>תמרורי ישראל – סימולציית תאוריה</title>
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #0f1419;
+    --bg-2: #161d26;
+    --panel: #1c2531;
+    --panel-2: #232d3b;
+    --ink: #e8eef5;
+    --ink-dim: #8b97a8;
+    --line: #2d3848;
+    --accent: #ffb800;
+    --accent-2: #ff6b35;
+    --green: #4ade80;
+    --red: #f87171;
+    --blue: #60a5fa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body { background: var(--bg); color: var(--ink); font-family: 'Heebo', sans-serif; min-height: 100vh; }
+  body {
+    background:
+      radial-gradient(1100px 600px at 85% -10%, rgba(255,184,0,0.07), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(255,107,53,0.06), transparent 60%),
+      var(--bg);
+    overflow-x: hidden;
+  }
+  img { user-select: none; -webkit-user-drag: none; }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 18px 80px; }
+
+  header.top {
+    display: flex; align-items: baseline; justify-content: space-between;
+    padding-bottom: 20px; margin-bottom: 22px;
+    border-bottom: 1px solid var(--line); gap: 12px;
+  }
+  .brand {
+    font-family: 'Frank Ruhl Libre', serif;
+    font-weight: 900; font-size: clamp(22px, 3.2vw, 32px);
+    letter-spacing: -0.01em; line-height: 1.1;
+  }
+  .brand span { color: var(--accent); }
+  .sub { color: var(--ink-dim); font-size: 13px; margin-top: 4px; }
+  .stats-pill {
+    background: var(--panel); border: 1px solid var(--line);
+    padding: 8px 14px; border-radius: 999px; font-size: 12px;
+    color: var(--ink-dim); white-space: nowrap;
+  }
+  .stats-pill b { color: var(--accent); }
+
+  .modes {
+    display: flex; gap: 6px; margin-bottom: 22px;
+    background: var(--panel); padding: 5px; border-radius: 12px;
+    border: 1px solid var(--line); width: fit-content;
+  }
+  .modes button {
+    background: transparent; border: 0; color: var(--ink-dim);
+    padding: 9px 18px; border-radius: 9px; font: inherit;
+    font-weight: 600; cursor: pointer; transition: all .18s;
+    font-size: 14px;
+  }
+  .modes button:hover { color: var(--ink); }
+  .modes button.active { background: var(--accent); color: #1a1207; }
+
+  .cats { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+  .cats button {
+    background: var(--panel); border: 1px solid var(--line); color: var(--ink-dim);
+    padding: 7px 13px; border-radius: 999px; font: inherit; font-size: 13px;
+    font-weight: 500; cursor: pointer; transition: all .15s;
+  }
+  .cats button:hover { color: var(--ink); border-color: var(--ink-dim); }
+  .cats button.active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .cats button .cnt { font-size: 11px; opacity: 0.7; margin-right: 4px; }
+
+  .search-box { margin-bottom: 22px; position: relative; }
+  .search-box input {
+    width: 100%; padding: 12px 18px; padding-right: 44px;
+    background: var(--panel); border: 1px solid var(--line); color: var(--ink);
+    border-radius: 12px; font: inherit; font-size: 15px;
+    transition: border-color .15s;
+  }
+  .search-box input:focus { outline: none; border-color: var(--accent); }
+  .search-box input::placeholder { color: var(--ink-dim); }
+  .search-box::before {
+    content: '⌕'; position: absolute; right: 16px; top: 50%;
+    transform: translateY(-50%); color: var(--ink-dim); font-size: 20px;
+  }
+
+  .grid {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  .card {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 14px; padding: 12px; cursor: pointer;
+    transition: transform .15s, border-color .15s, background .15s;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+  }
+  .card:hover { transform: translateY(-3px); border-color: var(--accent); background: var(--panel-2); }
+  .card .img-box {
+    width: 100%; aspect-ratio: 1; background: #fff; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 10px; margin-bottom: 10px;
+  }
+  .card .img-box img { width: 100%; height: 100%; object-fit: contain; }
+  .card .code {
+    font-family: 'Frank Ruhl Libre', serif; font-weight: 700;
+    font-size: 17px; color: var(--accent);
+  }
+  .card .name { font-size: 12px; color: var(--ink-dim); margin-top: 2px; line-height: 1.3; }
+
+  /* Fallback for missing images */
+  .img-fallback {
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    color: #92400e; font-weight: 700; font-size: 24px;
+    width: 100%; height: 100%; border-radius: 6px;
+    flex-direction: column; padding: 8px; text-align: center;
+  }
+  .img-fallback small { font-size: 10px; color: #92400e; margin-top: 4px; font-weight: 500; }
+
+  .modal-bg {
+    position: fixed; inset: 0; background: rgba(8,12,18,0.85);
+    display: none; align-items: center; justify-content: center;
+    z-index: 50; padding: 18px; backdrop-filter: blur(4px);
+  }
+  .modal-bg.show { display: flex; }
+  .modal {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 18px; padding: 28px; max-width: 460px; width: 100%;
+    text-align: center; animation: pop .25s ease;
+    max-height: 90vh; overflow-y: auto;
+  }
+  @keyframes pop { from { transform: scale(0.94); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  .modal .big-img {
+    width: 220px; height: 220px; background: #fff; border-radius: 14px;
+    display: flex; align-items: center; justify-content: center; padding: 20px;
+    margin: 0 auto 18px;
+  }
+  .modal .big-img img { width: 100%; height: 100%; object-fit: contain; }
+  .modal .modal-code {
+    font-family: 'Frank Ruhl Libre', serif; font-weight: 700;
+    font-size: 32px; color: var(--accent);
+  }
+  .modal .modal-name { font-size: 20px; font-weight: 700; margin: 6px 0 10px; }
+  .modal .modal-cat {
+    display: inline-block; font-size: 12px; padding: 4px 10px;
+    border-radius: 999px; background: var(--panel-2); color: var(--ink-dim);
+    margin-bottom: 14px;
+  }
+  .modal .modal-desc { color: var(--ink-dim); line-height: 1.6; font-size: 15px; }
+  .modal .close {
+    margin-top: 22px; background: var(--accent); border: 0; color: #1a1207;
+    padding: 10px 22px; border-radius: 10px; font: inherit; font-weight: 700;
+    cursor: pointer;
+  }
+  .modal .close:hover { filter: brightness(1.1); }
+
+  .quiz-stage { display: none; }
+  .quiz-stage.show { display: block; }
+
+  .quiz-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    background: var(--panel); border: 1px solid var(--line);
+    padding: 12px 18px; border-radius: 12px; margin-bottom: 18px;
+    font-size: 14px; flex-wrap: wrap; gap: 12px;
+  }
+  .quiz-bar .stat { display: flex; gap: 22px; flex-wrap: wrap; }
+  .quiz-bar .stat .item { display: flex; align-items: center; gap: 6px; }
+  .quiz-bar .stat b { font-size: 17px; }
+  .quiz-bar .stat .correct b { color: var(--green); }
+  .quiz-bar .stat .wrong b { color: var(--red); }
+  .quiz-bar .stat .total b { color: var(--accent); }
+  .restart-btn {
+    background: var(--panel-2); color: var(--ink);
+    border: 1px solid var(--line); padding: 8px 16px;
+    border-radius: 9px; font: inherit; font-size: 13px;
+    cursor: pointer; font-weight: 500;
+  }
+  .restart-btn:hover { background: var(--line); }
+
+  .quiz-card {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 18px; padding: 32px 24px; text-align: center;
+  }
+  .quiz-q {
+    font-size: 13px; color: var(--ink-dim);
+    text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 14px;
+    font-weight: 600;
+  }
+  .quiz-img {
+    width: 220px; height: 220px; background: #fff; border-radius: 14px;
+    display: flex; align-items: center; justify-content: center; padding: 18px;
+    margin: 0 auto 26px;
+  }
+  .quiz-img img { width: 100%; height: 100%; object-fit: contain; }
+
+  .answers { display: grid; gap: 10px; max-width: 520px; margin: 0 auto; }
+  .answers button {
+    background: var(--panel-2); border: 1px solid var(--line); color: var(--ink);
+    padding: 14px 18px; border-radius: 12px; font: inherit; font-size: 15px;
+    cursor: pointer; transition: all .15s; text-align: right; line-height: 1.4;
+  }
+  .answers button:hover:not(:disabled) { border-color: var(--accent); background: #2a3445; }
+  .answers button.correct { background: rgba(74,222,128,0.15); border-color: var(--green); color: var(--green); }
+  .answers button.wrong { background: rgba(248,113,113,0.15); border-color: var(--red); color: var(--red); }
+  .answers button:disabled { cursor: default; }
+
+  .next-btn {
+    margin-top: 22px; background: var(--accent); border: 0; color: #1a1207;
+    padding: 12px 28px; border-radius: 10px; font: inherit; font-weight: 700;
+    cursor: pointer; display: none; font-size: 15px;
+  }
+  .next-btn:hover { filter: brightness(1.1); }
+  .next-btn.show { display: inline-block; }
+
+  .explain {
+    margin-top: 18px; padding: 14px 18px; background: var(--panel-2);
+    border-radius: 10px; color: var(--ink-dim); font-size: 14px;
+    line-height: 1.6; display: none; text-align: right;
+    border-right: 3px solid var(--accent);
+  }
+  .explain.show { display: block; }
+  .explain b { color: var(--ink); }
+
+  .empty { grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--ink-dim); }
+
+  .quiz-options {
+    display: flex; gap: 8px; align-items: center;
+    margin-bottom: 18px; flex-wrap: wrap;
+  }
+  .quiz-options label {
+    font-size: 13px; color: var(--ink-dim); display: flex; align-items: center; gap: 6px;
+    background: var(--panel); padding: 7px 12px; border-radius: 8px;
+    border: 1px solid var(--line); cursor: pointer;
+  }
+  .quiz-options input[type="checkbox"] { accent-color: var(--accent); cursor: pointer; }
+
+  .offline-badge {
+    position: fixed; bottom: 12px; left: 12px;
+    background: var(--panel); border: 1px solid var(--green);
+    color: var(--green); padding: 6px 12px; border-radius: 999px;
+    font-size: 11px; display: none; z-index: 100;
+  }
+  .offline-badge.show { display: block; }
+
+  /* התראת קבצים חסרים */
+  .setup-banner {
+    background: linear-gradient(135deg, #ffb800 0%, #ff6b35 100%);
+    color: #1a1207; padding: 16px 22px; border-radius: 12px;
+    margin-bottom: 22px; font-weight: 600; line-height: 1.5;
+    display: none;
+  }
+  .setup-banner.show { display: block; }
+  .setup-banner code {
+    background: rgba(0,0,0,0.2); padding: 2px 8px; border-radius: 4px;
+    font-family: monospace; font-size: 13px;
+  }
+
+  @media (max-width: 600px) {
+    .wrap { padding: 16px 12px 60px; }
+    .quiz-card { padding: 22px 16px; }
+    .quiz-img { width: 180px; height: 180px; }
+    .modal { padding: 22px 18px; }
+    .modal .big-img { width: 180px; height: 180px; }
+    .grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+    .card { padding: 10px; }
+    .card .img-box { padding: 8px; }
+    header.top { flex-wrap: wrap; }
+    .stats-pill { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="brand">תמרורי <span>ישראל</span></div>
+      <div class="sub">סימולציה לתרגול תאוריה — לוח התמרורים תשע״א-2010</div>
+    </div>
+    <div class="stats-pill"><b id="totalSigns">0</b> תמרורים במאגר</div>
+  </header>
+
+  <div class="setup-banner" id="setupBanner">
+    ⚠ נראה שהתמונות לא הורדו עדיין. הפעל את הסקריפט: <code>python3 download_signs.py</code>
+  </div>
+
+  <div class="modes">
+    <button data-mode="learn" class="active">📚 לימוד</button>
+    <button data-mode="quiz">✍ תרגול (מבחן)</button>
+  </div>
+
+  <section id="learnMode">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="חפש לפי שם או מספר תמרור..." />
+    </div>
+    <div class="cats" id="cats"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="quizMode" class="quiz-stage">
+    <div class="quiz-options">
+      <label>קטגוריה לתרגול:</label>
+      <select id="quizCatSelect" style="background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:7px 10px;border-radius:8px;font:inherit;font-size:13px;cursor:pointer"></select>
+      <label><input type="checkbox" id="hardMode"> מצב קשה (מסיחים דומים)</label>
+    </div>
+    <div class="quiz-bar">
+      <div class="stat">
+        <div class="item total">שאלה: <b id="qNum">1</b></div>
+        <div class="item correct">✓ <b id="qCorrect">0</b></div>
+        <div class="item wrong">✗ <b id="qWrong">0</b></div>
+        <div class="item">דיוק: <b id="qAccuracy">—</b></div>
+      </div>
+      <button class="restart-btn" id="restartBtn">↻ התחל מחדש</button>
+    </div>
+    <div class="quiz-card">
+      <div class="quiz-q">מה משמעות התמרור?</div>
+      <div class="quiz-img" id="qImg"></div>
+      <div class="answers" id="qAnswers"></div>
+      <div class="explain" id="qExplain"></div>
+      <button class="next-btn" id="nextBtn">השאלה הבאה ←</button>
+    </div>
+  </section>
+
+  <div class="modal-bg" id="modalBg">
+    <div class="modal">
+      <div class="big-img" id="mImg"></div>
+      <div class="modal-code" id="mCode"></div>
+      <div class="modal-name" id="mName"></div>
+      <span class="modal-cat" id="mCat"></span>
+      <div class="modal-desc" id="mDesc"></div>
+      <button class="close" id="mClose">סגור</button>
+    </div>
+  </div>
+
+  <div class="offline-badge" id="offlineBadge">● מצב Offline</div>
+</div>
+
+<script src="signs.js"></script>
+<script src="app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(err => console.log('SW failed', err));
+    });
+    window.addEventListener('online',  () => document.getElementById('offlineBadge').classList.remove('show'));
+    window.addEventListener('offline', () => document.getElementById('offlineBadge').classList.add('show'));
+    if (!navigator.onLine) document.getElementById('offlineBadge').classList.add('show');
+  }
+
+  // בדיקה שהתמונות הורדו - אם תמונת הבדיקה הראשונה לא נמצאת, נציג באנר
+  fetch('signs/301.svg', { method: 'HEAD' })
+    .then(r => {
+      if (!r.ok) document.getElementById('setupBanner').classList.add('show');
+    })
+    .catch(() => document.getElementById('setupBanner').classList.add('show'));
+</script>
+</body>
+</html>

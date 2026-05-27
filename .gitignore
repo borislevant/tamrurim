@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / IDE / tooling
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local Claude Code state (project-specific to author)
+.claude/
+
+# Backups created during refactors
+*.bak
