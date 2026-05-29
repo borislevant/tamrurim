@@ -1,0 +1,42 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { RouterProvider, createBrowserRouter } from "react-router-dom";
+import "./index.css";
+import { bootstrapTheme } from "./theme/useTheme";
+import { App } from "./App";
+import { Home } from "./routes/Home";
+import { Study } from "./routes/Study";
+import { Practice } from "./routes/Practice";
+import { Theory } from "./routes/Theory";
+import { Exam } from "./routes/Exam";
+import { WeakPoints } from "./routes/WeakPoints";
+
+bootstrapTheme();
+
+const queryClient = new QueryClient({
+  defaultOptions: { queries: { staleTime: 0, refetchOnWindowFocus: false } },
+});
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <App />,
+    children: [
+      { index: true, element: <Home /> },
+      { path: "study", element: <Study /> },
+      { path: "practice", element: <Practice /> },
+      { path: "theory", element: <Theory /> },
+      { path: "exam", element: <Exam /> },
+      { path: "weak", element: <WeakPoints /> },
+    ],
+  },
+]);
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <QueryClientProvider client={queryClient}>
+      <RouterProvider router={router} />
+    </QueryClientProvider>
+  </StrictMode>,
+);

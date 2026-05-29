@@ -1,0 +1,38 @@
+/* Color tokens (SPEC §2.2). Components reference semantic names only, never raw hex. */
+:root {
+  --bg: #fbfbf9;
+  --surface: #ffffff;
+  --surface-2: #f2f1ec;
+  --border: #e5e3dc;
+  --text: #1a1a17;
+  --text-muted: #6b6862;
+
+  --brand: #1e5ddb;
+  --brand-ink: #163f94;
+  --brand-tint: #e8f0fe;
+
+  --success: #1f9d55;
+  --success-tint: #e3f5ea;
+  --danger: #d93838;
+  --danger-tint: #fbe6e6;
+  --warn: #e0a106;
+}
+
+.dark {
+  --bg: #14161a;
+  --surface: #1c1f25;
+  --surface-2: #23272e;
+  --border: #2e333b;
+  --text: #f2f3f5;
+  --text-muted: #9aa0a8;
+
+  --brand: #4e86ff;
+  --brand-ink: #3b6fe0;
+  --brand-tint: #1a2740;
+
+  --success: #36b56e;
+  --success-tint: #16301f;
+  --danger: #e85b5b;
+  --danger-tint: #371b1b;
+  --warn: #e0a106;
+}
