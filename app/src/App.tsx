@@ -1,5 +1,6 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { Link, NavLink, Outlet } from "react-router-dom";
 import { cn } from "@/lib/cn";
+import { AppMark, LevantBy } from "@/components/Brand";
 import { OfflineBanner } from "@/components/OfflineBanner";
 import { useTheme } from "@/theme/useTheme";
 
@@ -30,11 +31,26 @@ export function App() {
     <div className="min-h-screen flex flex-col">
       <OfflineBanner />
       <header className="sticky top-0 z-40 bg-bg/90 backdrop-blur border-b border-border">
-        <div className="mx-auto max-w-2xl px-4 h-14 flex items-center justify-between">
-          <span className="font-heading text-[20px] font-bold text-brand">
-            תמרורים
-          </span>
-          <ThemeToggle />
+        <div className="mx-auto max-w-2xl px-4 h-16 flex items-center justify-between">
+          <Link
+            to="/"
+            className="flex items-center gap-2.5 rounded-btn outline-none focus-visible:ring-2 focus-visible:ring-brand"
+            aria-label="תמרורים תיאוריה — דף הבית"
+          >
+            <AppMark size={34} />
+            <span className="flex flex-col leading-none gap-1">
+              <span className="font-heading text-[19px] font-bold text-brand">
+                תיאוריה
+              </span>
+              <span className="text-[11px] font-semibold text-text-muted tracking-wide">
+                תמרורים · לימוד למבחן
+              </span>
+            </span>
+          </Link>
+          <div className="flex items-center gap-3">
+            <LevantBy />
+            <ThemeToggle />
+          </div>
         </div>
       </header>
 
