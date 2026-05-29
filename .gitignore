@@ -17,3 +17,6 @@ __pycache__/
 
 # Backups created during refactors
 *.bak
+
+# Scratch source-data downloads (the product dataset lives in app/data/*.v1.json)
+/exams/
