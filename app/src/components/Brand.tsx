@@ -1,10 +1,10 @@
 // Brand marks for the site header.
 // - AppMark: the product icon (blue tile + warning triangle), as inline SVG so
 //   it inherits theme tokens.
-// - LevantMark / LevantBy: the company attribution. The mark is a minimalist
-//   "sunrise over a horizon" monogram (Levant = "the rising / the east").
-//   PLACEHOLDER — replace with the real Levant logo asset when available
-//   (drop it in public/ and swap LevantMark's contents for an <img>).
+// - LevantBy: the company attribution. Renders the real Levant logo asset
+//   (public/LevantsLogo.svg) — a self-contained dark badge with the A&B
+//   monogram, LEVANTS wordmark, and taglines, so it reads the same in
+//   light and dark mode.
 
 export function AppMark({ size = 34 }: { size?: number }) {
   return (
@@ -17,38 +17,16 @@ export function AppMark({ size = 34 }: { size?: number }) {
   );
 }
 
-export function LevantMark({ size = 18 }: { size?: number }) {
+// Levant company logo lockup. The asset is a self-contained 2:1 dark badge,
+// so we render it as a fixed-height <img> and let the width scale.
+export function LevantBy({ height = 34 }: { height?: number }) {
   return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      aria-hidden
-    >
-      <path d="M5 16a7 7 0 0 1 14 0" />
-      <line x1="3" y1="16" x2="21" y2="16" />
-      <line x1="12" y1="3" x2="12" y2="5.5" />
-      <line x1="5.5" y1="6" x2="7" y2="7.5" />
-      <line x1="18.5" y1="6" x2="17" y2="7.5" />
-    </svg>
-  );
-}
-
-// "Levant" attribution lockup, kept subtle (muted, small caps).
-export function LevantBy({ withWord = false }: { withWord?: boolean }) {
-  return (
-    <span className="flex items-center gap-1.5 text-text-muted" aria-label="by Levant">
-      {withWord && (
-        <span className="text-[11px] font-medium tracking-wide opacity-70">by</span>
-      )}
-      <LevantMark size={16} />
-      <span className="text-[12px] font-semibold tracking-[0.14em] uppercase">
-        Levant
-      </span>
-    </span>
+    <img
+      src="/LevantsLogo.svg"
+      alt="Levant"
+      height={height}
+      style={{ height }}
+      className="w-auto rounded-btn"
+    />
   );
 }
