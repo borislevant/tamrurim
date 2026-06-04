@@ -7,6 +7,7 @@ import { ManualVisualRenderer } from "@/components/ManualVisualRenderer";
 import { OptionButton, type OptionState } from "@/components/OptionButton";
 import { Sheet } from "@/components/Sheet";
 import { SignImage } from "@/components/SignImage";
+import { asset } from "@/lib/asset";
 import {
   getManualLessonMeta,
   getManualLessonNeighbors,
@@ -537,7 +538,7 @@ function QuestionDrill({ questions }: { questions: ManualOfficialQuestion[] }) {
         {question.image && (
           <div className="mb-4 flex justify-center rounded-btn bg-white p-3">
             <img
-              src={question.image}
+              src={asset(question.image)}
               alt={question.question}
               loading="lazy"
               className="max-h-48 w-auto object-contain"

@@ -21,23 +21,30 @@ const queryClient = new QueryClient({
   defaultOptions: { queries: { staleTime: 0, refetchOnWindowFocus: false } },
 });
 
-const router = createBrowserRouter([
-  {
-    path: "/",
-    element: <App />,
-    children: [
-      { index: true, element: <Home /> },
-      { path: "study", element: <Study /> },
-      { path: "manual", element: <Manual /> },
-      { path: "manual/visuals", element: <ManualVisuals /> },
-      { path: "manual/:lessonId", element: <ManualLessonPage /> },
-      { path: "practice", element: <Practice /> },
-      { path: "theory", element: <Theory /> },
-      { path: "exam", element: <Exam /> },
-      { path: "weak", element: <WeakPoints /> },
-    ],
-  },
-]);
+// Under GitHub Pages the app lives at /tamrurim/; react-router needs that as its
+// basename. BASE_URL is "/tamrurim/" in prod and "/" in dev.
+const routerBasename = import.meta.env.BASE_URL.replace(/\/$/, "") || "/";
+
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: <App />,
+      children: [
+        { index: true, element: <Home /> },
+        { path: "study", element: <Study /> },
+        { path: "manual", element: <Manual /> },
+        { path: "manual/visuals", element: <ManualVisuals /> },
+        { path: "manual/:lessonId", element: <ManualLessonPage /> },
+        { path: "practice", element: <Practice /> },
+        { path: "theory", element: <Theory /> },
+        { path: "exam", element: <Exam /> },
+        { path: "weak", element: <WeakPoints /> },
+      ],
+    },
+  ],
+  { basename: routerBasename },
+);
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

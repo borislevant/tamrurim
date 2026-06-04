@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Card } from "@/components/Card";
 import type { ManualVisualFamily, ManualVisualSpec } from "@/data/manual";
 import { getSign } from "@/data/signs";
+import { asset } from "@/lib/asset";
 import { cn } from "@/lib/cn";
 
 type SpecRecord = Record<string, unknown>;
@@ -828,7 +829,7 @@ function SvgSign({
     <g>
       {selected && <circle cx={x + size / 2} cy={y + size / 2} r={size / 1.35} fill="var(--brand-tint)" />}
       {sign ? (
-        <image href={sign.image} x={x} y={y} width={size} height={size} preserveAspectRatio="xMidYMid meet" />
+        <image href={asset(sign.image)} x={x} y={y} width={size} height={size} preserveAspectRatio="xMidYMid meet" />
       ) : (
         <SignFallback signId={signId} x={x} y={y} size={size} />
       )}

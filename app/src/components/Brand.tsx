@@ -1,3 +1,5 @@
+import { asset } from "@/lib/asset";
+
 // Brand marks for the site header.
 // - AppMark: a compact traffic-sign tile with the Hebrew "ת", rendered inline
 //   so it inherits theme tokens.
@@ -48,7 +50,7 @@ export function AppMark({ size = 34 }: { size?: number }) {
 export function LevantBy({ height = 34 }: { height?: number }) {
   return (
     <img
-      src="/LevantsLogo.svg"
+      src={asset("/LevantsLogo.svg")}
       alt="Levant"
       height={height}
       style={{ height }}

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { cn } from "@/lib/cn";
+import { asset } from "@/lib/asset";
 import type { Sign } from "@/data/types";
 
 interface SignImageProps {
@@ -24,7 +25,7 @@ export function SignImage({ sign, className }: SignImageProps) {
         </span>
       ) : (
         <img
-          src={sign.image}
+          src={asset(sign.image)}
           alt={sign.name}
           loading="lazy"
           onError={() => setFailed(true)}

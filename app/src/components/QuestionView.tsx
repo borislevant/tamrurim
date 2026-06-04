@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Card } from "@/components/Card";
 import { OptionButton, type OptionState } from "@/components/OptionButton";
+import { asset } from "@/lib/asset";
 import type { TheoryQuestion } from "@/data/types";
 
 interface QuestionViewProps {
@@ -22,7 +23,7 @@ function QuestionImage({ src, alt }: { src: string; alt: string }) {
   return (
     <Card className="p-3 flex items-center justify-center bg-white">
       <img
-        src={src}
+        src={asset(src)}
         alt={alt}
         loading="lazy"
         onError={() => setFailed(true)}
