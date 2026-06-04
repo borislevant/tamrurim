@@ -3,7 +3,7 @@ import {
   useQuery,
   useQueryClient,
 } from "@tanstack/react-query";
-import type { ExamAttempt, PracticeMode } from "@/data/types";
+import type { ExamAttempt, ManualLessonProgress, PracticeMode } from "@/data/types";
 import { review } from "@/engine/scheduler";
 import { emptySignState } from "./ProgressStore";
 import { LocalStorageProgressStore } from "./localStorageStore";
@@ -18,6 +18,7 @@ const KEY = {
   answerEvents: ["answerEvents"] as const,
   questionStates: ["questionStates"] as const,
   questionAnswerEvents: ["questionAnswerEvents"] as const,
+  manualLessonProgress: ["manualLessonProgress"] as const,
 };
 
 export function useStats() {
@@ -70,6 +71,48 @@ export function useQuestionAnswerEvents() {
   return useQuery({
     queryKey: KEY.questionAnswerEvents,
     queryFn: () => store.getQuestionAnswerEvents(),
+  });
+}
+
+export function useManualLessonProgress() {
+  return useQuery({
+    queryKey: KEY.manualLessonProgress,
+    queryFn: () => store.getManualLessonProgress(),
+  });
+}
+
+export function useMarkManualLessonViewed() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (lessonId: string) => {
+      const all = await store.getManualLessonProgress();
+      const prev = all[lessonId] ?? emptyManualLessonProgress(lessonId);
+      await store.upsertManualLessonProgress({
+        ...prev,
+        lastViewedAt: Date.now(),
+      });
+    },
+    onSuccess: () => {
+      qc.invalidateQueries({ queryKey: KEY.manualLessonProgress });
+    },
+  });
+}
+
+export function useSetManualLessonCompleted() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (input: { lessonId: string; completed: boolean }) => {
+      const all = await store.getManualLessonProgress();
+      const prev = all[input.lessonId] ?? emptyManualLessonProgress(input.lessonId);
+      await store.upsertManualLessonProgress({
+        ...prev,
+        lastViewedAt: Date.now(),
+        completedAt: input.completed ? Date.now() : null,
+      });
+    },
+    onSuccess: () => {
+      qc.invalidateQueries({ queryKey: KEY.manualLessonProgress });
+    },
   });
 }
 
@@ -139,4 +182,12 @@ export function useToggleKnown() {
       qc.invalidateQueries({ queryKey: KEY.signStates });
     },
   });
+}
+
+function emptyManualLessonProgress(lessonId: string): ManualLessonProgress {
+  return {
+    lessonId,
+    lastViewedAt: null,
+    completedAt: null,
+  };
 }

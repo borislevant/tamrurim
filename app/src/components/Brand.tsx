@@ -1,6 +1,6 @@
 // Brand marks for the site header.
-// - AppMark: the product icon (blue tile + warning triangle), as inline SVG so
-//   it inherits theme tokens.
+// - AppMark: a compact traffic-sign tile with the Hebrew "ת", rendered inline
+//   so it inherits theme tokens.
 // - LevantBy: the company attribution. Renders the real Levant logo asset
 //   (public/LevantsLogo.svg) — a self-contained dark badge with the A&B
 //   monogram, LEVANTS wordmark, and taglines, so it reads the same in
@@ -9,10 +9,36 @@
 export function AppMark({ size = 34 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden>
-      <rect width="64" height="64" rx="14" fill="var(--brand)" />
-      <path d="M32 12 52 50H12L32 12Z" fill="var(--surface)" />
-      <rect x="29.5" y="26" width="5" height="12" rx="2.5" fill="var(--brand)" />
-      <circle cx="32" cy="43.5" r="2.8" fill="var(--brand)" />
+      <rect width="64" height="64" rx="12" fill="var(--brand)" />
+      <path
+        d="M32 8.5 54.5 31 32 53.5 9.5 31 32 8.5Z"
+        fill="var(--surface)"
+      />
+      <path
+        d="M32 14.5 48.5 31 32 47.5 15.5 31 32 14.5Z"
+        fill="var(--brand-tint)"
+        stroke="var(--brand)"
+        strokeWidth="2"
+      />
+      <path
+        d="M20.5 31h23"
+        stroke="var(--warn)"
+        strokeLinecap="round"
+        strokeWidth="3"
+      />
+      <text
+        x="32"
+        y="38"
+        fill="var(--brand)"
+        direction="rtl"
+        dominantBaseline="middle"
+        fontFamily="Assistant, system-ui, sans-serif"
+        fontSize="26"
+        fontWeight="800"
+        textAnchor="middle"
+      >
+        ת
+      </text>
     </svg>
   );
 }

@@ -24,9 +24,9 @@ const config: Config = {
         warn: "var(--warn)",
       },
       borderRadius: {
-        card: "16px",
-        btn: "12px",
-        tile: "12px",
+        card: "8px",
+        btn: "10px",
+        tile: "8px",
         pill: "999px",
       },
       boxShadow: {

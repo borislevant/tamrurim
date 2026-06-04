@@ -2,6 +2,7 @@ import { SIGNS } from "@/data/signs";
 import type {
   AnswerEvent,
   ExamAttempt,
+  ManualLessonProgress,
   SignState,
   UserStats,
 } from "@/data/types";
@@ -13,6 +14,7 @@ const KEYS = {
   exams: "tamrurim.examAttempts",
   questionStates: "tamrurim.questionStates",
   questionAnswers: "tamrurim.questionAnswers",
+  manualLessonProgress: "tamrurim.manualLessonProgress",
 } as const;
 
 // A sign counts as "mastered" once flagged known or answered correctly 3x in a row.
@@ -78,6 +80,16 @@ export class LocalStorageProgressStore implements ProgressStore {
 
   async getQuestionAnswerEvents(): Promise<AnswerEvent[]> {
     return read<AnswerEvent[]>(KEYS.questionAnswers, []);
+  }
+
+  async getManualLessonProgress(): Promise<Record<string, ManualLessonProgress>> {
+    return read<Record<string, ManualLessonProgress>>(KEYS.manualLessonProgress, {});
+  }
+
+  async upsertManualLessonProgress(progress: ManualLessonProgress): Promise<void> {
+    const all = await this.getManualLessonProgress();
+    all[progress.lessonId] = progress;
+    write(KEYS.manualLessonProgress, all);
   }
 
   async getExamAttempts(): Promise<ExamAttempt[]> {

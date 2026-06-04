@@ -92,6 +92,12 @@ export interface ExamAttempt {
   createdAt: number;
 }
 
+export interface ManualLessonProgress {
+  lessonId: string;
+  lastViewedAt: number | null;
+  completedAt: number | null;
+}
+
 export interface UserStats {
   accuracy: number; // 0..1 over all answers
   answeredTotal: number;

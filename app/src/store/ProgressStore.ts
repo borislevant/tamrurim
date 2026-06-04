@@ -1,6 +1,7 @@
 import type {
   AnswerEvent,
   ExamAttempt,
+  ManualLessonProgress,
   SignState,
   UserStats,
 } from "@/data/types";
@@ -21,6 +22,9 @@ export interface ProgressStore {
   upsertQuestionState(state: SignState): Promise<void>;
   recordQuestionAnswer(event: AnswerEvent): Promise<void>; // append-only
   getQuestionAnswerEvents(): Promise<AnswerEvent[]>;
+
+  getManualLessonProgress(): Promise<Record<string, ManualLessonProgress>>;
+  upsertManualLessonProgress(progress: ManualLessonProgress): Promise<void>;
 
   getExamAttempts(): Promise<ExamAttempt[]>;
   saveExamAttempt(attempt: ExamAttempt): Promise<void>;

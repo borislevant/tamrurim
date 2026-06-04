@@ -11,6 +11,9 @@ import { Practice } from "./routes/Practice";
 import { Theory } from "./routes/Theory";
 import { Exam } from "./routes/Exam";
 import { WeakPoints } from "./routes/WeakPoints";
+import { Manual } from "./routes/Manual";
+import { ManualLessonPage } from "./routes/ManualLesson";
+import { ManualVisuals } from "./routes/ManualVisuals";
 
 bootstrapTheme();
 
@@ -25,6 +28,9 @@ const router = createBrowserRouter([
     children: [
       { index: true, element: <Home /> },
       { path: "study", element: <Study /> },
+      { path: "manual", element: <Manual /> },
+      { path: "manual/visuals", element: <ManualVisuals /> },
+      { path: "manual/:lessonId", element: <ManualLessonPage /> },
       { path: "practice", element: <Practice /> },
       { path: "theory", element: <Theory /> },
       { path: "exam", element: <Exam /> },

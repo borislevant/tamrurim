@@ -39,11 +39,24 @@ export function Sheet({ open, onClose, title, children }: SheetProps) {
         )}
       >
         <div className="mx-auto mb-3 h-1.5 w-10 rounded-pill bg-border sm:hidden" />
-        {title && (
-          <h2 className="font-heading text-[18px] font-semibold text-text mb-3">
-            {title}
-          </h2>
-        )}
+        <div className="mb-3 flex items-start justify-between gap-3">
+          {title ? (
+            <h2 className="font-heading text-[18px] font-semibold text-text">
+              {title}
+            </h2>
+          ) : (
+            <span />
+          )}
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="סגור"
+            title="סגור"
+            className="grid h-9 w-9 shrink-0 place-items-center rounded-pill border border-border bg-surface-2 text-[22px] font-semibold leading-none text-text-muted hover:text-text"
+          >
+            &times;
+          </button>
+        </div>
         {children}
       </div>
     </div>
