@@ -1,0 +1,660 @@
+{
+  "version": 1,
+  "generated_at": "2026-06-02T16:50:40.754Z",
+  "mode": "write",
+  "lesson_count": 61,
+  "changed_count": 2,
+  "families": [
+    "interactive_junction",
+    "lane_change",
+    "parking_distance",
+    "sign_priority",
+    "speed_risk",
+    "traffic_lights",
+    "overtaking",
+    "railway_crossing",
+    "vehicle_lights",
+    "decision_flow",
+    "generic_sequence"
+  ],
+  "family_counts": {
+    "interactive_junction": 6,
+    "lane_change": 1,
+    "parking_distance": 2,
+    "sign_priority": 2,
+    "speed_risk": 13,
+    "traffic_lights": 3,
+    "overtaking": 4,
+    "railway_crossing": 4,
+    "vehicle_lights": 5,
+    "decision_flow": 7,
+    "generic_sequence": 14
+  },
+  "type_mappings": {
+    "svg_decision_flow": {
+      "decision_flow": 1
+    },
+    "interactive_checklist_svg": {
+      "generic_sequence": 1
+    },
+    "svg-sequence": {
+      "generic_sequence": 1
+    },
+    "svg_sequence": {
+      "vehicle_lights": 1,
+      "generic_sequence": 2,
+      "speed_risk": 1,
+      "traffic_lights": 1
+    },
+    "interactive_card_sort": {
+      "railway_crossing": 1
+    },
+    "timeline_flowchart": {
+      "decision_flow": 1
+    },
+    "svg_interaction": {
+      "generic_sequence": 1,
+      "sign_priority": 1,
+      "speed_risk": 2
+    },
+    "svg_flowchart": {
+      "decision_flow": 2
+    },
+    "svg_interactive_lane_scene": {
+      "generic_sequence": 1
+    },
+    "svg_interactive_timeline": {
+      "speed_risk": 2
+    },
+    "svg_timeline_gap_demo": {
+      "speed_risk": 1
+    },
+    "svg_diagram": {
+      "generic_sequence": 2,
+      "railway_crossing": 1
+    },
+    "svg_lane_change_diagram": {
+      "speed_risk": 1
+    },
+    "interactive_decision_tree": {
+      "decision_flow": 1
+    },
+    "svg_interactive_sequence": {
+      "generic_sequence": 2
+    },
+    "svg_interactive_sign_comparison": {
+      "generic_sequence": 1
+    },
+    "flowchart": {
+      "decision_flow": 1
+    },
+    "svg_interactive": {
+      "overtaking": 1,
+      "interactive_junction": 1,
+      "railway_crossing": 1,
+      "speed_risk": 1
+    },
+    "svg_interactive_priority_ladder": {
+      "traffic_lights": 1
+    },
+    "svg_interactive_road_scene": {
+      "overtaking": 1,
+      "parking_distance": 1,
+      "generic_sequence": 1
+    },
+    "svg_interactive_road_decision": {
+      "overtaking": 1
+    },
+    "interactive_svg_flowchart": {
+      "decision_flow": 1
+    },
+    "svg_interactive_street_layout": {
+      "parking_distance": 1
+    },
+    "interactive_svg_checklist": {
+      "railway_crossing": 1
+    },
+    "svg_interactive_priority_junction": {
+      "sign_priority": 1
+    },
+    "svg_scene_with_click_reveal": {
+      "speed_risk": 1
+    },
+    "svg_timeline_interaction": {
+      "vehicle_lights": 1
+    },
+    "svg_interactive_intersection": {
+      "speed_risk": 1
+    },
+    "svg_lane_choice_diagram": {
+      "lane_change": 1
+    },
+    "svg_interactive_road_diagram": {
+      "interactive_junction": 1
+    },
+    "svg_interactive_road_markings": {
+      "interactive_junction": 1
+    },
+    "interactive_svg": {
+      "generic_sequence": 2,
+      "speed_risk": 1
+    },
+    "svg_interactive_checklist": {
+      "speed_risk": 1
+    },
+    "svg_interactive_lane_diagram": {
+      "overtaking": 1
+    },
+    "svg_intersection_decision": {
+      "interactive_junction": 2
+    },
+    "svg_intersection_sequence": {
+      "traffic_lights": 1
+    },
+    "svg_intersection_diagram": {
+      "interactive_junction": 1
+    },
+    "interactive_svg_cockpit_check": {
+      "speed_risk": 1
+    },
+    "svg_interactive_dashboard_and_car_lights": {
+      "vehicle_lights": 1
+    },
+    "svg_interactive_dashboard": {
+      "vehicle_lights": 1
+    },
+    "svg_dashboard_and_road_split": {
+      "vehicle_lights": 1
+    }
+  },
+  "lessons": [
+    {
+      "lesson_id": "accident-duties",
+      "title": "תאונת דרכים וחובות הנהג",
+      "raw_type": "svg_decision_flow",
+      "visual_family": "decision_flow",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/accident-duties.json"
+    },
+    {
+      "lesson_id": "accompanied-driving",
+      "title": "נהיגה עם מלווה",
+      "raw_type": "interactive_checklist_svg",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/accompanied-driving.json"
+    },
+    {
+      "lesson_id": "alcohol-drugs-medication",
+      "title": "אלכוהול, סמים ותרופות",
+      "raw_type": "svg-sequence",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/alcohol-drugs-medication.json"
+    },
+    {
+      "lesson_id": "brakes",
+      "title": "בלמים ונורות אזהרה",
+      "raw_type": "svg_sequence",
+      "visual_family": "vehicle_lights",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/brakes.json"
+    },
+    {
+      "lesson_id": "class-b-license",
+      "title": "רישיון דרגה B ומה מותר לנהוג",
+      "raw_type": "interactive_card_sort",
+      "visual_family": "railway_crossing",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/class-b-license.json"
+    },
+    {
+      "lesson_id": "disqualification-fines-points",
+      "title": "פסילה, קנסות ושיטת הניקוד",
+      "raw_type": "timeline_flowchart",
+      "visual_family": "decision_flow",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/disqualification-fines-points.json"
+    },
+    {
+      "lesson_id": "distraction-phone",
+      "title": "הסחות דעת וטלפון",
+      "raw_type": "svg_interaction",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/distraction-phone.json"
+    },
+    {
+      "lesson_id": "documents-insurance-vehicle-license",
+      "title": "מסמכים, ביטוח ורישיון רכב",
+      "raw_type": "svg_flowchart",
+      "visual_family": "decision_flow",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/documents-insurance-vehicle-license.json"
+    },
+    {
+      "lesson_id": "emergency-vehicles",
+      "title": "רכב ביטחון",
+      "raw_type": "svg_interactive_lane_scene",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/emergency-vehicles.json"
+    },
+    {
+      "lesson_id": "engine-fuel-transmission",
+      "title": "מנוע, דלק ותיבת הילוכים",
+      "raw_type": "svg_sequence",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/engine-fuel-transmission.json"
+    },
+    {
+      "lesson_id": "fatigue-fitness-to-drive",
+      "title": "עייפות וכשירות לנהיגה",
+      "raw_type": "svg_interactive_timeline",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/fatigue-fitness-to-drive.json"
+    },
+    {
+      "lesson_id": "following-distance",
+      "title": "ריווח ושמירת מרחק",
+      "raw_type": "svg_timeline_gap_demo",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/following-distance.json"
+    },
+    {
+      "lesson_id": "general-road-user-duty",
+      "title": "חובת עובר דרך והתנהגות כללית",
+      "raw_type": "svg_interaction",
+      "visual_family": "sign_priority",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/general-road-user-duty.json"
+    },
+    {
+      "lesson_id": "info-guidance-signs",
+      "title": "תמרורי מודיעין והדרכה",
+      "raw_type": "svg_diagram",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/info-guidance-signs.json"
+    },
+    {
+      "lesson_id": "lane-change-and-deviation",
+      "title": "סטייה מנתיב",
+      "raw_type": "svg_lane_change_diagram",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/lane-change-and-deviation.json"
+    },
+    {
+      "lesson_id": "license-eligibility-and-classes",
+      "title": "זכאות לרישיון ודרגות רישיון",
+      "raw_type": "interactive_decision_tree",
+      "visual_family": "decision_flow",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/license-eligibility-and-classes.json"
+    },
+    {
+      "lesson_id": "mandatory-equipment-breakdowns",
+      "title": "ציוד חובה ותקלות בדרך",
+      "raw_type": "svg_interactive_sequence",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/mandatory-equipment-breakdowns.json"
+    },
+    {
+      "lesson_id": "mandatory-signs",
+      "title": "תמרורי הוריה",
+      "raw_type": "svg_interactive_sign_comparison",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/mandatory-signs.json"
+    },
+    {
+      "lesson_id": "medical-fitness-reporting",
+      "title": "כשירות רפואית וחובת דיווח",
+      "raw_type": "flowchart",
+      "visual_family": "decision_flow",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/medical-fitness-reporting.json"
+    },
+    {
+      "lesson_id": "narrow-road-and-hill-meeting",
+      "title": "פגישה בדרך צרה ובדרך תלולה",
+      "raw_type": "svg_interaction",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/narrow-road-and-hill-meeting.json"
+    },
+    {
+      "lesson_id": "new-driver-rules",
+      "title": "נהג חדש",
+      "raw_type": "svg_diagram",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/new-driver-rules.json"
+    },
+    {
+      "lesson_id": "night-weather-visibility",
+      "title": "לילה, מזג אוויר וראות",
+      "raw_type": "svg_interactive",
+      "visual_family": "overtaking",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/night-weather-visibility.json"
+    },
+    {
+      "lesson_id": "obedience-hierarchy",
+      "title": "מדרג הציות בדרך",
+      "raw_type": "svg_interactive_priority_ladder",
+      "visual_family": "traffic_lights",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/obedience-hierarchy.json"
+    },
+    {
+      "lesson_id": "overtaking-forbidden",
+      "title": "מתי אסור לעקוף",
+      "raw_type": "svg_interactive_road_scene",
+      "visual_family": "overtaking",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/overtaking-forbidden.json"
+    },
+    {
+      "lesson_id": "overtaking-rules",
+      "title": "עקיפה ומעבר על פני רכב",
+      "raw_type": "svg_interactive_road_decision",
+      "visual_family": "overtaking",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/overtaking-rules.json"
+    },
+    {
+      "lesson_id": "owner-responsibility",
+      "title": "אחריות בעל הרכב",
+      "raw_type": "interactive_svg_flowchart",
+      "visual_family": "decision_flow",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/owner-responsibility.json"
+    },
+    {
+      "lesson_id": "parking-forbidden-distances",
+      "title": "מקומות ומרחקים שאסור לחנות בהם",
+      "raw_type": "svg_diagram",
+      "visual_family": "railway_crossing",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/parking-forbidden-distances.json"
+    },
+    {
+      "lesson_id": "parking-stopping-general",
+      "title": "חניה, עצירה ועמידה",
+      "raw_type": "svg_interactive_street_layout",
+      "visual_family": "parking_distance",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/parking-stopping-general.json"
+    },
+    {
+      "lesson_id": "passengers-cargo-towing",
+      "title": "נוסעים, מטען וגרירה",
+      "raw_type": "interactive_svg_checklist",
+      "visual_family": "railway_crossing",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/passengers-cargo-towing.json"
+    },
+    {
+      "lesson_id": "pedestrian-crossings",
+      "title": "הולכי רגל ומעברי חצייה",
+      "raw_type": "svg_interactive",
+      "visual_family": "interactive_junction",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/pedestrian-crossings.json"
+    },
+    {
+      "lesson_id": "priority-signs",
+      "title": "תמרורי זכות קדימה",
+      "raw_type": "svg_interactive_priority_junction",
+      "visual_family": "sign_priority",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/priority-signs.json"
+    },
+    {
+      "lesson_id": "prohibition-signs",
+      "title": "תמרורי איסור והגבלה",
+      "raw_type": "svg_scene_with_click_reveal",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/prohibition-signs.json"
+    },
+    {
+      "lesson_id": "public-transport-signs",
+      "title": "תמרורי תחבורה ציבורית",
+      "raw_type": "svg_interactive_road_scene",
+      "visual_family": "parking_distance",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/public-transport-signs.json"
+    },
+    {
+      "lesson_id": "railway-crossings",
+      "title": "מפגש מסילת ברזל",
+      "raw_type": "svg_interactive",
+      "visual_family": "railway_crossing",
+      "changed": true,
+      "json_path": "data/content/published_lessons/json/railway-crossings.json"
+    },
+    {
+      "lesson_id": "reaction-and-stopping-distance",
+      "title": "זמן תגובה ומרחק עצירה",
+      "raw_type": "svg_timeline_interaction",
+      "visual_family": "vehicle_lights",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/reaction-and-stopping-distance.json"
+    },
+    {
+      "lesson_id": "reasonable-speed-and-slowing",
+      "title": "מהירות סבירה והאטה",
+      "raw_type": "svg_sequence",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/reasonable-speed-and-slowing.json"
+    },
+    {
+      "lesson_id": "right-of-way-general",
+      "title": "זכות קדימה בצומת",
+      "raw_type": "svg_interactive_intersection",
+      "visual_family": "speed_risk",
+      "changed": true,
+      "json_path": "data/content/published_lessons/json/right-of-way-general.json"
+    },
+    {
+      "lesson_id": "right-side-lane-discipline",
+      "title": "נסיעה בצד ימין ושימוש בנתיבים",
+      "raw_type": "svg_lane_choice_diagram",
+      "visual_family": "lane_change",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/right-side-lane-discipline.json"
+    },
+    {
+      "lesson_id": "road-language-basic-definitions",
+      "title": "שפת הדרך והגדרות בסיס",
+      "raw_type": "svg_interactive_road_diagram",
+      "visual_family": "interactive_junction",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/road-language-basic-definitions.json"
+    },
+    {
+      "lesson_id": "road-markings",
+      "title": "סימוני דרך",
+      "raw_type": "svg_interactive_road_markings",
+      "visual_family": "interactive_junction",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/road-markings.json"
+    },
+    {
+      "lesson_id": "seatbelts-child-restraints",
+      "title": "חגורות בטיחות ומושבי ילדים",
+      "raw_type": "interactive_svg",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/seatbelts-child-restraints.json"
+    },
+    {
+      "lesson_id": "sign-groups-and-hierarchy",
+      "title": "קבוצות תמרורים ומשמעותן",
+      "raw_type": "svg_interactive_road_scene",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/sign-groups-and-hierarchy.json"
+    },
+    {
+      "lesson_id": "signaling",
+      "title": "איתות ומתן אות",
+      "raw_type": "svg_interactive_sequence",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/signaling.json"
+    },
+    {
+      "lesson_id": "special-vehicles",
+      "title": "כלי רכב מיוחדים",
+      "raw_type": "svg_interactive_checklist",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/special-vehicles.json"
+    },
+    {
+      "lesson_id": "speed-limits",
+      "title": "מהירות מותרת",
+      "raw_type": "svg_interactive_lane_diagram",
+      "visual_family": "overtaking",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/speed-limits.json"
+    },
+    {
+      "lesson_id": "speed-risk-defensive-driving",
+      "title": "מהירות, סיכון ונהיגה מונעת",
+      "raw_type": "svg_interactive_timeline",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/speed-risk-defensive-driving.json"
+    },
+    {
+      "lesson_id": "stop-and-yield-intersections",
+      "title": "תמרור עצור ותן זכות קדימה בצומת",
+      "raw_type": "svg_intersection_decision",
+      "visual_family": "interactive_junction",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/stop-and-yield-intersections.json"
+    },
+    {
+      "lesson_id": "tires-grip",
+      "title": "צמיגים ואחיזת כביש",
+      "raw_type": "interactive_svg",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/tires-grip.json"
+    },
+    {
+      "lesson_id": "traffic-lights",
+      "title": "רמזורים",
+      "raw_type": "svg_intersection_sequence",
+      "visual_family": "traffic_lights",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/traffic-lights.json"
+    },
+    {
+      "lesson_id": "turning-left",
+      "title": "פנייה שמאלה",
+      "raw_type": "svg_intersection_decision",
+      "visual_family": "interactive_junction",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/turning-left.json"
+    },
+    {
+      "lesson_id": "turning-right",
+      "title": "פנייה ימינה",
+      "raw_type": "svg_intersection_diagram",
+      "visual_family": "interactive_junction",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/turning-right.json"
+    },
+    {
+      "lesson_id": "u-turn-and-reversing",
+      "title": "פניית פרסה ונסיעה לאחור",
+      "raw_type": "svg_interactive",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/u-turn-and-reversing.json"
+    },
+    {
+      "lesson_id": "vehicle-control-visibility",
+      "title": "שליטה ברכב, מראות וראות",
+      "raw_type": "interactive_svg_cockpit_check",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/vehicle-control-visibility.json"
+    },
+    {
+      "lesson_id": "vehicle-lights-lamps",
+      "title": "אורות ופנסים ברכב",
+      "raw_type": "svg_interactive_dashboard_and_car_lights",
+      "visual_family": "vehicle_lights",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/vehicle-lights-lamps.json"
+    },
+    {
+      "lesson_id": "vehicle-safety-systems",
+      "title": "מערכות בטיחות ברכב",
+      "raw_type": "svg_interactive_dashboard",
+      "visual_family": "vehicle_lights",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/vehicle-safety-systems.json"
+    },
+    {
+      "lesson_id": "vehicle-test-roadworthiness",
+      "title": "טסט, תחזוקה ומצב הרכב",
+      "raw_type": "svg_flowchart",
+      "visual_family": "decision_flow",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/vehicle-test-roadworthiness.json"
+    },
+    {
+      "lesson_id": "vulnerable-road-users",
+      "title": "משתמשי דרך פגיעים",
+      "raw_type": "svg_interaction",
+      "visual_family": "speed_risk",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/vulnerable-road-users.json"
+    },
+    {
+      "lesson_id": "warning-lights-dashboard",
+      "title": "נורות אזהרה ומחוונים",
+      "raw_type": "svg_dashboard_and_road_split",
+      "visual_family": "vehicle_lights",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/warning-lights-dashboard.json"
+    },
+    {
+      "lesson_id": "warning-signs",
+      "title": "תמרורי אזהרה",
+      "raw_type": "svg_sequence",
+      "visual_family": "traffic_lights",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/warning-signs.json"
+    },
+    {
+      "lesson_id": "work-zone-signs",
+      "title": "תמרורים באתר עבודה",
+      "raw_type": "svg_sequence",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/work-zone-signs.json"
+    },
+    {
+      "lesson_id": "young-driver-passenger-limit",
+      "title": "הגבלת נוסעים לנהג צעיר",
+      "raw_type": "interactive_svg",
+      "visual_family": "generic_sequence",
+      "changed": false,
+      "json_path": "data/content/published_lessons/json/young-driver-passenger-limit.json"
+    }
+  ]
+}

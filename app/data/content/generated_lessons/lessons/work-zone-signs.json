@@ -1,0 +1,271 @@
+{
+  "lesson_id": "work-zone-signs",
+  "title": "תמרורים באתר עבודה",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "generated_at": "2026-06-01T14:41:27.533Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1387",
+    "official-question-374",
+    "official-question-416",
+    "official-question-420",
+    "official-question-449",
+    "official-question-456",
+    "official-question-520",
+    "official-question-912",
+    "sign-board-113",
+    "sign-board-130",
+    "sign-board-133",
+    "sign-board-134",
+    "sign-board-150",
+    "sign-board-403",
+    "sign-board-404",
+    "sign-board-901",
+    "sign-board-902",
+    "traffic-regs-117",
+    "traffic-regs-56"
+  ],
+  "official_question_ids": [
+    "374",
+    "416",
+    "420",
+    "449",
+    "456",
+    "520",
+    "912",
+    "1387"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להכיר את תמרורי אתר העבודה ולהבין איך לנהוג כשמופיע תמרור אתר עבודה, כולל הבחנה בינו לבין תמרורי אזהרה אחרים.",
+    "plain_explanation": [
+      {
+        "text": "תמרור 901 מודיע שיש אתר עבודה בדרך. אם יש סימון כתום, נוסעים לפי הסימון הכתום.",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "תמרור 902 מודיע על קצה אתר העבודה, כלומר סוף המקטע שבו הוצב הסדר התנועה של אתר העבודה.",
+        "source_ids": [
+          "sign-board-902"
+        ]
+      },
+      {
+        "text": "במבחן חשוב לא להתבלבל בין תמרור אתר עבודה לבין תמרור אזהרה כללי של \"עבודות בדרך\".",
+        "source_ids": [
+          "official-question-416",
+          "sign-board-901",
+          "sign-board-902"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "כשרואים תמרור 901, המשמעות היא אתר עבודה בדרך.",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "אם סומן סימון כתום באתר העבודה, יש לנסוע על פי הסימון הכתום.",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "תמרור 902 מציין את קצה אתר העבודה.",
+        "source_ids": [
+          "sign-board-902"
+        ]
+      },
+      {
+        "text": "אל תחליף בין \"אתר עבודה בדרך\" לבין \"עבודות בדרך\" — אלה אינם אותו ניסוח.",
+        "source_ids": [
+          "official-question-416",
+          "sign-board-901"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה אם התמרור הוא 901 או 902.",
+        "source_ids": [
+          "sign-board-901",
+          "sign-board-902"
+        ]
+      },
+      {
+        "text": "אם זה תמרור 901, הבן שנכנסת לאתר עבודה בדרך.",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "חפש אם יש על הכביש סימון בצבע כתום.",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "אם יש סימון כתום, סע לפי הסימון הכתום.",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "אם מופיע תמרור 902, הבן שהגעת לקצה אתר העבודה.",
+        "source_ids": [
+          "sign-board-902"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב למקטע כביש ורואה תמרור 901. על פני הדרך מסומנים קווים כתומים שמסיטים את הנתיב. במקרה כזה עליך לנסוע לפי הסימון הכתום עד שתראה תמרור 902 שמציין את קצה אתר העבודה.",
+      "source_ids": [
+        "sign-board-901",
+        "sign-board-902"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שכל תמרור שקשור לעבודות בדרך הוא אותו תמרור. במבחן יכולים לשאול על \"עבודות בדרך\" כתמרור אזהרה, אבל תמרור 901 הוא דווקא \"אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן\".",
+      "source_ids": [
+        "official-question-416",
+        "sign-board-901"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "901",
+        "name": "אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "sign_id": "902",
+        "name": "קצה אתר עבודה",
+        "source_ids": [
+          "sign-board-902"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "416"
+    ],
+    "claims": [
+      {
+        "text": "תמרור 901 שייך לקבוצת התמרורים של אתר עבודה.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-901"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 901 פירושו: אתר עבודה בדרך.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-901"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם סומן סימון בצבע כתום באתר עבודה, יש לנסוע על פי הסימון הכתום.",
+        "type": "obligation",
+        "source_ids": [
+          "sign-board-901"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 902 פירושו: קצה אתר עבודה.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-902"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בשאלה רשמית 0416 התשובה הנכונה לפירוש התמרור היא \"עבודות בדרך\".",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-416"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_sequence",
+      "scenario": "כביש דו-נתיבי המתקרב לאתר עבודה עם תמרור התחלה ותמרור סיום.",
+      "task": "הלומד צריך לזהות מתי להתחיל לנסוע לפי הסימון הכתום ומתי אתר העבודה מסתיים.",
+      "objects": [
+        {
+          "kind": "road",
+          "x": 0,
+          "y": 180,
+          "width": 800,
+          "height": 140
+        },
+        {
+          "kind": "sign",
+          "sign_id": "901",
+          "x": 140,
+          "y": 120
+        },
+        {
+          "kind": "orange_lane_marking",
+          "x": 220,
+          "y": 220,
+          "width": 260,
+          "height": 20
+        },
+        {
+          "kind": "work_zone_cones",
+          "x": 320,
+          "y": 205,
+          "count": 5
+        },
+        {
+          "kind": "car",
+          "x": 80,
+          "y": 235,
+          "direction": "right"
+        },
+        {
+          "kind": "sign",
+          "sign_id": "902",
+          "x": 620,
+          "y": 120
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "sign_901"
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "orange_lane_marking"
+        },
+        {
+          "step": 3,
+          "action": "move_car_along_path",
+          "target": "car",
+          "path": "follow_orange_marking"
+        },
+        {
+          "step": 4,
+          "action": "highlight",
+          "target": "sign_902"
+        }
+      ]
+    }
+  }
+}

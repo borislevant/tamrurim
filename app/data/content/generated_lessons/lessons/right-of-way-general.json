@@ -1,0 +1,586 @@
+{
+  "lesson_id": "right-of-way-general",
+  "title": "זכות קדימה בצומת",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T13:43:27.368Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-174",
+    "official-question-175",
+    "official-question-178",
+    "official-question-179",
+    "official-question-187",
+    "official-question-192",
+    "official-question-21",
+    "official-question-27",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "traffic-regs-1-part-10",
+    "traffic-regs-1-part-9",
+    "traffic-regs-173",
+    "traffic-regs-180",
+    "traffic-regs-36",
+    "traffic-regs-64-part-1",
+    "traffic-regs-64-part-2",
+    "traffic-regs-67"
+  ],
+  "official_question_ids": [
+    "21",
+    "27",
+    "174",
+    "175",
+    "178",
+    "179",
+    "187",
+    "192",
+    "271",
+    "364",
+    "697",
+    "698",
+    "699",
+    "700",
+    "701",
+    "702",
+    "704",
+    "707",
+    "708",
+    "709",
+    "710",
+    "711",
+    "712",
+    "714",
+    "715",
+    "717",
+    "718",
+    "719",
+    "720",
+    "721",
+    "724",
+    "769",
+    "770",
+    "776",
+    "777",
+    "779",
+    "789",
+    "852",
+    "880",
+    "903",
+    "938",
+    "939",
+    "962",
+    "973",
+    "975",
+    "978",
+    "980",
+    "981",
+    "1481",
+    "1548",
+    "1741",
+    "1746",
+    "1751",
+    "1752",
+    "1764",
+    "1779"
+  ],
+  "citation_repair": {
+    "repaired": true,
+    "removed_count": 13,
+    "removals": [
+      {
+        "path": "plain_explanation.1",
+        "removed_source_ids": [
+          "official-question-1741"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "path": "must_remember_rules.0",
+        "removed_source_ids": [
+          "official-question-1741"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "path": "must_remember_rules.1",
+        "removed_source_ids": [
+          "official-question-1779"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-175"
+        ]
+      },
+      {
+        "path": "must_remember_rules.2",
+        "removed_source_ids": [
+          "official-question-1764"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-174",
+          "official-question-178"
+        ]
+      },
+      {
+        "path": "decision_steps.3",
+        "removed_source_ids": [
+          "official-question-1741"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "path": "decision_steps.4",
+        "removed_source_ids": [
+          "official-question-1779"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-175"
+        ]
+      },
+      {
+        "path": "decision_steps.5",
+        "removed_source_ids": [
+          "official-question-1764"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-174",
+          "official-question-178"
+        ]
+      },
+      {
+        "path": "example_scenario",
+        "removed_source_ids": [
+          "official-question-1779"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-175"
+        ]
+      },
+      {
+        "path": "common_trap",
+        "removed_source_ids": [
+          "official-question-1764"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-174",
+          "official-question-178"
+        ]
+      },
+      {
+        "path": "claims.2",
+        "removed_source_ids": [
+          "official-question-1741"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "path": "claims.3",
+        "removed_source_ids": [
+          "official-question-1779"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-175"
+        ]
+      },
+      {
+        "path": "claims.4",
+        "removed_source_ids": [
+          "official-question-1548"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "path": "claims.5",
+        "removed_source_ids": [
+          "official-question-1764"
+        ],
+        "kept_source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-174",
+          "official-question-178"
+        ]
+      }
+    ]
+  },
+  "lesson": {
+    "goal": "להבין איך קובעים זכות קדימה בצומת ובכניסה לדרך, כדי לדעת מתי להאט, מתי לעצור, ולמי חייבים לאפשר להמשיך בלי להפריע.",
+    "plain_explanation": [
+      {
+        "text": "זכות קדימה פירושה לאפשר לעוברי דרך אחרים שלהם נקבעה זכות קדימה להתקדם בלי לעצור, להמתין, לשנות מהירות או לסטות מקו התקדמותם.",
+        "source_ids": [
+          "traffic-regs-1-part-9",
+          "official-question-27"
+        ]
+      },
+      {
+        "text": "בצומת שאין בו תמרור זכות קדימה או עצור, הכלל הבסיסי הוא לתת זכות קדימה לרכב הבא מימין.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אם אתה פונה שמאלה בצומת ללא תמרור, עליך לתת זכות קדימה גם לרכב הבא ממול וגם לרכב הבא מימין.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-175"
+        ]
+      },
+      {
+        "text": "יציאה מחצרים, מדרך גישה לבית, מתחנת דלק או ממקום שאינו דרך אינה כמו צומת רגיל: צריך לתת זכות קדימה לרכב המתקרב בכביש, ולהאט ואף לעצור לפי הצורך גם בשביל הולכי רגל לפני העלייה על המדרכה או על שול הדרך.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-174",
+          "official-question-178"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "בצומת ללא תמרור: תן זכות קדימה לרכב הבא מימין.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "בפנייה שמאלה בצומת ללא תמרור: תן זכות קדימה לרכב הבא ממול, בלי לגרוע מהחובה לתת זכות קדימה לרכב הבא מימין.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-175"
+        ]
+      },
+      {
+        "text": "ביציאה מחצרים, מדרך גישה לבית, מתחנת דלק או ממקום שאינו דרך: תן זכות קדימה לכלי הרכב המתקרבים בכביש שאליו אתה נכנס.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-174",
+          "official-question-178"
+        ]
+      },
+      {
+        "text": "לפני יציאה ממקום שאינו דרך, האט ואף עצור לפי הצורך כדי לאפשר להולכי רגל לעבור בבטחה לפני שתעלה על המדרכה או על שול הדרך.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-178"
+        ]
+      },
+      {
+        "text": "כאשר מוצב תמרור 301, יש להאט ובמקרה הצורך לעצור כדי לתת זכות קדימה לתנועה בדרך החוצה.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "sign-board-301"
+        ]
+      },
+      {
+        "text": "כאשר מוצב תמרור 302, חייבים לעצור במקום שממנו אפשר לראות את התנועה בדרך החוצה, ואם יש קו עצירה - לפניו, ואז לתת זכות קדימה.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "sign-board-302"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם יש רמזור או תמרור שמסדיר את הכניסה לצומת.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אם יש תמרור 301 - האט, ובמקרה הצורך עצור, ותן זכות קדימה לתנועה בדרך החוצה.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "sign-board-301"
+        ]
+      },
+      {
+        "text": "אם יש תמרור 302 - עצור במקום שממנו אפשר לראות את הדרך החוצה, ואם יש קו עצירה עצור לפניו, ואז תן זכות קדימה.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "sign-board-302"
+        ]
+      },
+      {
+        "text": "אם אין תמרור בצומת - תן זכות קדימה לרכב הבא מימין.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אם אתה פונה שמאלה בצומת ללא תמרור - בדוק גם את הרכב הבא ממול ותן לו זכות קדימה.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-175"
+        ]
+      },
+      {
+        "text": "אם אתה יוצא מחצרים, מתחנת דלק, מדרך גישה לבית או ממקום שאינו דרך - התייחס לזה ככניסה לדרך: האט, תן זכות קדימה להולכי רגל ולכלי הרכב המתקרבים בכביש.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-174",
+          "official-question-178"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מגיע לצומת בלי תמרורים ומתכוון לפנות שמאלה. מצד ימין מתקרב רכב, וממול מגיע רכב נוסף. עליך להמתין ולתת זכות קדימה לשניהם, ורק אחר כך להיכנס לצומת.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-175"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שיציאה מחניה, מחצרים או מתחנת דלק נחשבת כמו צומת רגיל ולכן צריך לתת זכות קדימה רק לימין. לפי המקורות, ביציאה ממקום שאינו דרך צריך לתת זכות קדימה לכלי הרכב המתקרבים בכביש ולהולכי הרגל שבמדרכה.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-174",
+        "official-question-178"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "301",
+        "name": "תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+        "source_ids": [
+          "sign-board-301"
+        ]
+      },
+      {
+        "sign_id": "302",
+        "name": "עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+        "source_ids": [
+          "sign-board-302"
+        ]
+      },
+      {
+        "sign_id": "303",
+        "name": "מעגל תנועה",
+        "source_ids": [
+          "sign-board-303"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "21",
+      "27",
+      "174",
+      "175",
+      "178",
+      "179",
+      "697",
+      "698",
+      "699",
+      "700",
+      "701",
+      "702",
+      "704",
+      "707",
+      "708",
+      "709",
+      "710",
+      "711",
+      "712",
+      "714",
+      "715",
+      "717",
+      "718",
+      "719",
+      "720",
+      "721",
+      "724",
+      "938",
+      "939",
+      "973",
+      "1548",
+      "1741",
+      "1764",
+      "1779"
+    ],
+    "claims": [
+      {
+        "text": "תחום הצומת נקבע על ידי קווי שפות הכבישים הנפגשים בצומת או אבני השפה או על ידי הארכתם המדומה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-10",
+          "official-question-21"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מתן זכות קדימה הוא מתן אפשרות לעוברי דרך אחרים להתקדם בלי לעצור, להמתין, לשנות את מהירותם או לסטות מקו התקדמותם.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-9"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בצומת שאין בו תמרור המורה על מתן זכות קדימה או עצירה, יש לתת זכות קדימה לרכב הבא מימין.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב הפונה שמאלה בצומת ללא תמרור חייב לתת זכות קדימה לרכב הבא ממולו, בלי לגרוע מהחובה לתת זכות קדימה לרכב הבא מימין.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-175"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב היוצא מדרך עפר ועומד להיכנס לדרך סלולה או לחצותה חייב לתת זכות קדימה לרכב המתקרב בדרך הסלולה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב היוצא מחצרים, מדרך גישה לבית, מתחנת דלק או ממקום שאינו דרך חייב לתת זכות קדימה לכלי הרכב המתקרבים בכביש לפני שייכנס אליו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ביציאה ממקום שאינו דרך, הנהג חייב להאט ואף לעצור לפי הצורך כדי לאפשר להולכי רגל לעבור בבטחה לפני שיעלה על המדרכה או על שול הדרך.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר מוצב תמרור 301, הנהג יאט ובמקרה הצורך יעצור כדי לתת זכות קדימה לתנועה בדרך החוצה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר מוצב תמרור 302, הנהג חייב לעצור במקום שממנו אפשר לראות את התנועה בדרך החוצה, ואם סומן קו עצירה - לפני קו העצירה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במעגל תנועה שלפניו מוצב תמרור 303, יש לתת זכות קדימה לרכב הנמצא בתוך מעגל התנועה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-2",
+          "sign-board-303"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_intersection",
+      "scenario": "צומת ארבעה כיוונים ללא תמרורים, עם אפשרות להחליף למצב של פנייה שמאלה או יציאה מחצרים.",
+      "task": "הלומד לוחץ על כלי הרכב שצריך לקבל זכות קדימה לפני הרכב שלו, ואז לוחץ על כפתור 'מי נוסע עכשיו'.",
+      "objects": [
+        {
+          "kind": "road",
+          "shape": "cross_intersection",
+          "lanes": 1
+        },
+        {
+          "kind": "car",
+          "id": "student_car",
+          "position": "bottom",
+          "heading": "up",
+          "maneuver_options": [
+            "straight",
+            "left_turn",
+            "exit_from_driveway"
+          ]
+        },
+        {
+          "kind": "car",
+          "id": "right_car",
+          "position": "right",
+          "heading": "left"
+        },
+        {
+          "kind": "car",
+          "id": "opposite_car",
+          "position": "top",
+          "heading": "down"
+        },
+        {
+          "kind": "pedestrian",
+          "id": "sidewalk_ped",
+          "position": "right_sidewalk",
+          "visible_only_in": "exit_from_driveway"
+        },
+        {
+          "kind": "sign",
+          "id": "yield_sign",
+          "sign_id": "301",
+          "position": "optional_top_right"
+        },
+        {
+          "kind": "sign",
+          "id": "stop_sign",
+          "sign_id": "302",
+          "position": "optional_top_right"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "student_car",
+          "label": "בדוק אם יש תמרור או רמזור"
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "right_car",
+          "label": "בצומת ללא תמרור: בדוק רכב מימין"
+        },
+        {
+          "step": 3,
+          "action": "highlight",
+          "target": "opposite_car",
+          "label": "אם אתה פונה שמאלה: בדוק גם רכב ממול"
+        },
+        {
+          "step": 4,
+          "action": "show_if_mode",
+          "target": "sidewalk_ped",
+          "mode": "exit_from_driveway",
+          "label": "ביציאה מחצרים: תן זכות קדימה גם להולך רגל"
+        },
+        {
+          "step": 5,
+          "action": "move",
+          "target": "priority_vehicles_first",
+          "label": "הרכבים בעלי זכות הקדימה ממשיכים בלי לשנות מהירות או נתיב"
+        }
+      ]
+    }
+  }
+}

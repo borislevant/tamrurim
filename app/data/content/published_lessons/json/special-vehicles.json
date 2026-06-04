@@ -1,0 +1,846 @@
+{
+  "version": 1,
+  "lesson_id": "special-vehicles",
+  "title": "כלי רכב מיוחדים",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "subject_id": "vehicle_safe_operation",
+  "subtopic_id": "special_vehicles",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:53:25.710Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-39ג",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: מותר לנהוג בטרקטורון בכביש רק לשם חצייתו או בכביש שבתחום מושב או קיבוץ."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-39ג",
+        "message": "supported\nהמקור מצטט במפורש: \"מהירות נסיעתו של טרקטורון לא תעלה על 40 קמ״ש\", ולכן הוא תומך באופן מלא בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-39ג",
+        "message": "supported\nהמקור מצטט במפורש: \"לא יסיע עליו אדם נוסף אלא אם כן קיבל היתר... וההיתר נרשם ברשיון הרכב\", וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-39ג",
+        "message": "supported\n\nהמקור קובע במפורש שהנוהג וכל נוסע בטרקטורון חייבים לחבוש קסדת מגן, ושהקסדה תהיה קשורה ברצועה שתמנע את נפילתה בשעת הנסיעה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-39ד",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: אסור להסיע אדם נוסף בטרקטור משא אלא אם ניתן היתר מרשות הרישוי והוא נרשם ברישיון הרכב."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-39ד",
+        "message": "supported\nהמקור מצטט במפורש: \"מהירות נסיעתו של טרקטור משא לא תעלה על 40 קמ״ש\", בדיוק כפי שבטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-39ד",
+        "message": "supported\n\nהמקור אומר במפורש שלא ינהג אדם בטרקטור משא ולא ירשה לאחר לנסוע עליו אלא אם כן הנהג וכל נוסע חגורים בחגורת בטיחות."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-39ה",
+        "message": "supported\nהמקור מצטט במפורש: \"לא ינהג אדם רכב שטח בכביש אלא לשם חצייתו\", שזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-39ה",
+        "message": "supported\nהמקור מצטט במפורש: \"מהירות נסיעתו של רכב שטח לא תעלה על 40 קמ״ש.\""
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "official-question-1366",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את הטענה: כל רכב שגלגליו האחוריים אינם מוגנים בכנפיים חייב במגיני בוץ, למעט רכב אטי וטרקטור."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 10,
+        "source_id": "official-question-96",
+        "message": "supported\n\nהמקור מצטט במפורש שהתשובה הנכונה היא: \"כאשר יש לכך היתר מרשות הרישוי, וההיתר רשום ברישיון הרכב\", בדיוק כפי שנאמר בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 10,
+        "source_id": "traffic-regs-39ג",
+        "message": "supported\n\nהמקור מציין במפורש שלנוסע נוסף בטרקטורון נדרשים גם היתר מאת רשות הרישוי וגם שההיתר יירשם ברישיון הרכב."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-1366",
+    "official-question-1650",
+    "official-question-195",
+    "official-question-96",
+    "official-question-97",
+    "official-question-98",
+    "traffic-regs-1-part-14",
+    "traffic-regs-1-part-8",
+    "traffic-regs-179",
+    "traffic-regs-190",
+    "traffic-regs-327",
+    "traffic-regs-363ג",
+    "traffic-regs-39א",
+    "traffic-regs-39ג",
+    "traffic-regs-39ד",
+    "traffic-regs-39ה",
+    "traffic-regs-54-part-1",
+    "traffic-regs-91"
+  ],
+  "used_source_ids": [
+    "official-question-96",
+    "official-question-97",
+    "official-question-98",
+    "official-question-195",
+    "official-question-1366",
+    "official-question-1650",
+    "traffic-regs-1-part-8",
+    "traffic-regs-1-part-14",
+    "traffic-regs-39א",
+    "traffic-regs-39ג",
+    "traffic-regs-39ד",
+    "traffic-regs-39ה",
+    "traffic-regs-54-part-1",
+    "traffic-regs-179"
+  ],
+  "official_question_ids": [
+    "96",
+    "97",
+    "98",
+    "195",
+    "1366",
+    "1650"
+  ],
+  "goal": "להכיר את הכללים המרכזיים לגבי כלי רכב מיוחדים שנפוצים בשאלות התיאוריה: טרקטורון, טרקטור משא, רכב שטח, מכונה ניידת וכלי רכב עם דרישות בטיחות מיוחדות.",
+  "plain_explanation": [
+    {
+      "text": "בכלי רכב מיוחדים יש לעיתים מגבלות שונות מרכב פרטי רגיל: איפה מותר לנסוע, באיזו מהירות, והאם מותר להסיע נוסע נוסף.",
+      "source_ids": [
+        "traffic-regs-39א",
+        "traffic-regs-39ג",
+        "traffic-regs-39ד",
+        "traffic-regs-39ה"
+      ]
+    },
+    {
+      "text": "בטרקטורון, טרקטור משא ורכב שטח, הסעת נוסע נוסף מותרת רק אם יש היתר מרשות הרישוי, ובמקרים שנקבעו גם אם ההיתר רשום ברישיון הרכב.",
+      "source_ids": [
+        "traffic-regs-39ג",
+        "traffic-regs-39ד",
+        "traffic-regs-39ה"
+      ]
+    },
+    {
+      "text": "בכלים מיוחדים יש גם דרישות בטיחות ייחודיות: בטרקטורון חובה קסדה, ובטרקטור משא וברכב שטח חובה חגורת בטיחות לנהג ולנוסע.",
+      "source_ids": [
+        "traffic-regs-39ג",
+        "traffic-regs-39ד",
+        "traffic-regs-39ה"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "בטרקטורון מותר לנסוע בכביש רק לשם חצייתו או בכביש שבתחום מושב או קיבוץ.",
+      "source_ids": [
+        "traffic-regs-39ג",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "מהירות טרקטורון, טרקטור משא ורכב שטח לא תעלה על 40 קמ״ש.",
+      "source_ids": [
+        "traffic-regs-39ג",
+        "traffic-regs-39ד",
+        "traffic-regs-39ה"
+      ]
+    },
+    {
+      "text": "בטרקטורון אסור להסיע נוסע נוסף אלא אם יש היתר מרשות הרישוי וההיתר רשום ברישיון הרכב.",
+      "source_ids": [
+        "traffic-regs-39ג"
+      ]
+    },
+    {
+      "text": "בטרקטור משא אסור להסיע נוסע נוסף אלא אם ניתן היתר מאת רשות הרישוי וההיתר נרשם ברישיון הרכב.",
+      "source_ids": [
+        "traffic-regs-39ד"
+      ]
+    },
+    {
+      "text": "בטרקטורון הנהג וכל נוסע חייבים לחבוש קסדת מגן קשורה כראוי.",
+      "source_ids": [
+        "traffic-regs-39ג"
+      ]
+    },
+    {
+      "text": "בטרקטור משא וברכב שטח הנהג וכל נוסע חייבים להיות חגורים בחגורת בטיחות.",
+      "source_ids": [
+        "traffic-regs-39ד",
+        "traffic-regs-39ה"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "זהה איזה כלי רכב מדובר בו: טרקטורון, טרקטור משא, רכב שטח או מכונה ניידת.",
+      "source_ids": [
+        "traffic-regs-1-part-8",
+        "traffic-regs-1-part-14"
+      ]
+    },
+    {
+      "text": "בדוק אם בכלל מותר לכלי הזה לנסוע בכביש, או שרק לחצות אותו.",
+      "source_ids": [
+        "traffic-regs-39א",
+        "traffic-regs-39ג",
+        "traffic-regs-39ה",
+        "traffic-regs-179"
+      ]
+    },
+    {
+      "text": "בדוק אם יש מגבלת מהירות מיוחדת לכלי הזה.",
+      "source_ids": [
+        "traffic-regs-39א",
+        "traffic-regs-39ג",
+        "traffic-regs-39ד",
+        "traffic-regs-39ה",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "אם יש נוסע נוסף, בדוק אם יש היתר מרשות הרישוי ואם ההיתר רשום ברישיון הרכב כאשר נדרש.",
+      "source_ids": [
+        "traffic-regs-39ג",
+        "traffic-regs-39ד",
+        "traffic-regs-39ה"
+      ]
+    },
+    {
+      "text": "בדוק את אמצעי הבטיחות המתאימים: קסדה בטרקטורון, חגורת בטיחות בטרקטור משא וברכב שטח.",
+      "source_ids": [
+        "traffic-regs-39ג",
+        "traffic-regs-39ד",
+        "traffic-regs-39ה"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג טרקטורון רוצה להסיע חבר בתוך מושב. לפני הנסיעה עליו לוודא שיש היתר מרשות הרישוי, שההיתר רשום ברישיון הרכב, וששניהם חובשים קסדות מגן. גם אז המהירות לא תעלה על 40 קמ״ש.",
+    "source_ids": [
+      "traffic-regs-39ג"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה במבחן: לחשוב שמספיק שהנוסע יושב ליד הנהג או שהנסיעה קצרה. בטרקטורון ובטרקטור משא השאלה היא לא מרחק הנסיעה אלא אם יש היתר מתאים, וברכב המתאים גם רישום ברישיון הרכב.",
+    "source_ids": [
+      "traffic-regs-39ג",
+      "traffic-regs-39ד",
+      "official-question-96",
+      "official-question-98",
+      "official-question-1650"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "בטרקטורון מותר לנהוג בכביש רק לשם חצייתו או כאשר הנסיעה היא בכביש שבתחום מושב או קיבוץ.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-39ג"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מהירות נסיעתו של טרקטורון לא תעלה על 40 קמ״ש.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-39ג"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בטרקטורון אסור להסיע אדם נוסף אלא אם התקבל היתר מרשות הרישוי וההיתר נרשם ברישיון הרכב.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-39ג"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בטרקטורון הנהג וכל נוסע חייבים לחבוש קסדת מגן, והקסדה צריכה להיות קשורה ברצועה שתמנע את נפילתה בשעת הנסיעה.",
+      "type": "safety",
+      "source_ids": [
+        "traffic-regs-39ג"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בטרקטור משא אסור להסיע אדם נוסף אלא אם ניתן היתר מאת רשות הרישוי וההיתר נרשם ברישיון הרכב.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-39ד"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מהירות נסיעתו של טרקטור משא לא תעלה על 40 קמ״ש.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-39ד"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בטרקטור משא הנהג וכל נוסע חייבים להיות חגורים בחגורת בטיחות.",
+      "type": "safety",
+      "source_ids": [
+        "traffic-regs-39ד"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב שטח אסור לנהוג בכביש אלא לשם חצייתו.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-39ה"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מהירות נסיעתו של רכב שטח לא תעלה על 40 קמ״ש.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-39ה"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כל רכב שגלגליו האחוריים אינם מוגנים בכנפיים חייב במגיני בוץ, חוץ מרכב אטי וטרקטור.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-1366"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בשאלות מבחן על טרקטורון, התשובה הנכונה לגבי נוסע נוסף מדגישה גם היתר מרשות הרישוי וגם רישום ברישיון הרכב.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-96",
+        "traffic-regs-39ג"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive_checklist",
+    "scenario": "השוואה בין טרקטורון, טרקטור משא ורכב שטח לפני נסיעה",
+    "task": "המשתמש לוחץ על כל כלי רכב ורואה שלושה שדות קבועים: נסיעה בכביש, נוסע נוסף, אמצעי בטיחות. לאחר מכן הוא מסמן אם הנסיעה מותרת.",
+    "objects": [
+      {
+        "id": "quad",
+        "kind": "vehicle_icon",
+        "label": "טרקטורון",
+        "x": 80,
+        "y": 120
+      },
+      {
+        "id": "cargo_tractor",
+        "kind": "vehicle_icon",
+        "label": "טרקטור משא",
+        "x": 260,
+        "y": 120
+      },
+      {
+        "id": "offroad",
+        "kind": "vehicle_icon",
+        "label": "רכב שטח",
+        "x": 440,
+        "y": 120
+      },
+      {
+        "id": "rule_panel",
+        "kind": "text_panel",
+        "label": "פרטי הכלי",
+        "x": 80,
+        "y": 240
+      },
+      {
+        "id": "permit_toggle",
+        "kind": "toggle",
+        "label": "יש היתר ורישום ברישיון",
+        "x": 80,
+        "y": 380
+      },
+      {
+        "id": "safety_toggle",
+        "kind": "toggle",
+        "label": "אמצעי בטיחות מולבשים/חגורים",
+        "x": 80,
+        "y": 430
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "click",
+        "target": "quad",
+        "effect": "בפאנל מוצגים: כביש - חצייה או מושב/קיבוץ; נוסע נוסף - רק בהיתר וברישום; בטיחות - קסדה; מהירות - 40."
+      },
+      {
+        "step": 2,
+        "action": "click",
+        "target": "cargo_tractor",
+        "effect": "בפאנל מוצגים: נוסע נוסף - רק בהיתר וברישום; בטיחות - חגורת בטיחות; מהירות - 40."
+      },
+      {
+        "step": 3,
+        "action": "click",
+        "target": "offroad",
+        "effect": "בפאנל מוצגים: כביש - חצייה בלבד; נוסע נוסף - רק בהיתר וברישום; בטיחות - חגורת בטיחות; מהירות - 40."
+      },
+      {
+        "step": 4,
+        "action": "toggle",
+        "target": "permit_toggle",
+        "effect": "אם אין היתר, מוצג X אדום ליד 'נוסע נוסף'."
+      },
+      {
+        "step": 5,
+        "action": "toggle",
+        "target": "safety_toggle",
+        "effect": "אם אמצעי הבטיחות לא סומנו, מוצג X אדום ליד 'מותר לנסוע'."
+      }
+    ],
+    "visual_family": "speed_risk"
+  },
+  "official_questions": [
+    {
+      "id": "96",
+      "official_id": "0096",
+      "category": "חוקי התנועה",
+      "question": "באילו תנאים מותר להסיע נוסע בטרקטורון בנוסף לנהג?",
+      "answers": [
+        "בתנאי שהנהג בן 21 שנים ויותר.",
+        "בטרקטורון חקלאי בלבד.",
+        "ללא תנאים ובלא הגבלה.",
+        "כאשר יש לכך היתר מרשות הרישוי, וההיתר רשום ברישיון הרכב."
+      ],
+      "correct_answer": "כאשר יש לכך היתר מרשות הרישוי, וההיתר רשום ברישיון הרכב.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "טרקטור",
+        "טרקטורון",
+        "בטרקטורון",
+        "תנאים",
+        "באילו",
+        "בלבד",
+        "בנוסף",
+        "ברישיון",
+        "בתנאי",
+        "הגבלה",
+        "היתר",
+        "הרישוי"
+      ]
+    },
+    {
+      "id": "97",
+      "official_id": "0097",
+      "category": "חוקי התנועה",
+      "question": "האם חובה לחבוש קסדה בנהיגה בטרקטורון?",
+      "answers": [
+        "חובה לחבוש קסדה בכביש בלבד.",
+        "כן. חובה על הנוהג ועל כל נוסע לחבוש קסדה בעת הנהיגה.",
+        "לא, אין חובה לחבוש קסדה.",
+        "חובה לחבוש קסדה כשאין מסגרת בטיחות בטרקטורון."
+      ],
+      "correct_answer": "כן. חובה על הנוהג ועל כל נוסע לחבוש קסדה בעת הנהיגה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "טרקטור",
+        "טרקטורון",
+        "חובה",
+        "לחבוש",
+        "קסדה",
+        "בטרקטורון",
+        "בטיחות",
+        "בכביש",
+        "בלבד",
+        "בנהיגה",
+        "בעת",
+        "הנהיגה"
+      ]
+    },
+    {
+      "id": "98",
+      "official_id": "0098",
+      "category": "חוקי התנועה",
+      "question": "באילו תנאים מותר לנוהג בטרקטור משא להסיע נוסע?",
+      "answers": [
+        "מותר ללא תנאים.",
+        "כאשר יש לכך היתר מאת רשות הרישוי.",
+        "מותר בטרקטור משא חקלאי בלבד.",
+        "מותר, בתנאי שהנוהג בן 21 שנים ויותר."
+      ],
+      "correct_answer": "כאשר יש לכך היתר מאת רשות הרישוי.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "טרקטור",
+        "בטרקטור",
+        "משא",
+        "תנאים",
+        "באילו",
+        "בלבד",
+        "בתנאי",
+        "היתר",
+        "הרישוי",
+        "התנועה",
+        "ויותר",
+        "חוקי"
+      ]
+    },
+    {
+      "id": "195",
+      "official_id": "0195",
+      "category": "בטיחות",
+      "question": "איזה רכב רשאי לעצור או לעמוד בשול דרך שאינה עירונית המסומנת כדרך ראשית?",
+      "answers": [
+        "רכב עבודה או טרקטור.",
+        "רכב העוסק בממכר ירקות ופירות לעוברי הדרך.",
+        "גורר ונגרר, תומך ונתמך, שרוחבם אינו עולה על שלושה מטרים.",
+        "רכב העוסק בביצוע עבודות ציבוריות ורכב צה\"ל – לשם מילוי תפקידם."
+      ],
+      "correct_answer": "רכב העוסק בביצוע עבודות ציבוריות ורכב צה\"ל – לשם מילוי תפקידם.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עצור",
+        "טרקטור",
+        "עבודות",
+        "שול",
+        "העוסק",
+        "איזה",
+        "אינו",
+        "בביצוע",
+        "בטיחות",
+        "בממכר",
+        "בשול",
+        "גורר"
+      ]
+    },
+    {
+      "id": "1366",
+      "official_id": "1366",
+      "category": "חוקי התנועה",
+      "question": "איזה רכב חייב במגיני בוץ?",
+      "answers": [
+        "רק רכב המשמש להובלת משא.",
+        "כל רכב המשמש להובלה בתפזורת.",
+        "רק רכב מסחרי שמשקלו יותר מ- 4,000 ק״ג.",
+        "כל רכב שגלגליו האחוריים אינם מוגנים בכנפיים, חוץ מרכב אטי וטרקטור ."
+      ],
+      "correct_answer": "כל רכב שגלגליו האחוריים אינם מוגנים בכנפיים, חוץ מרכב אטי וטרקטור .",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "הובלה",
+        "טרקטור",
+        "המשמש",
+        "000",
+        "אטי",
+        "איזה",
+        "אינם",
+        "בוץ",
+        "בכנפיים",
+        "במגיני",
+        "בתפזורת",
+        "האחוריים"
+      ]
+    },
+    {
+      "id": "1650",
+      "official_id": "1650",
+      "category": "חוקי התנועה",
+      "question": "אין להסיע נוסע נוסף בטרקטורון, אלא אם כן:",
+      "answers": [
+        "הדבר צוין ברישיון הנהיגה.",
+        "ניתן לכך היתר מיבואן הרכב.",
+        "הדבר צוין בתעודת הביטוח.",
+        "הדבר צוין ברישיון הרכב."
+      ],
+      "correct_answer": "הדבר צוין ברישיון הרכב.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ביטוח",
+        "הדבר",
+        "טרקטור",
+        "טרקטורון",
+        "צוין",
+        "ברישיון",
+        "הרכב",
+        "אלא",
+        "בטרקטורון",
+        "בתעודת",
+        "הביטוח",
+        "היתר"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-96",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0096",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0096: באילו תנאים מותר להסיע נוסע בטרקטורון בנוסף לנהג? תשובה נכונה: כאשר יש לכך היתר מרשות הרישוי, וההיתר רשום ברישיון הרכב. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-97",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0097",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0097: האם חובה לחבוש קסדה בנהיגה בטרקטורון? תשובה נכונה: כן. חובה על הנוהג ועל כל נוסע לחבוש קסדה בעת הנהיגה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-98",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0098",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0098: באילו תנאים מותר לנוהג בטרקטור משא להסיע נוסע? תשובה נכונה: כאשר יש לכך היתר מאת רשות הרישוי. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-195",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0195",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0195: איזה רכב רשאי לעצור או לעמוד בשול דרך שאינה עירונית המסומנת כדרך ראשית? תשובה נכונה: רכב העוסק בביצוע עבודות ציבוריות ורכב צה\"ל - לשם מילוי תפקידם. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-1366",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1366",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1366: איזה רכב חייב במגיני בוץ? תשובה נכונה: כל רכב שגלגליו האחוריים אינם מוגנים בכנפיים, חוץ מרכב אטי וטרקטור . קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-1650",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1650",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1650: אין להסיע נוסע נוסף בטרקטורון, אלא אם כן: תשובה נכונה: הדבר צוין ברישיון הרכב. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-1-part-8",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "1",
+      "section_title": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14, תשס״ו-18, תשס״ז-4, תשס״ז-5, תשס״ז-10, תשס״ח-3, תשס״ח-4, תשס״ח-7, תשס״ח-9, תשס״ט-11, תשס״ט-14, תש״ע-6, תשע״א, תשע״ב-9, תשע״ג-11, תשע״ד-6, תשע״ד-12, תשע״ה-2, תשע״ה-4, תשע״ו-5, תשע״ו-7, תשע״ז-3, תשע״ז-6, תשע״ח-3, תשע״ח-8, תשע״ח-9, תשע״ט-8, תשפ״א-11, תשפ״א-14, תשפ״ב-4, תשפ״ג-7, תשפ״ג-9, תשפ״ד-9, תשפ״ד-16, תשפ״ה-6, תשפ״ו]",
+      "chapter": "פרק ראשון: פרשנות",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#1",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14 ..."
+    },
+    {
+      "source_id": "traffic-regs-1-part-14",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "1",
+      "section_title": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14, תשס״ו-18, תשס״ז-4, תשס״ז-5, תשס״ז-10, תשס״ח-3, תשס״ח-4, תשס״ח-7, תשס״ח-9, תשס״ט-11, תשס״ט-14, תש״ע-6, תשע״א, תשע״ב-9, תשע״ג-11, תשע״ד-6, תשע״ד-12, תשע״ה-2, תשע״ה-4, תשע״ו-5, תשע״ו-7, תשע״ז-3, תשע״ז-6, תשע״ח-3, תשע״ח-8, תשע״ח-9, תשע״ט-8, תשפ״א-11, תשפ״א-14, תשפ״ב-4, תשפ״ג-7, תשפ״ג-9, תשפ״ד-9, תשפ״ד-16, תשפ״ה-6, תשפ״ו]",
+      "chapter": "פרק ראשון: פרשנות",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#1",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14 ..."
+    },
+    {
+      "source_id": "traffic-regs-39א",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "39א",
+      "section_title": "תנועת מכונה ניידת [תיקון: תשמ״ח, תשמ״ט-6, תשנ״ו-7, תשנ״ח, תשס״ה-6, תשס״ה-14, תש״ע-10]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#39%D7%90",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "תנועת מכונה ניידת [תיקון: תשמ״ח, תשמ״ט-6, תשנ״ו-7, תשנ״ח, תשס״ה-6, תשס״ה-14, תש״ע-10] - (א) לא ינהג אדם במכונה ניידת שמהירותה המרבית המתוכננת על ידי יצרנה עד 30 ק״מ בשעה או במכונה ניידת רגלית בדרך אלא לשם חצייתה וכאשר הנסיעה היא לביצוע העבודה של המכונה הניידת או בדרך עירונית שבתחום של עד 500 מטרים מהמפעל של בעלה כמשמעותו בחלק י׳ או מחזיקה. (ב) לא יגרור אדם במכונה ניידת גרור אלא אם כן הגרור הוא ציוד לב ..."
+    },
+    {
+      "source_id": "traffic-regs-39ג",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "39ג",
+      "section_title": "תנועת טרקטורון ובטיחותו [תיקון: תשנ״ד-6, תשע״ט-5]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#39%D7%92",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "תנועת טרקטורון ובטיחותו [תיקון: תשנ״ד-6, תשע״ט-5] - (א) לא ינהג אדם בטרקטורון בכביש אלא לשם חצייתו או כאשר הנסיעה היא בכביש שבתחום מושב או קיבוץ. (ב) מהירות נסיעתו של טרקטורון לא תעלה על 40 קמ״ש. (ג) הנוהג בטרקטורון לא יסיע עליו אדם נוסף אלא אם כן קיבל היתר לכך מאת רשות הרישוי וההיתר נרשם ברשיון הרכב. (ד) לא ינהג אדם בטרקטורון ולא ירשה לאחר לנסוע עליו אלא אם כן הנוהג וכל נוסע חובשים קסדת מגן שסומנה כא ..."
+    },
+    {
+      "source_id": "traffic-regs-39ד",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "39ד",
+      "section_title": "תנועת טרקטור משא ובטיחותו [תיקון: תשס״ה-6, תשס״ז-6]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#39%D7%93",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "תנועת טרקטור משא ובטיחותו [תיקון: תשס״ה-6, תשס״ז-6] - (א) הנוהג בטרקטור משא לא יסיע עליו אדם נוסף אלא אם כן ניתן היתר לכך מאת רשות הרישוי וההיתר נרשם ברישיון הרכב. (ב) מהירות נסיעתו של טרקטור משא לא תעלה על 40 קמ״ש. (ג) לא ינהג אדם בטרקטור משא ולא ירשה לאחר לנסוע עליו אלא אם כן הנוהג וכל נוסע חגורים בחגורת בטיחות כאמור בחלק ג׳ לתוספת השניה ."
+    },
+    {
+      "source_id": "traffic-regs-39ה",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "39ה",
+      "section_title": "תנועת רכב שטח ובטיחותו [תיקון: תשס״ה-6]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#39%D7%94",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "תנועת רכב שטח ובטיחותו [תיקון: תשס״ה-6] - (א) לא ינהג אדם רכב שטח בכביש אלא לשם חצייתו. (ב) מהירות נסיעתו של רכב שטח לא תעלה על 40 קמ״ש. (ג) הנוהג ברכב שטח לא יסיע עליו אדם נוסף אלא אם כן קיבל היתר לכך מאת רשות הרישוי וההיתר נרשם ברישיון הרכב. (ד) לא ינהג אדם ברכב שטח ולא ירשה לאחר לנסוע עליו אלא אם כן הנוהג וכל נוסע חגורים בחגורת בטיחות כאמור בחלק ג׳ לתוספת השניה ."
+    },
+    {
+      "source_id": "traffic-regs-54-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "54",
+      "section_title": "מהירות מרבית מותרת [תיקון: תש״ל-3, תשל״א-2, תשל״ג-3, תשל״ה-2, תשל״ח-4, תשל״ט, תש״ם-3, תשמ״ג-2, תשמ״ז, תשמ״ח, תשמ״ט-5, תשנ״א, תשנ״א-11, תשנ״ד, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשנ״ח, תשנ״ט-2, תש״ס-3, תשס״א-2, תשס״ג-4, תשס״ה-4, תשס״ח-4, תשע״א-4, תשע״ב-9, תשע״ד-4]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#54",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מהירות מרבית מותרת [תיקון: תש״ל-3, תשל״א-2, תשל״ג-3, תשל״ה-2, תשל״ח-4, תשל״ט, תש״ם-3, תשמ״ג-2, תשמ״ז, תשמ״ח, תשמ״ט-5, תשנ״א, תשנ״א-11, תשנ״ד, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשנ״ח, תשנ״ט-2, תש״ס-3, תשס״א-2, תשס״ג-4, תשס״ה-4, תשס״ח-4, תשע״א-4, תשע״ב-9, תשע״ד-4] - (א) לא ינהג אדם ברכב בדרך במהירות העולה על הקבוע בטבלה שלהלן: סוג הרכב מקום דרך עירונית דרך עירונית שמוצב בה תמרור 426 או 426פ דרך שאינה ..."
+    },
+    {
+      "source_id": "traffic-regs-179",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "179",
+      "section_title": "רישיון נהיגה דרגה 1 [תיקון: תשכ״ד-5, תשל״ט, תש״ם-7, תשמ״א-6, תשמ״ז, תשמ״ט-5, תשנ״ב-5, תשנ״ד-4, תשנ״ה-3, תשנ״ה-4, תש״ס-2, תשס״א-6, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-17, תשס״ז-6, תש״ע-10, תש״ע-16]",
+      "chapter": "פרק שני: רישוי נהגים",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#179",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רישיון נהיגה דרגה 1 [תיקון: תשכ״ד-5, תשל״ט, תש״ם-7, תשמ״א-6, תשמ״ז, תשמ״ט-5, תשנ״ב-5, תשנ״ד-4, תשנ״ה-3, תשנ״ה-4, תש״ס-2, תשס״א-6, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-17, תשס״ז-6, תש״ע-10, תש״ע-16] - רישיון נהיגה דרגה 1 הוא רישיון לנהוג - (1) בטרקטור למעט טרקטור משא, גם אם צמוד אליו גרור שמשקלו הכולל המותר אינו עולה על 10,000 ק״ג, אם נתקיימו בו התנאים האמורים בתקנה 189(א) ; (2) במכונה ניידת, למעט מלגזה, ובב ..."
+    }
+  ],
+  "visual_family": "speed_risk"
+}

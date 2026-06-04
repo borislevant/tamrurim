@@ -1,0 +1,312 @@
+{
+  "lesson_id": "general-road-user-duty",
+  "title": "חובת עובר דרך והתנהגות כללית",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:10:48.305Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1",
+    "official-question-172",
+    "official-question-30",
+    "official-question-53",
+    "official-question-56",
+    "official-question-58",
+    "official-question-74",
+    "official-question-82",
+    "traffic-regs-1-part-10",
+    "traffic-regs-180",
+    "traffic-regs-189-part-1",
+    "traffic-regs-206ב",
+    "traffic-regs-221",
+    "traffic-regs-225",
+    "traffic-regs-23",
+    "traffic-regs-271-part-1",
+    "traffic-regs-28",
+    "traffic-regs-283",
+    "traffic-regs-284-part-2",
+    "traffic-regs-74-part-1"
+  ],
+  "official_question_ids": [
+    "1",
+    "30",
+    "53",
+    "56",
+    "58",
+    "74",
+    "82",
+    "172",
+    "217",
+    "224",
+    "282",
+    "284",
+    "329",
+    "341",
+    "354",
+    "481",
+    "804",
+    "848",
+    "1534",
+    "1641",
+    "1700",
+    "1714",
+    "1777"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מי נחשב \"עובר דרך\", על מי חלות חובות הציות והזהירות בדרך, ואיך להתנהג באופן כללי כחוק בזמן שימוש בדרך.",
+    "plain_explanation": [
+      {
+        "text": "\"עובר דרך\" הוא כל מי שמשתמש בדרך: לנסיעה, להליכה, לעמידה או לכל מטרה אחרת.",
+        "source_ids": [
+          "traffic-regs-1-part-10"
+        ]
+      },
+      {
+        "text": "החובה להכיר את חוקי התנועה ולציית להם אינה חלה רק על נהגים, אלא על כל אדם המשתמש בדרך.",
+        "source_ids": [
+          "official-question-1",
+          "traffic-regs-1-part-10"
+        ]
+      },
+      {
+        "text": "ציות בדרך כולל גם ציות לתמרורים וגם ציות להוראות של שוטר או גורם מוסמך אחר, לפי הדין.",
+        "source_ids": [
+          "official-question-58",
+          "traffic-regs-23"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "כל עובר דרך חייב להכיר את חוקי התנועה ולציית להם.",
+        "source_ids": [
+          "official-question-1"
+        ]
+      },
+      {
+        "text": "כל עובר דרך חייב לציית לתמרורים.",
+        "source_ids": [
+          "official-question-58"
+        ]
+      },
+      {
+        "text": "עובר דרך חייב לציית להוראות ולאותות של שוטר, שוטר צבאי, פקח עירוני או גורם מוסמך אחר המפורט בתקנות.",
+        "source_ids": [
+          "traffic-regs-23"
+        ]
+      },
+      {
+        "text": "אם יש הוראה של שוטר או גורם מוסמך כאמור, חייבים לציית לה גם אם היא מנוגדת לתמרור או להוראה כללית אחרת.",
+        "source_ids": [
+          "traffic-regs-23"
+        ]
+      },
+      {
+        "text": "בזמן נהיגה מסמכי הנהג ומסמכי הרכב צריכים להיות ברכב, במצב נקי וניתנים לקריאה.",
+        "source_ids": [
+          "official-question-53"
+        ]
+      },
+      {
+        "text": "אסור לשנות פרטים במסמכי הנהג או במסמכי הרכב; רק רשות הרישוי מוסמכת לכך.",
+        "source_ids": [
+          "official-question-56"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק קודם אם אתה משתמש בדרך בכל צורה שהיא; אם כן, אתה נחשב עובר דרך.",
+        "source_ids": [
+          "traffic-regs-1-part-10"
+        ]
+      },
+      {
+        "text": "חפש אם יש הוראה ישירה משוטר או מגורם מוסמך אחר במקום.",
+        "source_ids": [
+          "traffic-regs-23"
+        ]
+      },
+      {
+        "text": "אם יש הוראה ישירה כזאת, פעל לפיה גם אם נראה לך שהיא שונה מהתמרור.",
+        "source_ids": [
+          "traffic-regs-23"
+        ]
+      },
+      {
+        "text": "אם אין הוראה ישירה, ציית לתמרורים ולהוראות הדרך.",
+        "source_ids": [
+          "official-question-58"
+        ]
+      },
+      {
+        "text": "אם אתה נוהג, ודא שמסמכי הנהג והרכב נמצאים ברכב, נקיים וקריאים.",
+        "source_ids": [
+          "official-question-53"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג מגיע למקום עבודות בכביש. יש תמרור קבוע, אבל שוטר או עובד מוסמך מכוון את התנועה אחרת. במקרה כזה הנהג חייב לציית להוראה הישירה שניתנה במקום.",
+      "source_ids": [
+        "traffic-regs-23"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שרק נהגים חייבים לציית לחוקי התנועה או לתמרורים. בפועל, החובה חלה על כל עובר דרך.",
+      "source_ids": [
+        "official-question-1",
+        "official-question-58",
+        "traffic-regs-1-part-10"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "1",
+      "30",
+      "53",
+      "56",
+      "58"
+    ],
+    "claims": [
+      {
+        "text": "\"עובר דרך\" הוא המשתמש בדרך לנסיעה, להליכה, לעמידה או לכל מטרה אחרת.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-10"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "החובה להכיר את חוקי התנועה ולציית להם מוטלת על כל אדם המשתמש בדרך.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כל עובר דרך חייב בציות לתמרורים.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-58"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הציות להוראות או לאותות של הגורמים המוסמכים חובה גם אם הם בניגוד לתקנות, לתמרורים או להוראות כלליות אחרות בענייני תנועה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-23"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בזמן הנהיגה מסמכי הנהג ומסמכי הרכב צריכים להיות בכל עת ברכב, במצב נקי וניתנים לקריאה.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-53"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לשנות כל פרט במסמכי הרכב או במסמכי הנהג; רק רשות הרישוי מוסמכת לכך.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-56"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי בודקים הבחנה בין המושגים \"דרך\" ו\"כביש\" באיור.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-82"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interaction",
+      "scenario": "צומת עם דרך רחבה, תמרור בצד הדרך, ושוטר במרכז הצומת המכוון את התנועה.",
+      "task": "הלומד לוחץ על הגורם שעליו צריך לציית ראשון: שוטר או תמרור. לאחר הלחיצה מוצגת תשובה נכונה והסבר קצר.",
+      "objects": [
+        {
+          "kind": "road",
+          "id": "main-road",
+          "x": 0,
+          "y": 120,
+          "width": 800,
+          "height": 160
+        },
+        {
+          "kind": "road",
+          "id": "cross-road",
+          "x": 320,
+          "y": 0,
+          "width": 160,
+          "height": 400
+        },
+        {
+          "kind": "sign",
+          "id": "road-sign",
+          "x": 220,
+          "y": 90,
+          "label": "תמרור"
+        },
+        {
+          "kind": "police_officer",
+          "id": "officer",
+          "x": 390,
+          "y": 170,
+          "label": "שוטר"
+        },
+        {
+          "kind": "car",
+          "id": "car1",
+          "x": 80,
+          "y": 190,
+          "direction": "right"
+        },
+        {
+          "kind": "text",
+          "id": "instruction",
+          "x": 20,
+          "y": 30,
+          "text": "על מי צריך לציית קודם?"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "road-sign"
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "officer"
+        },
+        {
+          "step": 3,
+          "action": "on_click_check",
+          "targets": [
+            "road-sign",
+            "officer"
+          ],
+          "correct_target": "officer"
+        },
+        {
+          "step": 4,
+          "action": "show_feedback",
+          "target": "officer",
+          "text": "נכון: הוראת שוטר קודמת לתמרור."
+        }
+      ]
+    }
+  }
+}

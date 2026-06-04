@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "lesson_id": "right-side-lane-discipline",
+  "title": "נסיעה בצד ימין ושימוש בנתיבים",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "subject_id": "road_rules_behavior",
+  "subtopic_id": "lanes_and_positioning",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:11:53.450Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-35",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה, כולל \"אף בכביש חד-סטרי\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-1-part-10",
+        "message": "supported\n\nהמקור מגדיר במפורש: „נתיב“ הוא חלק מרוחב הכביש, בין שסומן ובין שלא סומן, המספיק לתנועת טור אחד של כלי רכב."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-36",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: יש להשתמש בצד שמימין לשטח ההפרדה, לא לעבור אותו, אלא אם הותר לפי תמרור ובמקום שהותר."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-36",
+        "message": "supported\nהמקור מצטט במפורש: \"בכביש המחולק על ידי קו הפרדה רצוף ישתמש... בצד שמימין לקו\", ולכן תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-40",
+        "message": "supported\nהמקור מצטט במדויק את נוסח הטענה: \"לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון.\""
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-40",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: בכביש שאינו חד-סטרי עם שלושה או חמישה נתיבים, הנהיגה בנתיב המרכזי מותרת רק לעקיפה, הכנה לפנייה שמאלה, או אם הנתיב יוחד בתמרור לכיוון הנסיעה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-107",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: פנייה ימינה במהירות סבירה, ללא הפרעה או סיכון, מהנתיב הימני לנתיב הימני בכביש שאליו נכנסים."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-36",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה בתקנת משנה (ד), כולל האיסור להיכנס לצומת, לעבור בו או לצאת ממנו שלא בכיוון החץ שסומן בנתיב."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "official-question-89",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: בכביש דו-סטרי, מול מבנה/עמוד/שטח סגור, יש לעבור מימין אלא אם סומן אחרת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "official-question-90",
+        "message": "supported\nהמקור תומך במדויק בטענה: בכביש חד-סטרי מותר לעבור מבנה/עמוד/שטח סגור מימין או משמאל, אלא אם סומן אחרת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 10,
+        "source_id": "official-question-101",
+        "message": "supported\nהמקור מציין במפורש שבשאלה הרשמית \"נתיב\" מסומן במספר 6, ולכן הוא תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 11,
+        "source_id": "official-question-108",
+        "message": "supported\nהמקור מציין במפורש שבצומת מתומרר ומסומן כזה הפנייה ימינה הנכונה היא \"מנתיב 7 לנתיב 6 בלבד\", ולכן הוא תומך בטענה ואף בדוגמה שניתנה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-101",
+    "official-question-107",
+    "official-question-108",
+    "official-question-110",
+    "official-question-80",
+    "official-question-85",
+    "official-question-89",
+    "official-question-90",
+    "traffic-regs-1-part-10",
+    "traffic-regs-1-part-7",
+    "traffic-regs-35",
+    "traffic-regs-36",
+    "traffic-regs-40",
+    "traffic-regs-43",
+    "traffic-regs-44",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-60",
+    "traffic-regs-64-part-1",
+    "traffic-regs-72-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-80",
+    "official-question-85",
+    "official-question-89",
+    "official-question-90",
+    "official-question-101",
+    "official-question-107",
+    "official-question-108",
+    "official-question-110",
+    "traffic-regs-1-part-7",
+    "traffic-regs-1-part-10",
+    "traffic-regs-35",
+    "traffic-regs-36",
+    "traffic-regs-40",
+    "traffic-regs-47-part-1",
+    "traffic-regs-60"
+  ],
+  "official_question_ids": [
+    "80",
+    "85",
+    "89",
+    "90",
+    "101",
+    "107",
+    "108",
+    "110"
+  ],
+  "goal": "להבין היכן חייבים לנסוע בצד ימין, מהו נתיב, מתי מותר לסטות מנתיב, ואיך בוחרים נתיב נכון במיוחד בפנייה ימינה ובמעבר ליד הפרדה או מכשול.",
+  "plain_explanation": [
+    {
+      "text": "בדרך כלל נוהגים ככל האפשר בצד הימני הקיצוני של הכביש, וגם בתוך הנתיב שומרים על הצד הימני שלו, בכפוף להוראות הדרך והסימון.",
+      "source_ids": [
+        "traffic-regs-35"
+      ]
+    },
+    {
+      "text": "נתיב הוא חלק מרוחב הכביש שמספיק לתנועת טור אחד של כלי רכב, גם אם הוא לא מסומן בצבע על הכביש.",
+      "source_ids": [
+        "traffic-regs-1-part-10"
+      ]
+    },
+    {
+      "text": "בדרך מחולקת או כשיש קו הפרדה רצוף, נוסעים בצד הימני של ההפרדה או הקו, ולא עוברים לצד השני אלא אם התקנות מתירות זאת.",
+      "source_ids": [
+        "traffic-regs-36"
+      ]
+    },
+    {
+      "text": "בפנייה ימינה בוחרים את הנתיב הימני שממנו מותר לפנות, ונכנסים לנתיב הימני בכביש שאליו נכנסים, בלי להפריע ובלי לסכן.",
+      "source_ids": [
+        "official-question-107",
+        "traffic-regs-36",
+        "traffic-regs-40"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "יש להשתמש ככל האפשר בצדו הימני הקיצוני של הכביש, גם בכביש חד-סטרי.",
+      "source_ids": [
+        "traffic-regs-35"
+      ]
+    },
+    {
+      "text": "בכביש המחולק על ידי קו הפרדה רצוף נוסעים מצדו הימני של הקו.",
+      "source_ids": [
+        "traffic-regs-36"
+      ]
+    },
+    {
+      "text": "אסור לסטות מנתיב אם הסטייה עלולה לגרום להפרעה או לסיכון.",
+      "source_ids": [
+        "traffic-regs-40"
+      ]
+    },
+    {
+      "text": "בכביש שאינו חד-סטרי ובו שלושה או חמישה נתיבים, הנתיב המרכזי אינו לנסיעה רגילה אלא רק במקרים שהותרו בתקנה.",
+      "source_ids": [
+        "traffic-regs-40"
+      ]
+    },
+    {
+      "text": "פנייה ימינה נעשית מהנתיב הימני לנתיב הימני, במהירות סבירה וללא הפרעה או סיכון.",
+      "source_ids": [
+        "official-question-107"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "זהה אם הדרך דו-סטרית, חד-סטרית, מחולקת בשטח הפרדה או מסומנת בקו הפרדה רצוף.",
+      "source_ids": [
+        "traffic-regs-1-part-7",
+        "traffic-regs-36"
+      ]
+    },
+    {
+      "text": "בדוק מהו הנתיב שלך ומה מותר ממנו לפי הסימון על הכביש או החצים המובילים לצומת.",
+      "source_ids": [
+        "traffic-regs-1-part-10",
+        "traffic-regs-36"
+      ]
+    },
+    {
+      "text": "אם אין צורך בעקיפה או בפנייה שמאלה, הישאר ככל האפשר בימין הכביש או בנתיב הימני המתאים.",
+      "source_ids": [
+        "traffic-regs-35",
+        "traffic-regs-47-part-1"
+      ]
+    },
+    {
+      "text": "לפני מעבר לנתיב אחר, ודא שהמעבר לא יגרום להפרעה או לסיכון, ואז אותת לסטייה או לפנייה.",
+      "source_ids": [
+        "traffic-regs-40",
+        "traffic-regs-60"
+      ]
+    },
+    {
+      "text": "בפנייה ימינה, היכנס מהנתיב הימני לנתיב הימני, אלא אם הסימון או התמרור מורים אחרת.",
+      "source_ids": [
+        "official-question-107",
+        "traffic-regs-36"
+      ]
+    },
+    {
+      "text": "אם יש מבנה, עמוד או שטח סגור לפניך, עבור בדרך דו-סטרית מימין; בכביש חד-סטרי אפשר מימין או משמאל, אלא אם סומן אחרת.",
+      "source_ids": [
+        "official-question-89",
+        "official-question-90"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מתקרב לצומת בנתיב הימני ורוצה לפנות ימינה. אם הסימון מתיר זאת, תבצע את הפנייה מהנתיב הימני ותיכנס לנתיב הימני בכביש שאליו אתה נכנס, בלי לגלוש לנתיב אחר ובלי להפריע לתנועה.",
+    "source_ids": [
+      "official-question-107",
+      "official-question-108"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שאם הכביש רחב או שיש כמה נתיבים, מותר לבחור כל נתיב שנוח. בפועל צריך להישאר ככל האפשר בימין, לציית לחצים ולסימון, ולא לסטות אם יש בכך הפרעה או סיכון.",
+    "source_ids": [
+      "traffic-regs-35",
+      "traffic-regs-36",
+      "traffic-regs-40"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "נוהג רכב ישתמש ככל האפשר בצדו הימני הקיצוני של הכביש, אף בכביש חד-סטרי.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-35"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נתיב יכול להיות מסומן או לא מסומן, כל עוד הוא חלק מרוחב הכביש המספיק לתנועת טור אחד של כלי רכב.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-1-part-10"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בדרך המחולקת על ידי שטח הפרדה יש להשתמש בצד שמימין לשטח ההפרדה ולא לעבור אותו, אלא אם הותר הדבר על פי תמרור ובמקום שהותר.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-36"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש המחולק על ידי קו הפרדה רצוף יש להשתמש בצד שמימין לקו.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-36"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-40"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש שאינו חד-סטרי המחולק לשלושה או לחמישה נתיבים, מותר לנהוג בנתיב המרכזי רק לצורך עקיפה, הכנה לפנייה שמאלה, או אם הנתיב יוחד בתמרור לכיוון הנסיעה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-40"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בפנייה ימינה האופן הנכון הוא לנהוג במהירות סבירה, ללא הפרעה או סיכון, מהנתיב הימני לנתיב הימני בכביש שאליו נכנסים.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-107"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כאשר חצים סומנו בנתיבים המובילים לצומת, אין להיכנס לצומת, לעבור בו או לצאת ממנו אלא בכיוון החץ שסומן בנתיב שממנו נכנס הנהג לצומת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-36"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש דו-סטרי, אם יש מבנה, עמוד או שטח סגור מולך, יש לעבור את המקום מצדו הימני אלא אם סומן אחרת.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-89"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש חד-סטרי, אם יש מבנה, עמוד או שטח סגור מולך, מותר לעבור את המקום מצדו הימני או מצדו השמאלי, אלא אם סומן אחרת.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-90"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "באיורי מבחן חשוב לזהות נכון מהו נתיב; בשאלה הרשמית נתיב סומן במספר 6.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-101"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בצומת מתומרר ומסומן, ייתכן שפנייה ימינה תהיה מותרת רק מנתיב מסוים לנתיב מסוים, למשל מנתיב 7 לנתיב 6 בלבד.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-108"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_lane_choice_diagram",
+    "scenario": "תרשים עליון של כביש דו-סטרי המתקרב לצומת, עם שני נתיבים בכיוון הנסיעה, קו הפרדה רצוף במקטע אחד, ולאחר מכן צומת עם חץ ימינה בנתיב הימני בלבד. בצד נוסף יוצג גם כביש חד-סטרי עם אי תנועה קטן במרכז.",
+    "task": "הלומד לוחץ על הנתיב הנכון לנסיעה רגילה, אחר כך על הנתיב הנכון לפנייה ימינה, ואז על הצד הנכון לעבור בו ליד מכשול בדו-סטרי ובחד-סטרי.",
+    "objects": [
+      {
+        "kind": "road",
+        "id": "main_road_dual_direction",
+        "lanes_with_direction": 2
+      },
+      {
+        "kind": "divider",
+        "id": "solid_center_line",
+        "style": "solid"
+      },
+      {
+        "kind": "intersection",
+        "id": "t_junction"
+      },
+      {
+        "kind": "lane_arrow",
+        "id": "right_lane_right_turn_only",
+        "direction": "right"
+      },
+      {
+        "kind": "lane_arrow",
+        "id": "left_lane_straight_only",
+        "direction": "straight"
+      },
+      {
+        "kind": "vehicle",
+        "id": "student_car",
+        "start_lane": "right_lane"
+      },
+      {
+        "kind": "obstacle",
+        "id": "traffic_island",
+        "road_type_variants": [
+          "two_way",
+          "one_way"
+        ]
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "highlight",
+        "target": "right_edge_of_road",
+        "label": "נסיעה רגילה: ככל האפשר בימין"
+      },
+      {
+        "step": 2,
+        "action": "highlight",
+        "target": "right_lane_right_turn_only",
+        "label": "פנייה ימינה: מהנתיב הימני"
+      },
+      {
+        "step": 3,
+        "action": "move",
+        "target": "student_car",
+        "path": "right_lane_to_right_lane_after_turn",
+        "label": "כניסה לנתיב הימני"
+      },
+      {
+        "step": 4,
+        "action": "highlight",
+        "target": "solid_center_line",
+        "label": "נשארים מימין לקו ההפרדה"
+      },
+      {
+        "step": 5,
+        "action": "toggle_variant",
+        "target": "traffic_island",
+        "label": "בדו-סטרי עוברים מימין; בחד-סטרי אפשר מימין או משמאל אם לא סומן אחרת"
+      }
+    ],
+    "visual_family": "lane_change"
+  },
+  "official_questions": [
+    {
+      "id": "80",
+      "official_id": "0080",
+      "category": "חוקי התנועה",
+      "question": "האם רשאי רוכב אופניים להשתמש בנתיב לתחבורה ציבורית?",
+      "answers": [
+        "רוכב אופניים רשאי להשתמש בנתיב לתחבורה ציבורית, רק כשהוא הנתיב השמאלי.",
+        "לא. רק לאופנועים מותר להשתמש בנתיב לתחבורה ציבורית.",
+        "רשאי, כאשר הנתיב נמצא בצדו הימני של הכביש.",
+        "לא. השימוש בנתיב זה מותר לרכב ציבורי בלבד."
+      ],
+      "correct_answer": "רשאי, כאשר הנתיב נמצא בצדו הימני של הכביש.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נתיב",
+        "תחבורה ציבורית",
+        "אופניים",
+        "רוכב אופניים",
+        "בנתיב",
+        "להשתמש",
+        "לתחבורה",
+        "ציבורית",
+        "הנתיב",
+        "רוכב",
+        "בלבד",
+        "בצדו"
+      ]
+    },
+    {
+      "id": "85",
+      "official_id": "0085",
+      "category": "חוקי התנועה",
+      "question": "היכן ינועו כלי רכב בדרך המחולקת על ידי קו הפרדה רצוף?",
+      "answers": [
+        "מצדו הימני של הקו.",
+        "מצדו השמאלי של קו ההפרדה.",
+        "רוב שטח הרכב חייב להיות בצד ימין של הקו.",
+        "מצדו הימני של הקו, אך מותר לנסוע משמאלו לצורך עקיפה."
+      ],
+      "correct_answer": "מצדו הימני של הקו.",
+      "correct_answer_index": 0,
+      "image": "/questions/3085.jpg",
+      "image_id": "3085",
+      "keywords": [
+        "ימין",
+        "עקיפה",
+        "הקו",
+        "מצדו",
+        "צד ימין",
+        "קו הפרדה",
+        "קו הפרדה רצוף",
+        "הימני",
+        "בדרך",
+        "בצד",
+        "ההפרדה",
+        "היכן"
+      ]
+    },
+    {
+      "id": "89",
+      "official_id": "0089",
+      "category": "חוקי התנועה",
+      "question": "אתה נוהג בכביש דו-סטרי ומולך יש מבנה, עמוד או שטח סגור. כיצד עליך לנהוג?",
+      "answers": [
+        "יש לעבור את המקום מצדו השמאלי.",
+        "יש לעבור את המקום מצדו הימני, אלא אם כן סומן אחרת.",
+        "מותר לך לעבור את המקום מצדו הימני או השמאלי.",
+        "יש להמשיך בנסיעה בהתאם לגודל המבנה או העמוד או השטח הסגור."
+      ],
+      "correct_answer": "יש לעבור את המקום מצדו הימני, אלא אם כן סומן אחרת.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "לנהוג",
+        "המקום",
+        "כביש דו",
+        "לעבור",
+        "מצדו",
+        "נסיעה",
+        "הימני",
+        "השמאלי",
+        "אחרת",
+        "אלא",
+        "אתה",
+        "בהתאם"
+      ]
+    },
+    {
+      "id": "90",
+      "official_id": "0090",
+      "category": "חוקי התנועה",
+      "question": "אתה נוהג בכביש חד-סטרי ומולך יש מבנה, עמוד או שטח סגור. כיצד עליך לנהוג?",
+      "answers": [
+        "יש לעבור את המקום מימין בלבד.",
+        "בדרך עירונית אפשר לעבור את המקום מימין או משמאל; בדרך שאינה עירונית - תמיד מימין.",
+        "מותר לך לעבור את המקום מצדו הימני, או מצדו השמאלי, אלא אם כן סומן אחרת.",
+        "יש לעבור את המקום משמאל."
+      ],
+      "correct_answer": "מותר לך לעבור את המקום מצדו הימני, או מצדו השמאלי, אלא אם כן סומן אחרת.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ימין",
+        "המקום",
+        "לנהוג",
+        "לעבור",
+        "דרך עירונית",
+        "כביש חד",
+        "מימין",
+        "בדרך",
+        "מצדו",
+        "משמאל",
+        "עירונית",
+        "אחרת"
+      ]
+    },
+    {
+      "id": "101",
+      "official_id": "0101",
+      "category": "חוקי התנועה",
+      "question": "באיור שלפניך רואים דרך רחבה. באיזה מספר מסומן נתיב באיור?",
+      "answers": [
+        "4",
+        "7",
+        "6",
+        "3"
+      ],
+      "correct_answer": "6",
+      "correct_answer_index": 2,
+      "image": "/questions/3082.jpg",
+      "image_id": "3082",
+      "keywords": [
+        "נתיב",
+        "באיור",
+        "באיזה",
+        "התנועה",
+        "חוקי",
+        "מסומן",
+        "מספר",
+        "רואים",
+        "רחבה",
+        "שלפניך"
+      ]
+    },
+    {
+      "id": "107",
+      "official_id": "0107",
+      "category": "חוקי התנועה",
+      "question": "מהו האופן הנכון לביצוע פנייה ימינה?",
+      "answers": [
+        "בכל דרך שהיא לאחר איתות מתאים.",
+        "בקשת רחבה מימין הכביש לכל נתיב בכביש שאליו אני נכנס.",
+        "מכל נתיב בכביש לנתיב הימני ביותר בכביש אליו אני נכנס.",
+        "בנהיגה במהירות סבירה, ללא הפרעה או סיכון, מהנתיב הימני לנתיב הימני בכביש אליו אני נכנס."
+      ],
+      "correct_answer": "בנהיגה במהירות סבירה, ללא הפרעה או סיכון, מהנתיב הימני לנתיב הימני בכביש אליו אני נכנס.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נתיב",
+        "סיכון",
+        "מהירות",
+        "בכביש",
+        "ימינה",
+        "פנייה",
+        "אני",
+        "הימני",
+        "ימין",
+        "מהירות סבירה",
+        "נכנס",
+        "אליו"
+      ]
+    },
+    {
+      "id": "108",
+      "official_id": "0108",
+      "category": "חוקי התנועה",
+      "question": "הצומת שלפניך מתומרר ומסומן בדיוק כבציור. מהו האופן הנכון לפנייה ימינה מרחוב ב' (B) לרחוב ג' (C)?",
+      "answers": [
+        "מנתיב 7 לנתיב 6 או לנתיב 5.",
+        "מנתיב 7 לנתיב 6 בלבד.",
+        "מנתיב 7 או מנתיב 8 לנתיב 6 או לנתיב 5.",
+        "מנתיב 8 לנתיב 6."
+      ],
+      "correct_answer": "מנתיב 7 לנתיב 6 בלבד.",
+      "correct_answer_index": 1,
+      "image": "/questions/3108.jpg",
+      "image_id": "3108",
+      "keywords": [
+        "נתיב",
+        "לנתיב",
+        "מנתיב",
+        "ימינה",
+        "פנייה",
+        "צומת",
+        "בדיוק",
+        "בלבד",
+        "האופן",
+        "הנכון",
+        "הצומת",
+        "התנועה"
+      ]
+    },
+    {
+      "id": "110",
+      "official_id": "0110",
+      "category": "חוקי התנועה",
+      "question": "הצומת שלפניך מתומרר בדיוק כבציור. מהו האופן הנכון לפנות מרחוב א' (A) לרחוב ג' (C)?",
+      "answers": [
+        "מנתיב 2 לנתיב 3.",
+        "מנתיב 2 לנתיב 3 או לנתיב 4.",
+        "מנתיב 2 או מנתיב 1 לנתיב 3.",
+        "מנתיב 2 או מנתיב 1 לנתיב 3 או לנתיב 4."
+      ],
+      "correct_answer": "מנתיב 2 לנתיב 3.",
+      "correct_answer_index": 0,
+      "image": "/questions/3110.jpg",
+      "image_id": "3110",
+      "keywords": [
+        "נתיב",
+        "לנתיב",
+        "מנתיב",
+        "צומת",
+        "בדיוק",
+        "האופן",
+        "הנכון",
+        "הצומת",
+        "התנועה",
+        "חוקי",
+        "כבציור",
+        "לפנות"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-80",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0080",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0080: האם רשאי רוכב אופניים להשתמש בנתיב לתחבורה ציבורית? תשובה נכונה: רשאי, כאשר הנתיב נמצא בצדו הימני של הכביש. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-85",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0085",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0085: היכן ינועו כלי רכב בדרך המחולקת על ידי קו הפרדה רצוף? תשובה נכונה: מצדו הימני של הקו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-89",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0089",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0089: אתה נוהג בכביש דו-סטרי ומולך יש מבנה, עמוד או שטח סגור. כיצד עליך לנהוג? תשובה נכונה: יש לעבור את המקום מצדו הימני, אלא אם כן סומן אחרת. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-90",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0090",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0090: אתה נוהג בכביש חד-סטרי ומולך יש מבנה, עמוד או שטח סגור. כיצד עליך לנהוג? תשובה נכונה: מותר לך לעבור את המקום מצדו הימני, או מצדו השמאלי, אלא אם כן סומן אחרת. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-101",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0101",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0101: באיור שלפניך רואים דרך רחבה. באיזה מספר מסומן נתיב באיור? תשובה נכונה: 6 קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-107",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0107",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0107: מהו האופן הנכון לביצוע פנייה ימינה? תשובה נכונה: בנהיגה במהירות סבירה, ללא הפרעה או סיכון, מהנתיב הימני לנתיב הימני בכביש אליו אני נכנס. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-108",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0108",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0108: הצומת שלפניך מתומרר ומסומן בדיוק כבציור. מהו האופן הנכון לפנייה ימינה מרחוב ב' (B) לרחוב ג' (C)? תשובה נכונה: מנתיב 7 לנתיב 6 בלבד. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-110",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0110",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0110: הצומת שלפניך מתומרר בדיוק כבציור. מהו האופן הנכון לפנות מרחוב א' (A) לרחוב ג' (C)? תשובה נכונה: מנתיב 2 לנתיב 3. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-1-part-7",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "1",
+      "section_title": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14, תשס״ו-18, תשס״ז-4, תשס״ז-5, תשס״ז-10, תשס״ח-3, תשס״ח-4, תשס״ח-7, תשס״ח-9, תשס״ט-11, תשס״ט-14, תש״ע-6, תשע״א, תשע״ב-9, תשע״ג-11, תשע״ד-6, תשע״ד-12, תשע״ה-2, תשע״ה-4, תשע״ו-5, תשע״ו-7, תשע״ז-3, תשע״ז-6, תשע״ח-3, תשע״ח-8, תשע״ח-9, תשע״ט-8, תשפ״א-11, תשפ״א-14, תשפ״ב-4, תשפ״ג-7, תשפ״ג-9, תשפ״ד-9, תשפ״ד-16, תשפ״ה-6, תשפ״ו]",
+      "chapter": "פרק ראשון: פרשנות",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#1",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14 ..."
+    },
+    {
+      "source_id": "traffic-regs-1-part-10",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "1",
+      "section_title": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14, תשס״ו-18, תשס״ז-4, תשס״ז-5, תשס״ז-10, תשס״ח-3, תשס״ח-4, תשס״ח-7, תשס״ח-9, תשס״ט-11, תשס״ט-14, תש״ע-6, תשע״א, תשע״ב-9, תשע״ג-11, תשע״ד-6, תשע״ד-12, תשע״ה-2, תשע״ה-4, תשע״ו-5, תשע״ו-7, תשע״ז-3, תשע״ז-6, תשע״ח-3, תשע״ח-8, תשע״ח-9, תשע״ט-8, תשפ״א-11, תשפ״א-14, תשפ״ב-4, תשפ״ג-7, תשפ״ג-9, תשפ״ד-9, תשפ״ד-16, תשפ״ה-6, תשפ״ו]",
+      "chapter": "פרק ראשון: פרשנות",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#1",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14 ..."
+    },
+    {
+      "source_id": "traffic-regs-35",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "35",
+      "section_title": "התנועה בצד ימין [תיקון: תש״ל-3]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#35",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "התנועה בצד ימין [תיקון: תש״ל-3] - נוהג רכב ישתמש ככל האפשר בצדו הימני הקיצוני של הכביש, אף בכביש חד-סטרי, או בצדו הימני הקיצוני של הנתיב המיועד לאותו סוג רכב, הכל בכפוף להוראות חלק זה ."
+    },
+    {
+      "source_id": "traffic-regs-36",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "36",
+      "section_title": "דרך מחולקת [תיקון: תש״ל-3, תשל״ט, תשנ״א, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשס״ה-4, תשס״ח-4, תשע״ה]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#36",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "דרך מחולקת [תיקון: תש״ל-3, תשל״ט, תשנ״א, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשס״ה-4, תשס״ח-4, תשע״ה] - (א) בדרך המחולקת לארכה על ידי שטח הפרדה, יראו כל אחד מהכבישים משני צדי שטח ההפרדה ככביש חד-סטרי. (ב) בדרך המחולקת על ידי שטח הפרדה, ישתמש הנוהג ברכב או בבעל-חיים בצד שמימין לשטח ההפרדה, לא יעבור אותו ולא יעמיד בו רכב או בעל-חיים אלא אם הותר הדבר על-פי תמרור ובמקום שהותר. (ג) בכביש המחולק על ידי קו הפרדה רצוף ..."
+    },
+    {
+      "source_id": "traffic-regs-40",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "40",
+      "section_title": "סטיה מנתיב נסיעה [תיקון: תש״ל-3]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#40",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "סטיה מנתיב נסיעה [תיקון: תש״ל-3] - (א) לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון. (ב) בכביש שאינו חד-סטרי המחולק לשלושה או לחמישה נתיבים לא ינהג אדם רכב בנתיב המרכזי אלא כשהוא עוקף רכב אחר, או כשהוא מתכונן לפנות שמאלה, או כשהנתיב יוחד על ידי תמרור רק לתנועה בכיוון שהוא נוסע בו. (ג) נוהג רכב בכביש כאמור בתקנת משנה (ב) לא יעבור לנתיב הנמצא משמאל לנתיב המרכזי."
+    },
+    {
+      "source_id": "traffic-regs-47-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "47",
+      "section_title": "עקיפה [תיקון: תש״ל-3, תש״ל-10, תשל״ז-6, תשמ״ד-2, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״א-11, תשנ״ה-4, תשס״ה-4, תשס״ח-4, תשע״א, תשע״א-7, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#47",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "עקיפה [תיקון: תש״ל-3, תש״ל-10, תשל״ז-6, תשמ״ד-2, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״א-11, תשנ״ה-4, תשס״ה-4, תשס״ח-4, תשע״א, תשע״א-7, תשע״ח-11] - (א) נוהג רכב לא יעקוף בכביש רכב אחר, בין שהוא באותו נתיב נסיעה ובין אם לאו, אלא מצדו השמאלי. (ב) מותר לנוהג רכב לעקוף רכב אחר מצדו הימני במקרים אלה: (1) נוהג הרכב האחר נמצא בנתיב לפניה שמאלה בלבד או מתכוון לפנות שמאלה ואותת על כך; (2) בפניה שמאלה אל כביש חד-סטרי או א ..."
+    },
+    {
+      "source_id": "traffic-regs-60",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "60",
+      "section_title": "האותות [תיקון: תש״ל-3, תשנ״ו-7]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#60",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "האותות [תיקון: תש״ל-3, תשנ״ו-7] - (א) האות להנעת רכב העומד מצד ימין של הכביש, וכן האות לשם פניה או סטיה שמאלה יינתן - (1) במחוון כיוון - על ידי הארת אור מהבהב מצדו השמאלי של הרכב; (2) ביד - בהוצאת הזרוע השמאלית עד למרפק מחוץ לרכב בקו אפקי. (ב) האות להנעת רכב למעט אופניים העומד מצד שמאל של הכביש, וכן האות לשם פניה או סטיה ימינה יינתן - (1) במחוון כיוון - על ידי הארת אור מהבהב מצדו הימני של הרכב; (2) בי ..."
+    }
+  ],
+  "visual_family": "lane_change"
+}

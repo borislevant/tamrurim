@@ -1,0 +1,348 @@
+{
+  "lesson_id": "overtaking-rules",
+  "title": "עקיפה ומעבר על פני רכב",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:17:13.962Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-129",
+    "official-question-131",
+    "official-question-133",
+    "official-question-141",
+    "official-question-28",
+    "official-question-357",
+    "official-question-751",
+    "official-question-772",
+    "traffic-regs-1-part-10",
+    "traffic-regs-1-part-4",
+    "traffic-regs-1-part-7",
+    "traffic-regs-339",
+    "traffic-regs-344-part-1",
+    "traffic-regs-36",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-48",
+    "traffic-regs-54-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-72-part-1"
+  ],
+  "official_question_ids": [
+    "28",
+    "129",
+    "131",
+    "133",
+    "141",
+    "357",
+    "751",
+    "772",
+    "822",
+    "823",
+    "824",
+    "825",
+    "884",
+    "1444",
+    "1487",
+    "1532",
+    "1573",
+    "1756",
+    "1784"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי מותר לעקוף או לעבור על פני רכב, מתי אסור, ואיך מקבלים החלטה בטוחה וחוקית לפני תחילת עקיפה.",
+    "plain_explanation": [
+      {
+        "text": "עקיפה מותרת רק כשהדרך פנויה במרחק מספיק, והעקיפה נעשית בבטחה, בלי להפריע ובלי לסכן רכב אחר או את התנועה.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "בדרך כלל עוקפים מצד שמאל. עקיפה מימין מותרת רק במקרים מסוימים שקבועים בתקנות.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "יש מקומות ומצבים שבהם אסור לעקוף או אפילו לנסות לעקוף, למשל כשהראות לקויה, לפני מסילת ברזל, ליד מעבר חציה, בתוך צומת, או כשצריך לחצות קו הפרדה רצוף.",
+        "source_ids": [
+          "traffic-regs-47-part-1",
+          "traffic-regs-47-part-2"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "עקיפה נעשית מצד שמאל, אלא אם מתקיים אחד המקרים המיוחדים שבהם מותר לעקוף מימין.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אסור להתחיל עקיפה אם הדרך אינה פנויה במרחק מספיק להשלמתה בבטחה וללא הפרעה לתנועה.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעקוף או לנסות לעקוף כשהראות לקויה או שדה הראייה חסום או מוגבל.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעקוף אחרי התמרור שלפני מפגש מסילת ברזל ועד אחרי המפגש.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעקוף בתוך צומת, או אם לא תספיק להשלים את העקיפה לפני הצומת, למעט החריגים שבתקנות.",
+        "source_ids": [
+          "traffic-regs-47-part-2"
+        ]
+      },
+      {
+        "text": "הרכב שנעקף צריך לאפשר עקיפה בטוחה, להיצמד ככל האפשר לשפת הכביש, ולא להגביר מהירות עד שהרכב העוקף עבר.",
+        "source_ids": [
+          "traffic-regs-48"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק קודם אם העקיפה בכלל מותרת במקום: אין ראות לקויה, אין מסילת ברזל, אין מעבר חציה, אין צומת קרוב, ואין צורך לחצות קו הפרדה רצוף.",
+        "source_ids": [
+          "traffic-regs-47-part-1",
+          "traffic-regs-47-part-2"
+        ]
+      },
+      {
+        "text": "בדוק שהדרך פנויה במרחק מספיק כדי להשלים את העקיפה ולחזור בבטחה בלי להפריע לאף אחד.",
+        "source_ids": [
+          "traffic-regs-47-part-1",
+          "official-question-772"
+        ]
+      },
+      {
+        "text": "בצע את העקיפה מצד שמאל, אלא אם מתקיים מקרה מפורש שבו מותר לעקוף מימין.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "במהלך כל העקיפה המשך לוודא שהדרך נשארת פנויה.",
+        "source_ids": [
+          "official-question-772"
+        ]
+      },
+      {
+        "text": "אם יש ספק אם תספיק להשלים את העקיפה בבטחה, אל תתחיל.",
+        "source_ids": [
+          "official-question-129",
+          "official-question-28",
+          "official-question-772"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע בכביש דו-סטרי מאחורי רכב אטי. לפניך צומת, והעקיפה לא תושלם לפני הכניסה אליו. גם אם נראה שיש מעט מקום, אסור להתחיל בעקיפה.",
+      "source_ids": [
+        "traffic-regs-47-part-2",
+        "official-question-133"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם הרכב שלפנים אטי מאוד, מותר לעקוף כמעט בכל מצב. זה לא נכון: גם רכב אטי אסור לעקוף במקום שבו העקיפה אסורה או כשאין מרחק מספיק להשלמה בטוחה.",
+      "source_ids": [
+        "official-question-28",
+        "official-question-129",
+        "traffic-regs-47-part-1"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "28",
+      "129",
+      "131",
+      "133",
+      "141",
+      "357",
+      "751",
+      "772"
+    ],
+    "claims": [
+      {
+        "text": "נוהג רכב לא יעקוף רכב אחר אלא מצדו השמאלי.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר לעקוף מימין רק במקרים המפורטים בתקנות, כגון כשהרכב האחר בנתיב לפנייה שמאלה בלבד או מתכוון לפנות שמאלה ואותת על כך.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר לעקוף רק אם הדרך פנויה במרחק מספיק לביצוע העקיפה ולהמשך נסיעה בבטיחות, ללא הפרעה וללא סיכון לרכב אחר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף, לנסות לעקוף, או להסיט את הרכב כדי לעקוף כאשר הראות לקויה או שדה הראייה חסום או מוגבל.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף אחרי התמרור שלפני מפגש מסילת ברזל ועד אחרי המפגש.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי שאלת המבחן הרשמית, בתחום של 100 מטרים לפני מסילת ברזל אסור בהחלט לעקוף או לנסות לעקוף.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-131"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף כאשר מתקרבים אל מעבר חציה ועד שעוברים אותו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בצומת שבו יש נתיב אחד לכל כיוון נסיעה, שאלת המבחן הרשמית מדגישה שאסור לעקוף ואסור לנסות לעקוף בתוך תחום הצומת, למעט עקיפת רכב דו-גלגלי.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-133"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף אם הדבר מחייב חציית קו הפרדה רצוף, אלא אם בצד ימין של הקו הרצוף נמצא קו קטעים סמוך לו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-2",
+          "traffic-regs-36"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כדי להשלים עקיפה בבטיחות, צריך להתחיל בה רק אם הדרך פנויה במרחק מספיק, ולהמשיך לוודא במשך כל העקיפה שהדרך פנויה.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-772"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הרכב שנעקף חייב להיצמד ככל האפשר לשפת הכביש ולא להגביר מהירות עד לאחר שהרכב העוקף עבר על פניו.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-48"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_road_decision",
+      "scenario": "כביש דו-סטרי עם רכב תלמיד מאחורי רכב אטי, ובגרסאות שונות מופיעים צומת, מעבר חציה, מסילת ברזל, קו הפרדה רצוף או דרך פנויה.",
+      "task": "התלמיד לוחץ על כפתור 'מותר לעקוף' או 'אסור לעקוף' בכל גרסה, ואז המערכת מדגישה באדום את גורם האיסור או בירוק את התנאים שמאפשרים עקיפה.",
+      "objects": [
+        {
+          "id": "road",
+          "kind": "two_way_road",
+          "position": "center",
+          "lanes": 2
+        },
+        {
+          "id": "student_car",
+          "kind": "car",
+          "position": "right_lane_bottom"
+        },
+        {
+          "id": "slow_car",
+          "kind": "car",
+          "position": "right_lane_center"
+        },
+        {
+          "id": "oncoming_lane",
+          "kind": "lane",
+          "position": "left_of_centerline"
+        },
+        {
+          "id": "junction",
+          "kind": "intersection_optional",
+          "position": "upper_center"
+        },
+        {
+          "id": "crosswalk",
+          "kind": "crosswalk_optional",
+          "position": "before_junction"
+        },
+        {
+          "id": "rail_crossing",
+          "kind": "rail_crossing_optional",
+          "position": "upper_center"
+        },
+        {
+          "id": "solid_line",
+          "kind": "centerline_optional",
+          "style": "solid_or_broken"
+        },
+        {
+          "id": "decision_buttons",
+          "kind": "ui_buttons",
+          "labels": [
+            "מותר לעקוף",
+            "אסור לעקוף"
+          ]
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "show_base_scene",
+          "details": "מציג כביש, רכב תלמיד ורכב אטי מלפנים."
+        },
+        {
+          "step": 2,
+          "action": "toggle_hazard_variant",
+          "details": "בכל פעם מופיע גורם אחר: צומת, מעבר חציה, מסילת ברזל, קו רצוף, או דרך פנויה."
+        },
+        {
+          "step": 3,
+          "action": "user_selects_decision",
+          "details": "התלמיד בוחר אם מותר או אסור לעקוף."
+        },
+        {
+          "step": 4,
+          "action": "highlight_reason",
+          "details": "אם אסור, האלמנט האוסר נצבע באדום; אם מותר, נתיב העקיפה והמרחק הפנוי נצבעים בירוק."
+        }
+      ]
+    }
+  }
+}

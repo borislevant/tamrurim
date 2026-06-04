@@ -1,0 +1,360 @@
+{
+  "lesson_id": "owner-responsibility",
+  "title": "אחריות בעל הרכב",
+  "subject": "רישוי, אחריות ומסמכים",
+  "generated_at": "2026-06-01T14:08:33.087Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-250",
+    "official-question-251",
+    "official-question-264",
+    "official-question-290",
+    "official-question-342",
+    "official-question-343",
+    "official-question-344",
+    "official-question-50",
+    "traffic-regs-162",
+    "traffic-regs-276ה",
+    "traffic-regs-284-part-1",
+    "traffic-regs-284-part-2",
+    "traffic-regs-287ב-part-1",
+    "traffic-regs-290א-part-1",
+    "traffic-regs-299ו",
+    "traffic-regs-364ד-part-2",
+    "traffic-regs-364ד-part-3",
+    "traffic-regs-364ד-part-5",
+    "traffic-regs-585א-part-2",
+    "traffic-regs-83"
+  ],
+  "official_question_ids": [
+    "50",
+    "250",
+    "251",
+    "264",
+    "290",
+    "342",
+    "343",
+    "344",
+    "478",
+    "736",
+    "1568",
+    "1736"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי האחריות חלה על בעל הרכב, מתי על הנהג, ואילו פעולות ומסמכים בעל הרכב חייב להסדיר.",
+    "plain_explanation": [
+      {
+        "text": "בעל הרכב לא רשאי להורות או לאפשר לנהוג, להעמיד או להחנות את הרכב בניגוד לתקנות.",
+        "source_ids": [
+          "traffic-regs-162"
+        ]
+      },
+      {
+        "text": "כאשר התקנות מטילות אחריות על הנהג, האחריות יכולה לחול גם על בעל הרכב, אלא אם הוכיח שהעבירה נעשתה בלי ידיעתו והסכמתו או שנקט בכל האמצעים הסבירים למנוע אותה.",
+        "source_ids": [
+          "traffic-regs-162"
+        ]
+      },
+      {
+        "text": "במבחן ובמצבים של עבירה שתועדה ברכב, נקודת המוצא היא שבעל הרכב אחראי, אלא אם יוכיח מי נהג ברכב באותו זמן.",
+        "source_ids": [
+          "official-question-264",
+          "official-question-290"
+        ]
+      },
+      {
+        "text": "לצד אחריות בעל הרכב, יש חובות שמוטלות דווקא על הנהג, למשל להחזיק את רישיון הרכב בזמן הנהיגה.",
+        "source_ids": [
+          "official-question-251"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "בעל הרכב או מי שהרכב בשליטתו לא יורה ולא יניח לנהוג, להעמיד או להחנות את הרכב שלא בהתאם לתקנות.",
+        "source_ids": [
+          "traffic-regs-162"
+        ]
+      },
+      {
+        "text": "אם התקנות מטילות אחריות על הנהג, האחריות תחול גם על בעל הרכב, אלא אם הוכיח שהעבירה נעשתה בלי ידיעתו והסכמתו או שנקט אמצעים סבירים למנוע אותה.",
+        "source_ids": [
+          "traffic-regs-162"
+        ]
+      },
+      {
+        "text": "ברכב שצולם כחוק בעת עבירה, האחריות היא על בעל הרכב, אלא אם יוכיח שהרכב היה נהוג בידי אדם אחר ומי היה אותו אדם.",
+        "source_ids": [
+          "official-question-264"
+        ]
+      },
+      {
+        "text": "הנהג חייב להחזיק את רישיון הרכב בעת הנהיגה, גם אם אינו בעל הרכב.",
+        "source_ids": [
+          "official-question-251"
+        ]
+      },
+      {
+        "text": "ברכב פרטי יותקנו שתי לוחיות זיהוי תקניות: אחת מלפנים ואחת מאחור.",
+        "source_ids": [
+          "official-question-344"
+        ]
+      },
+      {
+        "text": "אם השימוש ברכב מופסק ליותר מחודש, בעל הרכב חייב להודיע על כך לרשות הרישוי.",
+        "source_ids": [
+          "official-question-343",
+          "traffic-regs-290א-part-1"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק קודם מי ביצע את הפעולה: הנהג בפועל או בעל הרכב שאפשר אותה.",
+        "source_ids": [
+          "traffic-regs-162",
+          "official-question-250"
+        ]
+      },
+      {
+        "text": "אם מדובר בעבירה שבוצעה ברכב או תועדה בצילום, התחל מהנחה שהאחריות על בעל הרכב.",
+        "source_ids": [
+          "official-question-264",
+          "official-question-290"
+        ]
+      },
+      {
+        "text": "שאל אם בעל הרכב יכול להוכיח מי נהג ברכב באותה שעה, או שהעבירה נעשתה בלי ידיעתו והסכמתו, או שנקט אמצעים סבירים למנוע אותה.",
+        "source_ids": [
+          "traffic-regs-162",
+          "official-question-264",
+          "official-question-290"
+        ]
+      },
+      {
+        "text": "אם מדובר במסמכים בזמן נהיגה, בדוק שהנהג מחזיק את רישיון הרכב.",
+        "source_ids": [
+          "official-question-251"
+        ]
+      },
+      {
+        "text": "אם מדובר במכירת רכב, ודא שגם בעל הרכב הרשום וגם הקונה פועלים לרישום שינוי הבעלות.",
+        "source_ids": [
+          "official-question-342",
+          "traffic-regs-284-part-1"
+        ]
+      },
+      {
+        "text": "אם הרכב לא בשימוש יותר מחודש, ודא שנמסרה הודעה לרשות הרישוי.",
+        "source_ids": [
+          "official-question-343",
+          "traffic-regs-290א-part-1"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "מצלמה תיעדה רכב עובר עבירה. ברירת המחדל היא שהאחריות תחול על בעל הרכב. אם בעל הרכב יוכיח מי נהג ברכב באותה שעה, ניתן להעביר את האחריות לנהג שביצע את העבירה.",
+      "source_ids": [
+        "official-question-264",
+        "official-question-290"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שרק הנהג אחראי תמיד. בפועל, במקרים רבים האחריות חלה גם על בעל הרכב, ובמקרה של עבירה שתועדה ברכב נקודת המוצא היא אחריות בעל הרכב עד שיוכיח אחרת.",
+      "source_ids": [
+        "traffic-regs-162",
+        "official-question-264",
+        "official-question-290"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "50",
+      "250",
+      "251",
+      "264",
+      "290",
+      "342",
+      "343",
+      "344"
+    ],
+    "claims": [
+      {
+        "text": "בעל הרכב, או מי שהרכב נמצא בשליטתו, לא יורה ולא יניח לנוהג ברכב לנהוג בו, להעמידו או להחנותו שלא בהתאם לתקנות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-162"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר הוראות התקנות מטילות אחריות על נוהג ברכב, האחריות תחול גם על בעל הרכב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-162"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעל הרכב יכול להיפטר מאחריות אם הוכיח שהעבירה נעשתה בלי ידיעתו והסכמתו או שנקט בכל האמצעים הסבירים כדי למנוע את ביצועה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-162"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב שצולם כחוק כשהוא עובר עבירה, האחריות לעבירה חלה על בעל הרכב, אלא אם יוכיח שהרכב היה נהוג בידי אדם אחר ומי היה אדם זה.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-264"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי מופיע שבעל הרכב אחראי לעבירה שנעשתה ברכבו, אלא אם יוכיח מי נהג ברכב באותה שעה.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-290"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "האחריות לרעש לא סביר ברכב היא של הנוהג ברכב.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-250"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הנהג חייב להחזיק את רישיון הרכב בעת הנהיגה, גם אם אינו בעל הרכב.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-251"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר לשאת ברכב צילומי מסמכים במקום המסמכים המקוריים רק כשהרכב בבעלות תאגיד וקצין הבטיחות אישר בחתימתו ובחותמתו את תוקף הצילומים.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-50"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "האחריות לרישום שינוי בעלות ברכב היא של בעל הרכב הרשום ושל רוכש הרכב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-284-part-1",
+          "official-question-342"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם נמכר רכב, בעל הרכב וקונה הרכב יפנו לבנק שבו מצוי מסוף מקוון אל רשות הרישוי ויזהו את עצמם בפני פקיד הבנק.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-284-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם השימוש ברכב הופסק למשך יותר מחודש, בעל הרכב חייב להודיע על כך לרשות הרישוי.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-343"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב נוסעים פרטי יותקנו שתי לוחיות זיהוי תקניות, אחת מלפנים ואחת מאחור.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-344"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "interactive_svg_flowchart",
+      "scenario": "תרשים החלטה על אחריות בעל הרכב מול אחריות הנהג.",
+      "task": "הלומד לוחץ על תיבות כן/לא כדי לעקוב אחרי מקרה: עבירה שצולמה, נהג שמחזיק רישיון רכב, מכירת רכב, או הפסקת שימוש ליותר מחודש.",
+      "objects": [
+        {
+          "id": "start",
+          "shape": "rounded_rect",
+          "text": "מה המקרה?"
+        },
+        {
+          "id": "camera_offense",
+          "shape": "diamond",
+          "text": "האם מדובר בעבירה שתועדה ברכב?"
+        },
+        {
+          "id": "owner_default",
+          "shape": "rect",
+          "text": "ברירת מחדל: אחריות בעל הרכב"
+        },
+        {
+          "id": "prove_driver",
+          "shape": "diamond",
+          "text": "האם הוכח מי נהג?"
+        },
+        {
+          "id": "driver_responsible",
+          "shape": "rect",
+          "text": "האחריות עוברת לנהג שהוכח"
+        },
+        {
+          "id": "docs_check",
+          "shape": "diamond",
+          "text": "האם מדובר בבדיקת מסמכים בזמן נהיגה?"
+        },
+        {
+          "id": "driver_holds_license",
+          "shape": "rect",
+          "text": "הנהג חייב להחזיק רישיון רכב",
+          "source_ids": [
+            "official-question-251"
+          ]
+        },
+        {
+          "id": "ownership_change",
+          "shape": "diamond",
+          "text": "האם נמכר הרכב?"
+        },
+        {
+          "id": "both_register",
+          "shape": "rect",
+          "text": "המוכר והקונה אחראים לרישום שינוי בעלות"
+        },
+        {
+          "id": "stop_use",
+          "shape": "diamond",
+          "text": "האם הופסק השימוש ליותר מחודש?"
+        },
+        {
+          "id": "notify_licensing",
+          "shape": "rect",
+          "text": "יש להודיע לרשות הרישוי"
+        }
+      ],
+      "animation_steps": [
+        "הצג את תיבת ההתחלה במרכז העליון.",
+        "בלחיצה על מקרה 'עבירה', הדגש את המסלול: camera_offense -> owner_default -> prove_driver.",
+        "אם נבחר 'כן' ב-prove_driver, צבע את driver_responsible בירוק.",
+        "אם נבחר 'לא' ב-prove_driver, השאר את owner_default מודגש באדום.",
+        "בלחיצה על מקרה 'מסמכים', הדגש את docs_check -> driver_holds_license.",
+        "בלחיצה על מקרה 'מכירה', הדגש את ownership_change -> both_register.",
+        "בלחיצה על מקרה 'הפסקת שימוש', הדגש את stop_use -> notify_licensing."
+      ]
+    }
+  }
+}

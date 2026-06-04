@@ -1,0 +1,848 @@
+{
+  "version": 1,
+  "lesson_id": "disqualification-fines-points",
+  "title": "פסילה, קנסות ושיטת הניקוד",
+  "subject": "רישוי, אחריות ומסמכים",
+  "subject_id": "licensing_responsibility_documents",
+  "subtopic_id": "disqualification_fines_and_points",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:09:33.811Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-52",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את הטענה: \"מערכת לרישום נקודות חובה על הרשעות בביצוע עבירות תעבורה שנקבעו בחוק.\""
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-545",
+        "message": "supported\n\nהמקור קובע במפורש: \"רשות הרישוי תנהל לגבי כל נהג במאגר מידע ממוחשב, מרשם של הרשעות בעבירות תעבורה\", שזה תומך בטענה על מרשם עבירות ממוחשב לכל נהג."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-545",
+        "message": "supported\nהמקור אומר במפורש: \"רשות הרישוי תרשום נקודות במרשם העבירות\", ולכן הטענה נתמכת ישירות."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-547",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את שני חלקי הטענה: תקפות לשנתיים, ואם נצברו 22 נקודות או יותר בתוך פחות משנתיים — תקפות ל־4 שנים מיום ביצוע העבירה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-547",
+        "message": "supported\nהמקור אומר במפורש: אם הצטברו 22 נקודות או יותר בתוך פחות משנתיים, הנקודות תקפות למשך 4 שנים מיום ביצוע העבירה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-547",
+        "message": "supported\nהמקור אומר במפורש: \"מועד רישום הנקודות במרשם העבירות אינו משפיע על מניין התקופות\", ולכן תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-549",
+        "message": "supported\n\nהמקור אומר במפורש שנהג עם 12 עד 22 נקודות תקפות יחויב בקורס בסיסי בנהיגה נכונה ולעמוד בהצלחה במבחן."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-549",
+        "message": "supported\n\nהמקור אומר במפורש שנהג עם 24–34 נקודות תקפות יחויב בקורס מתקדם בנהיגה נכונה ולעמוד בהצלחה במבחן."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-549",
+        "message": "supported\nהמקור מצטט במפורש: \"נהג שלחובתו רשומות 36 נקודות תקפות או יותר, ייפסל מהחזיק ברישיון נהיגה למשך 3 חודשים\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "traffic-regs-549",
+        "message": "supported\n\nהמקור מצטט במפורש בתקנת משנה (ה) כי \"אמצעי תיקון... יהיו מצטברים\" וכן ש\"אין בהטלתם כדי לגרוע מכל סמכות אחרת הנתונה לרשות הרישוי\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 10,
+        "source_id": "official-question-127",
+        "message": "supported\n\nהמקור אומר במפורש שאמצעי התיקון המנהליים \"מוטלים בנוסף לכל עונש אחר שהטיל בית המשפט על הנהג בשל עבירת תעבורה\", וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 10,
+        "source_id": "official-question-366",
+        "message": "supported\nהמקור אומר במפורש שאמצעי התיקון המנהליים \"מוטלים בנוסף לכל עונש שהטיל בית המשפט... בשל עבירות תעבורה\", שזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 11,
+        "source_id": "official-question-1775",
+        "message": "supported\n\nהמקור מציין במפורש שהסמכות לפסול רישיון נהיגה נתונה לרשות הרישוי, לבית המשפט ולמשטרת ישראל, בדיוק כפי שנאמר בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 12,
+        "source_id": "official-question-1788",
+        "message": "supported\nהמקור אומר במפורש שרשות הרישוי רשאית לעכב חידוש רישיון נהיגה של חייב בקנס, בתנאי שהקנס הוטל עקב עבירת תעבורה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-127",
+    "official-question-1775",
+    "official-question-1788",
+    "official-question-220",
+    "official-question-269",
+    "official-question-366",
+    "official-question-379",
+    "official-question-52",
+    "traffic-regs-207ב",
+    "traffic-regs-212ב",
+    "traffic-regs-213",
+    "traffic-regs-213א",
+    "traffic-regs-213ג",
+    "traffic-regs-545",
+    "traffic-regs-547",
+    "traffic-regs-549",
+    "traffic-regs-551-part-1",
+    "traffic-regs-556",
+    "traffic-regs-557",
+    "traffic-regs-585א-part-3"
+  ],
+  "used_source_ids": [
+    "official-question-52",
+    "official-question-127",
+    "official-question-220",
+    "official-question-269",
+    "official-question-366",
+    "official-question-379",
+    "official-question-1775",
+    "official-question-1788",
+    "traffic-regs-545",
+    "traffic-regs-547",
+    "traffic-regs-549",
+    "traffic-regs-551-part-1"
+  ],
+  "official_question_ids": [
+    "52",
+    "127",
+    "220",
+    "269",
+    "366",
+    "379",
+    "1775",
+    "1788"
+  ],
+  "goal": "להבין מהי שיטת הניקוד, מתי נקודות נשארות בתוקף, אילו אמצעי תיקון רשות הרישוי מטילה, מי מוסמך לפסול רישיון, ומה הקשר בין קנסות, פסילה וחידוש רישיון.",
+  "plain_explanation": [
+    {
+      "text": "שיטת הניקוד היא מערכת לרישום נקודות חובה על הרשעות בעבירות תעבורה שנקבעו בחוק.",
+      "source_ids": [
+        "traffic-regs-545"
+      ]
+    },
+    {
+      "text": "רשות הרישוי מנהלת לכל נהג מרשם עבירות ממוחשב, ורושמת בו הרשעות ונקודות לפי המידע שמתקבל.",
+      "source_ids": [
+        "traffic-regs-545"
+      ]
+    },
+    {
+      "text": "כאשר נהג צובר נקודות תקפות, רשות הרישוי יכולה לחייב אותו בקורסים, במבחנים, ואף לפסול את רישיונו לפי מספר הנקודות שנצברו.",
+      "source_ids": [
+        "traffic-regs-549"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "נקודות תקפות בדרך כלל במשך שנתיים מיום ביצוע העבירה.",
+      "source_ids": [
+        "traffic-regs-547"
+      ]
+    },
+    {
+      "text": "אם נצברו 22 נקודות או יותר בתוך פחות משנתיים, תוקף הנקודות הוא 4 שנים מיום ביצוע העבירה.",
+      "source_ids": [
+        "traffic-regs-547"
+      ]
+    },
+    {
+      "text": "ב-12 עד 22 נקודות תקפות: חובה לעבור קורס בסיסי בנהיגה נכונה ולעמוד במבחן.",
+      "source_ids": [
+        "traffic-regs-549"
+      ]
+    },
+    {
+      "text": "ב-24 עד 34 נקודות תקפות: חובה לעבור קורס מתקדם ולעמוד במבחן, ורק אחרי שבוצע הקורס הבסיסי אם כבר חויבת בו.",
+      "source_ids": [
+        "traffic-regs-549"
+      ]
+    },
+    {
+      "text": "ב-36 נקודות תקפות או יותר: רישיון הנהיגה ייפסל ל-3 חודשים.",
+      "source_ids": [
+        "traffic-regs-549"
+      ]
+    },
+    {
+      "text": "אמצעי התיקון של רשות הרישוי מצטברים, והם באים בנוסף לכל עונש אחר שהוטל על הנהג.",
+      "source_ids": [
+        "traffic-regs-549"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "בדוק כמה נקודות תקפות רשומות לחובת הנהג במרשם העבירות.",
+      "source_ids": [
+        "traffic-regs-545",
+        "traffic-regs-547"
+      ]
+    },
+    {
+      "text": "בדוק ממתי הנקודות נספרות: המניין מתחיל מיום ביצוע העבירה, לא ממועד רישום הנקודות.",
+      "source_ids": [
+        "traffic-regs-547"
+      ]
+    },
+    {
+      "text": "אם יש 12 עד 22 נקודות תקפות, יש לבצע קורס בסיסי ולעבור מבחן.",
+      "source_ids": [
+        "traffic-regs-549"
+      ]
+    },
+    {
+      "text": "אם יש 24 עד 34 נקודות תקפות, יש לבצע קורס מתקדם ולעבור מבחן.",
+      "source_ids": [
+        "traffic-regs-549"
+      ]
+    },
+    {
+      "text": "אם יש 36 נקודות תקפות או יותר, רשות הרישוי פוסלת את הרישיון ל-3 חודשים.",
+      "source_ids": [
+        "traffic-regs-549"
+      ]
+    },
+    {
+      "text": "אם הוטלה פסילה או אמצעי תיקון, יש לפעול לפי הודעת רשות הרישוי ובמועדים שנקבעו.",
+      "source_ids": [
+        "traffic-regs-551-part-1"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג צבר 36 נקודות תקפות. לפי התקנות, רשות הרישוי תפסול את רישיונו ל-3 חודשים. לאחר מכן חידוש הרישיון קשור לביצוע הדרישות שנקבעו, ובשאלות הרשמיות מודגש גם חיוב במבחן עיוני.",
+    "source_ids": [
+      "traffic-regs-549",
+      "official-question-269"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שאם בית המשפט כבר העניש את הנהג, רשות הרישוי לא תטיל עוד אמצעי תיקון. בפועל, אמצעי התיקון של שיטת הניקוד מוטלים בנוסף לעונש אחר.",
+    "source_ids": [
+      "traffic-regs-549",
+      "official-question-127",
+      "official-question-366"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "שיטת הניקוד היא מערכת לרישום נקודות חובה על הרשעות בביצוע עבירות תעבורה שנקבעו בחוק.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-52"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רשות הרישוי מנהלת לכל נהג מרשם עבירות ממוחשב.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-545"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רשות הרישוי רושמת נקודות במרשם העבירות.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-545"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נקודות יהיו תקפות במשך שנתיים מיום ביצוע העבירה, אך אם הצטברו לחובת נהג 22 נקודות או יותר בתוך פחות משנתיים הן יהיו תקפות למשך 4 שנים מיום ביצוע העבירה.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-547"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם הצטברו 22 נקודות או יותר בתוך פחות משנתיים, הנקודות תקפות במשך 4 שנים מיום ביצוע העבירה.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-547"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מועד רישום הנקודות במרשם אינו משפיע על מניין תקופת התוקף שלהן.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-547"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נהג עם 12 עד 22 נקודות תקפות יחויב בקורס בסיסי בנהיגה נכונה ובמבחן.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-549"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נהג עם 24 עד 34 נקודות תקפות יחויב בקורס מתקדם בנהיגה נכונה ובמבחן.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-549"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נהג עם 36 נקודות תקפות או יותר ייפסל מהחזיק ברישיון נהיגה למשך 3 חודשים.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-549"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אמצעי התיקון שהוטלו לפי שיטת הניקוד הם מצטברים ואינם גורעים מסמכות אחרת של רשות הרישוי.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-549"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אמצעי התיקון המנהליים של רשות הרישוי מוטלים בנוסף לכל עונש שהטיל בית המשפט בשל עבירת תעבורה.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-127",
+        "official-question-366"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "הסמכות לפסול רישיון נהיגה נתונה לרשות הרישוי, לבית המשפט ולמשטרת ישראל.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-1775"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רשות הרישוי רשאית לעכב חידוש רישיון נהיגה של מי שחייב בתשלום קנס, אם הקנס הוטל עקב עבירת תעבורה.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-1788"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "timeline_flowchart",
+    "scenario": "המחשת שיטת הניקוד, תוקף הנקודות ואמצעי התיקון לפי ספי נקודות.",
+    "task": "התלמיד לוחץ על מספר נקודות מצטבר ורואה איזה אמצעי תיקון חל ומהו משך תוקף הנקודות.",
+    "objects": [
+      {
+        "kind": "horizontal_timeline",
+        "label": "מיום ביצוע העבירה",
+        "ticks": [
+          "0",
+          "שנתיים",
+          "4 שנים"
+        ]
+      },
+      {
+        "kind": "decision_boxes",
+        "items": [
+          "12–22 נקודות: קורס בסיסי + מבחן",
+          "24–34 נקודות: קורס מתקדם + מבחן",
+          "36+ נקודות: פסילה ל-3 חודשים"
+        ]
+      },
+      {
+        "kind": "note_box",
+        "text": "אם 22+ נקודות נצברו בתוך פחות משנתיים, התוקף מתארך ל-4 שנים.",
+        "source_ids": [
+          "traffic-regs-547"
+        ]
+      },
+      {
+        "kind": "warning_box",
+        "text": "אמצעי התיקון מצטברים ונוספים לעונש של בית המשפט."
+      }
+    ],
+    "animation_steps": [
+      "הצג תחילה את ציר הזמן עם סימון 'מיום ביצוע העבירה'.",
+      "בהקלקה על 'עד 21 נקודות' הדגש את מקטע השנתיים.",
+      "בהקלקה על '22+ בתוך פחות משנתיים' הארך את ההדגשה עד 4 שנים.",
+      "בהקלקה על כל טווח נקודות, צבע את תיבת אמצעי התיקון המתאימה.",
+      "בסיום, הצג הודעת סיכום: 'בדוק כמה נקודות תקפות יש, ואז קבע את אמצעי התיקון.'"
+    ],
+    "visual_family": "decision_flow"
+  },
+  "official_questions": [
+    {
+      "id": "52",
+      "official_id": "0052",
+      "category": "חוקי התנועה",
+      "question": "\"שיטת הניקוד בעבירות תעבורה\" היא על פי החוק :",
+      "answers": [
+        "מערכת לדווח לבית המשפט על אי תקינות של כלי רכב.",
+        "מערכת לרישום נקודות חובה לנהגים המורשעים בעבירות תעבורה אחת לחמש שנים.",
+        "מערכת לרישום הרשעות על כל עבירה פלילית.",
+        "מערכת לרישום נקודות חובה על הרשעות בביצוע עבירות תעבורה שנקבעו בחוק."
+      ],
+      "correct_answer": "מערכת לרישום נקודות חובה על הרשעות בביצוע עבירות תעבורה שנקבעו בחוק.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נקודות",
+        "מערכת",
+        "בית המשפט",
+        "לרישום",
+        "שיטת הניקוד",
+        "בעבירות",
+        "הרשעות",
+        "חובה",
+        "תעבורה",
+        "\"שיטת",
+        "אחת",
+        "בביצוע"
+      ]
+    },
+    {
+      "id": "127",
+      "official_id": "0127",
+      "category": "חוקי התנועה",
+      "question": "מה מעמדם של אמצעי התיקון המנהליים של רשות הרישוי על פי שיטת הניקוד?",
+      "answers": [
+        "הם מוטלים רק אם בית המשפט לא הטיל כל עונש על הנהג.",
+        "הם מוטלים בנוסף לכל עונש אחר שהטיל בית המשפט על הנהג בשל עבירת תעבורה.",
+        "הם מאפשרים לקצין משטרה לפסול רישיון נהיגה על כל עבירת תעבורה.",
+        "הם מוטלים רק על ידי בית המשפט."
+      ],
+      "correct_answer": "הם מוטלים בנוסף לכל עונש אחר שהטיל בית המשפט על הנהג בשל עבירת תעבורה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בית המשפט",
+        "משטרה",
+        "בית",
+        "המשפט",
+        "מוטלים",
+        "קצין משטרה",
+        "רישיון נהיגה",
+        "שיטת הניקוד",
+        "הנהג",
+        "עבירת",
+        "עונש",
+        "תעבורה"
+      ]
+    },
+    {
+      "id": "220",
+      "official_id": "0220",
+      "category": "חוקי התנועה",
+      "question": "על פי שיטת הניקוד:",
+      "answers": [
+        "רשות הרישוי רשאית לחייב נהג שצבר נקודות לחובתו לעבור מבחנים והיא רשאית גם לפסול את רישיונו.",
+        "רק קצין משטרה רשאי לפסול רישיון נהיגה.",
+        "רשות הרישוי אינה מוסמכת לפסול רישיון נהיגה.",
+        "רק בית המשפט לתעבורה רשאי לפסול רישיון נהיגה."
+      ],
+      "correct_answer": "רשות הרישוי רשאית לחייב נהג שצבר נקודות לחובתו לעבור מבחנים והיא רשאית גם לפסול את רישיונו.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "רישיון נהיגה",
+        "לפסול",
+        "משטרה",
+        "נקודות",
+        "בית המשפט",
+        "נהיגה",
+        "קצין משטרה",
+        "רישיון",
+        "שיטת הניקוד",
+        "הרישוי",
+        "רשאית",
+        "רשות"
+      ]
+    },
+    {
+      "id": "269",
+      "official_id": "0269",
+      "category": "חוקי התנועה",
+      "question": "נהג שצבר לחובתו 36 נקודות או יותר:",
+      "answers": [
+        "רשות הרישוי תפסול את רישיון הנהיגה שלו למשך שלושה חודשים והוא יחויב במבחן עיוני (תאוריה).",
+        "על פי שיטת הניקוד, אין רשות הרישוי מוסמכת לפסול את רישיון הנהיגה שלו.",
+        "רשות הרישוי רשאית להמליץ לבית משפט לפסול את רישיון הנהיגה שלו לצמיתות.",
+        "רק בית משפט רשאי ומוסמך לפסול את רישיון הנהיגה שלו."
+      ],
+      "correct_answer": "רשות הרישוי תפסול את רישיון הנהיגה שלו למשך שלושה חודשים והוא יחויב במבחן עיוני (תאוריה).",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "הנהיגה",
+        "נקודות",
+        "רישיון",
+        "שלו",
+        "הרישוי",
+        "לפסול",
+        "רשות",
+        "שיטת הניקוד",
+        "משפט",
+        "בית",
+        "במבחן",
+        "הניקוד"
+      ]
+    },
+    {
+      "id": "366",
+      "official_id": "0366",
+      "category": "חוקי התנועה",
+      "question": "אמצעי התיקון המנהליים שמטילה רשות הרישוי על פי שיטת הניקוד:",
+      "answers": [
+        "הם המלצות בלבד. על פי שיטת הניקוד רק בית משפט מוסמך להטיל אמצעי תיקון.",
+        "באים במקום הרשעה בדין על עבירת תעבורה.",
+        "מוטלים בנוסף לכל עונש שהטיל בית המשפט על הנוהג ברכב בשל עבירות תעבורה.",
+        "אינם כוללים פסילת רישיון נהיגה (רק קצין משטרה רשאי לפסול רישיון נהיגה)."
+      ],
+      "correct_answer": "מוטלים בנוסף לכל עונש שהטיל בית המשפט על הנוהג ברכב בשל עבירות תעבורה.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "רישיון נהיגה",
+        "שיטת הניקוד",
+        "משטרה",
+        "בית המשפט",
+        "קצין משטרה",
+        "אמצעי",
+        "בית",
+        "הניקוד",
+        "נהיגה",
+        "רישיון",
+        "שיטת",
+        "תעבורה"
+      ]
+    },
+    {
+      "id": "379",
+      "official_id": "0379",
+      "category": "חוקי התנועה",
+      "question": "על פי החוק, במשך כמה זמן תקפות נקודות חובה לנהג?",
+      "answers": [
+        "שנתיים מיום ביצוע העבירה, כאשר לנהג עד 20 נקודות חובה.",
+        "אין תקופת זמן מוגדרת. אין בתקנות כל אזכור בדבר תקופת צבירת הנקודות.",
+        "שש שנים מיום ביצוע העבירה, כאשר לנהג פחות מ-12 נקודות חובה.",
+        "זמן בלתי מוגבל. על פי שיטת הניקוד החדשה נקודות החובה לא יימחקו כלל."
+      ],
+      "correct_answer": "שנתיים מיום ביצוע העבירה, כאשר לנהג עד 20 נקודות חובה.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נקודות",
+        "זמן",
+        "חובה",
+        "לנהג",
+        "שיטת הניקוד",
+        "ביצוע",
+        "העבירה",
+        "כאשר",
+        "מיום",
+        "תקופת",
+        "אזכור",
+        "בדבר"
+      ]
+    },
+    {
+      "id": "1775",
+      "official_id": "1775",
+      "category": "חוקי התנועה",
+      "question": "למי הסמכות לפסול רישיון נהיגה?",
+      "answers": [
+        "לבית המשפט ולמשטרת ישראל בלבד.",
+        "לרשות הרישוי ולבית המשפט בלבד.",
+        "לבית המשפט, למשטרת ישראל, למכון הרפואי לבטיחות בדרכים.",
+        "לרשות הרישוי, לבית המשפט, למשטרת ישראל."
+      ],
+      "correct_answer": "לרשות הרישוי, לבית המשפט, למשטרת ישראל.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בית המשפט",
+        "המשפט",
+        "ישראל",
+        "לבית",
+        "רישיון נהיגה",
+        "רפואי",
+        "בלבד",
+        "הרישוי",
+        "למשטרת",
+        "לרשות",
+        "בדרכים",
+        "הסמכות"
+      ]
+    },
+    {
+      "id": "1788",
+      "official_id": "1788",
+      "category": "חוקי התנועה",
+      "question": "האם רשות הרישוי (משרד הרישוי) רשאית לעכב את חידוש רישיון נהיגה של בעל הרישיון החייב בתשלום קנס?",
+      "answers": [
+        "לא. משרד הרישוי אינו רשאי לעכב חידוש רישיון נהיגה ללא הסכמתו של בעל רישיון הנהיגה.",
+        "כן. היא רשאית לעכב בגין כל קנס שהוטל על ידי כל גוף ממשלתי.",
+        "כן. משרד הרישוי רשאי לעכב בתנאי שהקנס כולל גם רישום נקודות בשיטת הניקוד בתעבורה.",
+        "כן, בתנאי שהקנס הוטל עקב עבירת תעבורה."
+      ],
+      "correct_answer": "כן, בתנאי שהקנס הוטל עקב עבירת תעבורה.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "רישיון נהיגה",
+        "הרישוי",
+        "לעכב",
+        "נקודות",
+        "משרד",
+        "רישיון",
+        "שיטת הניקוד",
+        "בעל",
+        "בתנאי",
+        "חידוש",
+        "נהיגה",
+        "קנס"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-52",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0052",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0052: \"שיטת הניקוד בעבירות תעבורה\" היא על פי החוק : תשובה נכונה: מערכת לרישום נקודות חובה על הרשעות בביצוע עבירות תעבורה שנקבעו בחוק. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-127",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0127",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0127: מה מעמדם של אמצעי התיקון המנהליים של רשות הרישוי על פי שיטת הניקוד? תשובה נכונה: הם מוטלים בנוסף לכל עונש אחר שהטיל בית המשפט על הנהג בשל עבירת תעבורה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-220",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0220",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0220: על פי שיטת הניקוד: תשובה נכונה: רשות הרישוי רשאית לחייב נהג שצבר נקודות לחובתו לעבור מבחנים והיא רשאית גם לפסול את רישיונו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-269",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0269",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0269: נהג שצבר לחובתו 36 נקודות או יותר: תשובה נכונה: רשות הרישוי תפסול את רישיון הנהיגה שלו למשך שלושה חודשים והוא יחויב במבחן עיוני (תאוריה). קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-366",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0366",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0366: אמצעי התיקון המנהליים שמטילה רשות הרישוי על פי שיטת הניקוד: תשובה נכונה: מוטלים בנוסף לכל עונש שהטיל בית המשפט על הנוהג ברכב בשל עבירות תעבורה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-379",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0379",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0379: על פי החוק, במשך כמה זמן תקפות נקודות חובה לנהג? תשובה נכונה: שנתיים מיום ביצוע העבירה, כאשר לנהג עד 20 נקודות חובה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-1775",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1775",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1775: למי הסמכות לפסול רישיון נהיגה? תשובה נכונה: לרשות הרישוי, לבית המשפט, למשטרת ישראל. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-1788",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1788",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1788: האם רשות הרישוי (משרד הרישוי) רשאית לעכב את חידוש רישיון נהיגה של בעל הרישיון החייב בתשלום קנס? תשובה נכונה: כן, בתנאי שהקנס הוטל עקב עבירת תעבורה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-545",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "545",
+      "section_title": "ניהול מרשם עבירות [תיקון: תשכ״ט, תשמ״א-2, תשס״ג-2, תשע״א-5]",
+      "chapter": "פרק שמיני: מתן רשיון להפעלת מונית",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#545",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "ניהול מרשם עבירות [תיקון: תשכ״ט, תשמ״א-2, תשס״ג-2, תשע״א-5] - (א) רשות הרישוי תנהל לגבי כל נהג במאגר מידע ממוחשב, מרשם של הרשעות בעבירות תעבורה (להלן - מרשם עבירות) בהתאם למידע שהתקבל לפי סעיף 10 לחוק המרשם הפלילי ותקנת השבים, התשמ״א-1981 . (ב) רשות הרישוי תרשום נקודות במרשם העבירות, ואולם על אף האמור בתקנה זו, לא תרשום רשות הרישוי נקודות בשל הרשעות בעבירות שהמידע לגביהן התקבל 12 חודשים או יותר ממועד ..."
+    },
+    {
+      "source_id": "traffic-regs-547",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "547",
+      "section_title": "סיכום נקודות וצבירתן [תיקון: תש״ל-4, תשמ״א-2, תשס״ג-2, תשע״א-5]",
+      "chapter": "פרק שמיני: מתן רשיון להפעלת מונית",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#547",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "סיכום נקודות וצבירתן [תיקון: תש״ל-4, תשמ״א-2, תשס״ג-2, תשע״א-5] - (א) רשות הרישוי תסכם את מספר הנקודות התקפות הרשומות לחובת נהג בכל פעם שחל שינוי במספר הנקודות הרשומות לחובתו; לעניין זה, ”נקודות תקפות“ - נקודות שטרם חלפה מיום ביצוע העבירה שבשלה נרשמו, התקופה האמורה בתקנת משנה (ב) או (ג), לפי העניין, או שטרם בוצעו כל אמצעי התיקון שהטילה רשות הרישוי בשלהן, אם הטילה (להלן בחלק זה - נקודות תקפות). (ב) נקו ..."
+    },
+    {
+      "source_id": "traffic-regs-549",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "549",
+      "section_title": "הטלת אמצעי תיקון [תיקון: תש״ל-4, תשמ״א-2, תשמ״ז, תשמ״ט-6, תשס״ג-2, תשס״ז-8, תשע״א-5, תשע״ז-3, תש״ף-10, תש״ף-11, תשפ״ב-3]",
+      "chapter": "פרק שמיני: מתן רשיון להפעלת מונית",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#549",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הטלת אמצעי תיקון [תיקון: תש״ל-4, תשמ״א-2, תשמ״ז, תשמ״ט-6, תשס״ג-2, תשס״ז-8, תשע״א-5, תשע״ז-3, תש״ף-10, תש״ף-11, תשפ״ב-3] - (א) נהג שלחובתו רשומות 12 עד 22 נקודות תקפות יחויב לקבל הדרכה בנהיגה נכונה בקורס בסיסי מטעם רשות הרישוי ולעמוד בהצלחה במבחן. (ב) נהג שלחובתו רשומות 24 עד 34 נקודות תקפות יחויב לקבל הדרכה בנהיגה נכונה בקורס מתקדם מטעם רשות הרישוי ולעמוד בהצלחה במבחן ואולם לא יעבור נהג הדרכה כאמור ב ..."
+    },
+    {
+      "source_id": "traffic-regs-551-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "551",
+      "section_title": "ביצוע אמצעי תיקון [תיקון: תש״ל-4, תשמ״א-2, תשס״ג-2, תשס״ו-2, תשע״א-5, תש״ף-7, תש״ף-16, תשפ״ב-3, תשפ״ב-6]",
+      "chapter": "פרק שמיני: מתן רשיון להפעלת מונית",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#551",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "ביצוע אמצעי תיקון [תיקון: תש״ל-4, תשמ״א-2, תשס״ג-2, תשס״ו-2, תשע״א-5, תש״ף-7, תש״ף-16, תשפ״ב-3, תשפ״ב-6] - (א) נהג יבצע את אמצעי התיקון שהחליטה עליהם רשות הרישוי לפי תקנה 549 , על פי הפרטים שמסרה בהודעה לפי תקנה 550(א) ; אמצעי תיקון כאמור בתקנה 549(א) או (ב) יבוצעו בתוך שישה חודשים מיום שההודעה על אמצעי התיקון נמסרה לנהג כאמור בתקנה 550 , אלא אם כן נקבע אחרת בתקנה זו. (א1) נהג שהוטל עליו אמצעי תיקון ל ..."
+    }
+  ],
+  "visual_family": "decision_flow"
+}

@@ -1,0 +1,291 @@
+{
+  "lesson_id": "class-b-license",
+  "title": "רישיון דרגה B ומה מותר לנהוג",
+  "subject": "רישוי, אחריות ומסמכים",
+  "generated_at": "2026-06-01T14:05:41.164Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1517",
+    "official-question-333",
+    "official-question-352",
+    "traffic-regs-1-part-14",
+    "traffic-regs-10א--part-2",
+    "traffic-regs-180",
+    "traffic-regs-181",
+    "traffic-regs-2--part-1",
+    "traffic-regs-26--part-1",
+    "traffic-regs-313-part-1",
+    "traffic-regs-313-part-2",
+    "traffic-regs-329-part-1",
+    "traffic-regs-330א-part-1",
+    "traffic-regs-364א-part-1",
+    "traffic-regs-84-part-1"
+  ],
+  "official_question_ids": [
+    "333",
+    "352",
+    "1517"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מה רישיון נהיגה דרגה B מתיר לנהוג, מה הגבולות העיקריים של המשקל ומספר הנוסעים, ומה חשוב לבדוק ברישיון הרכב.",
+    "plain_explanation": [
+      {
+        "text": "רישיון דרגה B מתאים בעיקר לנהיגה ברכב פרטי וברכב מנועי עד משקל כולל מותר של 3,500 ק\"ג, בכפוף להגבלות שבתקנות.",
+        "source_ids": [
+          "traffic-regs-180",
+          "official-question-1517"
+        ]
+      },
+      {
+        "text": "לא מספיק לדעת שהרכב \"נראה פרטי\" או \"נראה מסחרי\". צריך לבדוק ברישיון הרכב את המשקל הכולל המותר, את סוג הרכב ואת מספר הנוסעים המותר.",
+        "source_ids": [
+          "traffic-regs-180",
+          "traffic-regs-84-part-1",
+          "traffic-regs-1-part-14"
+        ]
+      },
+      {
+        "text": "ברישיון B יש גם חריגים והיתרים מיוחדים לסוגי רכב מסוימים, אבל לשאלות בסיס במבחן חשוב לזכור קודם כול את הכלל: עד 3,500 ק\"ג, ועד 8 נוסעים מלבד הנהג, ולא מונית, רכב סיור או אוטובוס ציבורי.",
+        "source_ids": [
+          "traffic-regs-180",
+          "official-question-1517"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "רישיון נהיגה דרגה B מתיר לנהוג ברכב מנועי שמשקלו הכולל המותר אינו עולה על 3,500 ק\"ג.",
+        "source_ids": [
+          "traffic-regs-180",
+          "official-question-1517"
+        ]
+      },
+      {
+        "text": "ברכב שמותר לנהוג בו בדרגה B, מספר הנוסעים מלבד הנהג אינו עולה על 8.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "רישיון B אינו מתיר נהיגה במונית, ברכב סיור או באוטובוס ציבורי במסגרת הכלל הבסיסי של דרגה B.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "בעל רישיון B רשאי לנהוג גם ברכב כאמור כשצמוד אליו גרור, אם המשקל הכולל המותר של הרכב והגרור יחד אינו עולה על 5,000 ק\"ג.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "הגיל המינימלי לקבלת רישיון מדרגה B הוא 17 שנים.",
+        "source_ids": [
+          "official-question-333"
+        ]
+      },
+      {
+        "text": "מטפה לכיבוי אש אינו נדרש בכל רכב פרטי; לפי השאלה הרשמית, החובה היא בכל רכב למעט רכב פרטי, טרקטור, אופנוע ותלת־אופנוע.",
+        "source_ids": [
+          "official-question-352"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק מהו סוג הרכב ברישיון הרכב: רכב נוסעים פרטי, רכב מסחרי, מונית, רכב סיור או סוג אחר.",
+        "source_ids": [
+          "traffic-regs-180",
+          "traffic-regs-1-part-14"
+        ]
+      },
+      {
+        "text": "בדוק את המשקל הכולל המותר הרשום ברישיון הרכב.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "אם המשקל הכולל המותר מעל 3,500 ק\"ג, הכלל הבסיסי של רישיון B לא מספיק.",
+        "source_ids": [
+          "traffic-regs-180",
+          "traffic-regs-181"
+        ]
+      },
+      {
+        "text": "בדוק שמספר הנוסעים ברכב, מלבד הנהג, אינו עולה על 8 במסגרת ההיתר הבסיסי של דרגה B.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "אם מדובר במונית, רכב סיור או אוטובוס ציבורי, אל תניח שרישיון B מספיק רק בגלל המשקל.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "אם מחובר גרור, בדוק שהמשקל הכולל המותר של הרכב והגרור יחד אינו עולה על 5,000 ק\"ג.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג עם רישיון B רוצה לנהוג ברכב מסחרי שמשקלו הכולל המותר 3,500 ק\"ג. אם זה רכב שאינו מונית, רכב סיור או אוטובוס ציבורי, ובמסגרת ההיתר הבסיסי מספר הנוסעים בו מתאים, רישיון B מספיק. אם אותו רכב היה מעל 3,500 ק\"ג, היה נדרש רישיון מדרגה גבוהה יותר כמו C1.",
+      "source_ids": [
+        "traffic-regs-180",
+        "traffic-regs-181",
+        "official-question-1517"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שרישיון B מתיר נהיגה בכל רכב מסחרי קטן או עד 4,500 ק\"ג. לפי השאלה הרשמית והתקנות, הגבול הבסיסי הוא עד 3,500 ק\"ג, ולא כל רכב ציבורי או מונית נכללים.",
+      "source_ids": [
+        "official-question-1517",
+        "traffic-regs-180"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "333",
+      "352",
+      "1517"
+    ],
+    "claims": [
+      {
+        "text": "רישיון נהיגה דרגה B מתיר לנהוג ברכב מנועי שמשקלו הכולל המותר אינו עולה על 3,500 ק\"ג ושמספר הנוסעים בו מלבד הנהג אינו עולה על 8, למעט מונית, רכב סיור ואוטובוס ציבורי.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב המותר לנהיגה בדרגה B, מספר הנוסעים מלבד הנהג אינו עולה על 8.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מונית, רכב סיור ואוטובוס ציבורי מוחרגים מן ההיתר הבסיסי של רישיון נהיגה דרגה B.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעל רישיון B רשאי לנהוג ברכב כאמור בתקנה 180(א)(1) גם אם צמוד אליו גרור, ובלבד שהמשקל הכולל המותר של הרכב והגרור יחד לא יעלה על 5,000 ק\"ג.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רישיון נהיגה דרגה C1 חל על רכב מסחרי או רכב עבודה שמשקלו הכולל המותר עולה על 3,500 ק\"ג אך אינו עולה על 12,000 ק\"ג.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-181"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רכב נוסעים פרטי מוגדר כרכב מנועי פרטי המיועד להסיע נוסעים ואשר צוין ברישיון הרכב שלו סיווג ראשי M1.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-14"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי השאלה הרשמית, רישיון נהיגה דרגה B מתיר לנהוג ברכב נוסעים פרטי וברכב מסחרי שמשקלם הכולל המותר עד 3,500 ק\"ג.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-1517"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי השאלה הרשמית, הגיל המינימלי הדרוש לקבלת רישיון מדרגה B הוא 17 שנים.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-333"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי השאלה הרשמית, מטפה לכיבוי אש חייב להימצא בכל רכב, למעט רכב פרטי, טרקטור, אופנוע ותלת אופנוע.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-352"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "interactive_card_sort",
+      "scenario": "הלומד רואה 6 כרטיסי רכב עם שדות קבועים: סוג רכב, משקל כולל מותר, מספר נוסעים מלבד הנהג, והאם מחובר גרור. עליו למיין כל כרטיס ל'מותר עם B' או 'לא מותר עם B'.",
+      "task": "לבדוק לכל כרטיס: סוג הרכב, האם הוא מוחרג, האם המשקל עד 3,500 ק\"ג, האם מספר הנוסעים עד 8, ואם יש גרור האם הסך הכולל עד 5,000 ק\"ג.",
+      "objects": [
+        {
+          "kind": "card",
+          "fields": [
+            "vehicle_type",
+            "gross_weight",
+            "passengers_excluding_driver",
+            "trailer_attached",
+            "combined_weight_if_trailer"
+          ]
+        },
+        {
+          "kind": "drop_zone",
+          "id": "allowed_b"
+        },
+        {
+          "kind": "drop_zone",
+          "id": "not_allowed_b"
+        },
+        {
+          "kind": "legend",
+          "items": [
+            "עד 3,500 ק\"ג",
+            "עד 8 נוסעים מלבד הנהג",
+            "לא מונית/רכב סיור/אוטובוס ציבורי",
+            "עם גרור: עד 5,000 ק\"ג יחד"
+          ]
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight_field",
+          "target": "gross_weight"
+        },
+        {
+          "step": 2,
+          "action": "highlight_field",
+          "target": "vehicle_type"
+        },
+        {
+          "step": 3,
+          "action": "highlight_field",
+          "target": "passengers_excluding_driver"
+        },
+        {
+          "step": 4,
+          "action": "conditional_highlight",
+          "target": "combined_weight_if_trailer"
+        }
+      ]
+    }
+  }
+}

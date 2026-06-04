@@ -1,0 +1,336 @@
+{
+  "lesson_id": "emergency-vehicles",
+  "title": "רכב ביטחון",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:36:48.170Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-104",
+    "official-question-1285",
+    "official-question-228",
+    "official-question-247",
+    "official-question-259",
+    "official-question-278",
+    "official-question-331",
+    "official-question-37",
+    "traffic-regs-1-part-12",
+    "traffic-regs-144",
+    "traffic-regs-145",
+    "traffic-regs-180",
+    "traffic-regs-190",
+    "traffic-regs-190א-part-1",
+    "traffic-regs-20",
+    "traffic-regs-344-part-1",
+    "traffic-regs-60",
+    "traffic-regs-62",
+    "traffic-regs-64-part-1",
+    "traffic-regs-95"
+  ],
+  "official_question_ids": [
+    "37",
+    "104",
+    "228",
+    "247",
+    "259",
+    "278",
+    "331",
+    "1285"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מהו רכב ביטחון, מתי מותר לו להפעיל אור מהבהב וסירנה, מי רשאי לנהוג בו, ואילו נקודות מבחן נפוצות קשורות אליו.",
+    "plain_explanation": [
+      {
+        "text": "רכב ביטחון הוא לא כל רכב רשמי. הוא נחשב כזה רק כשהוא מהסוגים המוכרים בתקנות, ובזמן שהוא מפיץ אור מהבהב ומשמיע אות אזעקה.",
+        "source_ids": [
+          "traffic-regs-1-part-12",
+          "official-question-37",
+          "official-question-247"
+        ]
+      },
+      {
+        "text": "הפעלת אור מהבהב או סירנה אינה חופשית: מותרת רק כשיש לכך היתר לפי התקנות, ובפועל רק בשעת מילוי התפקיד וכשהדבר דרוש לתפקיד.",
+        "source_ids": [
+          "traffic-regs-62",
+          "traffic-regs-95"
+        ]
+      },
+      {
+        "text": "לא כל נהג עם רישיון B רשאי לנהוג ברכב ביטחון. נדרש גם היתר מיוחד מרשות הרישוי, ובדרך כלל גם עמידה בתנאים והכשרה מתאימה.",
+        "source_ids": [
+          "traffic-regs-180",
+          "traffic-regs-190",
+          "official-question-331"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "רכב ביטחון הוא רכב מוכר בחוק, ורק בזמן שהוא מפיץ אור מהבהב ומשמיע אות אזעקה בסירנה.",
+        "source_ids": [
+          "traffic-regs-1-part-12",
+          "official-question-37",
+          "official-question-247"
+        ]
+      },
+      {
+        "text": "אסור להפיץ אור מהבהב צבעוני או להשמיע סירנה, אלא אם התקנות מתירות זאת או שיש היתר מרשות הרישוי.",
+        "source_ids": [
+          "traffic-regs-62"
+        ]
+      },
+      {
+        "text": "גם רכב ביטחון לא יפעיל אור מהבהב וסירנה אלא בשעת מילוי תפקידו ורק אם הדבר דרוש למילוי התפקיד.",
+        "source_ids": [
+          "traffic-regs-95",
+          "traffic-regs-62"
+        ]
+      },
+      {
+        "text": "מי שרשאי לנהוג ברכב ביטחון או ברכב חילוץ הוא מי שקיבל היתר על כך מרשות הרישוי.",
+        "source_ids": [
+          "traffic-regs-180",
+          "traffic-regs-190",
+          "official-question-331"
+        ]
+      },
+      {
+        "text": "במבחן הרשמי נדרש לזכור שבכביש חד-סטרי, נסיעה בכיוון ההפוך מותרת לרכב ביטחון בלבד.",
+        "source_ids": [
+          "official-question-104"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה אם מדובר ברכב מהסוגים המוכרים כרכב ביטחון לפי התקנות או לפי אישור רשות הרישוי.",
+        "source_ids": [
+          "traffic-regs-1-part-12",
+          "official-question-37",
+          "official-question-247"
+        ]
+      },
+      {
+        "text": "בדוק אם הרכב מפעיל גם אור מהבהב וגם אות אזעקה בסירנה, כי זה חלק מההגדרה במקורות השאלה והתקנות.",
+        "source_ids": [
+          "traffic-regs-1-part-12",
+          "official-question-37",
+          "official-question-247"
+        ]
+      },
+      {
+        "text": "שאל אם ההפעלה נעשית בשעת מילוי תפקיד ורק כשהדבר דרוש לתפקיד.",
+        "source_ids": [
+          "traffic-regs-95",
+          "traffic-regs-62"
+        ]
+      },
+      {
+        "text": "אם מדובר בנהיגה ברכב ביטחון, ודא שלנהג יש היתר מתאים מרשות הרישוי.",
+        "source_ids": [
+          "traffic-regs-190",
+          "official-question-331",
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "בשאלות מבחן, היזהר לא לבלבל בין רכב רשמי רגיל לבין רכב ביטחון פעיל.",
+        "source_ids": [
+          "official-question-37",
+          "official-question-247"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה רואה רכב משטרה. אם הוא רק נוסע בלי אור מהבהב ובלי סירנה, אל תסיק אוטומטית שמדובר ב\"רכב ביטחון\" לעניין השאלה. במקורות ההגדרה, המעמד נבחן בזמן שהוא מפיץ אור מהבהב ומשמיע אות אזעקה.",
+      "source_ids": [
+        "official-question-37",
+        "official-question-247",
+        "traffic-regs-1-part-12"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה במבחן: לחשוב שכל אמבולנס, כל רכב משטרה או כל רכב צה\"ל הוא תמיד רכב ביטחון. לפי נוסח השאלות וההגדרה, יש חשיבות לכך שהרכב יפעיל אור מהבהב וישמיע אות אזעקה.",
+      "source_ids": [
+        "official-question-37",
+        "official-question-247",
+        "traffic-regs-1-part-12"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "37",
+      "104",
+      "247",
+      "331",
+      "1285"
+    ],
+    "claims": [
+      {
+        "text": "רכב ביטחון כולל כלי רכב מוגדרים, כשהם מפיצים בפנס מיוחד אור מהבהב ומשמיעים אות אזעקה בסירנה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-12"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור להשמיע אות אזהרה בסירנה או להפיץ אור מהבהב צבעוני, אלא אם התקנות מורות אחרת או אם ניתן היתר לכך מאת רשות הרישוי.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-62"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב משטרה, משטרה צבאית, הג\"א, צה\"ל וברכב שב\"ס מבצעי שאושר כרכב ביטחון, צבע האור המהבהב הוא כחול או כחול-אדום.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-62"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב שיטור משולב צבע האור המהבהב הוא כחול-צהוב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-62"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "באמבולנס של מגן דוד אדום, באמבולנס של צה\"ל וברכב לכיבוי אש צבע האור המהבהב הוא אדום.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-62"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רכב שאישרה רשות הרישוי כרכב ביטחון יפיץ אור אדום, ובאישור ועדה משותפת לרשות הרישוי ולאגף התנועה במשטרת ישראל - כחול.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-62"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב ביטחון או כל הנוסע בו לא יפיץ אור מהבהב ולא ישמיע סירנה אלא בשעת מילוי תפקידו, ורק אם הדבר דרוש לשם מילוי התפקיד.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-95"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעל רישיון נהיגה דרגה B רשאי לנהוג באמבולנס, ברכב לכיבוי שריפות, ברכב שב\"ס מבצעי, ברכב חילוץ וברכב אחר שאישרה רשות הרישוי כרכב ביטחון, רק בתנאים המפורטים ובכפוף להיתר לפי תקנה 190(2).",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רשות הרישוי רשאית לתת היתר לנהיגת רכב ביטחון למבקש שהיה בעל רישיון מתאים במשך שנתיים לפחות, מלאו לו 21 שנים, והוא סיים בהצלחה קורס מתאים ועמד במבחנים שאושרו.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-190"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי, מי שרשאי לנהוג ברכב ביטחון וברכב חילוץ הוא מי שקיבל היתר על כך מרשות הרישוי.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-331"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי, בכביש חד-סטרי מותר לנסוע בכיוון ההפוך לכיוון התנועה לרכב ביטחון בלבד.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-104"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_lane_scene",
+      "scenario": "כביש עירוני עם שני כלי רכב: רכב פרטי ורכב משטרה. בצד ימין לוח בקרה עם מתגים: אור מהבהב כבוי/דלוק, סירנה כבויה/דלוקה, מצב 'במילוי תפקיד'.",
+      "task": "התלמיד מפעיל או מכבה את שלושת המתגים ורואה האם התווית מעל הרכב משתנה ל'רכב ביטחון פעיל לפי ההגדרה בשאלה' או 'לא מוצג כרכב ביטחון פעיל'.",
+      "objects": [
+        {
+          "id": "road",
+          "kind": "rectangle",
+          "x": 0,
+          "y": 180,
+          "w": 800,
+          "h": 140
+        },
+        {
+          "id": "private_car",
+          "kind": "car",
+          "x": 140,
+          "y": 220
+        },
+        {
+          "id": "police_car",
+          "kind": "car",
+          "x": 430,
+          "y": 220
+        },
+        {
+          "id": "light_bar",
+          "kind": "lightbar",
+          "parent": "police_car"
+        },
+        {
+          "id": "siren_icon",
+          "kind": "icon",
+          "parent": "police_car"
+        },
+        {
+          "id": "status_label",
+          "kind": "text",
+          "x": 430,
+          "y": 170
+        },
+        {
+          "id": "control_panel",
+          "kind": "panel",
+          "x": 620,
+          "y": 30,
+          "w": 150,
+          "h": 120
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "המצב ההתחלתי: כל המתגים כבויים, התווית מציגה 'לא רכב ביטחון פעיל'."
+        },
+        {
+          "step": 2,
+          "action": "הפעלת אור מהבהב בלבד: התווית נשארת 'לא רכב ביטחון פעיל'."
+        },
+        {
+          "step": 3,
+          "action": "הפעלת סירנה בלבד: התווית נשארת 'לא רכב ביטחון פעיל'."
+        },
+        {
+          "step": 4,
+          "action": "הפעלת אור מהבהב וסירנה יחד: התווית משתנה ל'רכב ביטחון פעיל לפי ההגדרה בשאלה'."
+        },
+        {
+          "step": 5,
+          "action": "כיבוי מצב 'במילוי תפקיד' בזמן שאור מהבהב וסירנה פועלים: מוצגת הערה 'הפעלה מותרת רק בשעת מילוי תפקיד וכשהדבר דרוש'."
+        }
+      ]
+    }
+  }
+}

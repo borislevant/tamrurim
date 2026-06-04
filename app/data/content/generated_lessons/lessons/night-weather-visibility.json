@@ -1,0 +1,334 @@
+{
+  "lesson_id": "night-weather-visibility",
+  "title": "לילה, מזג אוויר וראות",
+  "subject": "בטיחות ונהיגה מונעת",
+  "generated_at": "2026-06-01T14:45:57.170Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-11",
+    "official-question-17",
+    "official-question-260",
+    "official-question-261",
+    "official-question-315",
+    "official-question-316",
+    "official-question-62",
+    "official-question-77",
+    "traffic-regs-1-part-10",
+    "traffic-regs-1-part-5",
+    "traffic-regs-1-part-7",
+    "traffic-regs-107",
+    "traffic-regs-168א-part-2",
+    "traffic-regs-23",
+    "traffic-regs-27",
+    "traffic-regs-339",
+    "traffic-regs-347א",
+    "traffic-regs-361-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-64-part-1"
+  ],
+  "official_question_ids": [
+    "11",
+    "17",
+    "62",
+    "77",
+    "260",
+    "261",
+    "315",
+    "316",
+    "351",
+    "687",
+    "733",
+    "774",
+    "846",
+    "851",
+    "853",
+    "854",
+    "861",
+    "865",
+    "876",
+    "895",
+    "952",
+    "1063",
+    "1298",
+    "1542",
+    "1550",
+    "1608",
+    "1695",
+    "1697",
+    "1699",
+    "1709",
+    "1774",
+    "1791"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מהו זמן לילה וזמן תאורה, מתי מותר להשתמש בפנסי ערפל ובפנס לנסיעה אחורנית, ואיך לנהוג בזהירות כשיש חושך, מזג אוויר מכביד או ראות לקויה.",
+    "plain_explanation": [
+      {
+        "text": "בחוק, \"זמן הלילה\" הוא מהסוף של רבע שעה אחרי שקיעת השמש ועד תחילת רבע שעה לפני זריחתה.",
+        "source_ids": [
+          "traffic-regs-1-part-7"
+        ]
+      },
+      {
+        "text": "\"זמן תאורה\" כולל את זמן הלילה, וגם כל זמן אחר שבו הראות לקויה בגלל מזג האוויר או מסיבה אחרת.",
+        "source_ids": [
+          "traffic-regs-1-part-5"
+        ]
+      },
+      {
+        "text": "בלילה ובתנאי ראות קשים הנהיגה מסוכנת יותר, כי שדה הראייה מוגבל, עלול להיות סינוור, וקשה יותר להעריך מרחקים.",
+        "source_ids": [
+          "official-question-315",
+          "official-question-316"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "מותר להפעיל פנסי ערפל רק במקרה של ערפל, גשם שוטף או שלג.",
+        "source_ids": [
+          "traffic-regs-107"
+        ]
+      },
+      {
+        "text": "מותר להשתמש בפנס לנסיעה אחורנית רק בשעת נסיעה אחורנית.",
+        "source_ids": [
+          "traffic-regs-107"
+        ]
+      },
+      {
+        "text": "אסור לנהוג ברכב אם היכולת לראות את הדרך והתנועה דרך השמשות הוגבלה באופן שאינו זניח.",
+        "source_ids": [
+          "traffic-regs-27"
+        ]
+      },
+      {
+        "text": "אם הראות לקויה או שדה הראייה חסום או מוגבל, אסור לעקוף.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אם ברישיון הנהיגה שלך מצוין שחובה להרכיב משקפיים או עדשות מגע, חייבים להרכיב אותם בזמן הנהיגה.",
+        "source_ids": [
+          "official-question-77"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם אתה בזמן לילה או בזמן תאורה: חושך, ערפל, גשם שוטף, שלג או כל מצב של ראות לקויה מחייבים זהירות מוגברת.",
+        "source_ids": [
+          "traffic-regs-1-part-5",
+          "traffic-regs-1-part-7"
+        ]
+      },
+      {
+        "text": "לפני תחילת נסיעה ודא שהשמשות ושדה הראייה אינם מוגבלים באופן שמסכן את הנהיגה.",
+        "source_ids": [
+          "traffic-regs-27"
+        ]
+      },
+      {
+        "text": "אם יש ערפל, גשם שוטף או שלג — אפשר להפעיל פנסי ערפל; אם לא, אין להפעיל אותם.",
+        "source_ids": [
+          "traffic-regs-107"
+        ]
+      },
+      {
+        "text": "אם אתה נוסע לאחור — השתמש בפנס לנסיעה אחורנית רק בזמן הנסיעה האחורנית.",
+        "source_ids": [
+          "traffic-regs-107"
+        ]
+      },
+      {
+        "text": "אם הראות לקויה, הימנע מעקיפה ושמור על נהיגה זהירה יותר.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוהג בערב כשיורד גשם שוטף והראות נפגעת. זה נחשב זמן תאורה. מותר להפעיל פנסי ערפל, אבל אסור לעקוף אם הראות לקויה. אם השמשה או הראות מהרכב מוגבלות באופן מסוכן — אסור להמשיך לנהוג כך.",
+      "source_ids": [
+        "traffic-regs-1-part-5",
+        "traffic-regs-107",
+        "traffic-regs-27",
+        "traffic-regs-47-part-1"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שפנסי ערפל מותרים בכל לילה או בכל גשם. לפי התקנות, הם מותרים רק בערפל, בגשם שוטף או בשלג.",
+      "source_ids": [
+        "traffic-regs-107"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "11",
+      "17",
+      "77",
+      "260",
+      "261",
+      "315",
+      "316"
+    ],
+    "claims": [
+      {
+        "text": "\"זמן הלילה\" הוא פרק הזמן שבין תום רבע שעה לאחר שקיעת השמש לבין תחילת רבע שעה לפני זריחתה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-7"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "\"זמן תאורה\" הוא זמן הלילה וכן זמן אחר שבו הראות לקויה מחמת תנאי מזג האוויר או מחמת סיבות אחרות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-5"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר להפעיל פנסי ערפל רק במקרה של ערפל או כשיורד גשם שוטף או שלג.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-107"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור להשתמש בפנס לנסיעה אחורנית אלא בשעת נסיעה אחורנית.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-107"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לנהוג ברכב כאשר היכולת לראות את הדרך והתנועה מן השמשה הקדמית, האחורית או השמשות שלצד הנהג והנוסע הקדמי הוגבלה באופן שאינו זניח.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-27"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם קיימת הגבלת ראות מן השמשה האחורית, מותר לנהוג ברכב אם מותקנות בו מראות תשקיף.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-27"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף כאשר הראות לקויה או שדה הראייה חסום או מוגבל.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם צוין ברישיון הנהיגה שחובה להרכיב משקפיים או עדשות מגע, הנהג חייב להרכיב אותם בעת הנהיגה.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-77"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "שתיית אלכוהול מאריכה את זמן ההתאוששות מסינוור.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-315"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "שתיית אלכוהול משפיעה לרעה על חדות הראייה.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-316"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive",
+      "scenario": "כביש דו-סטרי בלילה עם שלושה מצבים מתחלפים: לילה יבש, ערפל, גשם שוטף. רכב תלמיד במרכז, רכב ממול, ושמשה קדמית עם שכבת טשטוש משתנה.",
+      "task": "התלמיד לוחץ על מצב הדרך ובוחר: האם זה זמן תאורה, האם מותר להפעיל פנסי ערפל, האם מותר לעקוף, והאם מותר להשתמש בפנס אחורי לנסיעה אחורנית.",
+      "objects": [
+        {
+          "id": "road",
+          "kind": "two_way_road"
+        },
+        {
+          "id": "student_car",
+          "kind": "car_front_view"
+        },
+        {
+          "id": "oncoming_car",
+          "kind": "car_front_view"
+        },
+        {
+          "id": "weather_toggle",
+          "kind": "buttons",
+          "states": [
+            "לילה יבש",
+            "ערפל",
+            "גשם שוטף"
+          ]
+        },
+        {
+          "id": "fog_lamp_toggle",
+          "kind": "switch"
+        },
+        {
+          "id": "reverse_lamp_toggle",
+          "kind": "switch"
+        },
+        {
+          "id": "overtake_toggle",
+          "kind": "switch"
+        },
+        {
+          "id": "visibility_overlay",
+          "kind": "opacity_layer"
+        },
+        {
+          "id": "feedback_panel",
+          "kind": "text_box"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "בחירת מצב מזג אוויר משנה את רמת הראות ואת צבע הרקע."
+        },
+        {
+          "step": 2,
+          "action": "במצב ערפל או גשם שוטף מופיעה הודעה: \"זמן תאורה\"."
+        },
+        {
+          "step": 3,
+          "action": "אם פנסי ערפל מופעלים במצב לא מתאים, מוצגת הודעת שגיאה."
+        },
+        {
+          "step": 4,
+          "action": "אם מסמנים עקיפה בזמן ראות לקויה, מוצגת הודעת איסור."
+        },
+        {
+          "step": 5,
+          "action": "אם מפעילים פנס לנסיעה אחורנית בלי מצב נסיעה אחורנית, מוצגת הודעת שגיאה."
+        }
+      ]
+    }
+  }
+}

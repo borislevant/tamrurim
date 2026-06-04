@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "lesson_id": "public-transport-signs",
+  "title": "תמרורי תחבורה ציבורית",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "subject_id": "signs_lights_markings",
+  "subtopic_id": "work_zone_and_public_transport_signs",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:41:07.159Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-47-part-1",
+        "message": "supported\n\nהמקור קובע במפורש ש\"לא יעקוף... אלא מצדו השמאלי\", כלומר ברירת המחדל היא עקיפה משמאל, אף שיש חריגים לעקיפה מימין."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-47-part-1",
+        "message": "supported\n\nהמקור קובע במפורש שבמקרה שבו נוהג הרכב נוסע בנתיב שיועד לתחבורה ציבורית, מותר לעקוף רכב אחר מצדו הימני."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-72-part-2",
+        "message": "supported\n\nהמקור קובע במפורש שבנתיב שיועד לתחבורה ציבורית אסורים עצירה, העמדה וחניה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-72-part-2",
+        "message": "supported\nהמקור קובע במפורש כי בתחום תחנת אוטובוסים המוגדרת בסימון על פני הכביש אסורים עצירה, העמדה וחניה, בכפוף לחריגים מסוימים."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-72-part-2",
+        "message": "supported\nהמקור אומר במפורש: \"מותרת החניה בתחנת אוטובוסים בשבתות ובמועדי ישראל אם הוצב בה תמרור 439 המתיר חניה\", וזה תומך בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-513",
+        "message": "supported\nהמקור מצטט במפורש: \"החץ השמאלי בצבע צהוב\" ומשמעותו היא \"מותר לרכב לתחבורה ציבורית לעבור את התמרור משמאל\", בדיוק כפי שבטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-554",
+        "message": "supported\nהמקור מצטט במפורש: \"עבור רק מימין. לתחבורה ציבורית בלבד מותר לעבור גם משמאל\", וזה תואם בדיוק לטענה לגבי רכב מסחרי."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-560",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: כש\"החץ בתמרור צהוב\" צפוי להגיע ממול רכב תחבורה ציבורית או רכב אחר שהותר בתמרור."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "official-question-531",
+        "message": "supported\nהמקור מצטט בדיוק את פירוש התמרור כפי שבטענה, כולל כל סוגי הרכב והמספר המצוין בתמרור או יותר."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-125",
+    "official-question-294",
+    "official-question-513",
+    "official-question-531",
+    "official-question-548",
+    "official-question-554",
+    "official-question-560",
+    "official-question-561",
+    "sign-board-230a",
+    "sign-board-230b",
+    "traffic-regs-1-part-1",
+    "traffic-regs-330א-part-1",
+    "traffic-regs-36",
+    "traffic-regs-364ד-part-1",
+    "traffic-regs-425א-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-476",
+    "traffic-regs-485",
+    "traffic-regs-72-part-2"
+  ],
+  "used_source_ids": [
+    "official-question-125",
+    "official-question-294",
+    "official-question-513",
+    "official-question-531",
+    "official-question-548",
+    "official-question-554",
+    "official-question-560",
+    "official-question-561",
+    "sign-board-230a",
+    "sign-board-230b",
+    "traffic-regs-47-part-1",
+    "traffic-regs-72-part-2"
+  ],
+  "official_question_ids": [
+    "125",
+    "294",
+    "513",
+    "531",
+    "548",
+    "554",
+    "560",
+    "561"
+  ],
+  "goal": "להכיר את תמרורי התחבורה הציבורית העיקריים, להבין למי הם מיועדים, ומה מותר או אסור לנהג רכב פרטי ליד נתיב תחבורה ציבורית, תחנת אוטובוס ותמרור עם חץ צהוב.",
+  "plain_explanation": [
+    {
+      "text": "תמרורי תחבורה ציבורית מסמנים מקומות או נתיבים שמיועדים לאוטובוס, למונית, לרכבת קלה או לרכב אחר שהותר בתמרור.",
+      "source_ids": [
+        "official-question-531",
+        "official-question-560",
+        "official-question-561"
+      ]
+    },
+    {
+      "text": "כאשר מופיע חץ צהוב בתמרור, המשמעות היא שיש הסדר מיוחד לתחבורה ציבורית: לתחבורה ציבורית מותר לעבור גם משמאל, וייתכן שממול יגיע רכב כזה.",
+      "source_ids": [
+        "official-question-513",
+        "official-question-554",
+        "official-question-560",
+        "official-question-561"
+      ]
+    },
+    {
+      "text": "בתחנת אוטובוס ובנתיב שיועד לתחבורה ציבורית יש מגבלות עצירה, העמדה וחניה, ורק אם יש תמרור מתאים בתחנה ייתכן היתר חניה בשבתות ובמועדי ישראל.",
+      "source_ids": [
+        "traffic-regs-72-part-2",
+        "official-question-294"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "בדרך כלל עוקפים משמאל, אבל מותר לעבור על פני רכב אחר מימין כאשר נוסעים בנתיב שיועד לתחבורה ציבורית.",
+      "source_ids": [
+        "traffic-regs-47-part-1"
+      ]
+    },
+    {
+      "text": "בנתיב שיועד לתחבורה ציבורית אסור לעצור, להעמיד או להחנות רכב.",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ]
+    },
+    {
+      "text": "בתחום תחנת אוטובוסים אסור לעצור, להעמיד או להחנות רכב, לפי הסימון על הכביש או בתחום של עשרים מטר לפני תמרור תחנת אוטובוסים ועשרים מטר אחריו, אם אין סימון.",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ]
+    },
+    {
+      "text": "חניה בתחנת אוטובוסים מותרת בשבתות ובמועדי ישראל רק אם הוצב שם תמרור 439 המתיר זאת.",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ]
+    },
+    {
+      "text": "כאשר אתה מגיע לתמרור עם חץ צהוב, כרכב שאינו תחבורה ציבורית עליך לעבור רק מימין; לתחבורה ציבורית בלבד מותר לעבור גם משמאל.",
+      "source_ids": [
+        "official-question-513",
+        "official-question-554"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "זהה אם מדובר בנתיב או קטע דרך שמיועד לתחבורה ציבורית או לרכב אחר שהותר בתמרור.",
+      "source_ids": [
+        "official-question-531",
+        "official-question-561"
+      ]
+    },
+    {
+      "text": "אם יש חץ צהוב בתמרור, הבן שלתחבורה ציבורית יש מעבר מיוחד ושייתכן רכב כזה ממול.",
+      "source_ids": [
+        "official-question-513",
+        "official-question-560",
+        "official-question-561"
+      ]
+    },
+    {
+      "text": "אם אתה נוהג ברכב רגיל ולא הותר לך אחרת בתמרור, עבור רק מימין לתמרור.",
+      "source_ids": [
+        "official-question-554"
+      ]
+    },
+    {
+      "text": "אם אתה נוסע בנתיב שיועד לתחבורה ציבורית, זכור שבמקרה כזה מותר לעבור על פני רכב אחר מימין.",
+      "source_ids": [
+        "traffic-regs-47-part-1",
+        "official-question-125"
+      ]
+    },
+    {
+      "text": "לפני עצירה או חניה ליד תחנת אוטובוס, בדוק אם יש סימון תחנה או תמרור תחנת אוטובוסים, ואם יש תמרור 439 המתיר חניה בשבתות ובמועדי ישראל.",
+      "source_ids": [
+        "traffic-regs-72-part-2",
+        "official-question-294"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מתקרב לתמרור שבו החץ השמאלי צהוב. כרכב פרטי אתה עובר רק מימין, ובו בזמן אתה צריך לצפות שממול עשוי להגיע אוטובוס או רכב אחר שתנועתו הותרה בתמרור.",
+    "source_ids": [
+      "official-question-554",
+      "official-question-560",
+      "official-question-561"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שאם תחנת אוטובוס ריקה מותר לחנות בה. בפועל, החניה מותרת בשבתות ובמועדי ישראל רק אם יש בתחנה תמרור 439 המתיר זאת.",
+    "source_ids": [
+      "traffic-regs-72-part-2",
+      "official-question-294"
+    ]
+  },
+  "related_signs": [
+    {
+      "sign_id": "230a",
+      "name": "כביש או נתיב אגרה",
+      "source_ids": [
+        "sign-board-230a"
+      ]
+    },
+    {
+      "sign_id": "230b",
+      "name": "כביש או נתיב אגרה",
+      "source_ids": [
+        "sign-board-230b"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "עקיפה נעשית בדרך כלל מצד שמאל.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-47-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מותר לעבור על פני רכב אחר מצדו הימני כאשר נוהגים בנתיב שיועד לתחבורה ציבורית.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-47-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בנתיב שיועד לתחבורה ציבורית אסורים עצירה, העמדה וחניה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בתחום תחנת אוטובוסים המוגדרת על ידי סימון על פני הכביש אסורים עצירה, העמדה וחניה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "חניה בתחנת אוטובוסים בשבתות ובמועדי ישראל מותרת רק אם הוצב בה תמרור 439 המתיר חניה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "החץ השמאלי בצבע צהוב בתמרור מציין שמותר לרכב לתחבורה ציבורית לעבור את התמרור משמאל.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-513"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כאשר נהג ברכב מסחרי מגיע לתמרור כזה, עליו לעבור רק מימין; לתחבורה ציבורית בלבד מותר לעבור גם משמאל.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-554"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כאשר החץ בתמרור צהוב, צפוי להגיע ממול רכב המשמש לתחבורה ציבורית או רכב אחר שתנועתו הותרה על פי תמרור.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-560"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "יש תמרור שפירושו נתיב לרכבת קלה, לאוטובוס, למונית ולרכב שבו נמצאים בני אדם כמספר שצוין בתמרור או יותר.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-531"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive_road_scene",
+    "scenario": "כביש עירוני עם שני נתיבים באותו כיוון, נתיב תחבורה ציבורית מסומן בצד ימין, תחנת אוטובוס, ותמרור עם חץ שמאלי צהוב לפני אי תנועה.",
+    "task": "הלומד לוחץ על אזורים שונים בסצנה כדי לזהות: איפה אסור לחנות, מאיזה צד רכב פרטי חייב לעבור, ומאיזה כיוון עשוי להגיע רכב תחבורה ציבורית.",
+    "objects": [
+      {
+        "id": "bus_lane",
+        "kind": "lane",
+        "label": "נתיב תחבורה ציבורית",
+        "position": "right_lane"
+      },
+      {
+        "id": "bus_stop",
+        "kind": "roadside_zone",
+        "label": "תחנת אוטובוס",
+        "position": "curb_right"
+      },
+      {
+        "id": "yellow_arrow_sign",
+        "kind": "sign",
+        "label": "חץ שמאלי צהוב",
+        "position": "median_ahead"
+      },
+      {
+        "id": "private_car",
+        "kind": "vehicle",
+        "label": "רכב פרטי",
+        "position": "approaching_sign"
+      },
+      {
+        "id": "bus_opposite",
+        "kind": "vehicle",
+        "label": "אוטובוס ממול",
+        "position": "opposite_direction_left_of_sign"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "highlight",
+        "target": "yellow_arrow_sign"
+      },
+      {
+        "step": 2,
+        "action": "move",
+        "target": "private_car",
+        "path": "right_of_sign"
+      },
+      {
+        "step": 3,
+        "action": "move",
+        "target": "bus_opposite",
+        "path": "left_of_sign_toward_viewer"
+      },
+      {
+        "step": 4,
+        "action": "highlight",
+        "target": "bus_stop"
+      },
+      {
+        "step": 5,
+        "action": "highlight",
+        "target": "bus_lane"
+      }
+    ],
+    "visual_family": "parking_distance"
+  },
+  "official_questions": [
+    {
+      "id": "125",
+      "official_id": "0125",
+      "category": "חוקי התנועה",
+      "question": "האם אתה רשאי לעבור על פני רכב אחר מצדו הימני?",
+      "answers": [
+        "כן. כשאתה נוסע במהירות גבוהה יותר מהרכב האחר.",
+        "כן. כאשר אתה נוסע בנתיב לתחבורה ציבורית.",
+        "כן. כאשר הרכב האחר נוסע באטיות.",
+        "כן. כאשר הרכב האחר, הנוסע לפניך, מאותת ימינה."
+      ],
+      "correct_answer": "כן. כאשר אתה נוסע בנתיב לתחבורה ציבורית.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מהירות",
+        "ימינה",
+        "האחר",
+        "כאשר",
+        "נוסע",
+        "נתיב",
+        "תחבורה ציבורית",
+        "אתה",
+        "הרכב",
+        "אחר",
+        "באטיות",
+        "במהירות"
+      ]
+    },
+    {
+      "id": "294",
+      "official_id": "0294",
+      "category": "חוקי התנועה",
+      "question": "למי מותרת החנייה בתחנת אוטובוס, מלבד לאוטובוס עצמו?",
+      "answers": [
+        "לכל סוגי כלי הרכב, בשעות הלילה, בהתאם לרשום בתמרור המוצב בתחנת האוטובוס.",
+        "לרכב פרטי, רק בשבתות ובחגים, בהתאם לרשום בתמרור המוצב בתחנת האוטובוס.",
+        "לרכב פרטי בשעות הלילה, בהתאם לרשום בתמרור המוצב בתחנת האוטובוס.",
+        "לאופנועים, רק בשבתות ובחגים, בהתאם לרשום בתמרור המוצב בתחנת האוטובוס."
+      ],
+      "correct_answer": "לרכב פרטי, רק בשבתות ובחגים, בהתאם לרשום בתמרור המוצב בתחנת האוטובוס.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "תמרור",
+        "אוטובוס",
+        "לילה",
+        "בתחנת",
+        "בהתאם",
+        "בתמרור",
+        "האוטובוס",
+        "המוצב",
+        "לרשום",
+        "חנייה",
+        "תחנת אוטובוס",
+        "בשבתות"
+      ]
+    },
+    {
+      "id": "513",
+      "official_id": "0513",
+      "category": "תמרורים",
+      "question": "מה משמעות התמרור (החץ השמאלי בצבע צהוב)?",
+      "answers": [
+        "מותר לרכב לתחבורה ציבורית לעבור את התמרור משמאל.",
+        "אסור לתחבורה ציבורית לעבור את התמרור משמאל.",
+        "סע בכיוון החץ הצהוב בלבד.",
+        "הנסיעה בכביש מותרת מצד ימין של הקו הצהוב שבכביש."
+      ],
+      "correct_answer": "מותר לרכב לתחבורה ציבורית לעבור את התמרור משמאל.",
+      "correct_answer_index": 0,
+      "image": "/questions/3513.jpg",
+      "image_id": "3513",
+      "keywords": [
+        "תמרור",
+        "חץ",
+        "תחבורה ציבורית",
+        "ימין",
+        "תמרורים",
+        "התמרור",
+        "נסיעה",
+        "צד ימין",
+        "החץ",
+        "הצהוב",
+        "לעבור",
+        "לתחבורה"
+      ]
+    },
+    {
+      "id": "531",
+      "official_id": "0531",
+      "category": "תמרורים",
+      "question": "מה פירוש התמרור?",
+      "answers": [
+        "הנסיעה בכביש או בנתיב מותרת לכל רכב, למעט לרכבת קלה ולאוטובוס חשמלי.",
+        "נתיב בכביש שבו אסורה הנסיעה לתחבורה ציבורית.",
+        "נתיב לרכבת קלה, לאוטובוס, למונית ולרכב שבו נמצאים בני-אדם כמספר שצוין בתמרור או יותר.",
+        "הנסיעה בכביש או בנתיב מותרת לכל רכב הנע על ארבעה גלגלים."
+      ],
+      "correct_answer": "נתיב לרכבת קלה, לאוטובוס, למונית ולרכב שבו נמצאים בני-אדם כמספר שצוין בתמרור או יותר.",
+      "correct_answer_index": 2,
+      "image": "/questions/3531.jpg",
+      "image_id": "3531",
+      "keywords": [
+        "תמרור",
+        "נתיב",
+        "נסיעה",
+        "אוטובוס",
+        "רכבת",
+        "רכבת קלה",
+        "תמרורים",
+        "בכביש",
+        "הנסיעה",
+        "תחבורה ציבורית",
+        "בנתיב",
+        "לכל"
+      ]
+    },
+    {
+      "id": "548",
+      "official_id": "0548",
+      "category": "תמרורים",
+      "question": "מה פירוש הסמל?",
+      "answers": [
+        "חניון לתיקון אוטובוסים בלבד.",
+        "חניון-לילה לאוטובוסים בלבד.",
+        "חניון בתשלום לאוטובוסים בלבד.",
+        "חנה וסע."
+      ],
+      "correct_answer": "חנה וסע.",
+      "correct_answer_index": 3,
+      "image": "/questions/3548.jpg",
+      "image_id": "3548",
+      "keywords": [
+        "אוטובוס",
+        "תמרור",
+        "תמרורים",
+        "בלבד",
+        "לילה",
+        "חניון",
+        "לאוטובוסים",
+        "אוטובוסים",
+        "בתשלום",
+        "הסמל",
+        "וסע",
+        "חנה"
+      ]
+    },
+    {
+      "id": "554",
+      "official_id": "0554",
+      "category": "תמרורים",
+      "question": "אתה נוהג ברכב מסחרי ומגיע לתמרור הזה:",
+      "answers": [
+        "עבור רק משמאל. לתחבורה ציבורית מותר לנסוע גם מימין.",
+        "עבור רק מימין. לתחבורה ציבורית בלבד מותר לעבור גם משמאל.",
+        "נהג ישר (קדימה) בלבד.",
+        "עבור מימין או משמאל לפי בחירתך."
+      ],
+      "correct_answer": "עבור רק מימין. לתחבורה ציבורית בלבד מותר לעבור גם משמאל.",
+      "correct_answer_index": 1,
+      "image": "/questions/3513.jpg",
+      "image_id": "3513",
+      "keywords": [
+        "תמרור",
+        "ימין",
+        "תחבורה ציבורית",
+        "תמרורים",
+        "מימין",
+        "משמאל",
+        "עבור",
+        "בלבד",
+        "לתחבורה",
+        "ציבורית",
+        "אתה",
+        "בחירתך"
+      ]
+    },
+    {
+      "id": "560",
+      "official_id": "0560",
+      "category": "תמרורים",
+      "question": "מי צפוי להגיע ממול כשהחץ בתמרור צהוב?",
+      "answers": [
+        "רכב המשמש לתחבורה ציבורית, או רכב אחר שתנועתו הותרה על פי תמרור.",
+        "רכבת בלבד.",
+        "אוטובוס סיור בלבד.",
+        "רכב המסיע יותר משני נוסעים."
+      ],
+      "correct_answer": "רכב המשמש לתחבורה ציבורית, או רכב אחר שתנועתו הותרה על פי תמרור.",
+      "correct_answer_index": 0,
+      "image": "/questions/3560.jpg",
+      "image_id": "3560",
+      "keywords": [
+        "תמרור",
+        "אוטובוס",
+        "נוסעים",
+        "רכבת",
+        "תמרורים",
+        "חץ",
+        "שני נוסעים",
+        "תחבורה ציבורית",
+        "בלבד",
+        "אחר",
+        "בתמרור",
+        "הותרה"
+      ]
+    },
+    {
+      "id": "561",
+      "official_id": "0561",
+      "category": "תמרורים",
+      "question": "כשאתה רואה לפניך תמרור זה:",
+      "answers": [
+        "מותר למשאיות לנסוע בכביש בכיוון ההפוך.",
+        "אתה נכנס לקטע שבו התנועה ממול מותרת רק לתחבורה ציבורית, או רכב אחר שתנועתו הותרה על פי תמרור.",
+        "אתה נכנס לכביש שבו שני נתיבים לכל כיוון.",
+        "אתה נמצא בכביש חד-סטרי. לרכב שמשקלו הכולל עד 3,500 ק\"ג הכביש הוא דו-סטרי."
+      ],
+      "correct_answer": "אתה נכנס לקטע שבו התנועה ממול מותרת רק לתחבורה ציבורית, או רכב אחר שתנועתו הותרה על פי תמרור.",
+      "correct_answer_index": 1,
+      "image": "/questions/3560.jpg",
+      "image_id": "3560",
+      "keywords": [
+        "תמרור",
+        "תמרורים",
+        "אתה",
+        "כביש חד",
+        "נתיב",
+        "תחבורה ציבורית",
+        "בכביש",
+        "נכנס",
+        "שבו",
+        "500",
+        "אחר",
+        "בכיוון"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-125",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0125",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0125: האם אתה רשאי לעבור על פני רכב אחר מצדו הימני? תשובה נכונה: כן. כאשר אתה נוסע בנתיב לתחבורה ציבורית. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-294",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0294",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0294: למי מותרת החנייה בתחנת אוטובוס, מלבד לאוטובוס עצמו? תשובה נכונה: לרכב פרטי, רק בשבתות ובחגים, בהתאם לרשום בתמרור המוצב בתחנת האוטובוס. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-513",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0513",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0513: מה משמעות התמרור (החץ השמאלי בצבע צהוב)? תשובה נכונה: מותר לרכב לתחבורה ציבורית לעבור את התמרור משמאל. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-531",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0531",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0531: מה פירוש התמרור? תשובה נכונה: נתיב לרכבת קלה, לאוטובוס, למונית ולרכב שבו נמצאים בני-אדם כמספר שצוין בתמרור או יותר. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-548",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0548",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0548: מה פירוש הסמל? תשובה נכונה: חנה וסע. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-554",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0554",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0554: אתה נוהג ברכב מסחרי ומגיע לתמרור הזה: תשובה נכונה: עבור רק מימין. לתחבורה ציבורית בלבד מותר לעבור גם משמאל. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-560",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0560",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0560: מי צפוי להגיע ממול כשהחץ בתמרור צהוב? תשובה נכונה: רכב המשמש לתחבורה ציבורית, או רכב אחר שתנועתו הותרה על פי תמרור. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-561",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0561",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0561: כשאתה רואה לפניך תמרור זה: תשובה נכונה: אתה נכנס לקטע שבו התנועה ממול מותרת רק לתחבורה ציבורית, או רכב אחר שתנועתו הותרה על פי תמרור. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "sign-board-230a",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 230a",
+      "section_title": "כביש או נתיב אגרה",
+      "chapter": "",
+      "url": "/signs/230a.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 230a. הוריה. כביש או נתיב אגרה. הנסיעה בכביש או בנתיב מותרת למשלם אגרה על פי החוק התקף במקום. הנסיעה בכביש או בנתיב פטורה מתשלום אגרה לאוטובוס, לרכב המסיע את מספר הנוסעים לרבות הנהג, לפחות, כמצוין בתמרור, לרכב הנוסע לחניון חנה וסע הצמוד לנתיב או לכביש או לרכב המוריד או מעלה נוסעים שאינו ממשיך בנסיעה בכביש או בנתיב, אם צוין בתמרור."
+    },
+    {
+      "source_id": "sign-board-230b",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 230b",
+      "section_title": "כביש או נתיב אגרה",
+      "chapter": "",
+      "url": "/signs/230b.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 230b. הוריה. כביש או נתיב אגרה. הנסיעה בכביש או בנתיב מותרת למשלם אגרה על פי החוק התקף במקום. הנסיעה בכביש או בנתיב פטורה מתשלום אגרה לאוטובוס, לרכב המסיע את מספר הנוסעים לרבות הנהג, לפחות, כמצוין בתמרור, לרכב הנוסע לחניון חנה וסע הצמוד לנתיב או לכביש או לרכב המוריד או מעלה נוסעים שאינו ממשיך בנסיעה בכביש או בנתיב, אם צוין בתמרור."
+    },
+    {
+      "source_id": "traffic-regs-47-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "47",
+      "section_title": "עקיפה [תיקון: תש״ל-3, תש״ל-10, תשל״ז-6, תשמ״ד-2, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״א-11, תשנ״ה-4, תשס״ה-4, תשס״ח-4, תשע״א, תשע״א-7, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#47",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "עקיפה [תיקון: תש״ל-3, תש״ל-10, תשל״ז-6, תשמ״ד-2, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״א-11, תשנ״ה-4, תשס״ה-4, תשס״ח-4, תשע״א, תשע״א-7, תשע״ח-11] - (א) נוהג רכב לא יעקוף בכביש רכב אחר, בין שהוא באותו נתיב נסיעה ובין אם לאו, אלא מצדו השמאלי. (ב) מותר לנוהג רכב לעקוף רכב אחר מצדו הימני במקרים אלה: (1) נוהג הרכב האחר נמצא בנתיב לפניה שמאלה בלבד או מתכוון לפנות שמאלה ואותת על כך; (2) בפניה שמאלה אל כביש חד-סטרי או א ..."
+    },
+    {
+      "source_id": "traffic-regs-72-part-2",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "72",
+      "section_title": "מקומות אסורים בעצירה, בהעמדה ובחניה [תיקון: תש״ל-3, תש״ל-10, תשל״א-2, תשל״ח-4, תשמ״א-5, תשמ״ד-2, תשמ״ח, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-4, תשס״ח-4, תש״ע-14, תשע״ב-9, תשע״ה, תשע״ח-11, תשפ״א-13, תשפ״ב-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#72",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מקומות אסורים בעצירה, בהעמדה ובחניה [תיקון: תש״ל-3, תש״ל-10, תשל״א-2, תשל״ח-4, תשמ״א-5, תשמ״ד-2, תשמ״ח, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-4, תשס״ח-4, תש״ע-14, תשע״ב-9, תשע״ה, תשע״ח-11, תשפ״א-13, תשפ״ב-9] - (12) בנתיב שיועד לתחבורה ציבורית ובתחום תחנת אוטובוסים המוגדרת על ידי סימון על פני כביש, ובאין סימון כאמור - בתוך עשרים מטר לפני תמרור ”תחנת אוטובוסים“ ועשרים מטר אחריו, בשני צדי הדרך; ובלבד שמותר לעצו ..."
+    }
+  ],
+  "visual_family": "parking_distance"
+}

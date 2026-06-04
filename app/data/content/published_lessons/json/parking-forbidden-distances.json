@@ -1,0 +1,867 @@
+{
+  "version": 1,
+  "lesson_id": "parking-forbidden-distances",
+  "title": "מקומות ומרחקים שאסור לחנות בהם",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "subject_id": "road_rules_behavior",
+  "subtopic_id": "parking_stopping_and_standing",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:35:42.980Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-204",
+        "message": "supported\nהמקור מציין במפורש שאסור להעמיד רכב בתחום של שני מטרים מברז כיבוי אש (הידרנט), בדיוק כפי שנאמר בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-72-part-1",
+        "message": "supported\nהמקור קובע במפורש שאסור לעצור, להעמיד או להחנות בתוך צומת או בתחום 12 מטר ממנו, ומציין חריג אם הותר בקטע שסומן אחרת בתמרור או בסימון."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-72-part-1",
+        "message": "supported\nהמקור קובע במפורש: \"לא יעצור... לא יעמידנו, לא יחנהו\" וכן אוסר \"בתוך מעבר חציה או בתחום שנים עשר מטר לפניו\", שזה תואם את הטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-72-part-1",
+        "message": "supported\nהמקור מציין במפורש: \"לא יעצור אדם רכב, לא יעמידנו, לא יחנהו... בתחום שנים עשר מטר לפני קו עצירה\", ולכן הטענה נתמכת במלואה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-72-part-1",
+        "message": "supported\n\nהמקור מצטט במפורש שאסור לעצור, להעמיד או להחנות \"בתחום הדרך מעשרים מטרים מהפס הקרוב ביותר של מפגש מסילת הברזל עד עשרים מטרים אחרי המפגש\", וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-208",
+        "message": "supported\nהמקור אומר במפורש: \"מותר - לפחות 20 מטרים מן המפגש\" לפני ואחרי מפגש מסילת ברזל, וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-72-part-2",
+        "message": "supported\n\nהמקור קובע במפורש שמותר לעצור, להעמיד או להחנות רכב בצד הדרך שממול לתחנת אוטובוס/לתמרור, אם רוחב הכביש באותו מקום הוא 12 מטר או יותר."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-72-part-2",
+        "message": "supported\n\nהמקור מציין במפורש: \"על אף האמור בתקנת משנה (א)(12), מותרת החניה בתחנת אוטובוסים בשבתות ובמועדי ישראל אם הוצב בה תמרור 439 המתיר חניה בשבתות ובמועדי ישראל.\""
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-72-part-1",
+        "message": "supported\nהמקור מצטט במפורש: \"על גשר או בתוך מנהרה או בתחום 50 מטרים לפניה או לאחריה\" במסגרת איסור לעצור, להעמיד או להחנות רכב."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-204",
+    "official-question-205",
+    "official-question-207",
+    "official-question-208",
+    "official-question-212",
+    "official-question-213",
+    "official-question-234",
+    "official-question-281",
+    "traffic-regs-110",
+    "traffic-regs-313-part-2",
+    "traffic-regs-314-part-2",
+    "traffic-regs-4-part-4",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-52",
+    "traffic-regs-64-part-1",
+    "traffic-regs-67",
+    "traffic-regs-72-part-1",
+    "traffic-regs-72-part-2",
+    "traffic-regs-76"
+  ],
+  "used_source_ids": [
+    "official-question-204",
+    "official-question-205",
+    "official-question-207",
+    "official-question-208",
+    "official-question-212",
+    "official-question-213",
+    "official-question-234",
+    "official-question-281",
+    "traffic-regs-52",
+    "traffic-regs-67",
+    "traffic-regs-72-part-1",
+    "traffic-regs-72-part-2",
+    "traffic-regs-76"
+  ],
+  "official_question_ids": [
+    "204",
+    "205",
+    "207",
+    "208",
+    "212",
+    "213",
+    "234",
+    "281"
+  ],
+  "goal": "להכיר את המקומות והמרחקים שבהם אסור לעצור, להעמיד או להחנות רכב, במיוחד ליד מעבר חצייה, צומת, קו עצירה, מפגש מסילת ברזל, תחנת אוטובוס, מנהרה והידרנט.",
+  "plain_explanation": [
+    {
+      "text": "יש מקומות שבהם האיסור אינו רק על החניה עצמה, אלא גם על עצירה והעמדה, כי הרכב עלול להסתיר שדה ראייה, לחסום תנועה או לסכן הולכי רגל ונוסעים.",
+      "source_ids": [
+        "traffic-regs-72-part-1",
+        "traffic-regs-72-part-2"
+      ]
+    },
+    {
+      "text": "במבחן שואלים הרבה על מרחקים קבועים שצריך לזכור: 2 מטרים מהידרנט, 12 מטרים לפני מעבר חצייה, צומת וקו עצירה, ו-20 מטרים ממפגש מסילת ברזל ומתחנת אוטובוס.",
+      "source_ids": [
+        "traffic-regs-72-part-1",
+        "traffic-regs-72-part-2"
+      ]
+    },
+    {
+      "text": "בתחנת אוטובוס יש גם חריג חשוב: מול התחנה מותר רק אם רוחב הכביש באותו מקום הוא 12 מטרים או יותר, ואם אין סימון או תמרור שסותרים זאת.",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "אסור לעצור, להעמיד או להחנות בתוך צומת או בתחום 12 מטרים ממנו, אלא אם סומן אחרת.",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ]
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות בתוך מעבר חצייה או בתחום 12 מטרים לפניו.",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ]
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות בתחום 12 מטרים לפני קו עצירה.",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ]
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות מ-20 מטרים לפני מפגש מסילת ברזל ועד 20 מטרים אחריו.",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ]
+    },
+    {
+      "text": "באין סימון על הכביש, אסור לעצור, להעמיד או להחנות בתוך 20 מטרים לפני תמרור תחנת אוטובוסים ו-20 מטרים אחריו, בשני צדי הדרך.",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ]
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות על גשר, בתוך מנהרה, ובתחום 50 מטרים לפניה או לאחריה.",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "בדוק קודם אם אתה ליד מקום רגיש: מעבר חצייה, צומת, קו עצירה, מסילת ברזל, תחנת אוטובוס, גשר, מנהרה או הידרנט.",
+      "source_ids": [
+        "traffic-regs-72-part-1",
+        "traffic-regs-72-part-2",
+        "official-question-204"
+      ]
+    },
+    {
+      "text": "אם כן, מדוד לפי הכלל המתאים: 2, 12, 20 או 50 מטרים לפי המקום.",
+      "source_ids": [
+        "official-question-204",
+        "traffic-regs-72-part-1",
+        "traffic-regs-72-part-2"
+      ]
+    },
+    {
+      "text": "בדוק אם יש סימון על הכביש או תמרור שמורה אחרת, כי התקנות מאפשרות חריג כאשר סומן בתמרור אחרת.",
+      "source_ids": [
+        "traffic-regs-72-part-1",
+        "traffic-regs-76"
+      ]
+    },
+    {
+      "text": "בתחנת אוטובוס, אם אתה בצד שממול לתחנה, בדוק אם רוחב הכביש הוא 12 מטרים או יותר.",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ]
+    },
+    {
+      "text": "אם יש ספק אם המרחק מספיק או אם הרכב יפריע לשדה הראייה ולבטיחות, אל תחנה שם.",
+      "source_ids": [
+        "traffic-regs-52",
+        "traffic-regs-67"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג מחפש חניה ליד מעבר חצייה ולפניו קו עצירה בצומת. גם אם נראה שיש מקום פנוי, אסור לו להחנות על מעבר החצייה, בתחום 12 מטרים לפניו, וגם בתחום 12 מטרים לפני קו העצירה.",
+    "source_ids": [
+      "traffic-regs-72-part-1"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שהאיסור ליד מעבר חצייה הוא 12 מטרים לפניו ואחריו. לפי הכלל שבמקור, האיסור הוא בתוך מעבר החצייה ובתחום 12 מטרים לפניו.",
+    "source_ids": [
+      "traffic-regs-72-part-1",
+      "official-question-205"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "אסור להעמיד רכב בתחום של שני מטרים מברז כיבוי אש (הידרנט).",
+      "type": "numeric",
+      "source_ids": [
+        "official-question-204"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות רכב בתוך צומת או בתחום 12 מטרים ממנו, אלא אם סומן אחרת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות רכב בתוך מעבר חצייה או בתחום 12 מטרים לפניו.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות רכב בתחום 12 מטרים לפני קו עצירה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות רכב בתחום הדרך מ-20 מטרים מהפס הקרוב ביותר של מפגש מסילת הברזל עד 20 מטרים אחרי המפגש.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מותר להעמיד או להחנות רכב ליד מפגש מסילת ברזל רק אם הוא לפחות 20 מטרים מן המפגש.",
+      "type": "numeric",
+      "source_ids": [
+        "official-question-208"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מול תחנת אוטובוס מותר לעצור, להעמיד או להחנות רכב אם רוחב הכביש באותו מקום הוא 12 מטרים או יותר.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "על אף האיסור הרגיל, מותרת חניה בתחנת אוטובוסים בשבתות ובמועדי ישראל אם הוצב בה תמרור 439 המתיר זאת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות רכב על גשר, בתוך מנהרה, ובתחום 50 מטרים לפניה או לאחריה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_diagram",
+    "scenario": "רחוב עירוני ישר עם צומת, מעבר חצייה, קו עצירה, תחנת אוטובוס, הידרנט, מפגש מסילת ברזל ופתח מנהרה.",
+    "task": "הלומד לוחץ על אזורים שבהם אסור לחנות. לאחר כל לחיצה מוצג קו מידה קבוע עם התווית 2 מ', 12 מ', 20 מ' או 50 מ' לפי המקום.",
+    "objects": [
+      {
+        "kind": "road",
+        "x": 0,
+        "y": 120,
+        "width": 1000,
+        "height": 180
+      },
+      {
+        "kind": "intersection",
+        "x": 220,
+        "y": 80,
+        "width": 140,
+        "height": 220
+      },
+      {
+        "kind": "stop_line",
+        "x": 210,
+        "y": 150,
+        "width": 8,
+        "height": 60
+      },
+      {
+        "kind": "crosswalk",
+        "x": 380,
+        "y": 150,
+        "width": 70,
+        "height": 60
+      },
+      {
+        "kind": "bus_stop_sign",
+        "x": 560,
+        "y": 95,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "kind": "hydrant",
+        "x": 120,
+        "y": 95,
+        "width": 16,
+        "height": 16
+      },
+      {
+        "kind": "rail_crossing",
+        "x": 720,
+        "y": 120,
+        "width": 80,
+        "height": 180
+      },
+      {
+        "kind": "tunnel_portal",
+        "x": 900,
+        "y": 120,
+        "width": 80,
+        "height": 180
+      },
+      {
+        "kind": "car",
+        "x": 300,
+        "y": 220,
+        "width": 40,
+        "height": 20
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "highlight",
+        "target": "hydrant",
+        "label": "2 מ'"
+      },
+      {
+        "step": 2,
+        "action": "highlight_range",
+        "target": "crosswalk",
+        "label": "על מעבר החצייה + 12 מ' לפניו"
+      },
+      {
+        "step": 3,
+        "action": "highlight_range",
+        "target": "stop_line",
+        "label": "12 מ' לפני קו העצירה"
+      },
+      {
+        "step": 4,
+        "action": "highlight_range",
+        "target": "bus_stop_sign",
+        "label": "20 מ' לפני התמרור ו-20 מ' אחריו"
+      },
+      {
+        "step": 5,
+        "action": "highlight_range",
+        "target": "rail_crossing",
+        "label": "20 מ' לפני המפגש ו-20 מ' אחריו"
+      },
+      {
+        "step": 6,
+        "action": "highlight_range",
+        "target": "tunnel_portal",
+        "label": "בתוך המנהרה + 50 מ' לפניה ולאחריה"
+      }
+    ],
+    "visual_family": "railway_crossing"
+  },
+  "official_questions": [
+    {
+      "id": "204",
+      "official_id": "0204",
+      "category": "חוקי התנועה",
+      "question": "באיזה תחום מברז כיבוי אש (הידרנט) אסור להעמיד רכב?",
+      "answers": [
+        "בתחום של שישה מטרים.",
+        "בתחום של 12 מטרים.",
+        "בתחום של 20 מטרים.",
+        "בתחום של שני מטרים."
+      ],
+      "correct_answer": "בתחום של שני מטרים.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בתחום",
+        "כיבוי",
+        "מטרים",
+        "12 מטר",
+        "באיזה",
+        "הידרנט",
+        "התנועה",
+        "חוקי",
+        "להעמיד",
+        "מברז",
+        "שישה",
+        "שני"
+      ]
+    },
+    {
+      "id": "205",
+      "official_id": "0205",
+      "category": "חוקי התנועה",
+      "question": "באיזה תחום ממעבר חצייה להולכי רגל אסור להעמיד רכב?",
+      "answers": [
+        "בתחום של 20 מטרים לפני מעבר החצייה ו-20 מטרים אחריו.",
+        "על מעבר החצייה ובתחום של 12 מטרים אחריו.",
+        "על מעבר החצייה ובתחום של 12 מטרים לפניו.",
+        "בתחום של 12 מטרים לפני מעבר החצייה ו-12 מטרים אחריו."
+      ],
+      "correct_answer": "על מעבר החצייה ובתחום של 12 מטרים לפניו.",
+      "correct_answer_index": 2,
+      "image": "/questions/3205.jpg",
+      "image_id": "3205",
+      "keywords": [
+        "חצייה",
+        "12 מטר",
+        "הולכי רגל",
+        "מטרים",
+        "החצייה",
+        "מעבר",
+        "אחריו",
+        "מעבר חצייה",
+        "בתחום",
+        "ובתחום",
+        "באיזה",
+        "התנועה"
+      ]
+    },
+    {
+      "id": "207",
+      "official_id": "0207",
+      "category": "חוקי התנועה",
+      "question": "היכן אסור להעמיד או להחנות רכב על פי הנראה בתמונה?",
+      "answers": [
+        "בתחום 12 מטרים לפני קו העצירה.",
+        "בתחום 15 מטרים אחרי קו העצירה.",
+        "בתחום 20 מטרים לפני קו העצירה.",
+        "בתחום 20 מטרים אחרי קו העצירה."
+      ],
+      "correct_answer": "בתחום 12 מטרים לפני קו העצירה.",
+      "correct_answer_index": 0,
+      "image": "/questions/3207.jpg",
+      "image_id": "3207",
+      "keywords": [
+        "עצירה",
+        "בתחום",
+        "העצירה",
+        "להחנות",
+        "מטרים",
+        "12 מטר",
+        "בתמונה",
+        "היכן",
+        "הנראה",
+        "התנועה",
+        "חוקי",
+        "להעמיד"
+      ]
+    },
+    {
+      "id": "208",
+      "official_id": "0208",
+      "category": "חוקי התנועה",
+      "question": "באיזה תחום לפני מפגש מסילת ברזל ואחריה מותר להעמיד או להחנות רכב?",
+      "answers": [
+        "מותר – לפחות שישה מטרים מן המפגש.",
+        "מותר – לפחות ארבעה מטרים מן המפגש.",
+        "מותר – לפחות 20 מטרים מן המפגש.",
+        "מותר – לפחות 12 מטרים מן המפגש."
+      ],
+      "correct_answer": "מותר – לפחות 20 מטרים מן המפגש.",
+      "correct_answer_index": 2,
+      "image": "/questions/3208.jpg",
+      "image_id": "3208",
+      "keywords": [
+        "המפגש",
+        "להחנות",
+        "לפחות",
+        "מטרים",
+        "12 מטר",
+        "מסילת ברזל",
+        "ארבעה",
+        "באיזה",
+        "ברזל",
+        "התנועה",
+        "ואחריה",
+        "חוקי"
+      ]
+    },
+    {
+      "id": "212",
+      "official_id": "0212",
+      "category": "חוקי התנועה",
+      "question": "באיזה תחום מתחנת אוטובוס אסור להעמיד רכב?",
+      "answers": [
+        "בתחום של 12 מטרים לפני תמרור תחנת אוטובוס ועד 12 מטרים אחרי התמרור, אלא אם סומן אחרת.",
+        "בתחום של 20 מטרים לפני תמרור תחנת אוטובוס ועד 20 מטרים אחרי התמרור, אלא אם סומן אחרת.",
+        "בתחום של 20 מטרים לפני תמרור תחנת האוטובוס בלבד.",
+        "בתחום של 20 מטרים אחרי תמרור תחנת האוטובוס בלבד."
+      ],
+      "correct_answer": "בתחום של 20 מטרים לפני תמרור תחנת אוטובוס ועד 20 מטרים אחרי התמרור, אלא אם סומן אחרת.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "תמרור",
+        "אוטובוס",
+        "תחנת אוטובוס",
+        "12 מטר",
+        "מטרים",
+        "בתחום",
+        "תחנת",
+        "אחרת",
+        "אלא",
+        "בלבד",
+        "האוטובוס",
+        "התמרור"
+      ]
+    },
+    {
+      "id": "213",
+      "official_id": "0213",
+      "category": "חוקי התנועה",
+      "question": "האם מותר להעמיד רכב מול תחנת אוטובוס?",
+      "answers": [
+        "מותר, בתנאי שרוחב הכביש הוא 12 מטרים או יותר.",
+        "מותר, רק באור יום ולצורך העלאת נוסעים.",
+        "אסור בהחלט.",
+        "מותר, בתנאי שרוחב הכביש 20 מטרים לפחות."
+      ],
+      "correct_answer": "מותר, בתנאי שרוחב הכביש הוא 12 מטרים או יותר.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "אוטובוס",
+        "נוסעים",
+        "12 מטר",
+        "תחנת אוטובוס",
+        "בתנאי",
+        "הכביש",
+        "מטרים",
+        "שרוחב",
+        "באור",
+        "בהחלט",
+        "העלאת",
+        "התנועה"
+      ]
+    },
+    {
+      "id": "234",
+      "official_id": "0234",
+      "category": "חוקי התנועה",
+      "question": "בהתאם לתמרור המוצב בתחנת האוטובוס, החנייה בתחנת אוטובוס בשבתות ובחגים מותרת:",
+      "answers": [
+        "לאופנועים בלבד.",
+        "לרכב מסחרי בלבד.",
+        "לרכב פרטי בלבד.",
+        "לרכב אטי בלבד."
+      ],
+      "correct_answer": "לרכב פרטי בלבד.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "אוטובוס",
+        "תמרור",
+        "בלבד",
+        "חנייה",
+        "לרכב",
+        "תחנת אוטובוס",
+        "בתחנת",
+        "אטי",
+        "בהתאם",
+        "בשבתות",
+        "האוטובוס",
+        "החנייה"
+      ]
+    },
+    {
+      "id": "281",
+      "official_id": "0281",
+      "category": "חוקי התנועה",
+      "question": "באיזה מרחק ממנהרה אסורה העקיפה?",
+      "answers": [
+        "אין הגבלה לעקיפה בסביבת מנהרה.",
+        "מ-50 מטרים לפני הכניסה למנהרה ועד 50 מטרים אחרי היציאה ממנה.",
+        "מהכניסה למנהרה ועד היציאה ממנה.",
+        "מ-100 מטרים לפני הכניסה למנהרה ועד 100 מטרים אחרי היציאה ממנה."
+      ],
+      "correct_answer": "מ-50 מטרים לפני הכניסה למנהרה ועד 50 מטרים אחרי היציאה ממנה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עקיפה",
+        "מטרים",
+        "מרחק",
+        "היציאה",
+        "ועד",
+        "למנהרה",
+        "ממנה",
+        "הכניסה",
+        "100",
+        "אסורה",
+        "באיזה",
+        "בסביבת"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-204",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0204",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0204: באיזה תחום מברז כיבוי אש (הידרנט) אסור להעמיד רכב? תשובה נכונה: בתחום של שני מטרים. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-205",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0205",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0205: באיזה תחום ממעבר חצייה להולכי רגל אסור להעמיד רכב? תשובה נכונה: על מעבר החצייה ובתחום של 12 מטרים לפניו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-207",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0207",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0207: היכן אסור להעמיד או להחנות רכב על פי הנראה בתמונה? תשובה נכונה: בתחום 12 מטרים לפני קו העצירה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-208",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0208",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0208: באיזה תחום לפני מפגש מסילת ברזל ואחריה מותר להעמיד או להחנות רכב? תשובה נכונה: מותר - לפחות 20 מטרים מן המפגש. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-212",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0212",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0212: באיזה תחום מתחנת אוטובוס אסור להעמיד רכב? תשובה נכונה: בתחום של 20 מטרים לפני תמרור תחנת אוטובוס ועד 20 מטרים אחרי התמרור, אלא אם סומן אחרת. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-213",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0213",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0213: האם מותר להעמיד רכב מול תחנת אוטובוס? תשובה נכונה: מותר, בתנאי שרוחב הכביש הוא 12 מטרים או יותר. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-234",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0234",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0234: בהתאם לתמרור המוצב בתחנת האוטובוס, החנייה בתחנת אוטובוס בשבתות ובחגים מותרת: תשובה נכונה: לרכב פרטי בלבד. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-281",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0281",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0281: באיזה מרחק ממנהרה אסורה העקיפה? תשובה נכונה: מ-50 מטרים לפני הכניסה למנהרה ועד 50 מטרים אחרי היציאה ממנה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-52",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "52",
+      "section_title": "האטה [תיקון: תש״ל-3, תשמ״ח, תשנ״ח, תשס״ח-4]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#52",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "האטה [תיקון: תש״ל-3, תשמ״ח, תשנ״ח, תשס״ח-4] - בכפוף לאמור בתקנה 51 חייב נוהג רכב להאיט את מהירות הנסיעה, ובמידת הצורך אף לעצור את רכבו, בכל מקרה שבו צפויה סכנה לעוברי דרך או לרכוש, לרבות רכבו הוא, ובמיוחד במקרים אלה: (1) בתוך שטחים בנויים מאוכלסים ובקטעי דרך שבתים בנויים לצדם ותנועת הולכי רגל מצויה בהם; (2) בדרך שאיננה פנויה; (3) כשהראות בדרך מוגבלת מכל סיבה שהיא; (4) בהיכנסו לעקומות חדות ובנסעו בהן; ..."
+    },
+    {
+      "source_id": "traffic-regs-67",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "67",
+      "section_title": "הולכי רגל במעבר חציה [תיקון: תש״ל-3, תשע״ה-2]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#67",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הולכי רגל במעבר חציה [תיקון: תש״ל-3, תשע״ה-2] - (א) נוהג רכב המתקרב למעבר חציה, והולכי רגל חוצים במעבר, יאפשר להם להשלים את החציה בבטחה ואם יש צורך בכך יעצור את רכבו לשם כך. (א1) נוהג רכב המתקרב למעבר חצייה, יאט את רכבו אם הולך רגל עומד על המדרכה בסמוך למעבר החצייה ואם ניכר שבכוונתו של הולך הרגל לחצות את הכביש, ייתן לו זכות קדימה. (א2) התקרב נוהג רכב למעבר חצייה ובנתיב אחר האט רכב לפני מעבר החצייה, יא ..."
+    },
+    {
+      "source_id": "traffic-regs-72-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "72",
+      "section_title": "מקומות אסורים בעצירה, בהעמדה ובחניה [תיקון: תש״ל-3, תש״ל-10, תשל״א-2, תשל״ח-4, תשמ״א-5, תשמ״ד-2, תשמ״ח, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-4, תשס״ח-4, תש״ע-14, תשע״ב-9, תשע״ה, תשע״ח-11, תשפ״א-13, תשפ״ב-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#72",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מקומות אסורים בעצירה, בהעמדה ובחניה [תיקון: תש״ל-3, תש״ל-10, תשל״א-2, תשל״ח-4, תשמ״א-5, תשמ״ד-2, תשמ״ח, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-4, תשס״ח-4, תש״ע-14, תשע״ב-9, תשע״ה, תשע״ח-11, תשפ״א-13, תשפ״ב-9] - (א) לא יעצור אדם רכב, לא יעמידנו, לא יחנהו ולא ישאירנו עומד, כולו או חלק ממנו, באחד המקומות המנויים להלן, אלא לשם מניעת תאונה או לשם מילוי אחרי הוראה מהוראות תקנות אלה או אם סומן בתמרור אחרת; ואלה המקו ..."
+    },
+    {
+      "source_id": "traffic-regs-72-part-2",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "72",
+      "section_title": "מקומות אסורים בעצירה, בהעמדה ובחניה [תיקון: תש״ל-3, תש״ל-10, תשל״א-2, תשל״ח-4, תשמ״א-5, תשמ״ד-2, תשמ״ח, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-4, תשס״ח-4, תש״ע-14, תשע״ב-9, תשע״ה, תשע״ח-11, תשפ״א-13, תשפ״ב-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#72",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מקומות אסורים בעצירה, בהעמדה ובחניה [תיקון: תש״ל-3, תש״ל-10, תשל״א-2, תשל״ח-4, תשמ״א-5, תשמ״ד-2, תשמ״ח, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-4, תשס״ח-4, תש״ע-14, תשע״ב-9, תשע״ה, תשע״ח-11, תשפ״א-13, תשפ״ב-9] - (12) בנתיב שיועד לתחבורה ציבורית ובתחום תחנת אוטובוסים המוגדרת על ידי סימון על פני כביש, ובאין סימון כאמור - בתוך עשרים מטר לפני תמרור ”תחנת אוטובוסים“ ועשרים מטר אחריו, בשני צדי הדרך; ובלבד שמותר לעצו ..."
+    },
+    {
+      "source_id": "traffic-regs-76",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "76",
+      "section_title": "חניה מותרת לפי תמרור [תיקון: תש״ל-3, תשל״א-4, תש״ם-3, תשמ״ט-7, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-18, תשע״ב-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#76",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "חניה מותרת לפי תמרור [תיקון: תש״ל-3, תשל״א-4, תש״ם-3, תשמ״ט-7, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-18, תשע״ב-9] - (א) על אף האמור בסימן זה , מותר לעצור, להעמיד או להחנות רכב בכל מקום שיש בו תמרור המתיר עצירה, עמידה או חניה. (ב) נוהג במונית רשאי לעצור לאיסוף נוסע או להורדתו בקטע דרך עירונית, גם אם הוצב בו תמרור 433 או 818 למעט בתחום תחנת אוטובוס. (ג) לא יחנה אדם רכב או מכלית המיועדים או המשמשים להובלת דלק, ..."
+    }
+  ],
+  "visual_family": "railway_crossing"
+}

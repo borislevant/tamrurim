@@ -1,0 +1,318 @@
+{
+  "lesson_id": "warning-lights-dashboard",
+  "title": "נורות אזהרה ומחוונים",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "generated_at": "2026-06-01T14:50:34.189Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-953",
+    "traffic-regs-132",
+    "traffic-regs-28--part-1",
+    "traffic-regs-334",
+    "traffic-regs-338",
+    "traffic-regs-344-part-1",
+    "traffic-regs-370א",
+    "traffic-regs-383ה",
+    "traffic-regs-56",
+    "traffic-regs-62",
+    "traffic-regs-7-",
+    "traffic-regs-99",
+    "traffic-regs-9א-"
+  ],
+  "official_question_ids": [
+    "953"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מה מציינים מחוונים ונורות אזהרה הקשורים לתאורה וכיוון, ואיך לנהוג בבטחה כשאור גבוה פועל או כשיש צורך בעמעום.",
+    "plain_explanation": [
+      {
+        "text": "ברכב יש נורת אזהרה לפני מושב הנהג, במקום הנראה לעיניו, שמטרתה להראות לנהג מתי האור הגבוה מאיר.",
+        "source_ids": [
+          "traffic-regs-338"
+        ]
+      },
+      {
+        "text": "מחווני הכיוון הם אורות מהבהבים שמטרתם להראות כוונת פנייה, והם צריכים להיראות מלפנים ומאחור ממרחקים שנקבעו בתקנות.",
+        "source_ids": [
+          "traffic-regs-344-part-1"
+        ]
+      },
+      {
+        "text": "כשהאור הגבוה פועל, הנהג חייב לעמעם במצבים מסוימים כדי לא לסנוור, במיוחד מול רכב אחר, בעת עצירה, וכשנוסעים מאחורי רכב אחר.",
+        "source_ids": [
+          "traffic-regs-99"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "ברכב מנועי תותקן לפני מושב הנהג נורה הנראית לעיניו, שמאירה כאשר האור הגבוה פועל.",
+        "source_ids": [
+          "traffic-regs-338"
+        ]
+      },
+      {
+        "text": "הנוהג ברכב שפנסיו באור גבוה חייב לעמעם כשהוא נוסע לקראת רכב אחר עד שיעבור אותו רכב.",
+        "source_ids": [
+          "traffic-regs-99"
+        ]
+      },
+      {
+        "text": "הנוהג ברכב שפנסיו באור גבוה חייב לעמעם כשהוא עוצר.",
+        "source_ids": [
+          "traffic-regs-99"
+        ]
+      },
+      {
+        "text": "הנוהג ברכב שפנסיו באור גבוה חייב לעמעם כשהוא נוסע מאחורי רכב אחר ואלומת האור הגבוה מאירה את חלקו האחורי.",
+        "source_ids": [
+          "traffic-regs-99"
+        ]
+      },
+      {
+        "text": "מחווני כיוון ברכב מנועי הם אורות מהבהבים, והפעלתם צריכה להיות נפרדת מכל אור אחר.",
+        "source_ids": [
+          "traffic-regs-344-part-1"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם נורת האזהרה של האור הגבוה דולקת לפני הנהג.",
+        "source_ids": [
+          "traffic-regs-338"
+        ]
+      },
+      {
+        "text": "אם האור הגבוה פועל ואתה מתקרב לרכב אחר, עמעם מיד לאור נמוך.",
+        "source_ids": [
+          "traffic-regs-99"
+        ]
+      },
+      {
+        "text": "אם אתה מאחורי רכב אחר והאור הגבוה מאיר עליו, עמעם לאור נמוך.",
+        "source_ids": [
+          "traffic-regs-99"
+        ]
+      },
+      {
+        "text": "אם אתה עוצר, אל תשאיר אור גבוה פועל.",
+        "source_ids": [
+          "traffic-regs-99"
+        ]
+      },
+      {
+        "text": "במצב סיכון או סנוור אפשרי, היצמד לימין והאט עד כדי אפשרות עצירה.",
+        "source_ids": [
+          "official-question-953"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "בלילה אתה נוסע עם אור גבוה ונראה רכב ממול. נורת האזהרה של האור הגבוה דולקת. עליך לעמעם לאור נמוך, להיצמד לימין ולהאט עד כדי אפשרות עצירה.",
+      "source_ids": [
+        "traffic-regs-338",
+        "traffic-regs-99",
+        "official-question-953"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאפשר להפעיל אור גבוה או ארבעה מחוונים כדי \"להיראות טוב יותר\" מול רכב מתקרב. לפי השאלה הרשמית, במצב כזה יש לעמעם, להיצמד לימין ולהאט; ולפי התקנות, אור מהבהב צבעוני מותר רק במקרים שהתקנות מתירות.",
+      "source_ids": [
+        "official-question-953",
+        "traffic-regs-62"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "953"
+    ],
+    "claims": [
+      {
+        "text": "ברכב מנועי תותקן לפני מושב הנהג, במקום הנראה לעיניו, נורה בעלת עצמת אור קטנה שתאיר כאשר האור הגבוה מאיר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-338"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נורת האזהרה של האור הגבוה יכולה להאיר בצבע אדום, כחול או ירוק.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-338"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "האור הגבוה יאיר את הדרך לפני הרכב בלילה ובמזג אוויר נאה למרחק של לא פחות מ-100 מטר.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-334"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "האור הנמוך יאיר את הדרך לפני הרכב בלילה ובמזג אוויר נאה למרחק של לא פחות מ-30 מטר.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-334"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נהג שפנסיו באור גבוה חייב לעמעם כשהוא נוסע לקראת רכב אחר באותה דרך, עד שיעבור אותו רכב.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-99"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נהג שפנסיו באור גבוה חייב לעמעם כשהוא עוצר.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-99"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נהג שפנסיו באור גבוה חייב לעמעם כשהוא נוסע מאחורי רכב אחר ואלומת האור הגבוה מאירה את חלקו האחורי של הרכב שלפניו.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-99"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר לאותת קצרות באמצעות הבהוב האור הגבוה כדי להזהיר נהג שלפניך שבכוונתך לעקוף או לעבור, ובלבד שלא תסנוור נהג אחר הבא ממול.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-99"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב מנועי יותקנו ארבעה מחווני כיוון בעלי אור מהבהב: שניים בחזית ושניים מאחור.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-344-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מחווני הכיוון צריכים להיראות לאור השמש ממרחק של 30 מטר לפחות, ובזמן תאורה במזג אוויר נאה ממרחק של 150 מטר לפחות.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-344-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "קצב ההבהוב של מחוון כיוון הוא בין 30 ל-90 פעם בדקה.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-344-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי השאלה הרשמית 953, במצב המתואר בתמונה התשובה הנכונה היא: עמעם אורות, היצמד לימין והאט את נסיעתך עד כדי אפשרות עצירה.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-953"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_dashboard_and_road_split",
+      "scenario": "מסך מפוצל: בצד שמאל לוח מחוונים עם סמל אור גבוה ונורת חיווי; בצד ימין כביש לילה עם רכב הלומד ורכב מתקרב ממול.",
+      "task": "הלומד לוחץ על מצב התאורה הנכון כשהרכב ממול מתקרב, ואז מסמן את פעולת הנהיגה הבטוחה.",
+      "objects": [
+        {
+          "id": "dashboard",
+          "kind": "panel",
+          "x": 20,
+          "y": 20,
+          "w": 260,
+          "h": 180
+        },
+        {
+          "id": "high_beam_indicator",
+          "kind": "indicator_icon",
+          "x": 80,
+          "y": 80,
+          "state": "on"
+        },
+        {
+          "id": "toggle_high_low",
+          "kind": "button_group",
+          "x": 60,
+          "y": 140,
+          "options": [
+            "אור גבוה",
+            "אור נמוך"
+          ]
+        },
+        {
+          "id": "road_scene",
+          "kind": "panel",
+          "x": 320,
+          "y": 20,
+          "w": 420,
+          "h": 220
+        },
+        {
+          "id": "student_car",
+          "kind": "car_top_view",
+          "x": 420,
+          "y": 170,
+          "lane": "right"
+        },
+        {
+          "id": "oncoming_car",
+          "kind": "car_top_view",
+          "x": 600,
+          "y": 70,
+          "lane": "opposite"
+        },
+        {
+          "id": "action_choices",
+          "kind": "button_group",
+          "x": 360,
+          "y": 260,
+          "options": [
+            "עמעם אורות",
+            "היצמד לימין",
+            "האט",
+            "הפעל ארבעה מחוונים"
+          ]
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "נורת האור הגבוה בלוח המחוונים נדלקת."
+        },
+        {
+          "step": 2,
+          "action": "הרכב ממול מתקרב לאורך הנתיב הנגדי."
+        },
+        {
+          "step": 3,
+          "action": "אם נבחר 'אור נמוך', אלומת האור מתקצרת והחיווי משתנה."
+        },
+        {
+          "step": 4,
+          "action": "אם נבחרים 'עמעם אורות', 'היצמד לימין' ו'האט', מוצג סימון תשובה נכונה."
+        }
+      ]
+    }
+  }
+}

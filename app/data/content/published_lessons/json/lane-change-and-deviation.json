@@ -1,0 +1,656 @@
+{
+  "version": 1,
+  "lesson_id": "lane-change-and-deviation",
+  "title": "סטייה מנתיב",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "subject_id": "road_rules_behavior",
+  "subtopic_id": "turns_lane_changes_and_reversing",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:14:39.083Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-106",
+        "message": "supported\nהמקור מצטט במפורש: \"בתנאי שלא ייגרם סיכון או הפרעה לעוברי דרך\", וזהה לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-40",
+        "message": "supported\nהמקור קובע במפורש שלא יסטה נהג מנתיבו אם הסטייה עלולה לגרום להפרעה או לסיכון, וזה תואם לטענה שמותר לסטות רק כשאין סיכון או הפרעה לעוברי דרך."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-40",
+        "message": "supported\nהמקור אומר במפורש: \"לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון\", וזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-164",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה: \"חובה לאותת לפני כל סטייה מנתיב הנסיעה, ועד להשלמתה\", כולל ימינה או שמאלה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-760",
+        "message": "supported\nהמקור מצטט במפורש את אותה קביעה: סטייה פתאומית מנתיב לנתיב יוצרת סכנת פגיעה ברכב שלא נראה לפני הסטייה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-860",
+        "message": "supported\nהמקור תואם כמעט מילה במילה לטענה: במראה הפנימית יש לראות את הסביבה הנראית מבעד לחלון האחורי ועד כמה שאפשר משני צדדיו."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-40",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את ההוראה: בכביש שאינו חד-סטרי עם שלושה או חמישה נתיבים, מותר לנסוע בנתיב המרכזי רק לעקיפה, להכנה לפנייה שמאלה, או אם תמרור ייעד אותו לכיוון הנסיעה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-40",
+        "message": "supported\nהמקור אומר במפורש שבכביש כזה \"לא יעבור לנתיב הנמצא משמאל לנתיב המרכזי\", ולכן הטענה נתמכת במלואה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-36",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את הטענה: יש להשתמש בצד שמימין לשטח ההפרדה, ולא לעבור אותו אלא אם הותר הדבר על פי תמרור ובמקום שהותר."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-36",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה בתקנת משנה (ג): יש לנסוע מימין לקו ההפרדה הרצוף ולא לעבור אותו אלא אם יש קו קטעים סמוך לו בצד הימני."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "official-question-882",
+        "message": "supported\nהמקור אומר במפורש שאסור לסטות לנתיב הנגדי בגלל סימון קו הפרדה רצוף כפול, וזה תואם ישירות לטענה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-106",
+    "official-question-164",
+    "official-question-760",
+    "official-question-860",
+    "official-question-882",
+    "traffic-regs-30-",
+    "traffic-regs-32-",
+    "traffic-regs-36",
+    "traffic-regs-361-part-1",
+    "traffic-regs-364ו",
+    "traffic-regs-40",
+    "traffic-regs-43",
+    "traffic-regs-44",
+    "traffic-regs-450",
+    "traffic-regs-47-part-1",
+    "traffic-regs-485",
+    "traffic-regs-584א"
+  ],
+  "used_source_ids": [
+    "official-question-106",
+    "official-question-164",
+    "official-question-760",
+    "official-question-860",
+    "official-question-882",
+    "traffic-regs-36",
+    "traffic-regs-40"
+  ],
+  "official_question_ids": [
+    "106",
+    "164",
+    "760",
+    "860",
+    "882"
+  ],
+  "goal": "להבין מתי מותר לסטות מנתיב, מתי אסור, ואיך לבצע סטייה בצורה בטוחה וחוקית.",
+  "plain_explanation": [
+    {
+      "text": "סטייה מנתיב מותרת רק אם היא לא גורמת סיכון או הפרעה לעוברי דרך.",
+      "source_ids": [
+        "traffic-regs-40",
+        "official-question-106"
+      ]
+    },
+    {
+      "text": "לפני כל סטייה ימינה או שמאלה חייבים לאותת, ולהמשיך לאותת עד שהסטייה הושלמה.",
+      "source_ids": [
+        "official-question-164"
+      ]
+    },
+    {
+      "text": "הסכנה הגדולה בסטייה פתאומית היא פגיעה ברכב שלא ראית לפני המעבר לנתיב אחר, לכן חשוב לבדוק היטב את המתרחש מאחור.",
+      "source_ids": [
+        "official-question-760",
+        "official-question-860"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "אסור לסטות מנתיב הנסיעה אם הדבר עלול לגרום להפרעה או לסיכון.",
+      "source_ids": [
+        "traffic-regs-40"
+      ]
+    },
+    {
+      "text": "חובה לאותת לפני כל סטייה מנתיב הנסיעה, ועד להשלמתה.",
+      "source_ids": [
+        "official-question-164"
+      ]
+    },
+    {
+      "text": "בכביש שאינו חד-סטרי המחולק לשלושה או לחמישה נתיבים, מותר לנסוע בנתיב המרכזי רק לצורך עקיפה, הכנה לפנייה שמאלה, או אם תמרור ייעד אותו לכיוון הנסיעה שלך.",
+      "source_ids": [
+        "traffic-regs-40"
+      ]
+    },
+    {
+      "text": "בכביש כזה אסור לעבור לנתיב שנמצא משמאל לנתיב המרכזי.",
+      "source_ids": [
+        "traffic-regs-40"
+      ]
+    },
+    {
+      "text": "אסור לסטות לנתיב הנגדי כאשר יש קו הפרדה רצוף כפול.",
+      "source_ids": [
+        "official-question-882",
+        "traffic-regs-36"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "בדוק אם בכלל מותר לעבור: האם יש סימון או הפרדה שאוסרים מעבר לנתיב אחר או לנתיב הנגדי.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-882"
+      ]
+    },
+    {
+      "text": "הסתכל במראה הפנימית כדי לראות את הסביבה הנראית מבעד לחלון האחורי ועד כמה שאפשר משני צדדיו.",
+      "source_ids": [
+        "official-question-860"
+      ]
+    },
+    {
+      "text": "הערך אם הסטייה עלולה לגרום סיכון או הפרעה לעוברי דרך.",
+      "source_ids": [
+        "traffic-regs-40",
+        "official-question-106"
+      ]
+    },
+    {
+      "text": "אותת לפני תחילת הסטייה.",
+      "source_ids": [
+        "official-question-164"
+      ]
+    },
+    {
+      "text": "בצע את הסטייה רק אם הדרך פנויה ובאופן לא פתאומי.",
+      "source_ids": [
+        "traffic-regs-40",
+        "official-question-760"
+      ]
+    },
+    {
+      "text": "המשך לאותת עד להשלמת המעבר לנתיב החדש.",
+      "source_ids": [
+        "official-question-164"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה נוסע בכביש רב-נתיבי ורוצה לעבור נתיב שמאלה. קודם אתה בודק אם אין סימון שאוסר מעבר, מסתכל במראה הפנימית על התנועה מאחור, מוודא שלא תיגרם הפרעה או סכנה, מאותת, ורק אז עובר לנתיב החדש ומסיים את האיתות לאחר השלמת הסטייה.",
+    "source_ids": [
+      "traffic-regs-40",
+      "official-question-164",
+      "official-question-860",
+      "official-question-106"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שאם אותתת מותר מיד לסטות. האיתות לא מבטל את החובה לוודא שלא תיגרם הפרעה או סכנה, ולא מתיר חציית קו הפרדה אסור.",
+    "source_ids": [
+      "traffic-regs-40",
+      "official-question-164",
+      "official-question-882",
+      "traffic-regs-36"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "מותר לסטות מקו הנסיעה רק בתנאי שלא ייגרם סיכון או הפרעה לעוברי דרך.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-106",
+        "traffic-regs-40"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לסטות מנתיב הנסיעה אם עלול להיגרם סיכון או הפרעה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-40"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "חובה לאותת לפני כל סטייה מנתיב הנסיעה ימינה או שמאלה, ועד להשלמתה.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-164"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "סטייה פתאומית מנתיב לנתיב יוצרת סכנת פגיעה ברכב שלא ראית לפני הסטייה.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-760"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במראה הפנימית צריך לראות את הסביבה הנראית מבעד לחלון האחורי ועד כמה שאפשר משני צדדיו.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-860"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש שאינו חד-סטרי המחולק לשלושה או לחמישה נתיבים, הנסיעה בנתיב המרכזי מותרת רק לעקיפה, להכנה לפנייה שמאלה, או אם תמרור ייעד את הנתיב לכיוון הנסיעה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-40"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש כזה אסור לעבור לנתיב שנמצא משמאל לנתיב המרכזי.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-40"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בדרך המחולקת על ידי שטח הפרדה יש לנסוע בצד שמימין לשטח ההפרדה, ולא לעבור אותו אלא אם הותר הדבר על פי תמרור ובמקום שהותר.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-36"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש המחולק על ידי קו הפרדה רצוף יש לנסוע בצד שמימין לקו, ולא לעבור אותו אלא אם נמצא קו קטעים סמוך לקו ההפרדה בצד הימני.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-36"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כאשר יש קו הפרדה רצוף כפול, אסור לסטות לנתיב הנגדי.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-882"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_lane_change_diagram",
+    "scenario": "כביש דו-כיווני עם שני נתיבים בכיוון הנהג וקו הפרדה רצוף כפול במרכז, רכב תלמיד בנתיב הימני ורכב אחר מאחור בנתיב השמאלי.",
+    "task": "להמחיש מתי אסור לסטות לנתיב הנגדי, ואיך בודקים ומאותתים לפני מעבר בטוח בין נתיבים באותו כיוון.",
+    "objects": [
+      {
+        "kind": "road",
+        "lanes_same_direction": 2,
+        "opposite_direction": 1,
+        "center_marking": "double_solid"
+      },
+      {
+        "kind": "car",
+        "id": "student_car",
+        "lane": "right_same_direction",
+        "color": "#2E86DE"
+      },
+      {
+        "kind": "car",
+        "id": "rear_car",
+        "lane": "left_same_direction",
+        "position": "behind",
+        "color": "#E74C3C"
+      },
+      {
+        "kind": "mirror_panel",
+        "id": "interior_mirror_view",
+        "shows": "rear_window_area_and_both_sides_as_possible"
+      },
+      {
+        "kind": "signal_indicator",
+        "id": "left_signal"
+      },
+      {
+        "kind": "forbidden_crossing_marker",
+        "applies_to": "opposite_direction_crossing"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "highlight_center_double_solid",
+        "note": "הצג שאסור לעבור לנתיב הנגדי."
+      },
+      {
+        "step": 2,
+        "action": "show_interior_mirror_view",
+        "note": "הצג את הרכב שמאחור במראה הפנימית."
+      },
+      {
+        "step": 3,
+        "action": "blink_left_signal_on_student_car",
+        "note": "האיתות מתחיל לפני הסטייה."
+      },
+      {
+        "step": 4,
+        "action": "pause_if_rear_car_close",
+        "note": "אם יש סיכון או הפרעה, אין לבצע סטייה."
+      },
+      {
+        "step": 5,
+        "action": "move_student_car_one_lane_left_with_signal_active",
+        "note": "מעבר בטוח לנתיב סמוך באותו כיוון."
+      },
+      {
+        "step": 6,
+        "action": "turn_off_signal_after_completion",
+        "note": "האיתות נפסק רק לאחר השלמת הסטייה."
+      }
+    ],
+    "visual_family": "speed_risk"
+  },
+  "official_questions": [
+    {
+      "id": "106",
+      "official_id": "0106",
+      "category": "חוקי התנועה",
+      "question": "באילו תנאים מותר לסטות מקו הנסיעה?",
+      "answers": [
+        "סטייה מותרת רק בכביש שאין בו תנועת כלי רכב.",
+        "בתנאי שלא ייגרם סיכון או הפרעה לעוברי דרך.",
+        "בנהיגה במהירות נמוכה ובסטייה חדה.",
+        "אסור לסטות כלל מקו הנסיעה."
+      ],
+      "correct_answer": "בתנאי שלא ייגרם סיכון או הפרעה לעוברי דרך.",
+      "correct_answer_index": 1,
+      "image": "/questions/3106.jpg",
+      "image_id": "3106",
+      "keywords": [
+        "סטייה",
+        "סיכון",
+        "מהירות",
+        "נסיעה",
+        "הנסיעה",
+        "לסטות",
+        "מקו",
+        "באילו",
+        "בכביש",
+        "במהירות",
+        "בנהיגה",
+        "בתנאי"
+      ]
+    },
+    {
+      "id": "164",
+      "official_id": "0164",
+      "category": "חוקי התנועה",
+      "question": "האם חובה לאותת בעת סטייה מנתיב הנסיעה ימינה או שמאלה?",
+      "answers": [
+        "אין חובה לאותת אם הסטייה משמעותית וכל הנהגים מבחינים בה.",
+        "אין חובה לאותת בזמן הסטייה מנתיב לנתיב.",
+        "בסטייה לא משמעותית מהנתיב אין חובה לאותת.",
+        "חובה לאותת לפני כל סטייה מנתיב הנסיעה, ועד להשלמתה."
+      ],
+      "correct_answer": "חובה לאותת לפני כל סטייה מנתיב הנסיעה, ועד להשלמתה.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "סטייה",
+        "נתיב",
+        "נסיעה",
+        "חובה",
+        "לאותת",
+        "ימינה",
+        "שמאלה",
+        "מנתיב",
+        "הנסיעה",
+        "הסטייה",
+        "משמעותית",
+        "בזמן"
+      ]
+    },
+    {
+      "id": "760",
+      "official_id": "0760",
+      "category": "בטיחות",
+      "question": "מה הן הסכנות של סטייה פתאומית שלך מנתיב לנתיב בכביש?",
+      "answers": [
+        "שהסטייה נמשכת זמן רב.",
+        "שהסטייה מעכבת נהגים רבים.",
+        "שבגלל הסטייה הגעת לנתיב שבו אסור לך להיות.",
+        "סכנת פגיעה ברכב שלא ראית לפני הסטייה."
+      ],
+      "correct_answer": "סכנת פגיעה ברכב שלא ראית לפני הסטייה.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "סטייה",
+        "נתיב",
+        "הסטייה",
+        "לנתיב",
+        "שהסטייה",
+        "בטיחות",
+        "בכביש",
+        "הגעת",
+        "הסכנות",
+        "זמן",
+        "להיות",
+        "מנתיב"
+      ]
+    },
+    {
+      "id": "860",
+      "official_id": "0860",
+      "category": "בטיחות",
+      "question": "מה עלינו לראות במראה הפנימית של הרכב?",
+      "answers": [
+        "את המראה הנשקף מאחור ואת \"השטחים המתים\" שבו.",
+        "את הסביבה הנראית מבעד לחלון האחורי ועד כמה שאפשר – משני צדדיו.",
+        "את המראה הנשקף מימין לרכב ומשמאלו.",
+        "את היושבים במושבים האחוריים."
+      ],
+      "correct_answer": "את הסביבה הנראית מבעד לחלון האחורי ועד כמה שאפשר – משני צדדיו.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ימין",
+        "ראות",
+        "המראה",
+        "הנשקף",
+        "\"השטחים",
+        "בטיחות",
+        "במושבים",
+        "במראה",
+        "האחורי",
+        "האחוריים",
+        "היושבים",
+        "המתים\""
+      ]
+    },
+    {
+      "id": "882",
+      "official_id": "0882",
+      "category": "בטיחות",
+      "question": "על פי הנראה בתמונה, האם מותר לסטות לנתיב הנגדי?",
+      "answers": [
+        "כן. הסתכלות במראה מאפשרת סטייה לנתיב הנגדי, כי איש אינו נוסע מאחור.",
+        "כן. הפעלת מחוון הכיוון מבטלת את הצורך במבט במראה.",
+        "אסור, בשל סימון קו הפרדה רצוף כפול על פני הכביש.",
+        "כן, הנהג כבר הביט במראה ואיש לא הגיע מאחוריו."
+      ],
+      "correct_answer": "אסור, בשל סימון קו הפרדה רצוף כפול על פני הכביש.",
+      "correct_answer_index": 2,
+      "image": "/questions/3882.jpg",
+      "image_id": "3882",
+      "keywords": [
+        "סימון",
+        "נתיב",
+        "סטייה",
+        "במראה",
+        "קו הפרדה",
+        "קו הפרדה רצוף",
+        "הנגדי",
+        "לנתיב",
+        "אינו",
+        "איש",
+        "בטיחות",
+        "במבט"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-106",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0106",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0106: באילו תנאים מותר לסטות מקו הנסיעה? תשובה נכונה: בתנאי שלא ייגרם סיכון או הפרעה לעוברי דרך. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-164",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0164",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0164: האם חובה לאותת בעת סטייה מנתיב הנסיעה ימינה או שמאלה? תשובה נכונה: חובה לאותת לפני כל סטייה מנתיב הנסיעה, ועד להשלמתה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-760",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0760",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0760: מה הן הסכנות של סטייה פתאומית שלך מנתיב לנתיב בכביש? תשובה נכונה: סכנת פגיעה ברכב שלא ראית לפני הסטייה. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-860",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0860",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0860: מה עלינו לראות במראה הפנימית של הרכב? תשובה נכונה: את הסביבה הנראית מבעד לחלון האחורי ועד כמה שאפשר - משני צדדיו. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-882",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0882",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0882: על פי הנראה בתמונה, האם מותר לסטות לנתיב הנגדי? תשובה נכונה: אסור, בשל סימון קו הפרדה רצוף כפול על פני הכביש. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "traffic-regs-36",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "36",
+      "section_title": "דרך מחולקת [תיקון: תש״ל-3, תשל״ט, תשנ״א, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשס״ה-4, תשס״ח-4, תשע״ה]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#36",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "דרך מחולקת [תיקון: תש״ל-3, תשל״ט, תשנ״א, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשס״ה-4, תשס״ח-4, תשע״ה] - (א) בדרך המחולקת לארכה על ידי שטח הפרדה, יראו כל אחד מהכבישים משני צדי שטח ההפרדה ככביש חד-סטרי. (ב) בדרך המחולקת על ידי שטח הפרדה, ישתמש הנוהג ברכב או בבעל-חיים בצד שמימין לשטח ההפרדה, לא יעבור אותו ולא יעמיד בו רכב או בעל-חיים אלא אם הותר הדבר על-פי תמרור ובמקום שהותר. (ג) בכביש המחולק על ידי קו הפרדה רצוף ..."
+    },
+    {
+      "source_id": "traffic-regs-40",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "40",
+      "section_title": "סטיה מנתיב נסיעה [תיקון: תש״ל-3]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#40",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "סטיה מנתיב נסיעה [תיקון: תש״ל-3] - (א) לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון. (ב) בכביש שאינו חד-סטרי המחולק לשלושה או לחמישה נתיבים לא ינהג אדם רכב בנתיב המרכזי אלא כשהוא עוקף רכב אחר, או כשהוא מתכונן לפנות שמאלה, או כשהנתיב יוחד על ידי תמרור רק לתנועה בכיוון שהוא נוסע בו. (ג) נוהג רכב בכביש כאמור בתקנת משנה (ב) לא יעבור לנתיב הנמצא משמאל לנתיב המרכזי."
+    }
+  ],
+  "visual_family": "speed_risk"
+}

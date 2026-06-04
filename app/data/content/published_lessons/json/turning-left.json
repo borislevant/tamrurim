@@ -1,0 +1,579 @@
+{
+  "version": 1,
+  "lesson_id": "turning-left",
+  "title": "פנייה שמאלה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "subject_id": "road_rules_behavior",
+  "subtopic_id": "turns_lane_changes_and_reversing",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:15:39.694Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-43",
+        "message": "supported\n\nהמקור אומר במפורש שבפנייה שמאלה מכביש חד־סטרי, הנהג יתחיל את הפנייה כאשר רכבו נמצא בצד שמאל של הכביש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-43",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה: בכביש דו־סטרי יש להתחיל פנייה שמאלה כאשר הרכב \"ככל האפשר קרוב לאמצע הכביש ובלבד שלא יפריע את התנועה מכל כיוון אחר\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-43",
+        "message": "supported\n\nהמקור אומר במפורש שבכביש דו־סטרי שיש בו שני נתיבים או יותר, פנייה שמאלה תתחיל \"מהנתיב השמאלי ביותר שבכיוון הנסיעה\", וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-43",
+        "message": "supported\n\nהמקור אומר במפורש שבפנייה שמאלה לכביש חד-סטרי יש להיכנס \"לנתיב השמאלי ביותר שבכיוון הנסיעה\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-43",
+        "message": "supported\nהמקור אומר במפורש שבפנייה שמאלה לכביש דו־סטרי עם שני נתיבים או יותר בכיוון הנסיעה, יש להיכנס לנתיב השמאלי ביותר, בכפוף לכך שלא סומן אחרת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-43",
+        "message": "supported\n\nהמקור אומר במפורש: \"הוראות תקנה זו לא יחולו אם סומן בכביש אחרת\", כלומר הסימון בכביש גובר על כללי ברירת המחדל של פנייה שמאלה שבתקנה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור קובע במפורש שאם לא הוצב תמרור למתן זכות קדימה או עצירה, וכמה כלי רכב מתקרבים לצומת מצדדים שונים, יש לתת זכות קדימה לכלי רכב הבאים מימין."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור מצטט במפורש כי בצומת ללא תמרור מתן זכות קדימה או עצור, נוהג רכב הפונה שמאלה חייב לתת זכות קדימה לרכב הבא ממולו והנמצא בצומת או קרוב לצומת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-40",
+        "message": "supported\nהמקור מצטט במפורש: \"לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון\", וזה תואם ישירות לטענה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-559",
+    "official-question-716",
+    "official-question-791",
+    "official-question-891",
+    "traffic-regs-1-part-10",
+    "traffic-regs-271-part-1",
+    "traffic-regs-344-part-1",
+    "traffic-regs-345",
+    "traffic-regs-4-part-1",
+    "traffic-regs-40",
+    "traffic-regs-43",
+    "traffic-regs-44",
+    "traffic-regs-47-part-1",
+    "traffic-regs-49",
+    "traffic-regs-54-part-1",
+    "traffic-regs-64-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-559",
+    "official-question-716",
+    "official-question-791",
+    "official-question-891",
+    "traffic-regs-40",
+    "traffic-regs-43",
+    "traffic-regs-64-part-1"
+  ],
+  "official_question_ids": [
+    "559",
+    "716",
+    "791",
+    "891"
+  ],
+  "goal": "להבין איך מבצעים פנייה שמאלה כחוק: מאיזה נתיב מתחילים, לאיזה נתיב נכנסים, ומתי חייבים לתת זכות קדימה.",
+  "plain_explanation": [
+    {
+      "text": "בפנייה שמאלה חשוב לבחור נכון את מיקום הרכב לפני הפנייה וגם את הנתיב שאליו נכנסים אחרי הפנייה.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    },
+    {
+      "text": "בצומת בלי תמרור זכות קדימה או עצור, רכב שפונה שמאלה חייב לתת זכות קדימה לרכב הבא ממולו שנמצא בצומת או קרוב אליו.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "אם יש סימון על הכביש שמורה אחרת, הסימון גובר על כללי ברירת המחדל של פנייה שמאלה.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "מכביש חד-סטרי מתחילים פנייה שמאלה כשהרכב נמצא בצד שמאל של הכביש.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    },
+    {
+      "text": "מכביש דו-סטרי בלי כמה נתיבים באותו כיוון, מתחילים פנייה שמאלה ככל האפשר קרוב לאמצע הכביש, בלי להפריע לתנועה.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    },
+    {
+      "text": "מכביש דו-סטרי שיש בו שני נתיבים או יותר בכיוון הנסיעה, פונים שמאלה מהנתיב השמאלי ביותר בכיוון הנסיעה.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    },
+    {
+      "text": "בכניסה לכביש חד-סטרי או לכביש דו-סטרי עם שני נתיבים או יותר בכיוון הנסיעה, נכנסים לנתיב השמאלי ביותר בכיוון הנסיעה.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    },
+    {
+      "text": "בצומת ללא תמרור מתאים, פונה שמאלה נותן זכות קדימה לרכב הבא ממולו, נוסף לכלל זכות הקדימה לרכב הבא מימין.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "בדוק אם יש סימון או הוראה מיוחדת על הכביש; אם כן, פעל לפיהם.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    },
+    {
+      "text": "בחר את מיקום ההתחלה לפי סוג הכביש: בצד שמאל בכביש חד-סטרי, קרוב לאמצע בכביש דו-סטרי, או מהנתיב השמאלי ביותר כשיש כמה נתיבים באותו כיוון.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    },
+    {
+      "text": "אל תסטה לנתיב אחר אם הסטייה עלולה לגרום להפרעה או לסיכון.",
+      "source_ids": [
+        "traffic-regs-40"
+      ]
+    },
+    {
+      "text": "בהתקרבות לצומת בלי תמרור זכות קדימה או עצור, תן זכות קדימה לרכב הבא מימין.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "אם אתה פונה שמאלה, תן זכות קדימה גם לרכב הבא ממול ונמצא בצומת או קרוב אליו.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "היכנס אחרי הפנייה לנתיב השמאלי ביותר המתאים, אלא אם סומן אחרת.",
+      "source_ids": [
+        "traffic-regs-43"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מתקרב לצומת בלי תמרורים ומתכוון לפנות שמאלה. קודם אתה בודק אם יש רכב מימין, ואחר כך נותן זכות קדימה גם לרכב הבא ממול. רק לאחר שהדרך פנויה אתה משלים את הפנייה ונכנס לנתיב השמאלי ביותר בכיוון הנסיעה, אם לא סומן אחרת.",
+    "source_ids": [
+      "traffic-regs-64-part-1",
+      "traffic-regs-43"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שמספיק להגיע לצומת מהכיוון הנכון. בפועל, גם אם אתה בנתיב הנכון לפנייה שמאלה, עדיין עליך לתת זכות קדימה לרכב הבא ממול בצומת לא מוסדר.",
+    "source_ids": [
+      "traffic-regs-43",
+      "traffic-regs-64-part-1"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "בכביש חד-סטרי, פנייה שמאלה מתחילה כאשר הרכב נמצא בצד שמאל של הכביש.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-43"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש דו-סטרי, פנייה שמאלה מתחילה ככל האפשר קרוב לאמצע הכביש, ובלבד שלא תופרע התנועה מכל כיוון אחר.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-43"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש דו-סטרי שיש בו שני נתיבים או יותר בכיוון הנסיעה, פנייה שמאלה תיעשה מהנתיב השמאלי ביותר שבכיוון הנסיעה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-43"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לאחר פנייה שמאלה לכביש חד-סטרי, יש להיכנס לנתיב השמאלי ביותר שבכיוון הנסיעה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-43"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לאחר פנייה שמאלה לכביש דו-סטרי שיש בו שני נתיבים או יותר בכיוון הנסיעה, יש להיכנס לנתיב השמאלי ביותר שבכיוון הנסיעה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-43"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם סומן בכביש אחרת, הוראות הסימון גוברות על כללי ברירת המחדל של פנייה שמאלה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-43"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בצומת שאין בו תמרור המורה על מתן זכות קדימה או עצירה, יש לתת זכות קדימה לרכב הבא מימין.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נוהג רכב הפונה שמאלה בצומת לא מוסדר חייב לתת זכות קדימה לרכב הבא ממולו והנמצא בצומת או קרוב לצומת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לסטות מנתיב הנסיעה אם הסטייה עלולה לגרום להפרעה או לסיכון.",
+      "type": "safety",
+      "source_ids": [
+        "traffic-regs-40"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_intersection_decision",
+    "scenario": "צומת בצורת פלוס עם רכב לומד שמגיע מלמטה ופונה שמאלה, רכב אחד ממול ורכב אחד מימין, ללא תמרורים.",
+    "task": "התלמיד לוחץ לפי הסדר על כלי הרכב שצריכים לקבל זכות קדימה לפני השלמת הפנייה שמאלה, ואז על הנתיב הנכון לכניסה אחרי הפנייה.",
+    "objects": [
+      {
+        "kind": "road",
+        "shape": "horizontal_and_vertical_two_way_intersection",
+        "lanes": 1
+      },
+      {
+        "kind": "car",
+        "id": "learner",
+        "position": "bottom_approach",
+        "heading": "north",
+        "intent": "left_turn"
+      },
+      {
+        "kind": "car",
+        "id": "oncoming",
+        "position": "top_approach",
+        "heading": "south",
+        "intent": "straight"
+      },
+      {
+        "kind": "car",
+        "id": "right_side",
+        "position": "right_approach",
+        "heading": "west",
+        "intent": "straight"
+      },
+      {
+        "kind": "highlight",
+        "id": "entry_lane_after_turn",
+        "position": "left_road_near_lane",
+        "style": "green_outline"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "highlight",
+        "target": "right_side"
+      },
+      {
+        "step": 2,
+        "action": "highlight",
+        "target": "oncoming"
+      },
+      {
+        "step": 3,
+        "action": "move",
+        "target": "learner",
+        "path": "left_turn_arc_to_leftmost_valid_entry"
+      }
+    ],
+    "visual_family": "interactive_junction"
+  },
+  "official_questions": [
+    {
+      "id": "559",
+      "official_id": "0559",
+      "category": "חוקי התנועה",
+      "question": "מותר לפנות פניית פרסה לשמאל:",
+      "answers": [
+        "רק מהנתיב השמאלי ביותר שבו מותר לך לנסוע.",
+        "מנתיב לפנייה שמאלה וכן מכל נתיב אחר שאין בו תמרור או סימון האוסר פניית פרסה.",
+        "מנתיב לפנייה שמאלה בלבד.",
+        "מכל נתיב בכביש המסומן בחצים לפנייה שמאלה או ימינה."
+      ],
+      "correct_answer": "מנתיב לפנייה שמאלה וכן מכל נתיב אחר שאין בו תמרור או סימון האוסר פניית פרסה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נתיב",
+        "שמאלה",
+        "פנייה",
+        "פרסה",
+        "סימון",
+        "תמרור",
+        "ימינה",
+        "חצים",
+        "לפנייה",
+        "מכל",
+        "מנתיב",
+        "פניית"
+      ]
+    },
+    {
+      "id": "716",
+      "official_id": "0716",
+      "category": "חוקי התנועה",
+      "question": "מהו סדר כניסת כלי הרכב אל הצומת, על פי החוק?",
+      "answers": [
+        "תמיד הטרקטור (2) ייכנס אחרון אל הצומת.",
+        "אתה הרכב הפונה שמאלה (3), אחריך הטרקטור (2), אחריו הרכב הכחול (1).",
+        "הרכב הפונה שמאלה (3), הרכב הכחול (1), הטרקטור (2).",
+        "הטרקטור (2), אתה הרכב הפונה שמאלה(3), הרכב הכחול (1)."
+      ],
+      "correct_answer": "אתה הרכב הפונה שמאלה (3), אחריך הטרקטור (2), אחריו הרכב הכחול (1).",
+      "correct_answer_index": 1,
+      "image": "/questions/3716.jpg",
+      "image_id": "3716",
+      "keywords": [
+        "טרקטור",
+        "שמאלה",
+        "הרכב",
+        "צומת",
+        "הטרקטור",
+        "הכחול",
+        "הפונה",
+        "אתה",
+        "הצומת",
+        "אחרון",
+        "אחריו",
+        "אחריך"
+      ]
+    },
+    {
+      "id": "791",
+      "official_id": "0791",
+      "category": "חוקי התנועה",
+      "question": "מתי מותר לפנות פנייה שמאלה מכביש חד-סטרי, שלא מהנתיב השמאלי?",
+      "answers": [
+        "הפנייה אסורה.",
+        "פנייה כזו מותרת כשבכביש מסומנים שני נתיבים או יותר לפנייה שמאלה.",
+        "פנייה כזו מותרת בצומת מרומזר בלבד.",
+        "מותר רק מכביש חד-סטרי לכביש חד-סטרי."
+      ],
+      "correct_answer": "פנייה כזו מותרת כשבכביש מסומנים שני נתיבים או יותר לפנייה שמאלה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "פנייה",
+        "כביש חד",
+        "שמאלה",
+        "נתיב",
+        "חד-סטרי",
+        "צומת",
+        "כזו",
+        "מותרת",
+        "מכביש",
+        "אסורה",
+        "בלבד",
+        "בצומת"
+      ]
+    },
+    {
+      "id": "891",
+      "official_id": "0891",
+      "category": "חוקי התנועה",
+      "question": "פניית פרסה מותרת:",
+      "answers": [
+        "מכל נתיב, אלא אם כן יש תמרור האוסר זאת.",
+        "כאשר יש קו לבן רצוף.",
+        "אך ורק בצומת מרומזר כשהפנייה שמאלה מותרת.",
+        "אך ורק בצומת בלתי מרומזר שבו מותרת הפנייה שמאלה."
+      ],
+      "correct_answer": "מכל נתיב, אלא אם כן יש תמרור האוסר זאת.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "שמאלה",
+        "תמרור",
+        "פנייה",
+        "צומת",
+        "נתיב",
+        "פרסה",
+        "מותרת",
+        "בצומת",
+        "ורק",
+        "מרומזר",
+        "אלא",
+        "בלתי"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-559",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0559",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0559: מותר לפנות פניית פרסה לשמאל: תשובה נכונה: מנתיב לפנייה שמאלה וכן מכל נתיב אחר שאין בו תמרור או סימון האוסר פניית פרסה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-716",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0716",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0716: מהו סדר כניסת כלי הרכב אל הצומת, על פי החוק? תשובה נכונה: אתה הרכב הפונה שמאלה (3), אחריך הטרקטור (2), אחריו הרכב הכחול (1). קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-791",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0791",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0791: מתי מותר לפנות פנייה שמאלה מכביש חד-סטרי, שלא מהנתיב השמאלי? תשובה נכונה: פנייה כזו מותרת כשבכביש מסומנים שני נתיבים או יותר לפנייה שמאלה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-891",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0891",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0891: פניית פרסה מותרת: תשובה נכונה: מכל נתיב, אלא אם כן יש תמרור האוסר זאת. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-40",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "40",
+      "section_title": "סטיה מנתיב נסיעה [תיקון: תש״ל-3]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#40",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "סטיה מנתיב נסיעה [תיקון: תש״ל-3] - (א) לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון. (ב) בכביש שאינו חד-סטרי המחולק לשלושה או לחמישה נתיבים לא ינהג אדם רכב בנתיב המרכזי אלא כשהוא עוקף רכב אחר, או כשהוא מתכונן לפנות שמאלה, או כשהנתיב יוחד על ידי תמרור רק לתנועה בכיוון שהוא נוסע בו. (ג) נוהג רכב בכביש כאמור בתקנת משנה (ב) לא יעבור לנתיב הנמצא משמאל לנתיב המרכזי."
+    },
+    {
+      "source_id": "traffic-regs-43",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "43",
+      "section_title": "פניה שמאלה [תיקון: תש״ל-3, תש״ל-10, תשמ״ז]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#43",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פניה שמאלה [תיקון: תש״ל-3, תש״ל-10, תשמ״ז] - (א) נוהג רכב המתכוון לפנות שמאלה יתחיל את פנייתו - (1) מכביש חד סטרי - כאשר רכבו נמצא בצד שמאל של הכביש; (2) מכביש דו סטרי - כאשר רכבו נמצא ככל האפשר קרוב לאמצע הכביש ובלבד שלא יפריע את התנועה מכל כיוון אחר; (3) מכביש דו סטרי שיש בו שני נתיבים או יותר - מהנתיב השמאלי ביותר שבכיוון הנסיעה. (ב) נוהג רכב הפונה שמאלה ייכנס לכביש שלתוכו הוא פונה - (1) בכביש חד ס ..."
+    },
+    {
+      "source_id": "traffic-regs-64-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "64",
+      "section_title": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#64",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11] - (א) לא הוצב תמרור המורה על מתן זכות קדימה בצומת או על עצירה לפני הצומת בכיוון הנסיעה של נוהג הרכב, יחולו הוראות אלה: (1) נתקרבו לצומת כמה כלי רכב מצדדים שונים, יתן נוהג רכב את זכות הקדימה לכלי רכב הבאים מימין; (2) נוהג רכב המתקרב לצומת או הנמצא בצומת ועומד לפנות שמאלה א ..."
+    }
+  ],
+  "visual_family": "interactive_junction"
+}

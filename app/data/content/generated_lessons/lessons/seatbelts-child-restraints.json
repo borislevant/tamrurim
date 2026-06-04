@@ -1,0 +1,353 @@
+{
+  "lesson_id": "seatbelts-child-restraints",
+  "title": "חגורות בטיחות ומושבי ילדים",
+  "subject": "בטיחות ונהיגה מונעת",
+  "generated_at": "2026-06-01T14:47:07.139Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-229",
+    "official-question-230",
+    "official-question-231",
+    "official-question-232",
+    "official-question-233",
+    "official-question-46",
+    "official-question-47",
+    "official-question-78",
+    "traffic-regs-221",
+    "traffic-regs-23-",
+    "traffic-regs-364א-part-1",
+    "traffic-regs-364א-part-2",
+    "traffic-regs-364ז",
+    "traffic-regs-4-",
+    "traffic-regs-74-part-1",
+    "traffic-regs-83",
+    "traffic-regs-83א",
+    "traffic-regs-83ב",
+    "traffic-regs-83ג-part-1",
+    "traffic-regs-84-part-1"
+  ],
+  "official_question_ids": [
+    "46",
+    "47",
+    "78",
+    "229",
+    "230",
+    "231",
+    "232",
+    "233",
+    "235",
+    "241",
+    "906",
+    "908",
+    "909",
+    "910",
+    "922",
+    "923",
+    "1284",
+    "1719"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי חייבים לחגור חגורת בטיחות, איך מסיעים ילדים לפי גילם, ומה ההבדל בין מושב בטיחות למושב מגביה.",
+    "plain_explanation": [
+      {
+        "text": "חגורת בטיחות היא חובה לנהג ולנוסעים בכל רכב שבו מותקנות חגורות, ואם מדובר בילדים צעירים יש לרתום אותם במושב בטיחות או במושב מגביה לפי הגיל וההתאמה לגובה ולמשקל.",
+        "source_ids": [
+          "traffic-regs-83ב",
+          "traffic-regs-83א"
+        ]
+      },
+      {
+        "text": "מושב בטיחות הוא מושב המיועד להסעת ילדים, רתום לרכב באמצעות חגורת בטיחות, ובו חגורות לרתימת הילד. מושב מגביה הוא מושב לילד שהילד היושב עליו נרתם בחגורת הבטיחות של הרכב.",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-46",
+          "official-question-47"
+        ]
+      },
+      {
+        "text": "לילדים עד גיל שמונה לא מסתפקים בחגורת הרכב בלבד: צריך להשתמש במושב בטיחות או במושב מגביה, בהתאם לגיל הילד ולמידותיו.",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-230",
+          "official-question-231",
+          "official-question-232"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "לא ינהג אדם ולא ייסע ברכב שבו מותקנות חגורות בטיחות אלא אם הנהג והנוסעים חגורים, או שהילדים רתומים במושב בטיחות או במושב מגביה לפי העניין.",
+        "source_ids": [
+          "traffic-regs-83ב",
+          "traffic-regs-83א"
+        ]
+      },
+      {
+        "text": "ילד שטרם מלאו לו 3 שנים יש להסיע במושב בטיחות המתאים לגובהו ולמשקלו.",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-231"
+        ]
+      },
+      {
+        "text": "ילד שמלאו לו 3 שנים וטרם מלאו לו 8 שנים יש להסיע במושב בטיחות או במושב מגביה המתאים לגובהו ולמשקלו.",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-232",
+          "official-question-230"
+        ]
+      },
+      {
+        "text": "ילד שטרם מלאה לו שנה יש להסיע במושב בטיחות כשגבו של המושב מופנה לחזית הרכב.",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-233"
+        ]
+      },
+      {
+        "text": "אסור להסיע ילד במושב בטיחות או במושב מגביה במקום שיש מולו כרית אוויר, אלא אם מנגנון ההפעלה שלה נותק.",
+        "source_ids": [
+          "traffic-regs-83א"
+        ]
+      },
+      {
+        "text": "אסור להסיע יותר מנוסע אחד לצד הנהג, אלא אם הדבר הותר ברישיון הרכב.",
+        "source_ids": [
+          "official-question-229",
+          "traffic-regs-364א-part-1"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם ברכב מותקנות חגורות בטיחות; אם כן, הנהג והנוסעים חייבים להיות חגורים או רתומים כנדרש.",
+        "source_ids": [
+          "traffic-regs-83ב"
+        ]
+      },
+      {
+        "text": "אם מסיעים ילד, קבע קודם את גילו: פחות משנה, פחות מ-3 שנים, או מגיל 3 עד פחות מ-8 שנים.",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-231",
+          "official-question-232",
+          "official-question-233"
+        ]
+      },
+      {
+        "text": "בחר אמצעי מתאים: לילד עד גיל 3 מושב בטיחות; מגיל 3 עד פחות מ-8 מושב בטיחות או מושב מגביה, לפי הגובה והמשקל.",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-230",
+          "official-question-231",
+          "official-question-232"
+        ]
+      },
+      {
+        "text": "אם הילד טרם מלאה לו שנה, ודא שמושב הבטיחות מותקן כך שגבו מופנה לחזית הרכב.",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-233"
+        ]
+      },
+      {
+        "text": "בדוק שאין מול מושב הילד כרית אוויר פעילה; אם יש, אסור להושיב שם ילד במושב בטיחות או במושב מגביה אלא אם המנגנון נותק.",
+        "source_ids": [
+          "traffic-regs-83א"
+        ]
+      },
+      {
+        "text": "לפני היציאה לדרך ודא שהמושב עצמו תקני ומתאים לילד, ושהוא רתום לרכב כנדרש.",
+        "source_ids": [
+          "traffic-regs-4-",
+          "traffic-regs-83א",
+          "official-question-46",
+          "official-question-47"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג מסיע תינוק בן 10 חודשים וילד בן 5. את התינוק עליו להושיב במושב בטיחות כשגב המושב מופנה לחזית הרכב. את הילד בן ה-5 עליו להסיע במושב בטיחות או במושב מגביה המתאים לגובהו ולמשקלו. בשני המקרים יש לוודא שהילדים רתומים כנדרש ושאין מולם כרית אוויר פעילה.",
+      "source_ids": [
+        "traffic-regs-83א",
+        "official-question-232",
+        "official-question-233"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שחגורת הבטיחות של הרכב לבדה מספיקה לכל ילד. לפי הכללים, לילד עד גיל 8 נדרש מושב בטיחות או מושב מגביה, בהתאם לגיל, לגובה ולמשקל.",
+      "source_ids": [
+        "traffic-regs-83א",
+        "official-question-230",
+        "official-question-231",
+        "official-question-232"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "46",
+      "47",
+      "229",
+      "230",
+      "231",
+      "232",
+      "233"
+    ],
+    "claims": [
+      {
+        "text": "מושב בטיחות הוא מושב הרתום לרכב באמצעות חגורת בטיחות, המיועד להסעת ילדים, ושמותקנות בו חגורות לרתימת הילד.",
+        "type": "explanatory",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-46"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מושב מגביה הוא מושב המיועד להסעת ילדים ברכב, כשהילד היושב עליו רתום בחגורת הבטיחות של הרכב.",
+        "type": "explanatory",
+        "source_ids": [
+          "traffic-regs-83א",
+          "official-question-47"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הנהג והנוסעים חייבים להיות חגורים בכל רכב שבו מותקנות חגורות בטיחות, או רתומים במושב בטיחות או במושב מגביה לפי העניין.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-83ב"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ילד שטרם מלאו לו 3 שנים אסור להסיע אלא אם כן הוא רתום במושב בטיחות המתאים לגובהו ולמשקלו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-83א"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ילד שמלאו לו 3 שנים וטרם מלאו לו 8 שנים אסור להסיע אלא אם כן הוא רתום במושב בטיחות או במושב מגביה המתאים לגובהו ולמשקלו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-83א"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ילד שטרם מלאה לו שנה אסור להסיע אלא אם כן גבו של מושב הבטיחות מופנה לחזית הרכב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-83א"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור להסיע ילד במושב בטיחות או במושב מגביה במקום שיש מולו כרית אוויר, אלא אם מנגנון ההפעלה שלה נותק.",
+        "type": "safety",
+        "source_ids": [
+          "traffic-regs-83א"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מושב בטיחות ומושב מגביה צריכים לעמוד בתקן המפורט בתוספת השניה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-83א"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "interactive_svg",
+      "scenario": "חתך צד פשוט של רכב פרטי עם מושב קדמי ומושב אחורי, אזור כרית אוויר מסומן, ושלושה כרטיסי ילד: תינוק מתחת לגיל שנה, ילד מתחת לגיל 3, ילד בגיל 3 עד פחות מ-8.",
+      "task": "המשתמש גורר כל כרטיס ילד אל מקום ישיבה ובוחר עבורו אמצעי ריסון. המערכת מסמנת בירוק רק אם נבחר מושב מתאים לגיל, ואם לתינוק נבחר מושב בטיחות נגד כיוון הנסיעה, ואם אין כרית אוויר פעילה מול מושב בטיחות או בוסטר.",
+      "objects": [
+        {
+          "id": "car_side_view",
+          "kind": "vehicle_outline"
+        },
+        {
+          "id": "front_seat",
+          "kind": "seat"
+        },
+        {
+          "id": "rear_seat",
+          "kind": "seat"
+        },
+        {
+          "id": "airbag_zone_front",
+          "kind": "hazard_zone"
+        },
+        {
+          "id": "child_under_1",
+          "kind": "draggable_child_card"
+        },
+        {
+          "id": "child_under_3",
+          "kind": "draggable_child_card"
+        },
+        {
+          "id": "child_3_to_8",
+          "kind": "draggable_child_card"
+        },
+        {
+          "id": "seat_option_child_seat",
+          "kind": "restraint_option"
+        },
+        {
+          "id": "seat_option_booster",
+          "kind": "restraint_option"
+        },
+        {
+          "id": "seat_option_vehicle_belt_only",
+          "kind": "restraint_option"
+        },
+        {
+          "id": "airbag_toggle",
+          "kind": "toggle_control"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "child_under_1"
+        },
+        {
+          "step": 2,
+          "action": "show_valid_targets",
+          "target": "rear_seat"
+        },
+        {
+          "step": 3,
+          "action": "rotate_child_seat_rear_facing",
+          "target": "seat_option_child_seat"
+        },
+        {
+          "step": 4,
+          "action": "toggle_warning_if_airbag_active",
+          "target": "airbag_zone_front"
+        },
+        {
+          "step": 5,
+          "action": "repeat_for_other_age_cards",
+          "target": "child_under_3"
+        },
+        {
+          "step": 6,
+          "action": "repeat_for_other_age_cards",
+          "target": "child_3_to_8"
+        }
+      ]
+    }
+  }
+}

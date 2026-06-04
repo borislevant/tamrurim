@@ -1,0 +1,403 @@
+{
+  "lesson_id": "passengers-cargo-towing",
+  "title": "נוסעים, מטען וגרירה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:37:29.575Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-12",
+    "official-question-225",
+    "official-question-226",
+    "official-question-238",
+    "official-question-239",
+    "official-question-240",
+    "official-question-39",
+    "official-question-40",
+    "traffic-regs-1-part-5",
+    "traffic-regs-180",
+    "traffic-regs-26--part-1",
+    "traffic-regs-314-part-4",
+    "traffic-regs-330א-part-1",
+    "traffic-regs-331",
+    "traffic-regs-4-part-1",
+    "traffic-regs-4-part-2",
+    "traffic-regs-4-part-3",
+    "traffic-regs-84-part-1",
+    "traffic-regs-85א-part-1",
+    "traffic-regs-91"
+  ],
+  "official_question_ids": [
+    "12",
+    "39",
+    "40",
+    "225",
+    "226",
+    "238",
+    "239",
+    "240",
+    "330",
+    "734",
+    "1225",
+    "1283",
+    "1334",
+    "1357",
+    "1402",
+    "1404",
+    "1497",
+    "1533",
+    "1538",
+    "1539",
+    "1683"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין את הכללים הבסיסיים להסעת נוסעים, הובלת מטען וגרירה ברכב פרטי או ברכב שמותר לנהוג בו בדרגה B, ולדעת מה לבדוק לפני נסיעה.",
+    "plain_explanation": [
+      {
+        "text": "ברכב פרטי מותר להסיע עד שמונה נוסעים נוסף לנהג, ורק אם הרכב מצוין ברישיון כרכב פרטי.",
+        "source_ids": [
+          "traffic-regs-180",
+          "official-question-40"
+        ]
+      },
+      {
+        "text": "מותר להוביל מטען ברכב פרטי בתוך הרכב, בתא המטען או על הגגון, אבל המטען חייב להיות מסודר ומאובטח כך שלא יפגע בראייה, ביציבות או בסימוני הרכב.",
+        "source_ids": [
+          "official-question-240",
+          "traffic-regs-4-part-1"
+        ]
+      },
+      {
+        "text": "בגרירה לא מספיק רק וו גרירה: צריך לפעול לפי תנאי הרישיון של הרכב והגרור, ולבדוק גם מגבלות משקל ורישיון הנהיגה.",
+        "source_ids": [
+          "traffic-regs-91",
+          "traffic-regs-180",
+          "traffic-regs-314-part-4"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "אסור לנהוג ברכב כשאחת הדלתות פתוחה, ואסור לפתוח דלתות כשהרכב נוסע.",
+        "source_ids": [
+          "official-question-225",
+          "official-question-226"
+        ]
+      },
+      {
+        "text": "ברכב נוסעים פרטי מותר להסיע עד שמונה נוסעים נוסף לנהג, כפי שמוגדר לרכב פרטי.",
+        "source_ids": [
+          "traffic-regs-180",
+          "official-question-40"
+        ]
+      },
+      {
+        "text": "ברכב מסחרי אחוד עד 3,500 ק\"ג מספר הנוסעים הוא כפי שמצוין ברישיון הרכב, ולא יותר משמונה נוסעים נוסף לנהג.",
+        "source_ids": [
+          "traffic-regs-84-part-1",
+          "official-question-238"
+        ]
+      },
+      {
+        "text": "אסור להסיע נוסעים בשכר ברכב נוסעים פרטי.",
+        "source_ids": [
+          "official-question-239"
+        ]
+      },
+      {
+        "text": "המטען לא יסתיר את שדה הראייה, את המראות, את הפנסים, את לוחיות הזיהוי או את מחווני הכיוון, והוא חייב להיות מחוזק היטב.",
+        "source_ids": [
+          "traffic-regs-4-part-1"
+        ]
+      },
+      {
+        "text": "בעל רישיון דרגה B רשאי לנהוג ברכב עם גרור רק אם המשקל הכולל המותר של הרכב והגרור יחד אינו עולה על 5,000 ק\"ג.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק איזה סוג רכב יש לך ומה כתוב ברישיון הרכב לגבי מספר נוסעים וגרירה.",
+        "source_ids": [
+          "official-question-40",
+          "traffic-regs-84-part-1",
+          "traffic-regs-91"
+        ]
+      },
+      {
+        "text": "אם יש נוסעים, ודא שמספרם אינו עולה על המותר לרכב הזה.",
+        "source_ids": [
+          "traffic-regs-84-part-1",
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "אם יש מטען, ודא שהוא מונח במקום מותר ושאינו חוסם ראייה, פנסים, לוחית זיהוי או יציאה וכניסה לתא הנהג.",
+        "source_ids": [
+          "official-question-240",
+          "traffic-regs-4-part-1"
+        ]
+      },
+      {
+        "text": "ודא שהמטען מחוזק היטב ושמשקל הרכב והמטען אינם עולים על המותר ברישיון הרכב.",
+        "source_ids": [
+          "traffic-regs-4-part-1"
+        ]
+      },
+      {
+        "text": "אם מחובר גרור, בדוק שתנאי הגרירה תואמים לרישיון הרכב של הגורר ושל הגרור, ושמיתקני הריתום והגרירה תקינים.",
+        "source_ids": [
+          "traffic-regs-91"
+        ]
+      },
+      {
+        "text": "בדוק שהמשקל הכולל המותר של הרכב והגרור יחד מתאים לדרגה B, ושבדרך כלל הגרור אינו כבד יותר מהגורר אלא אם אושר אחרת.",
+        "source_ids": [
+          "traffic-regs-180",
+          "traffic-regs-314-part-4"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג עם רישיון B יוצא ברכב פרטי לטיול עם חמישה נוסעים ומזוודות על הגגון. זה מותר עקרונית, כל עוד מספר הנוסעים אינו עולה על המותר, המטען מאובטח היטב, אינו מסתיר ראייה או פנסים, והמשקל הכולל נשאר במסגרת המותר. אם הוא מחבר גם גרור, עליו לבדוק את תנאי הגרירה ברישיון ואת המשקל הכולל של הרכב והגרור יחד.",
+      "source_ids": [
+        "official-question-240",
+        "traffic-regs-4-part-1",
+        "traffic-regs-180",
+        "traffic-regs-91"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם יש מקום פיזי לעוד נוסע או לעוד מטען, זה מותר. בפועל קובע מה רשום ברישיון הרכב, מהו סוג הרכב, ומהם תנאי המשקל, האבטחה והגרירה.",
+      "source_ids": [
+        "traffic-regs-84-part-1",
+        "traffic-regs-4-part-1",
+        "traffic-regs-91",
+        "traffic-regs-180"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "225",
+      "226",
+      "238",
+      "239",
+      "240",
+      "40",
+      "12"
+    ],
+    "claims": [
+      {
+        "text": "הגדרת \"חניה\" היא העמדת רכב לזמן כלשהו שלא לשם העלאת אנשים או הורדתם או טעינת מטען או פריקתו מיד, בלי הפסקות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-5"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לנהוג ברכב כשאחת הדלתות פתוחה.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-225"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לפתוח את דלתות הרכב כשהרכב נוסע.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-226"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רכב נוסעים פרטי הוא רכב מנועי פרטי המיועד להסיע עד שמונה נוסעים נוסף לנהג, ושצוין ברישיון הרכב כרכב פרטי.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-40"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעל רישיון נהיגה דרגה B רשאי לנהוג ברכב כאמור גם אם צמוד לו גרור, ובלבד שהמשקל הכולל המותר של הרכב הגורר ושל הגרור יחד לא יעלה על 5,000 ק\"ג.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור להסיע נוסעים בשכר ברכב נוסעים פרטי.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-239"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר להוביל מטען ברכב פרטי בתוך הרכב, בתא המטען או על הגגון.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-240"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "המטען או מכסהו לא יסתיר מעיני עוברי דרך אחרים את הפנסים, לוחיות הזיהוי, מחווני הכיוון או המחזירורים של הרכב.",
+        "type": "safety",
+        "source_ids": [
+          "traffic-regs-4-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חלוקת המשקל של המטען וסידורו צריכים לאפשר הובלה בבטיחות וביציבות, והמטען חייב להיות מחוזק היטב כך שלא יישמט ולא יתרופף עקב הנסיעה או הרוח.",
+        "type": "safety",
+        "source_ids": [
+          "traffic-regs-4-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "המשקל הכולל של הרכב והמטען המובל בו לא יעלו על המשקל הכולל המותר ועל המטען המורשה לפי רישיון הרכב.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-4-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא יגרור אדם גרור או נתמך אלא לפי תנאי הגרירה שנקבעו ברישיון הרכב של הגורר, הגרור או הנתמך.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-91"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במקרה של סתירה בין תנאי הגרירה שברישיון הרכב של הגורר לבין תנאי הגרירה שברישיון הגרור או הנתמך, גוברים תנאי הגרירה של הרכב הגורר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-91"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא יגרור אדם יותר מרכב אחד אלא לפי היתר רשות הרישוי.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-91"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בחישוב המשקל הכולל המותר של רכב מחובר, המשקל הכולל המותר של הגרור לא יעלה על המשקל הכולל המותר של הגורר, אלא אם הרשות אישרה יחס אחר.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-314-part-4"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בגרור ובנתמך שמשקלם הכולל המותר עולה על 750 ק\"ג יותקנו בלם שירות ובלם עזר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-331"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "interactive_svg_checklist",
+      "scenario": "רכב פרטי עם נהג, חמישה נוסעים, שתי מזוודות בתא המטען, שתי מזוודות על גגון וגרור קטן מאחור.",
+      "task": "הלומד לוחץ על אזורים ברכב כדי לבדוק אם הנוסעים, המטען והגרור עומדים בכללים: מספר נוסעים, מיקום מטען, הסתרת פנסים/לוחית, אבטחת מטען, ותנאי גרירה.",
+      "objects": [
+        {
+          "id": "car_body",
+          "kind": "vehicle",
+          "label": "רכב פרטי"
+        },
+        {
+          "id": "passenger_seats",
+          "kind": "seats",
+          "label": "מושבי נוסעים"
+        },
+        {
+          "id": "roof_rack_load",
+          "kind": "cargo",
+          "label": "מטען על גגון"
+        },
+        {
+          "id": "trunk_load",
+          "kind": "cargo",
+          "label": "מטען בתא המטען"
+        },
+        {
+          "id": "rear_lights_plate",
+          "kind": "safety_points",
+          "label": "פנסים ולוחית זיהוי"
+        },
+        {
+          "id": "doors",
+          "kind": "door_state",
+          "label": "דלתות"
+        },
+        {
+          "id": "trailer",
+          "kind": "trailer",
+          "label": "גרור"
+        },
+        {
+          "id": "tow_hitch",
+          "kind": "coupling",
+          "label": "מיתקן ריתום"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "passenger_seats",
+          "effect": "הצגת מונה נוסעים מול מגבלת הרכב"
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "roof_rack_load",
+          "effect": "הצגת בדיקת אבטחת מטען ושדה ראייה"
+        },
+        {
+          "step": 3,
+          "action": "highlight",
+          "target": "rear_lights_plate",
+          "effect": "בדיקה אם המטען מסתיר פנסים או לוחית"
+        },
+        {
+          "step": 4,
+          "action": "toggle",
+          "target": "doors",
+          "effect": "הדגמה שדלת פתוחה בזמן נהיגה מסומנת באדום"
+        },
+        {
+          "step": 5,
+          "action": "highlight",
+          "target": "trailer",
+          "effect": "הצגת בדיקת תנאי גרירה ומשקל כולל"
+        },
+        {
+          "step": 6,
+          "action": "highlight",
+          "target": "tow_hitch",
+          "effect": "הצגת דרישת מיתקן ריתום וגרירה תקין"
+        }
+      ]
+    }
+  }
+}

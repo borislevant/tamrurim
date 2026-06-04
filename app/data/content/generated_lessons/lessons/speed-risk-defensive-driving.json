@@ -1,0 +1,369 @@
+{
+  "lesson_id": "speed-risk-defensive-driving",
+  "title": "מהירות, סיכון ונהיגה מונעת",
+  "subject": "בטיחות ונהיגה מונעת",
+  "generated_at": "2026-06-01T14:43:56.234Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-137",
+    "official-question-194",
+    "official-question-273",
+    "official-question-611",
+    "official-question-730",
+    "official-question-735",
+    "official-question-745",
+    "official-question-807",
+    "traffic-regs-144",
+    "traffic-regs-28",
+    "traffic-regs-324-part-1",
+    "traffic-regs-4-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-48",
+    "traffic-regs-49",
+    "traffic-regs-54-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-69",
+    "traffic-regs-74-part-1",
+    "traffic-regs-83ג-part-1"
+  ],
+  "official_question_ids": [
+    "137",
+    "194",
+    "273",
+    "611",
+    "730",
+    "735",
+    "745",
+    "807",
+    "808",
+    "814",
+    "845",
+    "850",
+    "858",
+    "862",
+    "864",
+    "867",
+    "869",
+    "870",
+    "902",
+    "904",
+    "905",
+    "914",
+    "925",
+    "929",
+    "942",
+    "943",
+    "969",
+    "1006",
+    "1075",
+    "1291",
+    "1293",
+    "1397",
+    "1480",
+    "1489",
+    "1529",
+    "1598",
+    "1679",
+    "1693",
+    "1738",
+    "1754"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין איך מהירות, מרחק, ראות ותנאי הדרך משפיעים על הסיכון, ואיך לנהוג באופן מונע כדי לשמור שליטה ברכב ולמנוע תאונה.",
+    "plain_explanation": [
+      {
+        "text": "מהירות סבירה אינה רק לעמוד במהירות המותרת, אלא לבחור מהירות שמתאימה לתנאי הדרך והתנועה כך שתישאר לך שליטה מוחלטת ברכב בכל עת.",
+        "source_ids": [
+          "official-question-807"
+        ]
+      },
+      {
+        "text": "ככל שהמהירות גבוהה יותר, קשה יותר להגיב בזמן ולהימנע מסכנה. לכן נהיגה מונעת מתחילה בהאטה מוקדמת ובהתאמת הנהיגה למה שרואים קדימה.",
+        "source_ids": [
+          "official-question-730",
+          "official-question-807"
+        ]
+      },
+      {
+        "text": "בכביש רטוב הסיכון להחלקה ולהתהפכות גדל, והוא מחמיר ככל שהמהירות גבוהה יותר. לכן צריך להאט ולהגדיל את שולי הבטיחות.",
+        "source_ids": [
+          "official-question-611",
+          "official-question-807"
+        ]
+      },
+      {
+        "text": "שמירת רווח מהרכב שלפנים היא חלק מרכזי בנהיגה מונעת, כי היא נותנת זמן ומרחק לעצור בלי לפגוע בו אם יאט או יעצור.",
+        "source_ids": [
+          "traffic-regs-49",
+          "official-question-137"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "יש לשמור רווח שמאפשר לעצור בכל עת ולמנוע תאונה, לפי המהירות, מצב הדרך, הראות והתנועה.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "בנוסף, יש לשמור לפחות מרווח זמן של שנייה אחת מהרכב שלפנים באותו נתיב.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "בכביש רטוב הסכנה להחלקה ולהתהפכות גדלה ככל שהמהירות גבוהה יותר, ולכן יש להאט.",
+        "source_ids": [
+          "official-question-611"
+        ]
+      },
+      {
+        "text": "בירידה ארוכה בדרך שאינה עירונית יש לשלב הילוך נמוך לפי שיפוע הדרך.",
+        "source_ids": [
+          "official-question-194"
+        ]
+      },
+      {
+        "text": "חשוב להקפיד על נהיגה בימין הכביש כדי ליצור רווח מהתנועה שממול ולהקטין את הסיכון לתאונה חזיתית.",
+        "source_ids": [
+          "official-question-745"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "הסתכל הרחק לפנים כדי לזהות מוקדם עיקול, רכב מאט, הולכי רגל או כביש רטוב.",
+        "source_ids": [
+          "official-question-730"
+        ]
+      },
+      {
+        "text": "הערך את תנאי הדרך, התנועה והראות, ובחר מהירות שתשאיר לך שליטה מלאה ברכב.",
+        "source_ids": [
+          "official-question-807",
+          "official-question-735"
+        ]
+      },
+      {
+        "text": "אם התנאים מחמירים, כמו כביש רטוב או ראות פחות טובה, האט והגדל את הרווח מהרכב שלפנים.",
+        "source_ids": [
+          "official-question-611",
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "שמור על הימין כדי להגדיל מרווח ביטחון מהתנועה הנגדית.",
+        "source_ids": [
+          "official-question-745"
+        ]
+      },
+      {
+        "text": "לפני ירידה ארוכה, בחר הילוך נמוך מתאים לפי השיפוע כדי לשלוט טוב יותר במהירות.",
+        "source_ids": [
+          "official-question-194"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע בדרך שאינה עירונית, הכביש מתחיל לרדת והוא גם רטוב. נהיגה מונעת כאן היא להסתכל רחוק, להאט, לשמור רווח שמאפשר עצירה, להישאר בימין ולשלב הילוך נמוך לפי שיפוע הדרך.",
+      "source_ids": [
+        "official-question-194",
+        "official-question-611",
+        "official-question-730",
+        "official-question-745",
+        "traffic-regs-49"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם אינך עובר את המהירות המרבית המותרת, אתה נוהג נכון. בפועל, גם מהירות חוקית עלולה להיות לא סבירה אם הדרך רטובה, הראות מוגבלת או שאין לך שליטה מלאה ברכב.",
+      "source_ids": [
+        "traffic-regs-54-part-1",
+        "official-question-807",
+        "official-question-611"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "137",
+      "194",
+      "611",
+      "730",
+      "735",
+      "745",
+      "807"
+    ],
+    "claims": [
+      {
+        "text": "נהיגה במהירות סבירה פירושה התחשבות בתנאי הדרך והתנועה כך שלנהג תהיה שליטה מוחלטת ברכב בכל עת.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-807"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא ינהג אדם במהירות העולה על המהירות המרבית הקבועה בדין או בתמרור בקטע הדרך.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-54-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברחוב משולב או באזור מיתון תנועה אסור לנהוג במהירות העולה על 30 קמ\"ש.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-54-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "יש לשמור רווח מהרכב שלפנים המאפשר לעצור בכל עת ולמנוע תאונה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-49",
+          "official-question-137"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בנוסף לרווח הכללי, יש לשמור לפחות מרווח זמן של שנייה אחת מהרכב הנוסע לפנים באותו נתיב.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-49"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בקביעת הרווח מהרכב שלפנים יש להתחשב במהירות הנסיעה, במצב הדרך, במצב הראות ובתנועה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-49"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש רטוב קיימת סכנת החלקה והתהפכות, והסכנה מתגברת ככל שהמהירות גבוהה יותר.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-611"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הסתכלות הרחק לפנים מאפשרת לתכנן את הנסיעה בהתאם לתנאי הדרך ולהימנע מהפתעות מצד משתמשי דרך אחרים.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-730"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הגורמים המשפיעים על העלאה או הורדה של הילוך הם מהירות הרכב, מצב התנועה, תנאי הדרך ותנאי הראות.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-735"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בירידה ארוכה בדרך שאינה עירונית יש לשלב הילוך נמוך לפי שיפוע הדרך.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-194"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נהיגה בימין הכביש יוצרת רווח מהתנועה שמהכיוון הנגדי ומקטינה את הסיכון לתאונה חזיתית.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-745"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_timeline",
+      "scenario": "כביש דו-סטרי לא עירוני עם ירידה, רכב תלמיד, רכב מלפנים, אזור כביש רטוב וסימון מבט רחוק קדימה.",
+      "task": "המשתמש מזיז מחוון מהירות ומחליף מצב דרך בין יבש לרטוב. הוויזואל מציג איך גדל אזור הסיכון, מתי צריך להגדיל רווח, ומתי מומלץ לבחור הילוך נמוך בירידה.",
+      "objects": [
+        {
+          "id": "road",
+          "kind": "two_way_road",
+          "lane_count": 2
+        },
+        {
+          "id": "student_car",
+          "kind": "car",
+          "lane": "right"
+        },
+        {
+          "id": "lead_car",
+          "kind": "car",
+          "lane": "right"
+        },
+        {
+          "id": "wet_zone",
+          "kind": "road_surface_overlay"
+        },
+        {
+          "id": "downhill_section",
+          "kind": "slope_marker"
+        },
+        {
+          "id": "look_ahead_arrow",
+          "kind": "arrow"
+        },
+        {
+          "id": "gap_indicator",
+          "kind": "distance_bracket"
+        },
+        {
+          "id": "speed_slider",
+          "kind": "ui_slider"
+        },
+        {
+          "id": "surface_toggle",
+          "kind": "ui_toggle"
+        },
+        {
+          "id": "gear_label",
+          "kind": "ui_label"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "הצג מבט רחוק קדימה עם חץ ארוך מהרכב של התלמיד."
+        },
+        {
+          "step": 2,
+          "action": "כאשר המחוון עולה, הגדל חזותית את אזור הסיכון לפני הרכב וקצר את זמן התגובה המוצג."
+        },
+        {
+          "step": 3,
+          "action": "כאשר מצב הדרך משתנה לרטוב, צבע את הכביש בכחול-אפור והגדל את התראת ההחלקה."
+        },
+        {
+          "step": 4,
+          "action": "הגדל את סימון הרווח המומלץ מהרכב שלפנים כאשר הדרך רטובה או המהירות עולה."
+        },
+        {
+          "step": 5,
+          "action": "בכניסה לקטע הירידה הצג תווית 'הילוך נמוך לפי השיפוע'."
+        },
+        {
+          "step": 6,
+          "action": "הדגש את מיקום הרכב בימין הנתיב כדי להמחיש יצירת רווח מהתנועה הנגדית."
+        }
+      ]
+    }
+  }
+}

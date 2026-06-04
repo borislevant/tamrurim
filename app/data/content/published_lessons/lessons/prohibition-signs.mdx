@@ -1,0 +1,912 @@
+---
+lesson_id: "prohibition-signs"
+title: "תמרורי איסור והגבלה"
+subject: "תמרורים, רמזורים וסימוני דרך"
+subject_id: "signs_lights_markings"
+subtopic_id: "sign_groups_and_meanings"
+generated_at: "2026-06-01T14:39:37.438Z"
+exported_at: "2026-06-01T22:05:45.200Z"
+official_question_count: 8
+source_count: 14
+visual_type: "svg_scene_with_click_reveal"
+---
+
+export const lessonMeta = {
+  "lesson_id": "prohibition-signs",
+  "title": "תמרורי איסור והגבלה",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "subject_id": "signs_lights_markings",
+  "subtopic_id": "sign_groups_and_meanings",
+  "official_question_count": 8,
+  "source_count": 14,
+  "visual_type": "svg_scene_with_click_reveal"
+};
+
+export const visualSpec = {
+  "type": "svg_scene_with_click_reveal",
+  "scenario": "רחוב עירוני פשוט עם שפת כביש ימנית, קו עצירה לפני צומת, אזור תחנת מוניות, ותמרור מהירות 40.",
+  "task": "הלומד לוחץ על כל תמרור או סימון ומקבל תווית קצרה: מה אסור, מה מותר, והיכן בדיוק עוצרים או חונים.",
+  "objects": [
+    {
+      "kind": "road",
+      "x": 0,
+      "y": 180,
+      "width": 800,
+      "height": 180
+    },
+    {
+      "kind": "stop_line",
+      "x": 520,
+      "y": 210,
+      "width": 12,
+      "height": 120
+    },
+    {
+      "kind": "sign_circle_speed",
+      "x": 180,
+      "y": 120,
+      "value": "40"
+    },
+    {
+      "kind": "sign_no_stopping",
+      "x": 80,
+      "y": 120
+    },
+    {
+      "kind": "taxi_zone_sign",
+      "x": 320,
+      "y": 120
+    },
+    {
+      "kind": "taxi_zone_end_sign",
+      "x": 430,
+      "y": 120
+    },
+    {
+      "kind": "stop_sign",
+      "x": 560,
+      "y": 120,
+      "label": "302"
+    },
+    {
+      "kind": "car",
+      "x": 470,
+      "y": 250,
+      "direction": "right"
+    }
+  ],
+  "animation_steps": [
+    {
+      "step": 1,
+      "action": "highlight",
+      "target": "sign_no_stopping",
+      "effect": "צובע את שפת הכביש והשול הימני באדום שקוף"
+    },
+    {
+      "step": 2,
+      "action": "highlight",
+      "target": "sign_circle_speed",
+      "effect": "מופיעה תווית: אסור מעל 40 קמ\"ש"
+    },
+    {
+      "step": 3,
+      "action": "highlight",
+      "target": "taxi_zone_sign",
+      "effect": "מופיעה תווית: לא למונית? אסור להעמיד, מותר רק להוריד נוסעים"
+    },
+    {
+      "step": 4,
+      "action": "highlight",
+      "target": "taxi_zone_end_sign",
+      "effect": "מופיעה תווית: קצה תחום תחנת מוניות"
+    },
+    {
+      "step": 5,
+      "action": "move",
+      "target": "car",
+      "effect": "הרכב מתקדם עד לפני קו העצירה ונעצר סמוך אליו"
+    }
+  ]
+};
+
+export const officialQuestions = [
+  {
+    "id": "15",
+    "official_id": "0015",
+    "category": "תמרורים",
+    "question": "בכביש דו-סטרי שאינו עירוני בצדו הימני מוצב תמרור שלפניך האוסר עצירה:",
+    "answers": [
+      "לפי התמרור אסורה העצירה בימין הכביש וכן בשול.",
+      "האיסור שבתמרור חל רק על עצירה בכביש.",
+      "האיסור חל רק על עצירה בשול.",
+      "התמרור אוסר עצירה בשני צדי הכביש."
+    ],
+    "correct_answer": "לפי התמרור אסורה העצירה בימין הכביש וכן בשול.",
+    "correct_answer_index": 0,
+    "image": "/questions/3015.jpg",
+    "image_id": "3015",
+    "keywords": [
+      "תמרור",
+      "עצירה",
+      "איסור",
+      "שול",
+      "תמרורים",
+      "ימין",
+      "כביש דו",
+      "בכביש",
+      "בשול",
+      "האיסור",
+      "הכביש",
+      "התמרור"
+    ]
+  },
+  {
+    "id": "153",
+    "official_id": "0153",
+    "category": "תמרורים",
+    "question": "בדרך שלפניך מוצב התמרור שבתמונה, משמעותו?",
+    "answers": [
+      "זו הגבלת מהירות המיועדת לרכב דו-גלגלי ולעגלת יד.",
+      "זו הגבלת מהירות המיועדת לרכב ציבורי בלבד.",
+      "אסור לנהוג ברכב במהירות הנמוכה מ - 40 קמ\"ש.",
+      "אסור לנהוג ברכב במהירות גבוהה מ-40 קמ\"ש."
+    ],
+    "correct_answer": "אסור לנהוג ברכב במהירות גבוהה מ-40 קמ\"ש.",
+    "correct_answer_index": 3,
+    "image": "/questions/3153.jpg",
+    "image_id": "3153",
+    "keywords": [
+      "מהירות",
+      "תמרור",
+      "לנהוג",
+      "קמ\"ש",
+      "תמרורים",
+      "במהירות",
+      "הגבלת",
+      "המיועדת",
+      "לרכב",
+      "בדרך",
+      "בלבד",
+      "גבוהה"
+    ]
+  },
+  {
+    "id": "182",
+    "official_id": "0182",
+    "category": "תמרורים",
+    "question": "היכן יש לעצור על פי הנראה בתמונה?",
+    "answers": [
+      "לפני העמוד שעליו מוצב התמרור.",
+      "לפני קו העצירה וסמוך אליו.",
+      "אין חשיבות למקום העצירה, אך יש לעצור לפני הכניסה לצומת.",
+      "אחרי מעבר החצייה, אבל לפני הצומת."
+    ],
+    "correct_answer": "לפני קו העצירה וסמוך אליו.",
+    "correct_answer_index": 1,
+    "image": "/questions/3182.jpg",
+    "image_id": "3182",
+    "keywords": [
+      "עצור",
+      "תמרור",
+      "עצירה",
+      "צומת",
+      "תמרורים",
+      "חצייה",
+      "כניסה לצומת",
+      "העצירה",
+      "לעצור",
+      "אבל",
+      "אליו",
+      "בתמונה"
+    ]
+  },
+  {
+    "id": "193",
+    "official_id": "0193",
+    "category": "חוקי התנועה",
+    "question": "האם מותר לעצור בדרך עירונית, להעמיד ולהחנות רכב על הכביש או על שולי הדרך?",
+    "answers": [
+      "מותר, ובלבד שהרכב יהיה בהשגחה.",
+      "מותר, כאשר אין איסור בחוק או בתמרור וכשאין הפרעה לתנועה.",
+      "מותר תמיד.",
+      "אסור לחנות בשול בכל מקרה."
+    ],
+    "correct_answer": "מותר, כאשר אין איסור בחוק או בתמרור וכשאין הפרעה לתנועה.",
+    "correct_answer_index": 1,
+    "image": "/questions/3896.jpg",
+    "image_id": "3896",
+    "keywords": [
+      "עצור",
+      "שול",
+      "תמרור",
+      "איסור",
+      "דרך עירונית",
+      "להחנות",
+      "בדרך",
+      "בהשגחה",
+      "בחוק",
+      "בשול",
+      "בתמרור",
+      "הדרך"
+    ]
+  },
+  {
+    "id": "215",
+    "official_id": "0215",
+    "category": "תמרורים",
+    "question": "האם מותר להעמיד רכב שאינו מונית במקום שבו מוצב התמרור?",
+    "answers": [
+      "אסור בכל תנאי.",
+      "מותר, אם מוניות אינן חונות במקום.",
+      "מותר, רק לצורך העלאת נוסעים.",
+      "אסור, פרט לעצירה לשם הורדת נוסעים."
+    ],
+    "correct_answer": "אסור, פרט לעצירה לשם הורדת נוסעים.",
+    "correct_answer_index": 3,
+    "image": "/questions/3215.jpg",
+    "image_id": "3215",
+    "keywords": [
+      "תמרור",
+      "נוסעים",
+      "תמרורים",
+      "עצירה",
+      "במקום",
+      "אינן",
+      "הורדת",
+      "העלאת",
+      "התמרור",
+      "חונות",
+      "להעמיד",
+      "לעצירה"
+    ]
+  },
+  {
+    "id": "244",
+    "official_id": "0244",
+    "category": "חוקי התנועה",
+    "question": "חנייה זוויתית בכביש:",
+    "answers": [
+      "אסורה, פרט לקטנועים ולאופנועים.",
+      "מותרת כאשר יש סימון מיוחד לכך.",
+      "מותרת רק בכביש רחב.",
+      "אסורה, פרט לרכב שאורכו שלושה וחצי מטרים או פחות."
+    ],
+    "correct_answer": "מותרת כאשר יש סימון מיוחד לכך.",
+    "correct_answer_index": 1,
+    "image": null,
+    "image_id": null,
+    "keywords": [
+      "סימון",
+      "חנייה",
+      "אסורה",
+      "בכביש",
+      "מותרת",
+      "פרט",
+      "התנועה",
+      "וחצי",
+      "ולאופנועים",
+      "זוויתית",
+      "חוקי",
+      "כאשר"
+    ]
+  },
+  {
+    "id": "349",
+    "official_id": "0349",
+    "category": "תמרורים",
+    "question": "מה משמעות התמרור?",
+    "answers": [
+      "קצה תחום תחנת מוניות.",
+      "התחלת תחום תחנת מוניות.",
+      "תחנת מוניות. הכניסה לרחוב שבו מוצב התמרור אסורה.",
+      "תחנת מוניות. עצירה וחנייה של כלי רכב אחר אסורה."
+    ],
+    "correct_answer": "קצה תחום תחנת מוניות.",
+    "correct_answer_index": 0,
+    "image": "/questions/3571.jpg",
+    "image_id": "3571",
+    "keywords": [
+      "תמרור",
+      "מוניות",
+      "עצירה",
+      "תחנת",
+      "תמרורים",
+      "חנייה",
+      "אסורה",
+      "התמרור",
+      "תחום",
+      "אחר",
+      "הכניסה",
+      "התחלת"
+    ]
+  },
+  {
+    "id": "355",
+    "official_id": "0355",
+    "category": "תמרורים",
+    "question": "על פי איזה תמרור קיימת תמיד חובת עצירה?",
+    "answers": [
+      "302",
+      "124",
+      "102",
+      "301"
+    ],
+    "correct_answer": "302",
+    "correct_answer_index": 0,
+    "image": "/questions/3355.jpg",
+    "image_id": "3355",
+    "keywords": [
+      "תמרור",
+      "עצירה",
+      "תמרורים",
+      "102",
+      "124",
+      "301",
+      "302",
+      "איזה",
+      "חובת",
+      "קיימת",
+      "תמיד"
+    ]
+  }
+];
+
+export const sourceRefs = [
+  {
+    "source_id": "official-question-15",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0015",
+    "section_title": "תמרורים",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0015: בכביש דו-סטרי שאינו עירוני בצדו הימני מוצב תמרור שלפניך האוסר עצירה: תשובה נכונה: לפי התמרור אסורה העצירה בימין הכביש וכן בשול. קטגוריה: תמרורים"
+  },
+  {
+    "source_id": "official-question-153",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0153",
+    "section_title": "תמרורים",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0153: בדרך שלפניך מוצב התמרור שבתמונה, משמעותו? תשובה נכונה: אסור לנהוג ברכב במהירות גבוהה מ-40 קמ\"ש. קטגוריה: תמרורים"
+  },
+  {
+    "source_id": "official-question-182",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0182",
+    "section_title": "תמרורים",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0182: היכן יש לעצור על פי הנראה בתמונה? תשובה נכונה: לפני קו העצירה וסמוך אליו. קטגוריה: תמרורים"
+  },
+  {
+    "source_id": "official-question-193",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0193",
+    "section_title": "חוקי התנועה",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0193: האם מותר לעצור בדרך עירונית, להעמיד ולהחנות רכב על הכביש או על שולי הדרך? תשובה נכונה: מותר, כאשר אין איסור בחוק או בתמרור וכשאין הפרעה לתנועה. קטגוריה: חוקי התנועה"
+  },
+  {
+    "source_id": "official-question-215",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0215",
+    "section_title": "תמרורים",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0215: האם מותר להעמיד רכב שאינו מונית במקום שבו מוצב התמרור? תשובה נכונה: אסור, פרט לעצירה לשם הורדת נוסעים. קטגוריה: תמרורים"
+  },
+  {
+    "source_id": "official-question-244",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0244",
+    "section_title": "חוקי התנועה",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0244: חנייה זוויתית בכביש: תשובה נכונה: מותרת כאשר יש סימון מיוחד לכך. קטגוריה: חוקי התנועה"
+  },
+  {
+    "source_id": "official-question-349",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0349",
+    "section_title": "תמרורים",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0349: מה משמעות התמרור? תשובה נכונה: קצה תחום תחנת מוניות. קטגוריה: תמרורים"
+  },
+  {
+    "source_id": "official-question-355",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0355",
+    "section_title": "תמרורים",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0355: על פי איזה תמרור קיימת תמיד חובת עצירה? תשובה נכונה: 302 קטגוריה: תמרורים"
+  },
+  {
+    "source_id": "sign-board-202",
+    "parent_source_id": "signs-v1-local",
+    "title": "לוח התמרורים - מאגר תמרורים מקומי",
+    "section": "תמרור 202",
+    "section_title": "סע ישר או שמאלה",
+    "chapter": "",
+    "url": "/signs/202.svg",
+    "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+    "claim_types": [
+      "sign",
+      "road_marking",
+      "traffic_light"
+    ],
+    "text_excerpt": "תמרור 202. הוריה. סע ישר או שמאלה. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. פנית פרסה שמאלה מותרת, אלא אם הדבר נאסר על ידי תמרור אחר. בחירת הנתיבים תהיה על פי תמרור 813 או 926."
+  },
+  {
+    "source_id": "sign-board-203",
+    "parent_source_id": "signs-v1-local",
+    "title": "לוח התמרורים - מאגר תמרורים מקומי",
+    "section": "תמרור 203",
+    "section_title": "סע ישר",
+    "chapter": "",
+    "url": "/signs/203.svg",
+    "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+    "claim_types": [
+      "sign",
+      "road_marking",
+      "traffic_light"
+    ],
+    "text_excerpt": "תמרור 203. הוריה. סע ישר. אם החץ מופיע בכיוון אלכסוני, סע בכיוון החץ. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. פנית פרסה אסורה. בחירת הנתיבים תהיה על פי סימון 813 או 926."
+  },
+  {
+    "source_id": "sign-board-205",
+    "parent_source_id": "signs-v1-local",
+    "title": "לוח התמרורים - מאגר תמרורים מקומי",
+    "section": "תמרור 205",
+    "section_title": "סע שמאלה",
+    "chapter": "",
+    "url": "/signs/205.svg",
+    "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+    "claim_types": [
+      "sign",
+      "road_marking",
+      "traffic_light"
+    ],
+    "text_excerpt": "תמרור 205. הוריה. סע שמאלה. פנה לפני התמרור. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. הוצב התמרור מעל רמזור יחולו הוראות הרמזור על התנועה המותרת על פי התמרור. פנית פרסה שמאלה מותרת, אלא אם הדבר נאסר על ידי תמרור אחר. בחירת הנתיבים תהיה על פי סימון 813 או 926."
+  },
+  {
+    "source_id": "sign-board-207",
+    "parent_source_id": "signs-v1-local",
+    "title": "לוח התמרורים - מאגר תמרורים מקומי",
+    "section": "תמרור 207",
+    "section_title": "סע שמאלה",
+    "chapter": "",
+    "url": "/signs/207.svg",
+    "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+    "claim_types": [
+      "sign",
+      "road_marking",
+      "traffic_light"
+    ],
+    "text_excerpt": "תמרור 207. הוריה. סע שמאלה. פנה אחרי התמרור. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. פנית פרסה שמאלה מותרת, אלא אם הדבר נאסר על ידי תמרור אחר. בחירת הנתיבים תהיה על פי סימון 813 או 926."
+  },
+  {
+    "source_id": "sign-board-208",
+    "parent_source_id": "signs-v1-local",
+    "title": "לוח התמרורים - מאגר תמרורים מקומי",
+    "section": "תמרור 208",
+    "section_title": "סע ימינה או שמאלה",
+    "chapter": "",
+    "url": "/signs/208.svg",
+    "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+    "claim_types": [
+      "sign",
+      "road_marking",
+      "traffic_light"
+    ],
+    "text_excerpt": "תמרור 208. הוריה. סע ימינה או שמאלה. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. פנית פרסה ימינה או שמאלה מותרת, אלא אם הדבר נאסר על ידי תמרור אחר. בחירת הנתיבים תהיה על פי סימון 813 או 926."
+  },
+  {
+    "source_id": "sign-board-209",
+    "parent_source_id": "signs-v1-local",
+    "title": "לוח התמרורים - מאגר תמרורים מקומי",
+    "section": "תמרור 209",
+    "section_title": "סע ישר או בפניית פרסה ימינה, פנית פרסה שמאלה אסורה",
+    "chapter": "",
+    "url": "/signs/209.svg",
+    "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+    "claim_types": [
+      "sign",
+      "road_marking",
+      "traffic_light"
+    ],
+    "text_excerpt": "תמרור 209. הוריה. סע ישר או בפניית פרסה ימינה, פנית פרסה שמאלה אסורה. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. בחירת הנתיבים תהיה על פי סימון 813 או 926."
+  }
+];
+
+<article dir="rtl">
+
+# תמרורי איסור והגבלה
+
+**מטרה:** להבין איך לזהות תמרורי איסור והגבלה, מה בדיוק נאסר או מוגבל, ואיך לפעול נכון ליד תמרורי עצירה, מהירות, חניה ותחנת מוניות.
+
+## הסבר פשוט
+
+- תמרורי איסור והגבלה אומרים לנהג מה אסור לעשות או מה מותר רק עד גבול מסוים, למשל עצירה אסורה או מהירות מרבית מותרת. [`official-question-15`](#source-official-question-15) [`official-question-153`](#source-official-question-153)
+- כשמופיע תמרור עצור, לא מספיק רק להאט: יש חובת עצירה, ואת העצירה מבצעים לפני קו העצירה וסמוך אליו. [`official-question-182`](#source-official-question-182)
+- בתחום תחנת מוניות יש הגבלה מיוחדת: רכב שאינו מונית לא רשאי לעמוד שם, מלבד עצירה לשם הורדת נוסעים, ויש גם תמרור שמציין את קצה התחום הזה. [`official-question-215`](#source-official-question-215) [`official-question-349`](#source-official-question-349)
+
+## כללים שחייבים לזכור
+
+- תמרור האוסר עצירה בצד ימין בכביש דו-סטרי שאינו עירוני אוסר עצירה גם בימין הכביש וגם בשול. [`official-question-15`](#source-official-question-15)
+- כאשר אין איסור בחוק או בתמרור, וכשאין הפרעה לתנועה, מותר בדרך עירונית לעצור, להעמיד ולהחנות על הכביש או על שולי הדרך. [`official-question-193`](#source-official-question-193)
+- תמרור הגבלת מהירות של 40 פירושו שאסור לנהוג במהירות גבוהה מ-40 קמ"ש. [`official-question-153`](#source-official-question-153)
+- חובת עצירה קיימת תמיד לפי תמרור 302. [`official-question-355`](#source-official-question-355)
+- במקום של תחנת מוניות, רכב שאינו מונית אסור בהעמדה שם, פרט לעצירה לשם הורדת נוסעים. [`official-question-215`](#source-official-question-215)
+- חנייה זוויתית בכביש מותרת רק כאשר יש סימון מיוחד לכך. [`official-question-244`](#source-official-question-244)
+
+## צעדי החלטה
+
+1. זהה קודם אם התמרור אוסר פעולה לגמרי או רק מגביל אותה, למשל עצירה אסורה לעומת מהירות מרבית. [`official-question-15`](#source-official-question-15) [`official-question-153`](#source-official-question-153)
+2. בדוק על איזה צד או תחום חל האיסור, למשל בצד שבו הוצב התמרור או בתחום תחנת מוניות. [`official-question-15`](#source-official-question-15) [`official-question-215`](#source-official-question-215) [`official-question-349`](#source-official-question-349)
+3. אם מדובר בתמרור עצור, עצור לפני קו העצירה וסמוך אליו. [`official-question-182`](#source-official-question-182)
+4. אם מדובר בהגבלת מהירות, ודא שאינך עובר את המספר הרשום בתמרור. [`official-question-153`](#source-official-question-153)
+5. לפני עצירה או חניה בעיר, ודא שאין איסור בחוק או בתמרור ושאינך מפריע לתנועה. [`official-question-193`](#source-official-question-193)
+6. אם המקום מסומן לתחנת מוניות, זכור שרכב שאינו מונית לא עומד שם, ורק הורדת נוסעים מותרת. [`official-question-215`](#source-official-question-215)
+
+## תרחיש לדוגמה
+
+אתה נוסע בדרך עירונית ורוצה לעצור בצד. קודם אתה בודק אם יש תמרור איסור עצירה או תחנת מוניות. אם אין איסור ואין הפרעה לתנועה, מותר לעצור. אם יש תמרור תחנת מוניות ואתה לא מונית, אסור להעמיד את הרכב שם, ורק עצירה לשם הורדת נוסעים מותרת. [`official-question-193`](#source-official-question-193) [`official-question-215`](#source-official-question-215)
+
+## מלכודת נפוצה
+
+טעות נפוצה היא לחשוב שתמרור איסור עצירה חל רק על הכביש עצמו. בשאלה הרשמית הודגש שבמקרה המתואר האיסור חל גם על השול. [`official-question-15`](#source-official-question-15)
+
+## תמרורים קשורים
+
+- **202** - סע ישר או שמאלה [`sign-board-202`](#source-sign-board-202)
+- **203** - סע ישר [`sign-board-203`](#source-sign-board-203)
+- **205** - סע שמאלה [`sign-board-205`](#source-sign-board-205)
+- **207** - סע שמאלה [`sign-board-207`](#source-sign-board-207)
+- **208** - סע ימינה או שמאלה [`sign-board-208`](#source-sign-board-208)
+- **209** - סע ישר או בפניית פרסה ימינה, פנית פרסה שמאלה אסורה [`sign-board-209`](#source-sign-board-209)
+
+## המחשה אינטראקטיבית
+
+- סוג: `svg_scene_with_click_reveal`
+- תרחיש: רחוב עירוני פשוט עם שפת כביש ימנית, קו עצירה לפני צומת, אזור תחנת מוניות, ותמרור מהירות 40.
+- משימה: הלומד לוחץ על כל תמרור או סימון ומקבל תווית קצרה: מה אסור, מה מותר, והיכן בדיוק עוצרים או חונים.
+
+```json
+{
+  "type": "svg_scene_with_click_reveal",
+  "scenario": "רחוב עירוני פשוט עם שפת כביש ימנית, קו עצירה לפני צומת, אזור תחנת מוניות, ותמרור מהירות 40.",
+  "task": "הלומד לוחץ על כל תמרור או סימון ומקבל תווית קצרה: מה אסור, מה מותר, והיכן בדיוק עוצרים או חונים.",
+  "objects": [
+    {
+      "kind": "road",
+      "x": 0,
+      "y": 180,
+      "width": 800,
+      "height": 180
+    },
+    {
+      "kind": "stop_line",
+      "x": 520,
+      "y": 210,
+      "width": 12,
+      "height": 120
+    },
+    {
+      "kind": "sign_circle_speed",
+      "x": 180,
+      "y": 120,
+      "value": "40"
+    },
+    {
+      "kind": "sign_no_stopping",
+      "x": 80,
+      "y": 120
+    },
+    {
+      "kind": "taxi_zone_sign",
+      "x": 320,
+      "y": 120
+    },
+    {
+      "kind": "taxi_zone_end_sign",
+      "x": 430,
+      "y": 120
+    },
+    {
+      "kind": "stop_sign",
+      "x": 560,
+      "y": 120,
+      "label": "302"
+    },
+    {
+      "kind": "car",
+      "x": 470,
+      "y": 250,
+      "direction": "right"
+    }
+  ],
+  "animation_steps": [
+    {
+      "step": 1,
+      "action": "highlight",
+      "target": "sign_no_stopping",
+      "effect": "צובע את שפת הכביש והשול הימני באדום שקוף"
+    },
+    {
+      "step": 2,
+      "action": "highlight",
+      "target": "sign_circle_speed",
+      "effect": "מופיעה תווית: אסור מעל 40 קמ\"ש"
+    },
+    {
+      "step": 3,
+      "action": "highlight",
+      "target": "taxi_zone_sign",
+      "effect": "מופיעה תווית: לא למונית? אסור להעמיד, מותר רק להוריד נוסעים"
+    },
+    {
+      "step": 4,
+      "action": "highlight",
+      "target": "taxi_zone_end_sign",
+      "effect": "מופיעה תווית: קצה תחום תחנת מוניות"
+    },
+    {
+      "step": 5,
+      "action": "move",
+      "target": "car",
+      "effect": "הרכב מתקדם עד לפני קו העצירה ונעצר סמוך אליו"
+    }
+  ]
+}
+```
+
+## שאלות רשמיות לתרגול
+
+### שאלה 0015
+
+![תמונה לשאלה 15](/questions/3015.jpg)
+
+בכביש דו-סטרי שאינו עירוני בצדו הימני מוצב תמרור שלפניך האוסר עצירה: [`official-question-15`](#source-official-question-15)
+
+1. לפי התמרור אסורה העצירה בימין הכביש וכן בשול.
+2. האיסור שבתמרור חל רק על עצירה בכביש.
+3. האיסור חל רק על עצירה בשול.
+4. התמרור אוסר עצירה בשני צדי הכביש.
+
+<details>
+<summary>תשובה נכונה</summary>
+
+לפי התמרור אסורה העצירה בימין הכביש וכן בשול.
+
+</details>
+
+### שאלה 0153
+
+![תמונה לשאלה 153](/questions/3153.jpg)
+
+בדרך שלפניך מוצב התמרור שבתמונה, משמעותו? [`official-question-153`](#source-official-question-153)
+
+1. זו הגבלת מהירות המיועדת לרכב דו-גלגלי ולעגלת יד.
+2. זו הגבלת מהירות המיועדת לרכב ציבורי בלבד.
+3. אסור לנהוג ברכב במהירות הנמוכה מ - 40 קמ"ש.
+4. אסור לנהוג ברכב במהירות גבוהה מ-40 קמ"ש.
+
+<details>
+<summary>תשובה נכונה</summary>
+
+אסור לנהוג ברכב במהירות גבוהה מ-40 קמ"ש.
+
+</details>
+
+### שאלה 0182
+
+![תמונה לשאלה 182](/questions/3182.jpg)
+
+היכן יש לעצור על פי הנראה בתמונה? [`official-question-182`](#source-official-question-182)
+
+1. לפני העמוד שעליו מוצב התמרור.
+2. לפני קו העצירה וסמוך אליו.
+3. אין חשיבות למקום העצירה, אך יש לעצור לפני הכניסה לצומת.
+4. אחרי מעבר החצייה, אבל לפני הצומת.
+
+<details>
+<summary>תשובה נכונה</summary>
+
+לפני קו העצירה וסמוך אליו.
+
+</details>
+
+### שאלה 0193
+
+![תמונה לשאלה 193](/questions/3896.jpg)
+
+האם מותר לעצור בדרך עירונית, להעמיד ולהחנות רכב על הכביש או על שולי הדרך? [`official-question-193`](#source-official-question-193)
+
+1. מותר, ובלבד שהרכב יהיה בהשגחה.
+2. מותר, כאשר אין איסור בחוק או בתמרור וכשאין הפרעה לתנועה.
+3. מותר תמיד.
+4. אסור לחנות בשול בכל מקרה.
+
+<details>
+<summary>תשובה נכונה</summary>
+
+מותר, כאשר אין איסור בחוק או בתמרור וכשאין הפרעה לתנועה.
+
+</details>
+
+### שאלה 0215
+
+![תמונה לשאלה 215](/questions/3215.jpg)
+
+האם מותר להעמיד רכב שאינו מונית במקום שבו מוצב התמרור? [`official-question-215`](#source-official-question-215)
+
+1. אסור בכל תנאי.
+2. מותר, אם מוניות אינן חונות במקום.
+3. מותר, רק לצורך העלאת נוסעים.
+4. אסור, פרט לעצירה לשם הורדת נוסעים.
+
+<details>
+<summary>תשובה נכונה</summary>
+
+אסור, פרט לעצירה לשם הורדת נוסעים.
+
+</details>
+
+### שאלה 0244
+
+חנייה זוויתית בכביש: [`official-question-244`](#source-official-question-244)
+
+1. אסורה, פרט לקטנועים ולאופנועים.
+2. מותרת כאשר יש סימון מיוחד לכך.
+3. מותרת רק בכביש רחב.
+4. אסורה, פרט לרכב שאורכו שלושה וחצי מטרים או פחות.
+
+<details>
+<summary>תשובה נכונה</summary>
+
+מותרת כאשר יש סימון מיוחד לכך.
+
+</details>
+
+### שאלה 0349
+
+![תמונה לשאלה 349](/questions/3571.jpg)
+
+מה משמעות התמרור? [`official-question-349`](#source-official-question-349)
+
+1. קצה תחום תחנת מוניות.
+2. התחלת תחום תחנת מוניות.
+3. תחנת מוניות. הכניסה לרחוב שבו מוצב התמרור אסורה.
+4. תחנת מוניות. עצירה וחנייה של כלי רכב אחר אסורה.
+
+<details>
+<summary>תשובה נכונה</summary>
+
+קצה תחום תחנת מוניות.
+
+</details>
+
+### שאלה 0355
+
+![תמונה לשאלה 355](/questions/3355.jpg)
+
+על פי איזה תמרור קיימת תמיד חובת עצירה? [`official-question-355`](#source-official-question-355)
+
+1. 302
+2. 124
+3. 102
+4. 301
+
+<details>
+<summary>תשובה נכונה</summary>
+
+302
+
+</details>
+
+## טענות מקור
+
+- בכביש דו-סטרי שאינו עירוני, תמרור האוסר עצירה בצד ימין אוסר עצירה בימין הכביש וכן בשול. [`official-question-15`](#source-official-question-15) _legal_
+- תמרור הגבלת מהירות 40 אוסר נהיגה במהירות גבוהה מ-40 קמ"ש. [`official-question-153`](#source-official-question-153) _numeric_
+- על פי הנראה בשאלה הרשמית, יש לעצור לפני קו העצירה וסמוך אליו. [`official-question-182`](#source-official-question-182) _obligation_
+- בדרך עירונית מותר לעצור, להעמיד ולהחנות רכב על הכביש או על שולי הדרך כאשר אין איסור בחוק או בתמרור וכשאין הפרעה לתנועה. [`official-question-193`](#source-official-question-193) _legal_
+- במקום שבו מוצב תמרור תחנת מוניות, רכב שאינו מונית אסור בהעמדה שם, פרט לעצירה לשם הורדת נוסעים. [`official-question-215`](#source-official-question-215) _legal_
+- חנייה זוויתית בכביש מותרת כאשר יש סימון מיוחד לכך. [`official-question-244`](#source-official-question-244) _legal_
+- יש תמרור שמשמעותו קצה תחום תחנת מוניות. [`official-question-349`](#source-official-question-349) _explanatory_
+- תמיד קיימת חובת עצירה לפי תמרור 302. [`official-question-355`](#source-official-question-355) _obligation_
+- בתמרור 203 פנית פרסה אסורה. [`sign-board-203`](#source-sign-board-203) _legal_
+- בתמרור 209 פנית פרסה שמאלה אסורה. [`sign-board-209`](#source-sign-board-209) _legal_
+
+## מקורות
+
+- <a id="source-official-question-15"></a>`official-question-15` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0015 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0015: בכביש דו-סטרי שאינו עירוני בצדו הימני מוצב תמרור שלפניך האוסר עצירה: תשובה נכונה: לפי התמרור אסורה העצירה בימין הכביש וכן בשול. קטגוריה: תמרורים
+- <a id="source-official-question-153"></a>`official-question-153` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0153 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0153: בדרך שלפניך מוצב התמרור שבתמונה, משמעותו? תשובה נכונה: אסור לנהוג ברכב במהירות גבוהה מ-40 קמ"ש. קטגוריה: תמרורים
+- <a id="source-official-question-182"></a>`official-question-182` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0182 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0182: היכן יש לעצור על פי הנראה בתמונה? תשובה נכונה: לפני קו העצירה וסמוך אליו. קטגוריה: תמרורים
+- <a id="source-official-question-193"></a>`official-question-193` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0193 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0193: האם מותר לעצור בדרך עירונית, להעמיד ולהחנות רכב על הכביש או על שולי הדרך? תשובה נכונה: מותר, כאשר אין איסור בחוק או בתמרור וכשאין הפרעה לתנועה. קטגוריה: חוקי התנועה
+- <a id="source-official-question-215"></a>`official-question-215` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0215 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0215: האם מותר להעמיד רכב שאינו מונית במקום שבו מוצב התמרור? תשובה נכונה: אסור, פרט לעצירה לשם הורדת נוסעים. קטגוריה: תמרורים
+- <a id="source-official-question-244"></a>`official-question-244` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0244 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0244: חנייה זוויתית בכביש: תשובה נכונה: מותרת כאשר יש סימון מיוחד לכך. קטגוריה: חוקי התנועה
+- <a id="source-official-question-349"></a>`official-question-349` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0349 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0349: מה משמעות התמרור? תשובה נכונה: קצה תחום תחנת מוניות. קטגוריה: תמרורים
+- <a id="source-official-question-355"></a>`official-question-355` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0355 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0355: על פי איזה תמרור קיימת תמיד חובת עצירה? תשובה נכונה: 302 קטגוריה: תמרורים
+- <a id="source-sign-board-202"></a>`sign-board-202` - לוח התמרורים - מאגר תמרורים מקומי - סעיף תמרור 202 [קישור](/signs/202.svg)
+  תמרור 202. הוריה. סע ישר או שמאלה. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. פנית פרסה שמאלה מותרת, אלא אם הדבר נאסר על ידי תמרור אחר. בחירת הנתיבים תהיה על פי תמרור 813 או 926.
+- <a id="source-sign-board-203"></a>`sign-board-203` - לוח התמרורים - מאגר תמרורים מקומי - סעיף תמרור 203 [קישור](/signs/203.svg)
+  תמרור 203. הוריה. סע ישר. אם החץ מופיע בכיוון אלכסוני, סע בכיוון החץ. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. פנית פרסה אסורה. בחירת הנתיבים תהיה על פי סימון 813 או 926.
+- <a id="source-sign-board-205"></a>`sign-board-205` - לוח התמרורים - מאגר תמרורים מקומי - סעיף תמרור 205 [קישור](/signs/205.svg)
+  תמרור 205. הוריה. סע שמאלה. פנה לפני התמרור. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. הוצב התמרור מעל רמזור יחולו הוראות הרמזור על התנועה המותרת על פי התמרור. פנית פרסה שמאלה מותרת, אלא אם הדבר נאסר על ידי תמרור אחר. בחירת הנתיבים תהיה על פי סימון 813 או 926.
+- <a id="source-sign-board-207"></a>`sign-board-207` - לוח התמרורים - מאגר תמרורים מקומי - סעיף תמרור 207 [קישור](/signs/207.svg)
+  תמרור 207. הוריה. סע שמאלה. פנה אחרי התמרור. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. פנית פרסה שמאלה מותרת, אלא אם הדבר נאסר על ידי תמרור אחר. בחירת הנתיבים תהיה על פי סימון 813 או 926.
+- <a id="source-sign-board-208"></a>`sign-board-208` - לוח התמרורים - מאגר תמרורים מקומי - סעיף תמרור 208 [קישור](/signs/208.svg)
+  תמרור 208. הוריה. סע ימינה או שמאלה. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. פנית פרסה ימינה או שמאלה מותרת, אלא אם הדבר נאסר על ידי תמרור אחר. בחירת הנתיבים תהיה על פי סימון 813 או 926.
+- <a id="source-sign-board-209"></a>`sign-board-209` - לוח התמרורים - מאגר תמרורים מקומי - סעיף תמרור 209 [קישור](/signs/209.svg)
+  תמרור 209. הוריה. סע ישר או בפניית פרסה ימינה, פנית פרסה שמאלה אסורה. חץ בצבע צהוב מורה על כיוון הנסיעה לתחבורה ציבורית כמפורט בתמרור 501. בחירת הנתיבים תהיה על פי סימון 813 או 926.
+
+
+</article>

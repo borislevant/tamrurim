@@ -1,0 +1,391 @@
+{
+  "lesson_id": "right-side-lane-discipline",
+  "title": "נסיעה בצד ימין ושימוש בנתיבים",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:11:53.450Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-101",
+    "official-question-107",
+    "official-question-108",
+    "official-question-110",
+    "official-question-80",
+    "official-question-85",
+    "official-question-89",
+    "official-question-90",
+    "traffic-regs-1-part-10",
+    "traffic-regs-1-part-7",
+    "traffic-regs-35",
+    "traffic-regs-36",
+    "traffic-regs-40",
+    "traffic-regs-43",
+    "traffic-regs-44",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-60",
+    "traffic-regs-64-part-1",
+    "traffic-regs-72-part-1"
+  ],
+  "official_question_ids": [
+    "80",
+    "85",
+    "89",
+    "90",
+    "101",
+    "107",
+    "108",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "118",
+    "119",
+    "124",
+    "126",
+    "140",
+    "257",
+    "626",
+    "726",
+    "727",
+    "728",
+    "729",
+    "753",
+    "754",
+    "755",
+    "756",
+    "762",
+    "784",
+    "790",
+    "826",
+    "828",
+    "829",
+    "885",
+    "887",
+    "899",
+    "944",
+    "949",
+    "955",
+    "956",
+    "1318",
+    "1493",
+    "1718",
+    "1780",
+    "1781"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין היכן חייבים לנסוע בצד ימין, מהו נתיב, מתי מותר לסטות מנתיב, ואיך בוחרים נתיב נכון במיוחד בפנייה ימינה ובמעבר ליד הפרדה או מכשול.",
+    "plain_explanation": [
+      {
+        "text": "בדרך כלל נוהגים ככל האפשר בצד הימני הקיצוני של הכביש, וגם בתוך הנתיב שומרים על הצד הימני שלו, בכפוף להוראות הדרך והסימון.",
+        "source_ids": [
+          "traffic-regs-35"
+        ]
+      },
+      {
+        "text": "נתיב הוא חלק מרוחב הכביש שמספיק לתנועת טור אחד של כלי רכב, גם אם הוא לא מסומן בצבע על הכביש.",
+        "source_ids": [
+          "traffic-regs-1-part-10"
+        ]
+      },
+      {
+        "text": "בדרך מחולקת או כשיש קו הפרדה רצוף, נוסעים בצד הימני של ההפרדה או הקו, ולא עוברים לצד השני אלא אם התקנות מתירות זאת.",
+        "source_ids": [
+          "traffic-regs-36"
+        ]
+      },
+      {
+        "text": "בפנייה ימינה בוחרים את הנתיב הימני שממנו מותר לפנות, ונכנסים לנתיב הימני בכביש שאליו נכנסים, בלי להפריע ובלי לסכן.",
+        "source_ids": [
+          "official-question-107",
+          "traffic-regs-36",
+          "traffic-regs-40"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "יש להשתמש ככל האפשר בצדו הימני הקיצוני של הכביש, גם בכביש חד-סטרי.",
+        "source_ids": [
+          "traffic-regs-35"
+        ]
+      },
+      {
+        "text": "בכביש המחולק על ידי קו הפרדה רצוף נוסעים מצדו הימני של הקו.",
+        "source_ids": [
+          "traffic-regs-36"
+        ]
+      },
+      {
+        "text": "אסור לסטות מנתיב אם הסטייה עלולה לגרום להפרעה או לסיכון.",
+        "source_ids": [
+          "traffic-regs-40"
+        ]
+      },
+      {
+        "text": "בכביש שאינו חד-סטרי ובו שלושה או חמישה נתיבים, הנתיב המרכזי אינו לנסיעה רגילה אלא רק במקרים שהותרו בתקנה.",
+        "source_ids": [
+          "traffic-regs-40"
+        ]
+      },
+      {
+        "text": "פנייה ימינה נעשית מהנתיב הימני לנתיב הימני, במהירות סבירה וללא הפרעה או סיכון.",
+        "source_ids": [
+          "official-question-107"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה אם הדרך דו-סטרית, חד-סטרית, מחולקת בשטח הפרדה או מסומנת בקו הפרדה רצוף.",
+        "source_ids": [
+          "traffic-regs-1-part-7",
+          "traffic-regs-36"
+        ]
+      },
+      {
+        "text": "בדוק מהו הנתיב שלך ומה מותר ממנו לפי הסימון על הכביש או החצים המובילים לצומת.",
+        "source_ids": [
+          "traffic-regs-1-part-10",
+          "traffic-regs-36"
+        ]
+      },
+      {
+        "text": "אם אין צורך בעקיפה או בפנייה שמאלה, הישאר ככל האפשר בימין הכביש או בנתיב הימני המתאים.",
+        "source_ids": [
+          "traffic-regs-35",
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "לפני מעבר לנתיב אחר, ודא שהמעבר לא יגרום להפרעה או לסיכון, ואז אותת לסטייה או לפנייה.",
+        "source_ids": [
+          "traffic-regs-40",
+          "traffic-regs-60"
+        ]
+      },
+      {
+        "text": "בפנייה ימינה, היכנס מהנתיב הימני לנתיב הימני, אלא אם הסימון או התמרור מורים אחרת.",
+        "source_ids": [
+          "official-question-107",
+          "traffic-regs-36"
+        ]
+      },
+      {
+        "text": "אם יש מבנה, עמוד או שטח סגור לפניך, עבור בדרך דו-סטרית מימין; בכביש חד-סטרי אפשר מימין או משמאל, אלא אם סומן אחרת.",
+        "source_ids": [
+          "official-question-89",
+          "official-question-90"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לצומת בנתיב הימני ורוצה לפנות ימינה. אם הסימון מתיר זאת, תבצע את הפנייה מהנתיב הימני ותיכנס לנתיב הימני בכביש שאליו אתה נכנס, בלי לגלוש לנתיב אחר ובלי להפריע לתנועה.",
+      "source_ids": [
+        "official-question-107",
+        "official-question-108"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם הכביש רחב או שיש כמה נתיבים, מותר לבחור כל נתיב שנוח. בפועל צריך להישאר ככל האפשר בימין, לציית לחצים ולסימון, ולא לסטות אם יש בכך הפרעה או סיכון.",
+      "source_ids": [
+        "traffic-regs-35",
+        "traffic-regs-36",
+        "traffic-regs-40"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "80",
+      "85",
+      "89",
+      "90",
+      "101",
+      "107",
+      "108",
+      "110"
+    ],
+    "claims": [
+      {
+        "text": "נוהג רכב ישתמש ככל האפשר בצדו הימני הקיצוני של הכביש, אף בכביש חד-סטרי.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-35"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נתיב יכול להיות מסומן או לא מסומן, כל עוד הוא חלק מרוחב הכביש המספיק לתנועת טור אחד של כלי רכב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-10"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך המחולקת על ידי שטח הפרדה יש להשתמש בצד שמימין לשטח ההפרדה ולא לעבור אותו, אלא אם הותר הדבר על פי תמרור ובמקום שהותר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-36"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש המחולק על ידי קו הפרדה רצוף יש להשתמש בצד שמימין לקו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-36"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-40"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש שאינו חד-סטרי המחולק לשלושה או לחמישה נתיבים, מותר לנהוג בנתיב המרכזי רק לצורך עקיפה, הכנה לפנייה שמאלה, או אם הנתיב יוחד בתמרור לכיוון הנסיעה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-40"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בפנייה ימינה האופן הנכון הוא לנהוג במהירות סבירה, ללא הפרעה או סיכון, מהנתיב הימני לנתיב הימני בכביש שאליו נכנסים.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-107"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר חצים סומנו בנתיבים המובילים לצומת, אין להיכנס לצומת, לעבור בו או לצאת ממנו אלא בכיוון החץ שסומן בנתיב שממנו נכנס הנהג לצומת.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-36"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש דו-סטרי, אם יש מבנה, עמוד או שטח סגור מולך, יש לעבור את המקום מצדו הימני אלא אם סומן אחרת.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-89"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש חד-סטרי, אם יש מבנה, עמוד או שטח סגור מולך, מותר לעבור את המקום מצדו הימני או מצדו השמאלי, אלא אם סומן אחרת.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-90"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "באיורי מבחן חשוב לזהות נכון מהו נתיב; בשאלה הרשמית נתיב סומן במספר 6.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-101"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בצומת מתומרר ומסומן, ייתכן שפנייה ימינה תהיה מותרת רק מנתיב מסוים לנתיב מסוים, למשל מנתיב 7 לנתיב 6 בלבד.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-108"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_lane_choice_diagram",
+      "scenario": "תרשים עליון של כביש דו-סטרי המתקרב לצומת, עם שני נתיבים בכיוון הנסיעה, קו הפרדה רצוף במקטע אחד, ולאחר מכן צומת עם חץ ימינה בנתיב הימני בלבד. בצד נוסף יוצג גם כביש חד-סטרי עם אי תנועה קטן במרכז.",
+      "task": "הלומד לוחץ על הנתיב הנכון לנסיעה רגילה, אחר כך על הנתיב הנכון לפנייה ימינה, ואז על הצד הנכון לעבור בו ליד מכשול בדו-סטרי ובחד-סטרי.",
+      "objects": [
+        {
+          "kind": "road",
+          "id": "main_road_dual_direction",
+          "lanes_with_direction": 2
+        },
+        {
+          "kind": "divider",
+          "id": "solid_center_line",
+          "style": "solid"
+        },
+        {
+          "kind": "intersection",
+          "id": "t_junction"
+        },
+        {
+          "kind": "lane_arrow",
+          "id": "right_lane_right_turn_only",
+          "direction": "right"
+        },
+        {
+          "kind": "lane_arrow",
+          "id": "left_lane_straight_only",
+          "direction": "straight"
+        },
+        {
+          "kind": "vehicle",
+          "id": "student_car",
+          "start_lane": "right_lane"
+        },
+        {
+          "kind": "obstacle",
+          "id": "traffic_island",
+          "road_type_variants": [
+            "two_way",
+            "one_way"
+          ]
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "right_edge_of_road",
+          "label": "נסיעה רגילה: ככל האפשר בימין"
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "right_lane_right_turn_only",
+          "label": "פנייה ימינה: מהנתיב הימני"
+        },
+        {
+          "step": 3,
+          "action": "move",
+          "target": "student_car",
+          "path": "right_lane_to_right_lane_after_turn",
+          "label": "כניסה לנתיב הימני"
+        },
+        {
+          "step": 4,
+          "action": "highlight",
+          "target": "solid_center_line",
+          "label": "נשארים מימין לקו ההפרדה"
+        },
+        {
+          "step": 5,
+          "action": "toggle_variant",
+          "target": "traffic_island",
+          "label": "בדו-סטרי עוברים מימין; בחד-סטרי אפשר מימין או משמאל אם לא סומן אחרת"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,870 @@
+{
+  "version": 1,
+  "lesson_id": "brakes",
+  "title": "בלמים ונורות אזהרה",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "subject_id": "vehicle_safe_operation",
+  "subtopic_id": "brakes",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:48:54.711Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-689",
+        "message": "supported\nהמקור מציין במפורש שתפקידו העיקרי של בלם עזר (חנייה) הוא \"למנוע תזוזה של הרכב בעת חנייתו\", בדיוק כפי שבטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-692",
+        "message": "supported\n\nהמקור מצטט במפורש: אם בלם השירות אינו פועל, \"תנסה לבלום בעזרת בלם עזר (חנייה)\", וזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-732",
+        "message": "supported\nהמקור מצטט בדיוק את אותה ההנחיה: לפני התחלת הנסיעה יש לוודא שבלם העזר מופעל ולכוון את מושב הנהג."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-737",
+        "message": "supported\nהמקור תומך במדויק בטענה: ברכב אוטומטי חונה יש לשלב ל־P ולהפעיל את בלם העזר."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-741",
+        "message": "supported\nהמקור מציין במפורש שלצורך התנעת רכב אוטומטי יש לוודא שבלם העזר מופעל ושידית ההילוכים במצב P או N."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-740",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: יש להאט לסירוגין בעזרת בלם הרגל ולשלב להילוך נמוך בהתאם לשיפוע הדרך בנסיעה במורד תלול ומתמשך ברכב אוטומטי."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-841",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: יש לנהוג בהילוך מתאים (נמוך) ולהמעיט בשימוש בבלמים כדי לצמצם את סכנת אבדן הבלמים בדרך הררית."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-817",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: שמירת רווח מתאים מפחיתה את שחיקת הבלמים ומקטינה את צריכת הדלק של המנוע."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-324-part-1",
+        "message": "supported\nהמקור מגדיר במפורש: „בלמי שירות – מערכת בלמים הפועלת על כל גלגלי הרכב“, ולכן הטענה נתמכת במלואה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "traffic-regs-324-part-1",
+        "message": "supported\nהמקור מגדיר במפורש כי „בלמי עזר” מאפשרים „החזקתו במצב בלימה בכל דרך ובכל שיפוע גם בשעת חניה”."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 10,
+        "source_id": "traffic-regs-325",
+        "message": "supported\nהמקור מצטט במפורש: \"ברכב מנועי יותקנו בלמי שירות ובלמי עזר שיהיו תקינים בכל עת\", בדיוק כנוסח הטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 11,
+        "source_id": "traffic-regs-329-part-1",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה, כולל סוגי הרכב, מגבלת 2,200 ק״ג, והחובה להתקין מערכת כפולה של בלמי שירות ומכשיר אזהרה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-689",
+    "official-question-692",
+    "official-question-732",
+    "official-question-737",
+    "official-question-740",
+    "official-question-741",
+    "official-question-817",
+    "official-question-841",
+    "traffic-regs-1-part-1",
+    "traffic-regs-28",
+    "traffic-regs-319",
+    "traffic-regs-324-part-1",
+    "traffic-regs-324-part-2",
+    "traffic-regs-325",
+    "traffic-regs-329-part-1",
+    "traffic-regs-330",
+    "traffic-regs-331",
+    "traffic-regs-333",
+    "traffic-regs-39טז-part-1",
+    "traffic-regs-74-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-689",
+    "official-question-692",
+    "official-question-732",
+    "official-question-737",
+    "official-question-740",
+    "official-question-741",
+    "official-question-817",
+    "official-question-841",
+    "traffic-regs-74-part-1",
+    "traffic-regs-324-part-1",
+    "traffic-regs-325",
+    "traffic-regs-329-part-1"
+  ],
+  "official_question_ids": [
+    "689",
+    "692",
+    "732",
+    "737",
+    "740",
+    "741",
+    "817",
+    "841"
+  ],
+  "goal": "להבין את תפקיד בלמי השירות ובלם העזר, כיצד לאבטח רכב לפני נסיעה ובחניה, כיצד לנהוג כשבלם השירות אינו פועל, ומה המשמעות הבטיחותית של נורת אזהרה הקשורה לבלמים.",
+  "plain_explanation": [
+    {
+      "text": "בלם עזר (חנייה) נועד בעיקר למנוע מהרכב לזוז בזמן חניה ולאבטח אותו מפני תזוזה.",
+      "source_ids": [
+        "official-question-689",
+        "traffic-regs-74-part-1"
+      ]
+    },
+    {
+      "text": "בלמי השירות הם מערכת הבלימה הרגילה של הרכב, והם פועלים על כל גלגלי הרכב.",
+      "source_ids": [
+        "traffic-regs-324-part-1"
+      ]
+    },
+    {
+      "text": "ברכב עם תיבה אוטומטית, לפני התנעה ובחניה חשוב לשלב נכון את ידית ההילוכים ולהפעיל את בלם העזר.",
+      "source_ids": [
+        "official-question-737",
+        "official-question-741",
+        "official-question-732"
+      ]
+    },
+    {
+      "text": "בירידה תלולה או בדרך הררית לא נשענים רק על הבלמים: משתמשים בהילוך נמוך וממעטים בשימוש בבלמים כדי לצמצם סכנת אבדן בלמים.",
+      "source_ids": [
+        "official-question-740",
+        "official-question-841"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "לא משאירים רכב חונה או עומד בלי שננקטו אמצעי זהירות שיבטיחו שהרכב לא יזוז בהעדר נהג.",
+      "source_ids": [
+        "traffic-regs-74-part-1"
+      ]
+    },
+    {
+      "text": "כשמשאירים רכב בלי השגחה, יש להפסיק את פעולת המנוע ומנגנון ההדלקה, להוציא את מפתח ההצתה ולהפעיל את הבלמים המיועדים לבלימת קבע.",
+      "source_ids": [
+        "traffic-regs-74-part-1"
+      ]
+    },
+    {
+      "text": "לפני תחילת נסיעה יש לוודא שבלם עזר (חנייה) מופעל ולכוון את מושב הנהג.",
+      "source_ids": [
+        "official-question-732"
+      ]
+    },
+    {
+      "text": "ברכב אוטומטי, להתנעה יש לוודא שבלם העזר מופעל וידית ההילוכים במצב P או N.",
+      "source_ids": [
+        "official-question-741"
+      ]
+    },
+    {
+      "text": "ברכב אוטומטי חונה, מאבטחים את הרכב על ידי שילוב ל-P והפעלת בלם העזר.",
+      "source_ids": [
+        "official-question-737"
+      ]
+    },
+    {
+      "text": "אם בלם השירות אינו פועל, יש לנסות לבלום בעזרת בלם עזר (חנייה).",
+      "source_ids": [
+        "official-question-692"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "נכנסת לרכב? קודם ודא שבלם העזר מופעל וכוון את מושב הנהג.",
+      "source_ids": [
+        "official-question-732"
+      ]
+    },
+    {
+      "text": "ברכב אוטומטי לפני התנעה, ודא שידית ההילוכים ב-P או ב-N ושבלם העזר מופעל.",
+      "source_ids": [
+        "official-question-741"
+      ]
+    },
+    {
+      "text": "כשאתה מחנה רכב אוטומטי, שלב ל-P והפעל את בלם העזר.",
+      "source_ids": [
+        "official-question-737"
+      ]
+    },
+    {
+      "text": "אם אתה עוזב את הרכב בלי השגחה, כבה מנוע והדלקה, הוצא מפתח הצתה והפעל את הבלמים המיועדים לבלימת קבע.",
+      "source_ids": [
+        "traffic-regs-74-part-1"
+      ]
+    },
+    {
+      "text": "במורד תלול ומתמשך, שלב להילוך נמוך בהתאם לשיפוע והאט לסירוגין בעזרת בלם הרגל.",
+      "source_ids": [
+        "official-question-740"
+      ]
+    },
+    {
+      "text": "אם בלם הרגל אינו פועל, נסה לבלום בעזרת בלם העזר.",
+      "source_ids": [
+        "official-question-692"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מסיים נסיעה ברכב אוטומטי ומחנה ברחוב. כדי לאבטח את הרכב, שלב את ידית ההילוכים ל-P והפעל את בלם העזר. אם אתה משאיר את הרכב בלי השגחה, כבה את המנוע, הפסק את ההדלקה, הוצא את מפתח ההצתה והפעל את הבלמים המיועדים לבלימת קבע.",
+    "source_ids": [
+      "official-question-737",
+      "traffic-regs-74-part-1"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שבלם העזר נועד לחזק את בלם הרגל בנסיעה רגילה. לפי השאלות הרשמיות, תפקידו העיקרי הוא למנוע תזוזה של הרכב בעת חניה; רק אם בלם השירות אינו פועל, מנסים לבלום בעזרתו.",
+    "source_ids": [
+      "official-question-689",
+      "official-question-692"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "תפקידו העיקרי של בלם עזר (חנייה) הוא למנוע תזוזה של הרכב בעת חנייתו.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-689"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם בלם השירות (בלם הרגל) אינו פועל, יש לנסות לבלום בעזרת בלם עזר (חנייה).",
+      "type": "safety",
+      "source_ids": [
+        "official-question-692"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לפני התחלת הנסיעה יש לוודא כי בלם עזר (חנייה) מופעל ולכוון את מושב הנהג.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-732"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב אוטומטי חונה, מאבטחים את הרכב על ידי שילוב ידית ההילוכים ל-P והפעלת בלם העזר.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-737"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב אוטומטי, להתנעה יש לוודא שבלם העזר מופעל ושידית ההילוכים במצב P או N.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-741"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בנסיעה במורד תלול ומתמשך ברכב אוטומטי יש להאט לסירוגין בעזרת בלם הרגל ולשלב להילוך נמוך בהתאם לשיפוע הדרך.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-740"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כדי לצמצם למינימום את סכנת אבדן הבלמים בדרך הררית, יש לנהוג בהילוך מתאים (נמוך) ולהמעיט בשימוש בבלמים.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-841"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "שמירת רווח מתאים מהרכב שלפנים מפחיתה את שחיקת הבלמים ומקטינה את צריכת הדלק של המנוע.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-817"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בלמי שירות הם מערכת בלמים הפועלת על כל גלגלי הרכב.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-324-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בלמי עזר מאפשרים החזקת הרכב במצב בלימה בכל דרך ובכל שיפוע גם בשעת חניה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-324-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב מנועי יותקנו בלמי שירות ובלמי עזר שיהיו תקינים בכל עת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-325"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב פרטי, במונית וברכב מסחרי שמשקלו הכולל המותר אינו עולה על 2,200 ק\"ג תותקן מערכת כפולה של בלמי שירות ומכשיר אזהרה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-329-part-1"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_sequence",
+    "scenario": "לוח לימוד המציג שלושה מצבים: לפני התנעה, חניה ברכב אוטומטי, וירידה תלולה.",
+    "task": "התלמיד לוחץ על כל מצב ורואה אילו פעולות נכונות לבצע לפי הסדר.",
+    "objects": [
+      {
+        "id": "car_dashboard",
+        "shape": "rect",
+        "label": "לוח מחוונים"
+      },
+      {
+        "id": "parking_brake_icon",
+        "shape": "circle",
+        "label": "בלם עזר"
+      },
+      {
+        "id": "gear_selector",
+        "shape": "vertical_slots",
+        "label": "P R N D"
+      },
+      {
+        "id": "seat",
+        "shape": "seat_icon",
+        "label": "מושב נהג"
+      },
+      {
+        "id": "slope_road",
+        "shape": "diagonal_path",
+        "label": "מורד תלול"
+      },
+      {
+        "id": "foot_brake",
+        "shape": "pedal",
+        "label": "בלם רגל"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "show": [
+          "car_dashboard",
+          "parking_brake_icon",
+          "seat"
+        ],
+        "highlight": [
+          "parking_brake_icon",
+          "seat"
+        ],
+        "caption": "לפני נסיעה: ודא שבלם העזר מופעל וכוון את המושב."
+      },
+      {
+        "step": 2,
+        "show": [
+          "gear_selector",
+          "parking_brake_icon"
+        ],
+        "highlight": [
+          "gear_selector",
+          "parking_brake_icon"
+        ],
+        "caption": "ברכב אוטומטי: להתנעה P או N, ובחניה P + בלם עזר."
+      },
+      {
+        "step": 3,
+        "show": [
+          "slope_road",
+          "foot_brake",
+          "gear_selector"
+        ],
+        "highlight": [
+          "gear_selector",
+          "foot_brake"
+        ],
+        "caption": "במורד תלול: הילוך נמוך ובלימה לסירוגין."
+      }
+    ],
+    "visual_family": "vehicle_lights"
+  },
+  "official_questions": [
+    {
+      "id": "689",
+      "official_id": "0689",
+      "category": "הכרת הרכב",
+      "question": "תפקידו העיקרי של בלם עזר (חנייה) ברכב הוא:",
+      "answers": [
+        "אין לבלם עזר (חנייה) כל תפקיד ואין צורך להפעיל אותו כלל.",
+        "לסייע לנהגים חדשים בבלימה בירידות.",
+        "להגביר את עצמת העצירה של בלם השירות (הרגל).",
+        "למנוע תזוזה של הרכב בעת חנייתו."
+      ],
+      "correct_answer": "למנוע תזוזה של הרכב בעת חנייתו.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלם",
+        "חנייה",
+        "בלימה",
+        "עצירה",
+        "הרכב",
+        "עזר",
+        "אותו",
+        "בבלימה",
+        "בירידות",
+        "בעת",
+        "הכרת",
+        "העיקרי"
+      ]
+    },
+    {
+      "id": "692",
+      "official_id": "0692",
+      "category": "בטיחות",
+      "question": "לחצת על דוושת הבלם ואתה מרגיש שבלם השרות (הרגל) אינו פועל. מה תעשה?",
+      "answers": [
+        "תנסה לבלום על ידי לחיצה על דוושת המצמד.",
+        "תנסה לבלום בעזרת בלם עזר (חנייה).",
+        "תפעיל את הצופר ותדליק את האורות כדי להזהיר את הנהג הנמצא לפניך.",
+        "תסובב מהר את ההגה ימינה כדי לבלום את הרכב על ידי שינוי כיוון הגלגלים."
+      ],
+      "correct_answer": "תנסה לבלום בעזרת בלם עזר (חנייה).",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלם",
+        "חנייה",
+        "ימינה",
+        "אורות",
+        "הגה",
+        "לבלום",
+        "דוושת",
+        "ידי",
+        "כדי",
+        "תנסה",
+        "אינו",
+        "בטיחות"
+      ]
+    },
+    {
+      "id": "732",
+      "official_id": "0732",
+      "category": "בטיחות",
+      "question": "נכנסת לרכב. מה עליך לעשות תחילה, לפני התחלת הנסיעה?",
+      "answers": [
+        "לוודא כי ברשותך מפתחות נוספים (חלופיים) של הרכב.",
+        "לוודא כי בלם עזר (חנייה) מופעל ולכוון את מושב הנהג.",
+        "לסדר את המושב ליד הנהג כדי לאפשר כניסה נוחה של נוסע מימין.",
+        "להתניע את המנוע ולסדר את המושב לנהיגה בטוחה."
+      ],
+      "correct_answer": "לוודא כי בלם עזר (חנייה) מופעל ולכוון את מושב הנהג.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלם",
+        "חנייה",
+        "ימין",
+        "נסיעה",
+        "המושב",
+        "הנהג",
+        "לוודא",
+        "בטוחה",
+        "בטיחות",
+        "ברשותך",
+        "המנוע",
+        "הנסיעה"
+      ]
+    },
+    {
+      "id": "737",
+      "official_id": "0737",
+      "category": "בטיחות",
+      "question": "כיצד נאבטח רכב חונה, המצויד בתיבת הילוכים אוטומטית (למעט תיבה רובוטית)?",
+      "answers": [
+        "נשלב את ידית ההילוכים להילוך (P) ונפעיל את בלם העזר (חנייה).",
+        "נשלב את ידית ההילוכים להילוך ראשון (1) ונפעיל את בלם עזר (חנייה).",
+        "נשלב את ידית ההילוכים למצב אחורי (R) ונפעיל את בלם עזר (חנייה).",
+        "נשלב את ידית ההילוכים למצב סרק (N) ונפעיל את בלם עזר (חנייה)."
+      ],
+      "correct_answer": "נשלב את ידית ההילוכים להילוך (P) ונפעיל את בלם העזר (חנייה).",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלם",
+        "חנייה",
+        "ההילוכים",
+        "ונפעיל",
+        "ידית",
+        "נשלב",
+        "עזר",
+        "להילוך",
+        "למצב",
+        "אוטומטית",
+        "אחורי",
+        "בטיחות"
+      ]
+    },
+    {
+      "id": "740",
+      "official_id": "0740",
+      "category": "בטיחות",
+      "question": "כיצד תנהג ברכב בעל תיבת הילוכים אוטומטית בנסיעה במורד תלול ומתמשך?",
+      "answers": [
+        "האט לסירוגין בעזרת בלם הרגל ושלב להילוך נמוך בהתאם לשיפוע הדרך.",
+        "שלב להילוך גבוה בהתאם לשיפוע הדרך ולחץ ברציפות על בלם הרגל להמשך ההאטה.",
+        "במורד תלול ומתמשך השתמש במערכת הבלמים בלבד, ללא התאמת הילוך.",
+        "במורד תלול ומתמשך עצור את הרכב, שלב להילוך מתאים והמשך בנסיעה."
+      ],
+      "correct_answer": "האט לסירוגין בעזרת בלם הרגל ושלב להילוך נמוך בהתאם לשיפוע הדרך.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלם",
+        "עצור",
+        "נסיעה",
+        "בלמים",
+        "במורד",
+        "האטה",
+        "ומתמשך",
+        "חץ",
+        "להילוך",
+        "תלול",
+        "בהתאם",
+        "בנסיעה"
+      ]
+    },
+    {
+      "id": "741",
+      "official_id": "0741",
+      "category": "בטיחות",
+      "question": "כיצד תתניע מנוע ברכב בעל תיבת הילוכים אוטומטית?",
+      "answers": [
+        "ודא כי בלם עזר (חנייה) מופעל ושידית ההילוכים נמצאת במצב (P) או (N).",
+        "ודא כי ידית ההילוכים נמצאת משולבת במצב (D) ובלם עזר (חנייה) משוחרר.",
+        "ודא כי ידית ההילוכים נמצאת במצב (R) ובלם עזר (חנייה) משוחרר.",
+        "אין חשיבות למצב ההילוך. הקפד רק שבלם עזר (חנייה) לא משוחרר."
+      ],
+      "correct_answer": "ודא כי בלם עזר (חנייה) מופעל ושידית ההילוכים נמצאת במצב (P) או (N).",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "חנייה",
+        "בלם",
+        "עזר",
+        "במצב",
+        "ההילוכים",
+        "ודא",
+        "משוחרר",
+        "נמצאת",
+        "שול",
+        "ובלם",
+        "ידית",
+        "אוטומטית"
+      ]
+    },
+    {
+      "id": "817",
+      "official_id": "0817",
+      "category": "בטיחות",
+      "question": "מהי השפעתה של שמירת רווח מתאים מהרכב שלפניך בעת הנהיגה על צריכת הדלק והבלאי של הרכב?",
+      "answers": [
+        "שמירת רווח מתאים מהרכב שלפניך כרוכה בשימוש מתמיד בבלמים, ובכך תיגרם שחיקת בלמים מהירה.",
+        "ככל שהרווח מהרכב שלפנים קטן יותר, כן קטן בלאי הבלמים ויורדת צריכת הדלק.",
+        "שמירת רווח מתאים נחוצה רק לצורך מניעת תאונות, ואין לה השפעה על בלאי הרכב או על תצרוכת הדלק.",
+        "שמירת רווח מתאים מפחיתה את שחיקת הבלמים ומקטינה את צריכת הדלק של המנוע."
+      ],
+      "correct_answer": "שמירת רווח מתאים מפחיתה את שחיקת הבלמים ומקטינה את צריכת הדלק של המנוע.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלמים",
+        "הדלק",
+        "מתאים",
+        "רווח",
+        "שמירת",
+        "מהרכב",
+        "צריכת",
+        "בלאי",
+        "הבלמים",
+        "הרכב",
+        "קטן",
+        "שחיקת"
+      ]
+    },
+    {
+      "id": "841",
+      "official_id": "0841",
+      "category": "בטיחות",
+      "question": "כיצד לצמצם למינימום את סכנת אבדן הבלמים בנהיגה בדרך הררית?",
+      "answers": [
+        "יש להמעיט בשימוש בבלמים ולהישאר בהילוך גבוה.",
+        "לא להחליף הילוכים לאורך הדרך ההררית.",
+        "רצוי להשתמש בבלמים ללא ניצול כוח בלימת מנוע הרכב.",
+        "יש לנהוג בהילוך מתאים (נמוך) ולהמעיט בשימוש בבלמים."
+      ],
+      "correct_answer": "יש לנהוג בהילוך מתאים (נמוך) ולהמעיט בשימוש בבלמים.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלמים",
+        "לנהוג",
+        "בבלמים",
+        "בהילוך",
+        "בשימוש",
+        "אבדן",
+        "בדרך",
+        "בטיחות",
+        "בלימת",
+        "בנהיגה",
+        "גבוה",
+        "הבלמים"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-689",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0689",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0689: תפקידו העיקרי של בלם עזר (חנייה) ברכב הוא: תשובה נכונה: למנוע תזוזה של הרכב בעת חנייתו. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-692",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0692",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0692: לחצת על דוושת הבלם ואתה מרגיש שבלם השרות (הרגל) אינו פועל. מה תעשה? תשובה נכונה: תנסה לבלום בעזרת בלם עזר (חנייה). קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-732",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0732",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0732: נכנסת לרכב. מה עליך לעשות תחילה, לפני התחלת הנסיעה? תשובה נכונה: לוודא כי בלם עזר (חנייה) מופעל ולכוון את מושב הנהג. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-737",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0737",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0737: כיצד נאבטח רכב חונה, המצויד בתיבת הילוכים אוטומטית (למעט תיבה רובוטית)? תשובה נכונה: נשלב את ידית ההילוכים להילוך (P) ונפעיל את בלם העזר (חנייה). קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-740",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0740",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0740: כיצד תנהג ברכב בעל תיבת הילוכים אוטומטית בנסיעה במורד תלול ומתמשך? תשובה נכונה: האט לסירוגין בעזרת בלם הרגל ושלב להילוך נמוך בהתאם לשיפוע הדרך. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-741",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0741",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0741: כיצד תתניע מנוע ברכב בעל תיבת הילוכים אוטומטית? תשובה נכונה: ודא כי בלם עזר (חנייה) מופעל ושידית ההילוכים נמצאת במצב (P) או (N). קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-817",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0817",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0817: מהי השפעתה של שמירת רווח מתאים מהרכב שלפניך בעת הנהיגה על צריכת הדלק והבלאי של הרכב? תשובה נכונה: שמירת רווח מתאים מפחיתה את שחיקת הבלמים ומקטינה את צריכת הדלק של המנוע. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-841",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0841",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0841: כיצד לצמצם למינימום את סכנת אבדן הבלמים בנהיגה בדרך הררית? תשובה נכונה: יש לנהוג בהילוך מתאים (נמוך) ולהמעיט בשימוש בבלמים. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "traffic-regs-74-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "74",
+      "section_title": "רכב שנשאר בלי השגחה [תיקון: תש״ל-3, תשס״א-2, תשע״ה, תשפ״ה-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#74",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכב שנשאר בלי השגחה [תיקון: תש״ל-3, תשס״א-2, תשע״ה, תשפ״ה-9] - (א) לא יחנה ולא יעמיד אדם רכב אלא לאחר שנקט באמצעי הזהירות הדרושים כדי להבטיח שהרכב לא יזוז ולא ינוע בהעדר נהג. (ב) לא יחנה ולא יעמיד אדם רכב בלי השגחה אלא לאחר שהופסקה פעולת המנוע ומנגנון ההדלקה, הוצא מפתח ההצתה והופעלו הבלמים המיועדים לבלימת קבע. (הוראת שעה מיום 1.9.2025 עד יום 31.8.2028): לא יחנה ולא יעמיד אדם רכב בלי השגחה אלא לאחר שהו ..."
+    },
+    {
+      "source_id": "traffic-regs-324-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "324",
+      "section_title": "הגדרות [תיקון: תשכ״א, תשל״ח-5, תשנ״א-11, תשנ״ב-8, תשס״ח-7, תשס״ט-11, תשע״ה-6]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#324",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הגדרות [תיקון: תשכ״א, תשל״ח-5, תשנ״א-11, תשנ״ב-8, תשס״ח-7, תשס״ט-11, תשע״ה-6] - בסימן זה - ”בלמי שירות“ - מערכת בלמים הפועלת על כל גלגלי הרכב, שהפעלתה מאפשרת האטת מהירותו לפחות ב-4.5 מ/שניה בשניה כשהוא עמוס בדרך מישורית בעלת ציפוי וכן החזקתו במצב בלימה בכל דרך ובכל שיפוע; ”מערכת כפולה של בלמי שירות“ - שתי מערכות של בלמי שירות הפועלות כל אחת בנפרד על גלגלי הרכב, וכל מערכת מפעילה בנפרד את בלמי השירות של ..."
+    },
+    {
+      "source_id": "traffic-regs-325",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "325",
+      "section_title": "בלמי שירות, בלמי עזר ובלם עצמאי [תיקון: תשל״ח-5, תשנ״א, תשס״ה-19]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#325",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "בלמי שירות, בלמי עזר ובלם עצמאי [תיקון: תשל״ח-5, תשנ״א, תשס״ה-19] - (א) ברכב מנועי יותקנו בלמי שירות ובלמי עזר שיהיו תקינים בכל עת. (ב) ההפרש בעוצמת הבלימה של הגלגלים באותו סרן לא יעלה על 30% מערכו הגבוה. (ג) בלמי השירות ובלמי העזר יותקנו בשתי מערכות נפרדות או במערכת אחת בעלת אמצעי הפעלה נפרדים שכל אחד מהם עשוי לבלום את הרכב כאשר השני חדל לפעול. (ד) ברכב בעל מערכת בלמי שירות המופעלת בלחץ אויר בלבד יות ..."
+    },
+    {
+      "source_id": "traffic-regs-329-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "329",
+      "section_title": "בלמים נוספים ברכב פרטי, במונית, ברכב מסחרי וברכב עבודה [תיקון: תשל״ח-5, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשע״א-10]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#329",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "בלמים נוספים ברכב פרטי, במונית, ברכב מסחרי וברכב עבודה [תיקון: תשל״ח-5, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשע״א-10] - (א) ברכב פרטי, במונית וברכב מסחרי שמשקלו הכולל המותר אינו עולה על 2,200 ק״ג תותקן מערכת כפולה של בלמי שירות ומכשיר אזהרה. (ב) (1) ברכב חילוץ או גרירה נשלטת שמותקנת בו מערכת בלמי שירות הידראוליים תהיה מערכת בלמי השירות כפולה ויותקן בו מכשיר אזהרה; (2) ברכב כאמור, שמותקנת בו מערכת בלמי שירות ה ..."
+    }
+  ],
+  "visual_family": "vehicle_lights"
+}

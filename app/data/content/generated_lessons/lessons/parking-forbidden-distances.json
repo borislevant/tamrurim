@@ -1,0 +1,356 @@
+{
+  "lesson_id": "parking-forbidden-distances",
+  "title": "מקומות ומרחקים שאסור לחנות בהם",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:35:42.980Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-204",
+    "official-question-205",
+    "official-question-207",
+    "official-question-208",
+    "official-question-212",
+    "official-question-213",
+    "official-question-234",
+    "official-question-281",
+    "traffic-regs-110",
+    "traffic-regs-313-part-2",
+    "traffic-regs-314-part-2",
+    "traffic-regs-4-part-4",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-52",
+    "traffic-regs-64-part-1",
+    "traffic-regs-67",
+    "traffic-regs-72-part-1",
+    "traffic-regs-72-part-2",
+    "traffic-regs-76"
+  ],
+  "official_question_ids": [
+    "204",
+    "205",
+    "207",
+    "208",
+    "212",
+    "213",
+    "234",
+    "281",
+    "1523",
+    "1696",
+    "1737",
+    "1748",
+    "1766"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להכיר את המקומות והמרחקים שבהם אסור לעצור, להעמיד או להחנות רכב, במיוחד ליד מעבר חצייה, צומת, קו עצירה, מפגש מסילת ברזל, תחנת אוטובוס, מנהרה והידרנט.",
+    "plain_explanation": [
+      {
+        "text": "יש מקומות שבהם האיסור אינו רק על החניה עצמה, אלא גם על עצירה והעמדה, כי הרכב עלול להסתיר שדה ראייה, לחסום תנועה או לסכן הולכי רגל ונוסעים.",
+        "source_ids": [
+          "traffic-regs-72-part-1",
+          "traffic-regs-72-part-2"
+        ]
+      },
+      {
+        "text": "במבחן שואלים הרבה על מרחקים קבועים שצריך לזכור: 2 מטרים מהידרנט, 12 מטרים לפני מעבר חצייה, צומת וקו עצירה, ו-20 מטרים ממפגש מסילת ברזל ומתחנת אוטובוס.",
+        "source_ids": [
+          "traffic-regs-72-part-1",
+          "traffic-regs-72-part-2"
+        ]
+      },
+      {
+        "text": "בתחנת אוטובוס יש גם חריג חשוב: מול התחנה מותר רק אם רוחב הכביש באותו מקום הוא 12 מטרים או יותר, ואם אין סימון או תמרור שסותרים זאת.",
+        "source_ids": [
+          "traffic-regs-72-part-2"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "אסור לעצור, להעמיד או להחנות בתוך צומת או בתחום 12 מטרים ממנו, אלא אם סומן אחרת.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות בתוך מעבר חצייה או בתחום 12 מטרים לפניו.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות בתחום 12 מטרים לפני קו עצירה.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות מ-20 מטרים לפני מפגש מסילת ברזל ועד 20 מטרים אחריו.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "באין סימון על הכביש, אסור לעצור, להעמיד או להחנות בתוך 20 מטרים לפני תמרור תחנת אוטובוסים ו-20 מטרים אחריו, בשני צדי הדרך.",
+        "source_ids": [
+          "traffic-regs-72-part-2"
+        ]
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות על גשר, בתוך מנהרה, ובתחום 50 מטרים לפניה או לאחריה.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק קודם אם אתה ליד מקום רגיש: מעבר חצייה, צומת, קו עצירה, מסילת ברזל, תחנת אוטובוס, גשר, מנהרה או הידרנט.",
+        "source_ids": [
+          "traffic-regs-72-part-1",
+          "traffic-regs-72-part-2",
+          "official-question-204"
+        ]
+      },
+      {
+        "text": "אם כן, מדוד לפי הכלל המתאים: 2, 12, 20 או 50 מטרים לפי המקום.",
+        "source_ids": [
+          "official-question-204",
+          "traffic-regs-72-part-1",
+          "traffic-regs-72-part-2"
+        ]
+      },
+      {
+        "text": "בדוק אם יש סימון על הכביש או תמרור שמורה אחרת, כי התקנות מאפשרות חריג כאשר סומן בתמרור אחרת.",
+        "source_ids": [
+          "traffic-regs-72-part-1",
+          "traffic-regs-76"
+        ]
+      },
+      {
+        "text": "בתחנת אוטובוס, אם אתה בצד שממול לתחנה, בדוק אם רוחב הכביש הוא 12 מטרים או יותר.",
+        "source_ids": [
+          "traffic-regs-72-part-2"
+        ]
+      },
+      {
+        "text": "אם יש ספק אם המרחק מספיק או אם הרכב יפריע לשדה הראייה ולבטיחות, אל תחנה שם.",
+        "source_ids": [
+          "traffic-regs-52",
+          "traffic-regs-67"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג מחפש חניה ליד מעבר חצייה ולפניו קו עצירה בצומת. גם אם נראה שיש מקום פנוי, אסור לו להחנות על מעבר החצייה, בתחום 12 מטרים לפניו, וגם בתחום 12 מטרים לפני קו העצירה.",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שהאיסור ליד מעבר חצייה הוא 12 מטרים לפניו ואחריו. לפי הכלל שבמקור, האיסור הוא בתוך מעבר החצייה ובתחום 12 מטרים לפניו.",
+      "source_ids": [
+        "traffic-regs-72-part-1",
+        "official-question-205"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "204",
+      "205",
+      "207",
+      "208",
+      "212",
+      "213",
+      "234",
+      "281"
+    ],
+    "claims": [
+      {
+        "text": "אסור להעמיד רכב בתחום של שני מטרים מברז כיבוי אש (הידרנט).",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-204"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות רכב בתוך צומת או בתחום 12 מטרים ממנו, אלא אם סומן אחרת.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות רכב בתוך מעבר חצייה או בתחום 12 מטרים לפניו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות רכב בתחום 12 מטרים לפני קו עצירה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות רכב בתחום הדרך מ-20 מטרים מהפס הקרוב ביותר של מפגש מסילת הברזל עד 20 מטרים אחרי המפגש.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר להעמיד או להחנות רכב ליד מפגש מסילת ברזל רק אם הוא לפחות 20 מטרים מן המפגש.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-208"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מול תחנת אוטובוס מותר לעצור, להעמיד או להחנות רכב אם רוחב הכביש באותו מקום הוא 12 מטרים או יותר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "על אף האיסור הרגיל, מותרת חניה בתחנת אוטובוסים בשבתות ובמועדי ישראל אם הוצב בה תמרור 439 המתיר זאת.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות רכב על גשר, בתוך מנהרה, ובתחום 50 מטרים לפניה או לאחריה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_diagram",
+      "scenario": "רחוב עירוני ישר עם צומת, מעבר חצייה, קו עצירה, תחנת אוטובוס, הידרנט, מפגש מסילת ברזל ופתח מנהרה.",
+      "task": "הלומד לוחץ על אזורים שבהם אסור לחנות. לאחר כל לחיצה מוצג קו מידה קבוע עם התווית 2 מ', 12 מ', 20 מ' או 50 מ' לפי המקום.",
+      "objects": [
+        {
+          "kind": "road",
+          "x": 0,
+          "y": 120,
+          "width": 1000,
+          "height": 180
+        },
+        {
+          "kind": "intersection",
+          "x": 220,
+          "y": 80,
+          "width": 140,
+          "height": 220
+        },
+        {
+          "kind": "stop_line",
+          "x": 210,
+          "y": 150,
+          "width": 8,
+          "height": 60
+        },
+        {
+          "kind": "crosswalk",
+          "x": 380,
+          "y": 150,
+          "width": 70,
+          "height": 60
+        },
+        {
+          "kind": "bus_stop_sign",
+          "x": 560,
+          "y": 95,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "kind": "hydrant",
+          "x": 120,
+          "y": 95,
+          "width": 16,
+          "height": 16
+        },
+        {
+          "kind": "rail_crossing",
+          "x": 720,
+          "y": 120,
+          "width": 80,
+          "height": 180
+        },
+        {
+          "kind": "tunnel_portal",
+          "x": 900,
+          "y": 120,
+          "width": 80,
+          "height": 180
+        },
+        {
+          "kind": "car",
+          "x": 300,
+          "y": 220,
+          "width": 40,
+          "height": 20
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "hydrant",
+          "label": "2 מ'"
+        },
+        {
+          "step": 2,
+          "action": "highlight_range",
+          "target": "crosswalk",
+          "label": "על מעבר החצייה + 12 מ' לפניו"
+        },
+        {
+          "step": 3,
+          "action": "highlight_range",
+          "target": "stop_line",
+          "label": "12 מ' לפני קו העצירה"
+        },
+        {
+          "step": 4,
+          "action": "highlight_range",
+          "target": "bus_stop_sign",
+          "label": "20 מ' לפני התמרור ו-20 מ' אחריו"
+        },
+        {
+          "step": 5,
+          "action": "highlight_range",
+          "target": "rail_crossing",
+          "label": "20 מ' לפני המפגש ו-20 מ' אחריו"
+        },
+        {
+          "step": 6,
+          "action": "highlight_range",
+          "target": "tunnel_portal",
+          "label": "בתוך המנהרה + 50 מ' לפניה ולאחריה"
+        }
+      ]
+    }
+  }
+}

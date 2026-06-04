@@ -1,0 +1,309 @@
+{
+  "lesson_id": "obedience-hierarchy",
+  "title": "מדרג הציות בדרך",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:11:15.088Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-59",
+    "official-question-60",
+    "official-question-61",
+    "official-question-65",
+    "official-question-66",
+    "official-question-67",
+    "official-question-68",
+    "official-question-86",
+    "traffic-regs-23",
+    "traffic-regs-24",
+    "traffic-regs-307",
+    "traffic-regs-308-part-1",
+    "traffic-regs-364ד-part-4",
+    "traffic-regs-44",
+    "traffic-regs-585-part-1",
+    "traffic-regs-587ו",
+    "traffic-regs-64-part-1",
+    "traffic-regs-72-part-1",
+    "traffic-regs-72-part-2",
+    "traffic-regs-89"
+  ],
+  "official_question_ids": [
+    "59",
+    "60",
+    "61",
+    "65",
+    "66",
+    "67",
+    "68",
+    "86",
+    "191",
+    "203",
+    "216",
+    "345",
+    "389",
+    "771",
+    "913",
+    "945",
+    "1742"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין את מדרג הציות בדרך: למי ולמה מצייתים קודם כשיש שוטר, פקח, רמזור, תמרור או כללי זכות קדימה.",
+    "plain_explanation": [
+      {
+        "text": "בדרך יש סדר עדיפויות. כששוטר או גורם מוסמך נותנים הוראה, חייבים לציית להם גם אם ההוראה שונה מתמרור או מהוראה כללית אחרת.",
+        "source_ids": [
+          "traffic-regs-23"
+        ]
+      },
+      {
+        "text": "אם אין הוראה של שוטר או גורם מוסמך, ובצומת יש רמזור פעיל, מצייתים לרמזור. הוראות הרמזור עדיפות על תמרור, למעט אור צהוב מהבהב.",
+        "source_ids": [
+          "official-question-59",
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אם אין שוטר ואין רמזור שמסדיר את התנועה, פועלים לפי התמרורים. אם גם אין תמרור מתאים, פועלים לפי כללי זכות הקדימה שבתקנות.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "חייבים לציית להוראות ולאותות של שוטר במדים, ובזהירות.",
+        "source_ids": [
+          "traffic-regs-23",
+          "official-question-60"
+        ]
+      },
+      {
+        "text": "חייבים לציית גם לשוטר שהזדהה בתעודת מינוי, אף אם ההוראה מנוגדת לתמרור.",
+        "source_ids": [
+          "traffic-regs-23",
+          "official-question-61"
+        ]
+      },
+      {
+        "text": "חייבים לציית גם לשוטר צבאי במדים וגם לפקח עירוני מוסמך, גם אם ההוראה או האות מנוגדים לתמרורים.",
+        "source_ids": [
+          "traffic-regs-23",
+          "official-question-66",
+          "official-question-67"
+        ]
+      },
+      {
+        "text": "הוראות רמזור עדיפות מהוראת כל תמרור, למעט אור צהוב מהבהב.",
+        "source_ids": [
+          "official-question-59"
+        ]
+      },
+      {
+        "text": "תמרור נייד או זמני שהוצב בדרך על ידי שוטר נחשב תמרור שהוצב כדין.",
+        "source_ids": [
+          "traffic-regs-23",
+          "official-question-68"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק קודם אם יש שוטר, שוטר צבאי, פקח עירוני מוסמך או גורם מוסמך אחר שמכוון את התנועה.",
+        "source_ids": [
+          "traffic-regs-23"
+        ]
+      },
+      {
+        "text": "אם יש הוראה או אות מהם — ציית להם, גם אם יש תמרור או הוראה כללית שסותרים אותם.",
+        "source_ids": [
+          "traffic-regs-23"
+        ]
+      },
+      {
+        "text": "אם אין הכוונה אנושית, בדוק אם התנועה מוסדרת ברמזור פעיל; אם כן, ציית לרמזור.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-59"
+        ]
+      },
+      {
+        "text": "אם אין רמזור שמסדיר, פעל לפי התמרור המוצב במקום, כולל תמרור זמני או נייד שהוצב כדין.",
+        "source_ids": [
+          "traffic-regs-23",
+          "official-question-68"
+        ]
+      },
+      {
+        "text": "אם אין תמרור מתאים, פעל לפי כללי זכות הקדימה שבתקנות, למשל מתן זכות קדימה לרכב הבא מימין בצומת ללא תמרור.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לצומת שבו דולק אור ירוק, אבל שוטר במדים מסמן לך לעצור. עליך לעצור, כי הוראת השוטר גוברת על הרמזור ועל התמרור, ולנהוג בזהירות רבה.",
+      "source_ids": [
+        "traffic-regs-23",
+        "official-question-60",
+        "official-question-65"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שתמרור \"עצור\" או אור ירוק ברמזור תמיד קובעים. בפועל, אם שוטר או גורם מוסמך נותנים הוראה, חייבים לציית להם גם כשההוראה מנוגדת לתמרור.",
+      "source_ids": [
+        "traffic-regs-23",
+        "official-question-65"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "59",
+      "60",
+      "61",
+      "65",
+      "66",
+      "67",
+      "68",
+      "86"
+    ],
+    "claims": [
+      {
+        "text": "עובר דרך חייב לציית להוראות שנותן שוטר במדים או שוטר שהזדהה בתעודת מינוי.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-23"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "עובר דרך חייב לציית גם לאותות של שוטר במדים או שוטר צבאי במדים או פקח עירוני.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-23"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הציות להוראות או לאותות של הגורמים המוסמכים חובה גם אם הם בניגוד לתקנות, לתמרורים או להוראות כלליות אחרות בענייני תנועה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-23"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הוראות הרמזור, למעט אור צהוב מהבהב, עדיפות מהוראת כל תמרור.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-59"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב המתקרב לצומת שבו התנועה מוסדרת על ידי רמזור יציית לאותות שברמזור ולא ייכנס לצומת אלא לאחר שהופיע בו אור ירוק.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור נייד שהוצב בדרך על ידי שוטר ייחשב כתמרור שהוצב כדין.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-23"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בצומת ללא תמרור מתן זכות קדימה או עצור, יש לתת זכות קדימה לרכב הבא מימין.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש חד-סטרי הנהיגה בניגוד לכיוון הנסיעה אסורה, אלא אם כן מדובר ברכב ביטחון בתפקיד או בציות להוראות של שוטר.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-86"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_priority_ladder",
+      "scenario": "צומת עם ארבע שכבות החלטה: שוטר/פקח, רמזור, תמרור, כללי זכות קדימה.",
+      "task": "הלומד לוחץ על מצב הדרך, והתרשים מדגיש מי גובר במדרג הציות ומציג את הפעולה הנכונה.",
+      "objects": [
+        {
+          "kind": "intersection",
+          "id": "main-junction",
+          "position": "center"
+        },
+        {
+          "kind": "traffic_light",
+          "id": "tl1",
+          "position": "top"
+        },
+        {
+          "kind": "police_officer",
+          "id": "officer1",
+          "position": "right"
+        },
+        {
+          "kind": "yield_sign_placeholder",
+          "id": "sign1",
+          "position": "left"
+        },
+        {
+          "kind": "car",
+          "id": "car1",
+          "position": "bottom"
+        },
+        {
+          "kind": "priority_stack",
+          "id": "stack1",
+          "position": "bottom-right"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "officer1",
+          "effect": "pulse"
+        },
+        {
+          "step": 2,
+          "action": "show_text",
+          "target": "stack1",
+          "effect": "display '1. הוראת שוטר/גורם מוסמך'"
+        },
+        {
+          "step": 3,
+          "action": "dim",
+          "target": "tl1",
+          "effect": "lower_opacity"
+        },
+        {
+          "step": 4,
+          "action": "dim",
+          "target": "sign1",
+          "effect": "lower_opacity"
+        },
+        {
+          "step": 5,
+          "action": "move",
+          "target": "car1",
+          "effect": "stop_before_junction"
+        }
+      ]
+    }
+  }
+}

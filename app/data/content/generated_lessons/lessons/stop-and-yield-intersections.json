@@ -1,0 +1,283 @@
+{
+  "lesson_id": "stop-and-yield-intersections",
+  "title": "תמרור עצור ותן זכות קדימה בצומת",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T16:23:10.871Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-159",
+    "official-question-185",
+    "official-question-392",
+    "official-question-940",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "traffic-regs-1-part-9",
+    "traffic-regs-117",
+    "traffic-regs-47-part-1",
+    "traffic-regs-56",
+    "traffic-regs-64-part-1",
+    "traffic-regs-64-part-2",
+    "traffic-regs-67"
+  ],
+  "official_question_ids": [
+    "159",
+    "185",
+    "392",
+    "940"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי חייבים לעצור בצומת עם תמרור עצור, מתי מספיק להאט ולתת זכות קדימה, ואיך מחליטים אם מותר להיכנס לצומת.",
+    "plain_explanation": [
+      {
+        "text": "תמרור 302 מחייב עצירה ומתן זכות קדימה לתנועה בדרך החוצה.",
+        "source_ids": [
+          "sign-board-302",
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "תמרור 301 מחייב להאט, ובמקרה הצורך לעצור, כדי לתת זכות קדימה לתנועה בדרך החוצה.",
+        "source_ids": [
+          "sign-board-301",
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "מתן זכות קדימה פירושו לאפשר לאחרים שלהם נקבעה זכות קדימה להתקדם בלי לעצור, להמתין, לשנות מהירות או לסטות מקו התקדמותם.",
+        "source_ids": [
+          "traffic-regs-1-part-9"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "בצומת עם תמרור עצור חייבים לעצור במקום שממנו אפשר לראות את התנועה בדרך החוצה; אם יש קו עצירה, עוצרים לפניו.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אחרי העצירה בתמרור עצור, חייבים לתת זכות קדימה לרכב אחר המתקרב או הנכנס לצומת מכביש אחר.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "בתמרור תן זכות קדימה יש להאט, ורק אם צריך לעצור, כדי לתת זכות קדימה לרכב אחר המתקרב או הנכנס לצומת מכביש אחר.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "sign-board-301"
+        ]
+      },
+      {
+        "text": "אם אי אפשר להיכנס לצומת בלי להפריע לתנועה שלה יש זכות קדימה, לא נכנסים לצומת.",
+        "source_ids": [
+          "traffic-regs-1-part-9",
+          "traffic-regs-64-part-1",
+          "official-question-185"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה אם לפניך תמרור 302 (עצור) או תמרור 301 (תן זכות קדימה).",
+        "source_ids": [
+          "sign-board-302",
+          "sign-board-301"
+        ]
+      },
+      {
+        "text": "אם זה תמרור 302, עצור במקום שממנו אפשר לראות את הדרך החוצה; אם יש קו עצירה, עצור לפניו.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אם זה תמרור 301, האט ובמקרה הצורך עצור.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "sign-board-301"
+        ]
+      },
+      {
+        "text": "בדוק אם יש רכב אחר המתקרב או נכנס לצומת מכביש אחר.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "תן לו זכות קדימה כך שלא יצטרך לעצור, להמתין, לשנות מהירות או לסטות.",
+        "source_ids": [
+          "traffic-regs-1-part-9",
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "היכנס לצומת רק כשהמעבר אפשרי בלי להפריע לתנועה שלה יש זכות קדימה.",
+        "source_ids": [
+          "traffic-regs-1-part-9",
+          "traffic-regs-64-part-1",
+          "official-question-185"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לצומת ולפניך תמרור 302. אתה עוצר לפני קו העצירה, בודק את התנועה בדרך החוצה, ממתין לרכב שמתקרב בכביש האחר לעבור, ורק אחר כך נכנס לצומת.",
+      "source_ids": [
+        "sign-board-302",
+        "traffic-regs-64-part-1",
+        "traffic-regs-1-part-9"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאחרי עצירה בתמרור עצור מותר להמשיך מיד. בפועל, העצירה לבדה לא מספיקה: חייבים גם לתת זכות קדימה, ואם צריך לא להיכנס לצומת.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-185",
+        "traffic-regs-1-part-9"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "301",
+        "name": "תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+        "source_ids": [
+          "sign-board-301"
+        ]
+      },
+      {
+        "sign_id": "302",
+        "name": "עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+        "source_ids": [
+          "sign-board-302"
+        ]
+      },
+      {
+        "sign_id": "303",
+        "name": "מעגל תנועה",
+        "source_ids": [
+          "sign-board-303"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "185",
+      "159",
+      "392"
+    ],
+    "claims": [
+      {
+        "text": "תמרור 302 מחייב עצירה ומתן זכות קדימה לתנועה בדרך החוצה.",
+        "type": "legal",
+        "source_ids": [
+          "sign-board-302"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב המתקרב לצומת שלפניו מוצב תמרור חובה לעצור, יעצור במקום שיוכל לראות את התנועה בדרך החוצה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם סומן קו עצירה, יש לעצור לפני קו העצירה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אחרי העצירה בתמרור עצור, יש לתת זכות קדימה לרכב אחר המתקרב או הנכנס לצומת מכביש אחר.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מתן זכות קדימה פירושו לאפשר לעוברי דרך אחרים להתקדם בלי לעצור, להמתין, לשנות את מהירותם או לסטות מקו התקדמותם.",
+        "type": "explanatory",
+        "source_ids": [
+          "traffic-regs-1-part-9"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בשאלות רשמיות על תמרור עצור בצומת, הדגש הוא לעצור לפני הצומת ולא להיכנס אליו כשאין אפשרות להמשיך בלי הפרעה.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-185"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_intersection_decision",
+      "scenario": "צומת בצורת פלוס. רכב תלמיד מתקרב מלמטה. בכיוון שלו מוצג פעם תמרור 302 ופעם תמרור 301. רכב אחר נע משמאל לימין בדרך החוצה.",
+      "task": "הלומד לוחץ על 'עצור', 'האט', 'היכנס', או 'המתן'. המערכת בודקת אם הפעולה מתאימה לתמרור ולמצב התנועה.",
+      "objects": [
+        {
+          "kind": "road",
+          "shape": "cross_intersection",
+          "lanes": 1
+        },
+        {
+          "kind": "sign",
+          "sign_id": "302",
+          "position": "bottom_approach_right_side"
+        },
+        {
+          "kind": "sign",
+          "sign_id": "301",
+          "position": "alternate_bottom_approach_right_side"
+        },
+        {
+          "kind": "stop_line",
+          "position": "before_intersection_on_bottom_approach"
+        },
+        {
+          "kind": "car",
+          "id": "student_car",
+          "position": "bottom_approach"
+        },
+        {
+          "kind": "car",
+          "id": "cross_traffic_car",
+          "position": "left_approach"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "הצג את הצומת עם תמרור 302 ורכב חוצה מתקרב משמאל."
+        },
+        {
+          "step": 2,
+          "action": "הדגש את קו העצירה ואת שדה הראייה לדרך החוצה."
+        },
+        {
+          "step": 3,
+          "action": "אם הלומד בוחר 'עצור' ואז 'המתן', הרכב החוצה עובר."
+        },
+        {
+          "step": 4,
+          "action": "לאחר שהדרך פנויה, אפשרות 'היכנס' מסומנת כנכונה."
+        },
+        {
+          "step": 5,
+          "action": "חזור על אותו צומת עם תמרור 301: הדגש 'האט' ובמקרה הצורך 'עצור'."
+        }
+      ]
+    }
+  }
+}

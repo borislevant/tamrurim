@@ -1,0 +1,425 @@
+{
+  "lesson_id": "road-language-basic-definitions",
+  "title": "שפת הדרך והגדרות בסיס",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:10:17.621Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-16",
+    "official-question-18",
+    "official-question-19",
+    "official-question-32",
+    "official-question-33",
+    "official-question-44",
+    "official-question-45",
+    "official-question-63",
+    "traffic-regs-1-part-10",
+    "traffic-regs-1-part-15",
+    "traffic-regs-1-part-4",
+    "traffic-regs-1-part-7",
+    "traffic-regs-33",
+    "traffic-regs-36",
+    "traffic-regs-47-part-1",
+    "traffic-regs-54-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-69",
+    "traffic-regs-72-part-1",
+    "traffic-regs-72-part-2"
+  ],
+  "official_question_ids": [
+    "16",
+    "18",
+    "19",
+    "32",
+    "33",
+    "44",
+    "45",
+    "63",
+    "79",
+    "81",
+    "83",
+    "84",
+    "94",
+    "102",
+    "103",
+    "176",
+    "196",
+    "197",
+    "199",
+    "200",
+    "201",
+    "209",
+    "210",
+    "211",
+    "214",
+    "221",
+    "222",
+    "253",
+    "265",
+    "338",
+    "350",
+    "744",
+    "746",
+    "750",
+    "758",
+    "763",
+    "764",
+    "767",
+    "781",
+    "821",
+    "832",
+    "833",
+    "834",
+    "835",
+    "836",
+    "837",
+    "890",
+    "915",
+    "917",
+    "931",
+    "934",
+    "948",
+    "951",
+    "958",
+    "963",
+    "968",
+    "972",
+    "979",
+    "982",
+    "983",
+    "984",
+    "985",
+    "1218",
+    "1297",
+    "1336",
+    "1381",
+    "1398",
+    "1488",
+    "1492",
+    "1528",
+    "1543",
+    "1698",
+    "1745",
+    "1767",
+    "1795",
+    "1797",
+    "1798"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להכיר מושגי יסוד בשפת הדרך ולהבין איך הם משפיעים על הנהיגה, העצירה, החניה וההתנהגות בצומת ובדרך מחולקת.",
+    "plain_explanation": [
+      {
+        "text": "שפת הדרך היא אוסף הגדרות בסיסיות שחייבים להכיר: כביש, מדרכה, נתיב, צומת, קו עצירה, כביש חד-סטרי ושטח הפרדה בנוי.",
+        "source_ids": [
+          "traffic-regs-1-part-7",
+          "traffic-regs-1-part-10",
+          "official-question-33",
+          "official-question-45"
+        ]
+      },
+      {
+        "text": "ההגדרות אינן רק מילים למבחן: הן קובעות איפה מותר לנסוע, איפה אסור לעצור או לחנות, ומתי צריך לתת זכות קדימה או לעצור לפני קו עצירה.",
+        "source_ids": [
+          "traffic-regs-33",
+          "traffic-regs-64-part-1",
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "בדרך מחולקת עם שטח הפרדה, כל כביש נחשב למעשה לכביש חד-סטרי, וחייבים לנסוע מימין לשטח ההפרדה ולא לעבור אותו אלא אם הותר במפורש.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-45"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "כביש חד-סטרי הוא כביש שתנועת כלי רכב מותרת בו בכיוון אחד בלבד.",
+        "source_ids": [
+          "traffic-regs-1-part-7"
+        ]
+      },
+      {
+        "text": "המדרכה מיועדת להולכי רגל בלבד, ורכב לא נוסע עליה כתחליף לכביש.",
+        "source_ids": [
+          "traffic-regs-1-part-7",
+          "official-question-18",
+          "traffic-regs-33"
+        ]
+      },
+      {
+        "text": "במקום שיש כביש, נוהג רכב נוסע בכביש בלבד, אלא אם יש הוראה אחרת בתקנות.",
+        "source_ids": [
+          "traffic-regs-33"
+        ]
+      },
+      {
+        "text": "אם יש קו עצירה וחובה לעצור לפני צומת, עוצרים לפני קו העצירה.",
+        "source_ids": [
+          "official-question-33",
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות על מדרכה, בתוך צומת, בתחום 12 מטר מצומת, בתוך מעבר חציה או בתחום 12 מטר לפניו, ובתחום 12 מטר לפני קו עצירה, אלא אם הותר אחרת.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה קודם באיזה חלק דרך אתה נמצא: כביש, מדרכה, צומת, נתיב, קו עצירה או דרך מחולקת.",
+        "source_ids": [
+          "traffic-regs-1-part-7",
+          "traffic-regs-1-part-10",
+          "official-question-33",
+          "official-question-45"
+        ]
+      },
+      {
+        "text": "בדוק אם הכביש חד-סטרי או אם מדובר בדרך מחולקת שבה כל צד נחשב ככביש חד-סטרי.",
+        "source_ids": [
+          "traffic-regs-1-part-7",
+          "traffic-regs-36"
+        ]
+      },
+      {
+        "text": "אם אתה מתקרב לצומת, חפש תמרור, רמזור או קו עצירה ופעל לפיהם.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-33"
+        ]
+      },
+      {
+        "text": "אם אין תמרור מתן זכות קדימה או עצור, תן זכות קדימה לרכב הבא מימין.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "לפני עצירה או חניה, ודא שאינך נמצא במקום אסור כמו מדרכה, צומת, מעבר חציה, לפני קו עצירה או בצד שמאל שלא כדין.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "לפני יציאה מרכב חונה ליד מדרכה, ודא שהיציאה אינה מפריעה לעובר דרך כלשהו.",
+        "source_ids": [
+          "official-question-44",
+          "traffic-regs-1-part-10"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע בדרך מחולקת ומתקרב לצומת שבו מסומן קו עצירה. עליך להישאר מימין לשטח ההפרדה, לזהות את קו העצירה, ואם מוצב תמרור עצור או שיש חובה לעצור — לעצור לפני הקו ולתת זכות קדימה לפי המצב בצומת.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-33",
+        "traffic-regs-64-part-1"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שכל כביש חד-סטרי מאפשר חניה בצד שמאל. זה לא נכון כאשר הכביש הוא חלק מדרך המחולקת על ידי שטח הפרדה.",
+      "source_ids": [
+        "traffic-regs-72-part-1",
+        "traffic-regs-36"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "16",
+      "18",
+      "19",
+      "32",
+      "33",
+      "44",
+      "45",
+      "63"
+    ],
+    "claims": [
+      {
+        "text": "כביש הוא חלק הדרך המיועד לתנועת כלי רכב, למעט שולי הדרך.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-7"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מדרכה היא חלק מרוחבה של דרך שאינו כביש, המצוי בצד הכביש, ומיועד להולכי רגל.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-7"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נתיב הוא חלק מרוחבו של כביש, בין שסומן ובין שלא סומן, המספיק לתנועת טור אחד של כלי רכב, למעט רכב הנע על שני גלגלים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-10"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "צומת הוא השטח המתהווה על ידי פגישתם של שני כבישים או יותר.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-32"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כביש חד-סטרי הוא כל כביש שתנועת כלי רכב מותרת בו בכיוון אחד בלבד.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-7",
+          "official-question-16"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "שטח הפרדה בנוי הוא שטח הפרדה המחלק את הדרך לאורכה באמצעות התקן מוגבה מעל הכביש.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-45"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך המחולקת לארכה על ידי שטח הפרדה, כל אחד מהכבישים משני צדי שטח ההפרדה ייחשב ככביש חד-סטרי.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-36"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במקום שיש כביש, נוהג רכב לא ייסע אלא בכביש, אלא אם יש הוראה אחרת.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-33"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך המחולקת על ידי שטח הפרדה, יש להשתמש בצד שמימין לשטח ההפרדה ולא לעבור אותו אלא אם הותר הדבר על פי תמרור ובמקום שהותר.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-36"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם סומן קו עצירה לפני צומת שבו חובה לעצור, יש לעצור לפני קו העצירה.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-33",
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם אין בצומת תמרור מתן זכות קדימה או עצור בכיוון הנסיעה, יש לתת זכות קדימה לרכב הבא מימין.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות רכב על מדרכה, אלא במקום שהוסדר לכך לפי חוק עזר ובתנאי שנותר מעבר להולכי רגל.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_road_diagram",
+      "scenario": "מבט-על על דרך עירונית עם שני כבישים מופרדים בשטח הפרדה בנוי, צומת, מדרכה, מעבר חציה וקו עצירה.",
+      "task": "הלומד לוחץ על חלקי הדרך כדי לזהות: כביש, מדרכה, צומת, קו עצירה, שטח הפרדה בנוי וכיוון נסיעה מותר.",
+      "objects": [
+        {
+          "id": "road_right",
+          "shape": "rect",
+          "label": "כביש ימני"
+        },
+        {
+          "id": "road_left",
+          "shape": "rect",
+          "label": "כביש שמאלי"
+        },
+        {
+          "id": "median_built",
+          "shape": "long_raised_island",
+          "label": "שטח הפרדה בנוי"
+        },
+        {
+          "id": "sidewalk_top",
+          "shape": "rect",
+          "label": "מדרכה"
+        },
+        {
+          "id": "intersection_box",
+          "shape": "polygon",
+          "label": "צומת"
+        },
+        {
+          "id": "stop_line",
+          "shape": "line",
+          "label": "קו עצירה"
+        },
+        {
+          "id": "crosswalk",
+          "shape": "zebra",
+          "label": "מעבר חציה"
+        },
+        {
+          "id": "car",
+          "shape": "car_top_view",
+          "label": "רכב"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "median_built"
+        },
+        {
+          "step": 2,
+          "action": "show_arrows",
+          "target": [
+            "road_right",
+            "road_left"
+          ]
+        },
+        {
+          "step": 3,
+          "action": "move",
+          "target": "car",
+          "path": "approach_stop_line_on_right_side_only"
+        },
+        {
+          "step": 4,
+          "action": "pause",
+          "target": "stop_line"
+        },
+        {
+          "step": 5,
+          "action": "flash_warning",
+          "target": "sidewalk_top"
+        }
+      ]
+    }
+  }
+}

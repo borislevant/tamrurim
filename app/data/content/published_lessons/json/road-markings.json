@@ -1,0 +1,1066 @@
+{
+  "version": 1,
+  "lesson_id": "road-markings",
+  "title": "סימוני דרך",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "subject_id": "signs_lights_markings",
+  "subtopic_id": "road_markings",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:42:49.176Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-535",
+        "message": "supported\nהמקור מצטט במפורש: \"אם סומן קו עצירה, עצור לפני הקו וסמוך לו\", שזה תואם בדיוק לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור אומר במפורש שליד תמרור \"חובה לעצור\" יש לעצור במקום שממנו ניתן לראות את התנועה בדרך החוצה, ואם יש קו עצירה—לעצור לפניו; מכאן שאם אין קו עצירה, עוצרים במקום הראייה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-535",
+        "message": "supported\nהמקור אומר במפורש: אם אין קו עצירה, יש לעצור במקום שבו ניתן לראות את התנועה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-634",
+        "message": "supported\nהמקור מציין במפורש ש\"קו קטעים לבן\" פירושו \"ציר הכביש או קו נתיב\", בדיוק כפי שנאמר בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-36",
+        "message": "supported\n\nהמקור קובע שבכביש עם קו הפרדה רצוף יש לנסוע מימין לקו ו\"לא יעבור אותו\", כלומר נסיעה משמאל לקו אסורה, למעט חריג כשיש קו קטעים סמוך מימין."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-636",
+        "message": "supported\nהמקור מצטט במפורש: \"הנסיעה משמאל לקו ההפרדה הרצוף אסורה\", שזהה לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-637",
+        "message": "supported\nהמקור מצטט במפורש: \"לנסוע מצדו הימני של קו הפרדה רצוף כפול ולא לחצות אותו\", וזה תואם בדיוק לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-36",
+        "message": "supported\n\nהמקור אומר במפורש שלא יעבור קו הפרדה רצוף \"אלא אם נמצא קו קטעים סמוך לקו ההפרדה בצדו הימני\", וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-640",
+        "message": "supported\n\nהמקור אומר במפורש: \"מותר לחצות את הקווים רק אם קו הקטעים מסומן מצד ימין של הקו ההפרדה הרצוף\", שזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-639",
+        "message": "supported\nהמקור מציין במפורש: \"מה פירוש הסימון על הכביש משמאלך? תשובה נכונה: בקרוב יסומן קו הפרדה רצוף כפול\", ולכן הוא תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-643",
+        "message": "supported\n\nהמקור אומר במפורש: \"קו גבול המסמן את קו שפת הכביש, במקום שאין בו אבני שפה\", וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-36",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: בתקנת משנה (ד) נאמר שבכביש עם חצים המובילים לצומת, אסור להיכנס לצומת, לעבור בו או לצאת ממנו אלא בכיוון החץ שסומן בנתיב שממנו נכנס."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "official-question-645",
+        "message": "supported\n\nהמקור אומר במפורש: \"מותר לנסוע ישר (קדימה) או שמאלה\", וזה תואם בדיוק לטענה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-535",
+    "official-question-634",
+    "official-question-636",
+    "official-question-637",
+    "official-question-639",
+    "official-question-640",
+    "official-question-643",
+    "official-question-645",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "traffic-regs-1-part-15",
+    "traffic-regs-19ב",
+    "traffic-regs-36",
+    "traffic-regs-383א",
+    "traffic-regs-43",
+    "traffic-regs-64-part-1",
+    "traffic-regs-72-part-1",
+    "traffic-regs-72-part-2",
+    "traffic-regs-74-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-535",
+    "official-question-634",
+    "official-question-636",
+    "official-question-637",
+    "official-question-639",
+    "official-question-640",
+    "official-question-643",
+    "official-question-645",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "traffic-regs-36",
+    "traffic-regs-64-part-1"
+  ],
+  "official_question_ids": [
+    "535",
+    "634",
+    "636",
+    "637",
+    "639",
+    "640",
+    "643",
+    "645"
+  ],
+  "goal": "להבין את סימוני הדרך הבסיסיים שנשאלים במבחן: איפה עוצרים, מה אומר קו קטעים, מה אומר קו הפרדה רצוף או כפול, מתי מותר לחצות קו משולב, מה מסמן קו צהוב, ואיך חצים על הכביש מחייבים את כיוון הנסיעה.",
+  "plain_explanation": [
+    {
+      "text": "סימוני דרך על הכביש משלימים את התמרורים והרמזורים, ולעיתים הם עצמם קובעים איך מותר לנסוע.",
+      "source_ids": [
+        "traffic-regs-36"
+      ]
+    },
+    {
+      "text": "קו קטעים לבן יכול לסמן את ציר הכביש או קו נתיב, ולכן צריך לזהות אם הוא רק מפריד נתיבים או גם קשור לכיוון הנסיעה.",
+      "source_ids": [
+        "official-question-634"
+      ]
+    },
+    {
+      "text": "קו הפרדה רצוף, ובוודאי קו הפרדה רצוף כפול, נועד למנוע מעבר לצד השמאלי או חצייה של הקו, חוץ מהמקרה המיוחד שבו יש קו קטעים בצד ימין של הקו הרצוף.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-637",
+        "official-question-640"
+      ]
+    },
+    {
+      "text": "חצים המסומנים בנתיב לפני צומת מחייבים להיכנס לצומת, לעבור בו ולצאת ממנו רק בכיוון שסומן בנתיב שלך.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-645"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "לפני תמרור עצור: אם יש קו עצירה, עוצרים לפני הקו וסמוך לו; אם אין קו עצירה, עוצרים במקום שממנו אפשר לראות את התנועה בדרך החוצה.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-535"
+      ]
+    },
+    {
+      "text": "בכביש עם קו הפרדה רצוף יש לנסוע מימין לקו, ולא לעבור אותו.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-636"
+      ]
+    },
+    {
+      "text": "בקו הפרדה רצוף כפול יש לנסוע מימין לקווים ולא לחצות אותם.",
+      "source_ids": [
+        "official-question-637"
+      ]
+    },
+    {
+      "text": "בקו משולב של רצוף וקטעים, מותר לחצות רק אם קו הקטעים נמצא מצד ימין שלך, סמוך לקו הרצוף.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-640"
+      ]
+    },
+    {
+      "text": "קו צהוב מסמן את שפת הכביש במקום שאין בו אבני שפה.",
+      "source_ids": [
+        "official-question-643"
+      ]
+    },
+    {
+      "text": "חץ בנתיב קובע את כיוון ההמשך המותר מהנתיב הזה בצומת.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-645"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "זהה קודם איזה סימון יש לפניך: קו קטעים, קו רצוף, קו רצוף כפול, קו משולב, קו צהוב או חץ בנתיב.",
+      "source_ids": [
+        "official-question-634",
+        "official-question-636",
+        "official-question-637",
+        "official-question-640",
+        "official-question-643",
+        "official-question-645"
+      ]
+    },
+    {
+      "text": "אם יש תמרור עצור, חפש קו עצירה. אם הוא קיים, עצור לפניו; אם לא, עצור במקום שממנו תוכל לראות את התנועה.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-535"
+      ]
+    },
+    {
+      "text": "אם יש קו הפרדה רצוף או כפול, הישאר מימין ואל תחצה.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-637"
+      ]
+    },
+    {
+      "text": "אם יש קו משולב רצוף וקטעים, בדוק באיזה צד נמצא קו הקטעים ביחס אליך: רק כשהוא מימין לך מותר לחצות.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-640"
+      ]
+    },
+    {
+      "text": "אם אתה רואה סימון שמבשר על קו הפרדה רצוף כפול בקרוב, הכן את עצמך להישאר בנתיב ולא לתכנן חצייה בהמשך.",
+      "source_ids": [
+        "official-question-639"
+      ]
+    },
+    {
+      "text": "לפני צומת, בדוק את החץ המסומן בנתיב שלך והמשך רק בכיוון שהוא מתיר.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-645"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מתקרב לצומת עם תמרור 302. על הכביש מסומן קו עצירה. עליך לעצור לפני הקו וסמוך לו, לתת זכות קדימה, ואז להמשיך רק אם הדרך פנויה. אם בנתיב שלך מסומן חץ ישר ושמאלה, מותר לך להמשיך קדימה או לפנות שמאלה בלבד.",
+    "source_ids": [
+      "sign-board-302",
+      "traffic-regs-64-part-1",
+      "official-question-535",
+      "official-question-645"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שאם רואים קו קטעים ליד קו רצוף תמיד מותר לחצות. זה לא נכון: מותר לחצות רק כאשר קו הקטעים נמצא מצד ימין שלך. אם קו הקטעים משמאל לקו הרצוף, אסור לחצות.",
+    "source_ids": [
+      "traffic-regs-36",
+      "official-question-640"
+    ]
+  },
+  "related_signs": [
+    {
+      "sign_id": "301",
+      "name": "תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+      "source_ids": [
+        "sign-board-301"
+      ]
+    },
+    {
+      "sign_id": "302",
+      "name": "עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+      "source_ids": [
+        "sign-board-302"
+      ]
+    },
+    {
+      "sign_id": "303",
+      "name": "מעגל תנועה",
+      "source_ids": [
+        "sign-board-303"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "אם סומן קו עצירה, יש לעצור לפני הקו וסמוך לו.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-535"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם אין קו עצירה לפני תמרור עצור, יש לעצור במקום שבו אפשר לראות את התנועה בדרך החוצה.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-535"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "קו קטעים לבן מסמן את ציר הכביש או קו נתיב.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-634"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "הנסיעה משמאל לקו הפרדה רצוף אסורה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-636"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בקו הפרדה רצוף כפול יש לנסוע מצדו הימני ולא לחצות אותו.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-637"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מותר לחצות קו משולב של רצוף וקטעים רק אם קו הקטעים מסומן מצד ימין של קו ההפרדה הרצוף.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-640"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "יש סימון שמתריע כי בקרוב יסומן קו הפרדה רצוף כפול.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-639"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "קו צהוב על פני הדרך מסמן את קו שפת הכביש במקום שאין בו אבני שפה.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-643"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש שבו סומנו חצים המובילים לצומת, אסור להיכנס לצומת, לעבור בו או לצאת ממנו אלא בכיוון החץ שסומן בנתיב שממנו נכנסת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-36"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כאשר הסימון בנתיב מראה ישר ושמאלה, מותר להמשיך ישר או שמאלה.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-645"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive_road_markings",
+    "scenario": "מבט על כביש המתקרב לצומת, עם שלושה מצבים מתחלפים: תמרור עצור עם קו עצירה, קו הפרדה רצוף/כפול/משולב, ונתיב עם חץ ישר-שמאלה.",
+    "task": "הלומד לוחץ על כל סימון דרך, והמערכת מציגה את הפעולה הנכונה: היכן לעצור, האם מותר לחצות, ולאיזה כיוון מותר להמשיך.",
+    "objects": [
+      {
+        "id": "road",
+        "shape": "rect",
+        "position": {
+          "x": 0,
+          "y": 80
+        },
+        "size": {
+          "w": 800,
+          "h": 240
+        },
+        "style": {
+          "fill": "#4a4a4a"
+        }
+      },
+      {
+        "id": "stop_line",
+        "shape": "rect",
+        "position": {
+          "x": 180,
+          "y": 100
+        },
+        "size": {
+          "w": 8,
+          "h": 200
+        },
+        "style": {
+          "fill": "#ffffff"
+        }
+      },
+      {
+        "id": "sign_302",
+        "shape": "octagon",
+        "position": {
+          "x": 130,
+          "y": 60
+        },
+        "size": {
+          "r": 24
+        },
+        "style": {
+          "fill": "#c00000",
+          "stroke": "#ffffff",
+          "strokeWidth": 3
+        }
+      },
+      {
+        "id": "solid_line",
+        "shape": "rect",
+        "position": {
+          "x": 390,
+          "y": 90
+        },
+        "size": {
+          "w": 6,
+          "h": 220
+        },
+        "style": {
+          "fill": "#ffffff"
+        }
+      },
+      {
+        "id": "double_solid_line",
+        "shape": "group",
+        "children": [
+          {
+            "shape": "rect",
+            "position": {
+              "x": 500,
+              "y": 90
+            },
+            "size": {
+              "w": 5,
+              "h": 220
+            },
+            "style": {
+              "fill": "#ffffff"
+            }
+          },
+          {
+            "shape": "rect",
+            "position": {
+              "x": 510,
+              "y": 90
+            },
+            "size": {
+              "w": 5,
+              "h": 220
+            },
+            "style": {
+              "fill": "#ffffff"
+            }
+          }
+        ]
+      },
+      {
+        "id": "combined_line",
+        "shape": "group",
+        "children": [
+          {
+            "shape": "rect",
+            "position": {
+              "x": 620,
+              "y": 90
+            },
+            "size": {
+              "w": 5,
+              "h": 220
+            },
+            "style": {
+              "fill": "#ffffff"
+            }
+          },
+          {
+            "shape": "dashed_line",
+            "position": {
+              "x": 632,
+              "y": 90
+            },
+            "size": {
+              "w": 5,
+              "h": 220
+            },
+            "style": {
+              "fill": "#ffffff",
+              "dash": [
+                18,
+                12
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "yellow_edge_line",
+        "shape": "rect",
+        "position": {
+          "x": 760,
+          "y": 90
+        },
+        "size": {
+          "w": 4,
+          "h": 220
+        },
+        "style": {
+          "fill": "#ffd400"
+        }
+      },
+      {
+        "id": "lane_arrow",
+        "shape": "path",
+        "position": {
+          "x": 250,
+          "y": 170
+        },
+        "size": {
+          "w": 90,
+          "h": 90
+        },
+        "style": {
+          "fill": "#ffffff"
+        }
+      },
+      {
+        "id": "car",
+        "shape": "rect",
+        "position": {
+          "x": 90,
+          "y": 170
+        },
+        "size": {
+          "w": 44,
+          "h": 24
+        },
+        "style": {
+          "fill": "#2d6cdf"
+        }
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "move",
+        "target": "car",
+        "to": {
+          "x": 145,
+          "y": 170
+        },
+        "label": "התקרבות לתמרור עצור"
+      },
+      {
+        "step": 2,
+        "action": "highlight",
+        "target": "stop_line",
+        "label": "עצור לפני הקו וסמוך לו"
+      },
+      {
+        "step": 3,
+        "action": "highlight",
+        "target": "solid_line",
+        "label": "אסור לעבור משמאל לקו רצוף"
+      },
+      {
+        "step": 4,
+        "action": "highlight",
+        "target": "double_solid_line",
+        "label": "אסור לחצות קו רצוף כפול"
+      },
+      {
+        "step": 5,
+        "action": "highlight",
+        "target": "combined_line",
+        "label": "מותר לחצות רק מצד קו הקטעים"
+      },
+      {
+        "step": 6,
+        "action": "highlight",
+        "target": "lane_arrow",
+        "label": "מותר ישר או שמאלה בלבד"
+      }
+    ],
+    "visual_family": "interactive_junction"
+  },
+  "official_questions": [
+    {
+      "id": "535",
+      "official_id": "0535",
+      "category": "תמרורים",
+      "question": "היכן צריך לעצור כאשר מוצב לפניך התמרור?",
+      "answers": [
+        "אם סומן קו עצירה, עצור מיד אחרי הקו.",
+        "במרכז הצומת, במקום ששם שדה הראייה הטוב ביותר.",
+        "אם סומן קו עצירה, עצור לפני הקו וסמוך לו. אם אין קו עצירה, עצור במקום שבו תוכל לראות את התנועה.",
+        "עצור לפני הצומת, בכל מקום שתחפוץ."
+      ],
+      "correct_answer": "אם סומן קו עצירה, עצור לפני הקו וסמוך לו. אם אין קו עצירה, עצור במקום שבו תוכל לראות את התנועה.",
+      "correct_answer_index": 2,
+      "image": "/questions/3184.jpg",
+      "image_id": "3184",
+      "keywords": [
+        "עצור",
+        "קו עצירה",
+        "עצירה",
+        "תמרור",
+        "צומת",
+        "תמרורים",
+        "ראות",
+        "במקום",
+        "הצומת",
+        "הקו",
+        "סומן",
+        "ביותר"
+      ]
+    },
+    {
+      "id": "634",
+      "official_id": "0634",
+      "category": "תמרורים",
+      "question": "מה פירוש הסימון על פני הדרך (קו קטעים לבן)?",
+      "answers": [
+        "כביש דו-סטרי.",
+        "ציר הכביש או קו נתיב.",
+        "מותר לעקוף בכל עת.",
+        "לעולם אין לנסוע משמאל לקו."
+      ],
+      "correct_answer": "ציר הכביש או קו נתיב.",
+      "correct_answer_index": 1,
+      "image": "/questions/3634.jpg",
+      "image_id": "3634",
+      "keywords": [
+        "סימון",
+        "תמרור",
+        "לעקוף",
+        "נתיב",
+        "תמרורים",
+        "כביש דו",
+        "דו-סטרי",
+        "הדרך",
+        "הכביש",
+        "הסימון",
+        "כביש",
+        "לבן"
+      ]
+    },
+    {
+      "id": "636",
+      "official_id": "0636",
+      "category": "תמרורים",
+      "question": "מה פירוש הסימון על פני הדרך (קו הפרדה הרצןף רצוף)?",
+      "answers": [
+        "הפרדה בין נתיב לתחבורה ציבורית לנתיבים אחרים.",
+        "הפרדה בין רכב לא מנועי לרכב מנועי.",
+        "הנסיעה משמאל לקו ההפרדה הרצוף אסורה.",
+        "שטח הפרדה בכביש חד-סטרי."
+      ],
+      "correct_answer": "הנסיעה משמאל לקו ההפרדה הרצוף אסורה.",
+      "correct_answer_index": 2,
+      "image": "/questions/3636.jpg",
+      "image_id": "3636",
+      "keywords": [
+        "נתיב",
+        "סימון",
+        "תמרור",
+        "הפרדה",
+        "תמרורים",
+        "כביש חד",
+        "נסיעה",
+        "קו הפרדה",
+        "שטח הפרדה",
+        "תחבורה ציבורית",
+        "בין",
+        "מנועי"
+      ]
+    },
+    {
+      "id": "637",
+      "official_id": "0637",
+      "category": "תמרורים",
+      "question": "כיצד יש לנהוג כשהסימון הזה מסומן על פני הכביש?",
+      "answers": [
+        "לנסוע מצדו הימני של קו הפרדה רצוף כפול ולא לחצות אותו.",
+        "אסור לעצור בקטע הזה, למעט בשולי הדרך.",
+        "מותר לעקוף משמאל לקו הפרדה רצוף כפול, בזהירות רבה.",
+        "אסור לפנות ימינה בכביש."
+      ],
+      "correct_answer": "לנסוע מצדו הימני של קו הפרדה רצוף כפול ולא לחצות אותו.",
+      "correct_answer_index": 0,
+      "image": "/questions/3636.jpg",
+      "image_id": "3636",
+      "keywords": [
+        "סימון",
+        "עצור",
+        "קו הפרדה",
+        "קו הפרדה רצוף",
+        "תמרור",
+        "ימינה",
+        "לנהוג",
+        "לעקוף",
+        "תמרורים",
+        "שול",
+        "הזה",
+        "הפרדה"
+      ]
+    },
+    {
+      "id": "639",
+      "official_id": "0639",
+      "category": "תמרורים",
+      "question": "אתה נוסע בכיוון החץ. מה פירוש הסימון על הכביש משמאלך?",
+      "answers": [
+        "תחילת דרך משובשת לפניך.",
+        "שטח הפרדה בדרך שאינה עירונית.",
+        "בקרוב יסומן קו הפרדה רצוף כפול.",
+        "כביש חד-סטרי לפניך."
+      ],
+      "correct_answer": "בקרוב יסומן קו הפרדה רצוף כפול.",
+      "correct_answer_index": 2,
+      "image": "/questions/3639.jpg",
+      "image_id": "3639",
+      "keywords": [
+        "סימון",
+        "תמרור",
+        "תמרורים",
+        "חץ",
+        "כביש חד",
+        "קו הפרדה",
+        "קו הפרדה רצוף",
+        "שטח הפרדה",
+        "הפרדה",
+        "לפניך",
+        "אתה",
+        "בדרך"
+      ]
+    },
+    {
+      "id": "640",
+      "official_id": "0640",
+      "category": "תמרורים",
+      "question": "מה פירוש הסימון על פני הדרך?",
+      "answers": [
+        "מותר לחצות את הקווים רק אם קו הקטעים מסומן מצד ימין של הקו ההפרדה הרצוף.",
+        "ניסויים בצבע בכביש.",
+        "בקרוב יתחיל קו הפרדה רצוף.",
+        "מותר לחנות בכביש בצד שבו קו הקטעים."
+      ],
+      "correct_answer": "מותר לחצות את הקווים רק אם קו הקטעים מסומן מצד ימין של הקו ההפרדה הרצוף.",
+      "correct_answer_index": 0,
+      "image": "/questions/3640.jpg",
+      "image_id": "3640",
+      "keywords": [
+        "סימון",
+        "תמרור",
+        "ימין",
+        "תמרורים",
+        "צד ימין",
+        "קו הפרדה",
+        "קו הפרדה רצוף",
+        "בכביש",
+        "הקטעים",
+        "בצבע",
+        "בצד",
+        "בקרוב"
+      ]
+    },
+    {
+      "id": "643",
+      "official_id": "0643",
+      "category": "תמרורים",
+      "question": "מה פירוש הסימון על פני הדרך (קו צהוב)?",
+      "answers": [
+        "באזור שמשמאל לקו מותר לחנות בדרך מהירה.",
+        "קו גבול המסמן את קו שפת הכביש, במקום שאין בו אבני שפה.",
+        "האזור שמימין לקו מותר לחנייה בדרך מהירה.",
+        "אסור לנסוע בין הקווים הצהובים."
+      ],
+      "correct_answer": "קו גבול המסמן את קו שפת הכביש, במקום שאין בו אבני שפה.",
+      "correct_answer_index": 1,
+      "image": "/questions/3643.jpg",
+      "image_id": "3643",
+      "keywords": [
+        "דרך מהירה",
+        "סימון",
+        "תמרור",
+        "תמרורים",
+        "חנייה",
+        "ימין",
+        "בדרך",
+        "לקו",
+        "מהירה",
+        "אבני",
+        "באזור",
+        "בין"
+      ]
+    },
+    {
+      "id": "645",
+      "official_id": "0645",
+      "category": "תמרורים",
+      "question": "כיצד יש להמשיך בנסיעה על פי הסימון?",
+      "answers": [
+        "מותר לנסוע שמאלה בלבד.",
+        "מותר לנסוע ישר (קדימה) או שמאלה.",
+        "מותר לנסוע ימינה בלבד.",
+        "מותר לפנות שמאלה מכל נתיב."
+      ],
+      "correct_answer": "מותר לנסוע ישר (קדימה) או שמאלה.",
+      "correct_answer_index": 1,
+      "image": "/questions/3644.jpg",
+      "image_id": "3644",
+      "keywords": [
+        "שמאלה",
+        "סימון",
+        "תמרור",
+        "ימינה",
+        "נתיב",
+        "תמרורים",
+        "לנסוע",
+        "נסיעה",
+        "בלבד",
+        "בנסיעה",
+        "הסימון",
+        "ישר"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-535",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0535",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0535: היכן צריך לעצור כאשר מוצב לפניך התמרור? תשובה נכונה: אם סומן קו עצירה, עצור לפני הקו וסמוך לו. אם אין קו עצירה, עצור במקום שבו תוכל לראות את התנועה. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-634",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0634",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0634: מה פירוש הסימון על פני הדרך (קו קטעים לבן)? תשובה נכונה: ציר הכביש או קו נתיב. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-636",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0636",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0636: מה פירוש הסימון על פני הדרך (קו הפרדה הרצןף רצוף)? תשובה נכונה: הנסיעה משמאל לקו ההפרדה הרצוף אסורה. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-637",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0637",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0637: כיצד יש לנהוג כשהסימון הזה מסומן על פני הכביש? תשובה נכונה: לנסוע מצדו הימני של קו הפרדה רצוף כפול ולא לחצות אותו. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-639",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0639",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0639: אתה נוסע בכיוון החץ. מה פירוש הסימון על הכביש משמאלך? תשובה נכונה: בקרוב יסומן קו הפרדה רצוף כפול. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-640",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0640",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0640: מה פירוש הסימון על פני הדרך? תשובה נכונה: מותר לחצות את הקווים רק אם קו הקטעים מסומן מצד ימין של הקו ההפרדה הרצוף. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-643",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0643",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0643: מה פירוש הסימון על פני הדרך (קו צהוב)? תשובה נכונה: קו גבול המסמן את קו שפת הכביש, במקום שאין בו אבני שפה. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-645",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0645",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0645: כיצד יש להמשיך בנסיעה על פי הסימון? תשובה נכונה: מותר לנסוע ישר (קדימה) או שמאלה. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "sign-board-301",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 301",
+      "section_title": "תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+      "chapter": "",
+      "url": "/signs/301.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 301. זכות קדימה. תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה. תן זכות קדימה לתנועה החוצה - האט, אך לא חובה לעצור.."
+    },
+    {
+      "source_id": "sign-board-302",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 302",
+      "section_title": "עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+      "chapter": "",
+      "url": "/signs/302.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 302. זכות קדימה. עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה. עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה.."
+    },
+    {
+      "source_id": "sign-board-303",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 303",
+      "section_title": "מעגל תנועה",
+      "chapter": "",
+      "url": "/signs/303.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 303. זכות קדימה. מעגל תנועה. תן זכות קדימה לתנועה החוצה את דרכך במעגל התנועה או במסילה. עבור את מעגל התנועה מצידו הימני."
+    },
+    {
+      "source_id": "traffic-regs-36",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "36",
+      "section_title": "דרך מחולקת [תיקון: תש״ל-3, תשל״ט, תשנ״א, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשס״ה-4, תשס״ח-4, תשע״ה]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#36",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "דרך מחולקת [תיקון: תש״ל-3, תשל״ט, תשנ״א, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשס״ה-4, תשס״ח-4, תשע״ה] - (א) בדרך המחולקת לארכה על ידי שטח הפרדה, יראו כל אחד מהכבישים משני צדי שטח ההפרדה ככביש חד-סטרי. (ב) בדרך המחולקת על ידי שטח הפרדה, ישתמש הנוהג ברכב או בבעל-חיים בצד שמימין לשטח ההפרדה, לא יעבור אותו ולא יעמיד בו רכב או בעל-חיים אלא אם הותר הדבר על-פי תמרור ובמקום שהותר. (ג) בכביש המחולק על ידי קו הפרדה רצוף ..."
+    },
+    {
+      "source_id": "traffic-regs-64-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "64",
+      "section_title": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#64",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11] - (א) לא הוצב תמרור המורה על מתן זכות קדימה בצומת או על עצירה לפני הצומת בכיוון הנסיעה של נוהג הרכב, יחולו הוראות אלה: (1) נתקרבו לצומת כמה כלי רכב מצדדים שונים, יתן נוהג רכב את זכות הקדימה לכלי רכב הבאים מימין; (2) נוהג רכב המתקרב לצומת או הנמצא בצומת ועומד לפנות שמאלה א ..."
+    }
+  ],
+  "visual_family": "interactive_junction"
+}

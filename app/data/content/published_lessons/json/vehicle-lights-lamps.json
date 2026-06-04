@@ -1,0 +1,768 @@
+{
+  "version": 1,
+  "lesson_id": "vehicle-lights-lamps",
+  "title": "אורות ופנסים ברכב",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "subject_id": "vehicle_safe_operation",
+  "subtopic_id": "lights_and_lamps",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:50:04.596Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-31",
+        "message": "supported\nהמקור מצטט בדיוק את ההגדרה: \"כיבוי האור הגבוה בפנסי החזית והדלקת האור הנמוך\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-334",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה שהאור הגבוה יאיר את הדרך לפני הרכב בלילה ובמזג אוויר נאה למרחק של לא פחות מ-100 מטר."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-334",
+        "message": "supported\nהמקור מצטט במפורש כי \"האור הנמוך... יאיר את הדרך לפני הרכב בלילה ובמזג אוויר נאה למרחק של לא פחות מ-30 מטר\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-97",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את החובה: ברכב מנועי אחר למעט אופנוע, בדרך שאינה עירונית, מ־1 בנובמבר עד 31 במרס, יש להדליק פנסי חזית או פנס תאורת יום וגם פנסים אחוריים."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-97",
+        "message": "supported\nהמקור אומר במפורש שברכב שרוחבו הכולל 210 ס\"מ או יותר, יש להאיר \"נוסף על האמור בתקנת משנה (א), גם פנסי רוחב\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-339",
+        "message": "supported\nהמקור אומר במפורש בסעיף (ה) שמערכת ההפעלה תהיה כך שפנסי החניה והפנס האחורי יודלקו בעת ובעונה אחת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-341",
+        "message": "supported\nהמקור אומר במפורש בסעיף (ב) שמערכת ההפעלה של הפנסים האחוריים תופעל יחד עם פנסי החזית, פנסי הרוחב ופנסי החניה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-348",
+        "message": "supported\n\nהמקור מצטט במפורש: \"אור הפנס יהיה לבן ויאיר את הדרך מאחרי הרכב למרחק שלא יעלה על 10 מטרים\", שזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-348",
+        "message": "supported\n\nהמקור מצטט במפורש בסעיף (ד): \"פנס לנסיעה אחורנית יופעל באופן אוטומטי עם הפעלת ההילוך האחורי\", שזהה לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "traffic-regs-347א",
+        "message": "supported\n\nהמקור מצטט במפורש שבפנס ערפל אחורי “יופעל בנפרד מהפנס האחורי ורק כאשר יודלקו פנסי החזית”, בדיוק כפי שנאמר בטענה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-252",
+    "official-question-31",
+    "official-question-347",
+    "official-question-655",
+    "official-question-797",
+    "official-question-827",
+    "official-question-842",
+    "official-question-878",
+    "traffic-regs-100",
+    "traffic-regs-16--part-1",
+    "traffic-regs-16--part-2",
+    "traffic-regs-282-part-7",
+    "traffic-regs-334",
+    "traffic-regs-339",
+    "traffic-regs-341",
+    "traffic-regs-342",
+    "traffic-regs-344-part-1",
+    "traffic-regs-347א",
+    "traffic-regs-348",
+    "traffic-regs-97"
+  ],
+  "used_source_ids": [
+    "official-question-31",
+    "official-question-252",
+    "official-question-347",
+    "official-question-655",
+    "official-question-842",
+    "traffic-regs-97",
+    "traffic-regs-334",
+    "traffic-regs-339",
+    "traffic-regs-341",
+    "traffic-regs-342",
+    "traffic-regs-344-part-1",
+    "traffic-regs-347א",
+    "traffic-regs-348"
+  ],
+  "official_question_ids": [
+    "31",
+    "252",
+    "347",
+    "655",
+    "842"
+  ],
+  "goal": "להכיר את סוגי האורות והפנסים העיקריים ברכב, להבין מתי חייבים להדליק אותם, ומה אסור לעשות כשמערכת האורות אינה תקינה.",
+  "plain_explanation": [
+    {
+      "text": "פנסי החזית כוללים אור גבוה ואור נמוך. \"עמעום אורות\" פירושו כיבוי האור הגבוה והדלקת האור הנמוך.",
+      "source_ids": [
+        "official-question-31",
+        "traffic-regs-334"
+      ]
+    },
+    {
+      "text": "בזמן תאורה חייבים לנהוג כשהפנסים הקדמיים והאחוריים פועלים, וגם לוחית הזיהוי האחורית מוארת.",
+      "source_ids": [
+        "traffic-regs-97"
+      ]
+    },
+    {
+      "text": "פנסים שונים מיועדים לתפקידים שונים: פנסי חניה מסמנים רכב, פנס אחורי מסמן את הרכב מאחור, פנס בלימה מודיע על בלימה, ופנס לנסיעה אחורנית נדלק אוטומטית בהילוך אחורי.",
+      "source_ids": [
+        "traffic-regs-339",
+        "traffic-regs-341",
+        "traffic-regs-342",
+        "traffic-regs-348"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "אסור לנהוג ברכב שמערכת אורותיו אינה תקינה.",
+      "source_ids": [
+        "official-question-252"
+      ]
+    },
+    {
+      "text": "בזמן תאורה חייבים שפנסי החזית והפנסים האחוריים יאירו, ולוחית הזיהוי האחורית תהיה מוארת.",
+      "source_ids": [
+        "traffic-regs-97"
+      ]
+    },
+    {
+      "text": "בדרך שאינה עירונית, מ-1 בנובמבר עד 31 במרס, ברכב מנועי שאינו אופנוע חייבים להדליק פנסי חזית או פנס תאורת יום וגם פנסים אחוריים.",
+      "source_ids": [
+        "traffic-regs-97"
+      ]
+    },
+    {
+      "text": "פנס ערפל אחורי מותר להפעיל רק כאשר פנסי החזית דולקים.",
+      "source_ids": [
+        "traffic-regs-347א",
+        "official-question-655"
+      ]
+    },
+    {
+      "text": "פנס לנסיעה אחורנית פועל אוטומטית עם שילוב להילוך אחורי.",
+      "source_ids": [
+        "traffic-regs-348"
+      ]
+    },
+    {
+      "text": "התקנת פנסים נוספים מותרת רק באישור רשות הרישוי.",
+      "source_ids": [
+        "official-question-347"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "לפני נסיעה, בדוק שכל האורות העיקריים פועלים: חזית, אחוריים, בלימה, איתות ונסיעה אחורנית.",
+      "source_ids": [
+        "official-question-252",
+        "traffic-regs-341",
+        "traffic-regs-342",
+        "traffic-regs-344-part-1",
+        "traffic-regs-348"
+      ]
+    },
+    {
+      "text": "אם יש זמן תאורה או כניסה למנהרה עם תמרור \"מנהרה הדלק אורות\" — הדלק פנסי חזית ופנסים אחוריים.",
+      "source_ids": [
+        "traffic-regs-97"
+      ]
+    },
+    {
+      "text": "אם אתה בדרך שאינה עירונית בין 1 בנובמבר ל-31 במרס — הדלק את האורות הנדרשים גם ביום.",
+      "source_ids": [
+        "traffic-regs-97"
+      ]
+    },
+    {
+      "text": "אם יש צורך לעבור מאור גבוה לאור נמוך — בצע עמעום אורות: כבה את האור הגבוה והדלק את האור הנמוך.",
+      "source_ids": [
+        "official-question-31",
+        "traffic-regs-334"
+      ]
+    },
+    {
+      "text": "אם אתה רוצה להפעיל פנס ערפל אחורי — ודא קודם שפנסי החזית כבר דולקים.",
+      "source_ids": [
+        "traffic-regs-347א",
+        "official-question-655"
+      ]
+    },
+    {
+      "text": "אם גילית תקלה במערכת האורות — אל תמשיך לנהוג עד לתיקון התקלה.",
+      "source_ids": [
+        "official-question-252"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה יוצא לנסיעה בערב. לפני היציאה אתה בודק שפנסי החזית, הפנסים האחוריים ופנסי הבלימה פועלים. בדרך אתה נכנס למנהרה עם תמרור המחייב הדלקת אורות, ולכן אתה מוודא שפנסי החזית והפנסים האחוריים דולקים. אם יש ערפל ואתה מפעיל פנס ערפל אחורי, אתה עושה זאת רק כאשר פנסי החזית כבר מאירים.",
+    "source_ids": [
+      "traffic-regs-97",
+      "traffic-regs-342",
+      "traffic-regs-347א"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שמותר להמשיך לנסוע אם רק פנס אחד התקלקל, או שאפשר להדליק פנס ערפל אחורי בלי אורות חזית. לפי המקורות כאן, אסור לנהוג כשמערכת האורות אינה תקינה, ופנס ערפל אחורי מותר רק כשפנסי החזית דולקים.",
+    "source_ids": [
+      "official-question-252",
+      "traffic-regs-347א",
+      "official-question-655"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "\"עמעום אורות\" הוא כיבוי האור הגבוה בפנסי החזית והדלקת האור הנמוך.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-31"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "האור הגבוה יאיר את הדרך לפני הרכב בלילה ובמזג אוויר נאה למרחק של לא פחות מ-100 מטר.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-334"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "האור הנמוך יאיר את הדרך לפני הרכב בלילה ובמזג אוויר נאה למרחק של לא פחות מ-30 מטר.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-334"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בדרך שאינה עירונית, מיום 1 בנובמבר ועד 31 במרס, ברכב מנועי אחר למעט אופנוע, חייבים להדליק פנסי חזית או פנס תאורת יום וגם פנסים אחוריים.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-97"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב שרוחבו הכולל 210 ס\"מ או יותר, חייבים להאיר גם פנסי רוחב נוסף על האורות האחרים הנדרשים.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-97"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "פנסי חניה והפנס האחורי אמורים להידלק בעת ובעונה אחת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-339"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "הפנסים האחוריים מופעלים יחד עם פנסי החזית, פנסי הרוחב ופנסי החניה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-341"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "פנס לנסיעה אחורנית יהיה באור לבן ויאיר את הדרך מאחורי הרכב למרחק שלא יעלה על 10 מטרים.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-348"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "פנס לנסיעה אחורנית יופעל באופן אוטומטי עם הפעלת ההילוך האחורי.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-348"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "פנס ערפל אחורי יופעל בנפרד מהפנס האחורי ורק כאשר יודלקו פנסי החזית.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-347א"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive_dashboard_and_car_lights",
+    "scenario": "תרשים של רכב במבט קדמי ואחורי לצד לוח מחוונים פשוט עם מתג אורות. המשתמש לוחץ על מצבי תאורה שונים ורואה אילו פנסים נדלקים.",
+    "task": "להתאים בין מצב הנהיגה לבין האורות הנכונים: זמן תאורה, דרך לא עירונית בחורף ביום, עמעום אורות, הפעלת פנס ערפל אחורי, ושילוב להילוך אחורי.",
+    "objects": [
+      {
+        "id": "car_front",
+        "shape": "front_car_outline",
+        "labels": [
+          "אור גבוה",
+          "אור נמוך",
+          "פנסי חניה",
+          "מחווני כיוון"
+        ]
+      },
+      {
+        "id": "car_rear",
+        "shape": "rear_car_outline",
+        "labels": [
+          "פנסים אחוריים",
+          "פנסי בלימה",
+          "פנס ערפל אחורי",
+          "פנס נסיעה אחורנית",
+          "מחווני כיוון"
+        ]
+      },
+      {
+        "id": "dashboard",
+        "shape": "panel",
+        "labels": [
+          "כבוי",
+          "חניה",
+          "אור נמוך",
+          "אור גבוה",
+          "ערפל אחורי",
+          "הילוך אחורי"
+        ]
+      },
+      {
+        "id": "status_text",
+        "shape": "text_box",
+        "labels": [
+          "חוקי",
+          "לא חוקי",
+          "הסבר קצר"
+        ]
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "בחירה במצב 'אור גבוה'",
+        "effect": "פנסי החזית הקדמיים נדלקים בעוצמה גבוהה, ונורית כחולה בלוח המחוונים נדלקת כתצוגה לימודית בלבד ללא טענה משפטית."
+      },
+      {
+        "step": 2,
+        "action": "לחיצה על 'עמעום אורות'",
+        "effect": "האור הגבוה כבה והאור הנמוך נדלק."
+      },
+      {
+        "step": 3,
+        "action": "בחירה במצב 'זמן תאורה'",
+        "effect": "פנסי חזית, פנסים אחוריים ותאורת לוחית אחורית מסומנים כדרושים."
+      },
+      {
+        "step": 4,
+        "action": "ניסיון להדליק 'ערפל אחורי' כאשר פנסי החזית כבויים",
+        "effect": "מופיעה הודעת 'לא חוקי: פנס ערפל אחורי רק כשפנסי החזית דולקים'."
+      },
+      {
+        "step": 5,
+        "action": "שילוב 'הילוך אחורי'",
+        "effect": "פנס הנסיעה האחורנית נדלק אוטומטית בלבן מאחורי הרכב."
+      }
+    ],
+    "visual_family": "vehicle_lights"
+  },
+  "official_questions": [
+    {
+      "id": "31",
+      "official_id": "0031",
+      "category": "חוקי התנועה",
+      "question": "הגדר \"עמעום אורות\":",
+      "answers": [
+        "כיבוי האור הגבוה בפנסי החזית והדלקת האור הנמוך.",
+        "שינוי גובה אלומת אורות החנייה.",
+        "כיבוי האור הגבוה והדלקת אור ערפל.",
+        "כיבוי האור הנמוך והדלקת האור הגבוה."
+      ],
+      "correct_answer": "כיבוי האור הגבוה בפנסי החזית והדלקת האור הנמוך.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "כיבוי",
+        "אורות",
+        "ערפל",
+        "האור",
+        "הגבוה",
+        "והדלקת",
+        "חנייה",
+        "פנס",
+        "הנמוך",
+        "\"עמעום",
+        "אור",
+        "אורות\""
+      ]
+    },
+    {
+      "id": "252",
+      "official_id": "0252",
+      "category": "חוקי התנועה",
+      "question": "האם מותר לנהוג ברכב שמערכת אורותיו אינה תקינה?",
+      "answers": [
+        "מותר, אם פנס אחד אינו פועל.",
+        "מותר, ביום בלבד.",
+        "מותר, כאשר התקלה היא באורות החנייה.",
+        "אסור."
+      ],
+      "correct_answer": "אסור.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "אורות",
+        "לנהוג",
+        "פנס",
+        "חנייה",
+        "תקלה",
+        "אורותיו",
+        "אחד",
+        "אינה",
+        "אינו",
+        "באורות",
+        "ביום",
+        "בלבד"
+      ]
+    },
+    {
+      "id": "347",
+      "official_id": "0347",
+      "category": "חוקי התנועה",
+      "question": "באילו תנאים מותר להתקין פנסים נוספים על הפנסים המותקנים ברכב?",
+      "answers": [
+        "מותר, בתנאי שיותקנו על ידי חשמלאי מוסמך.",
+        "מותר, בתנאי שיעמדו בתקן האירופי החדש.",
+        "באישור רשות הרישוי בלבד.",
+        "מותר להתקין פנסים סימטריים נוספים."
+      ],
+      "correct_answer": "באישור רשות הרישוי בלבד.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "פנסים",
+        "פנס",
+        "בתנאי",
+        "להתקין",
+        "נוספים",
+        "באילו",
+        "באישור",
+        "בלבד",
+        "בתקן",
+        "האירופי",
+        "החדש",
+        "המותקנים"
+      ]
+    },
+    {
+      "id": "655",
+      "official_id": "0655",
+      "category": "חוקי התנועה",
+      "question": "פנס ערפל אחורי:",
+      "answers": [
+        "פועל רק בעת נסיעה לאחור.",
+        "חובה להתקינו רק באוטובוסים.",
+        "פועל אוטומטית בזמן הערפל.",
+        "אפשר להדליק רק כשאורות החזית מאירים."
+      ],
+      "correct_answer": "אפשר להדליק רק כשאורות החזית מאירים.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ערפל",
+        "נסיעה",
+        "פנס",
+        "אוטובוס",
+        "אורות",
+        "נסיעה לאחור",
+        "פועל",
+        "אוטומטית",
+        "אחורי",
+        "אפשר",
+        "באוטובוסים",
+        "בזמן"
+      ]
+    },
+    {
+      "id": "842",
+      "official_id": "0842",
+      "category": "בטיחות",
+      "question": "כיצד נימנע מהתנגשות חזיתית בנהיגה בדרך הררית צרה ומפותלת?",
+      "answers": [
+        "יש לנהוג בהילוך גבוה ולהמעיט בשימוש בבלמים, למניעת אבדן כושר הבלימה של הרכב.",
+        "יש לנהוג סמוך לקו-האמצע.",
+        "נאט ונצפור צפירה ארוכה ומתמשכת לפני כל עיקול בדרך.",
+        "ניסע בימין הקיצוני של הכביש, נדליק אורות ונתאים המהירות לתנאי הדרך."
+      ],
+      "correct_answer": "ניסע בימין הקיצוני של הכביש, נדליק אורות ונתאים המהירות לתנאי הדרך.",
+      "correct_answer_index": 3,
+      "image": "/questions/3839.jpg",
+      "image_id": "3839",
+      "keywords": [
+        "לנהוג",
+        "בלימה",
+        "מהירות",
+        "אורות",
+        "בלמים",
+        "ימין",
+        "בדרך",
+        "אבדן",
+        "ארוכה",
+        "בבלמים",
+        "בהילוך",
+        "בטיחות"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-31",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0031",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0031: הגדר \"עמעום אורות\": תשובה נכונה: כיבוי האור הגבוה בפנסי החזית והדלקת האור הנמוך. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-252",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0252",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0252: האם מותר לנהוג ברכב שמערכת אורותיו אינה תקינה? תשובה נכונה: אסור. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-347",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0347",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0347: באילו תנאים מותר להתקין פנסים נוספים על הפנסים המותקנים ברכב? תשובה נכונה: באישור רשות הרישוי בלבד. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-655",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0655",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0655: פנס ערפל אחורי: תשובה נכונה: אפשר להדליק רק כשאורות החזית מאירים. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-842",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0842",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0842: כיצד נימנע מהתנגשות חזיתית בנהיגה בדרך הררית צרה ומפותלת? תשובה נכונה: ניסע בימין הקיצוני של הכביש, נדליק אורות ונתאים המהירות לתנאי הדרך. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "traffic-regs-97",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "97",
+      "section_title": "הארת רכב מנועי [תיקון: תש״ל-3, תשמ״ה, תשנ״ב, תשנ״ג, תשנ״ג-3, תשנ״ד, תשנ״ו-7, תש״ס-3, תשס״ה-14, תשע״ו-9, תשע״ח-11, תשפ״ד-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#97",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הארת רכב מנועי [תיקון: תש״ל-3, תשמ״ה, תשנ״ב, תשנ״ג, תשנ״ג-3, תשנ״ד, תשנ״ו-7, תש״ס-3, תשס״ה-14, תשע״ו-9, תשע״ח-11, תשפ״ד-9] - (א) לא ינהג אדם רכב מנועי למעט רכב לתחבורה קלה בזמן תאורה אלא כשפנסי החזית והפנסים האחוריים מאירים ולוחית הזיהוי האחורית מוארת. (ב) לא ינהג אדם אופנוע בדרך אלא כשמאירים בו פנסי החזית או הפנסים המיועדים בלבדית לנסיעה ביום. (ג) לא ינהג אדם מונית, אוטובוס או רכב מנועי מסחרי שמשקלו ..."
+    },
+    {
+      "source_id": "traffic-regs-334",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "334",
+      "section_title": "פנסי חזית [תיקון: תשכ״א, תש״ל, תש״ל-10, תשמ״ה, תשמ״ו-4, תשנ״א, תשס״ח-7]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#334",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פנסי חזית [תיקון: תשכ״א, תש״ל, תש״ל-10, תשמ״ה, תשמ״ו-4, תשנ״א, תשס״ח-7] - (א) ברכב מנועי שאינו רכב איטי, אשר רחבו הכולל עולה על מטר אחד, למעט אופנוע, יותקנו שני פנסי חזית שכל אחד מהם יאיר באור גבוה (האור הגדול) ובאור נמוך (האור הקטן), או יותקנו ארבעה פנסי חזית אשר לפחות אחד מכל צד יאיר באור גבוה ואחד בלבד מכל צד יאיר באור נמוך. (ב) האור הגבוה יהיה אור לבן או אור צהוב בהיר (להלן - צהוב) ויאיר את הדרך ל ..."
+    },
+    {
+      "source_id": "traffic-regs-339",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "339",
+      "section_title": "פנס חניית לילה [תיקון: תשנ״ב-3, תשס״ח-7]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#339",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פנס חניית לילה [תיקון: תשנ״ב-3, תשס״ח-7] - (א) ברכב מנועי - למעט אופנוע בלי רכב צדי ולמעט רכב מנועי שרחבו אינו עולה על מטר אחד - יותקנו שני פנסי חניית לילה (להלן - פנסי חניה) שאורם יהיה לבן או צהוב ואשר בזמן תאורה ובמזג אוויר נאה ייראו במרחק 150 מטר לפני הרכב. (ב) פנסי חניה יותקנו בחזית הרכב, פנס חניה בכל צד, בגובה שווה מפני הקרקע ובלבד - (1) שהמרחק בין כל פנס לבין משטח מקביל לציר המרכזי העובר דרך הנק ..."
+    },
+    {
+      "source_id": "traffic-regs-341",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "341",
+      "section_title": "פנס אחורי [תיקון: תשכ״ו-7, תשנ״ב-3, תשנ״ב-8, תשנ״ג-3, תשנ״ד, תשנ״ד-4, תשס״ט-4]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#341",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פנס אחורי [תיקון: תשכ״ו-7, תשנ״ב-3, תשנ״ב-8, תשנ״ג-3, תשנ״ד, תשנ״ד-4, תשס״ט-4] - (א) ברכב, למעט אופניים, אופנוע ועגלה, יותקנו שני פנסים אחוריים שאורם אדום אשר ייראה ממרחק של 150 מטרים לפחות מאחורי הרכב בזמן תאורה ובמזג אויר נאה ובלבד - (1) שיותקן פנס אחד בכל צד; (2) שהמרחק מעל פני הקרקע יהיה כאמור בתקנה 339 ; (3) (נמחקה). (ב) מערכת ההפעלה של הפנסים האחוריים תופעל יחד עם פנסי החזית, פנסי הרוחב ופנסי הח ..."
+    },
+    {
+      "source_id": "traffic-regs-342",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "342",
+      "section_title": "פנס בלימה [תיקון: תשכ״ו-7, תשמ״ד-5, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״ג-6, תשנ״ד, תשנ״ד-4, תשס״ו-8, תשס״ט-4, תשע״ח-3]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#342",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פנס בלימה [תיקון: תשכ״ו-7, תשמ״ד-5, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״ג-6, תשנ״ד, תשנ״ד-4, תשס״ו-8, תשס״ט-4, תשע״ח-3] - (א) ברכב, למעט אופניים, אופנוע שנפח מנועו עד 50 סמ״ק ששנת ייצורו עד 1993 ועגלה, יותקנו שני פנסי בלימה בשני צדי הרכב שאורם אדום והם ייראו באור היום במזג אוויר נאה ממרחק של 30 מטרים לפחות ובזמן תאורה במזג אוויר נאה ממרחק של 150 מטרים לפחות; פנסי הבלימה יותקנו במרחק מפני הקרקע, כאמור בתקנה 339 ..."
+    },
+    {
+      "source_id": "traffic-regs-344-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "344",
+      "section_title": "מחוון כיוון [תיקון: תשכ״ה-9, תש״ל-10, תשמ״ב-2, תשמ״ט-6, תשנ״א-11, תשנ״ד, תשנ״ד-4, תשנ״ד-6, תשנ״ה-4, תשס״ה-4, תשס״ה-17, תשס״ט-4]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#344",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מחוון כיוון [תיקון: תשכ״ה-9, תש״ל-10, תשמ״ב-2, תשמ״ט-6, תשנ״א-11, תשנ״ד, תשנ״ד-4, תשנ״ד-6, תשנ״ה-4, תשס״ה-4, תשס״ה-17, תשס״ט-4] - (א) ברכב מנועי שיש בו תא נהג יותקנו מחווני כיוון אשר אורם ייראה מלפני הרכב ומאחוריו לאור השמש ממרחק 30 מטר לפחות ובזמן תאורה במזג אויר נאה ממרחק 150 מטר לפחות. (ב) ברכב מנועי יותקנו ארבעה מחווני כיוון בעלי אור מהבהב, שניים בצבע לבן או צהוב בחזית הרכב ושניים בצבע צהוב או אדו ..."
+    },
+    {
+      "source_id": "traffic-regs-347א",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "347א",
+      "section_title": "פנס ערפל אחורי [תיקון: תשנ״א, תשנ״א-11, תשנ״ד, תשנ״ד-4, תשס״ה-4, תשס״ה-17, תשס״ט-4, תשע״ו-2]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#347%D7%90",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פנס ערפל אחורי [תיקון: תשנ״א, תשנ״א-11, תשנ״ד, תשנ״ד-4, תשס״ה-4, תשס״ה-17, תשס״ט-4, תשע״ו-2] - (א) ברכב מנועי ששנת ייצורו 1988 או לאחריה, למעט רכב שיוצר על פי התקינה הפדרלית של ארה״ב או התקינה הקנדית, טרקטור, מכונה ניידת ואופנוע, נוסף על הפנס האחורי יותקנו פנס ערפל אחורי אחד או שני פנסים ובלבד שיתקיימו בפנס כל אלה: (1) האמור בתקנה 341(א) ; (2) יופעל בנפרד מהפנס האחורי ורק כאשר יודלקו פנסי החזית; (3) ת ..."
+    },
+    {
+      "source_id": "traffic-regs-348",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "348",
+      "section_title": "פנס לנסיעה אחורנית [תיקון: תשכ״ו-7, תשל״ה-2, תשנ״א-11, תשנ״ד, תשנ״ד-4, תשנ״ו-2, תשס״ט-4]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#348",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פנס לנסיעה אחורנית [תיקון: תשכ״ו-7, תשל״ה-2, תשנ״א-11, תשנ״ד, תשנ״ד-4, תשנ״ו-2, תשס״ט-4] - (א) ברכב, למעט אופנוע, טרקטור, מכונה ניידת ורכב איטי, ששנת ייצורו 1986 או לאחריה, יותקנו פנס אחד או שני פנסים, לפי הענין, לנסיעה אחורנית; אור הפנס יהיה לבן ויאיר את הדרך מאחרי הרכב למרחק שלא יעלה על 10 מטרים. (ב) הותקן פנס אחד כאמור, לא תעלה עצמת אורו על 25 ווט; הותקנו שני פנסים, לא תעלה עצמת האור בכל אחד על 15 ..."
+    }
+  ],
+  "visual_family": "vehicle_lights"
+}

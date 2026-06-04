@@ -1,0 +1,820 @@
+{
+  "version": 1,
+  "lesson_id": "speed-limits",
+  "title": "מהירות מותרת",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "subject_id": "road_rules_behavior",
+  "subtopic_id": "speed_and_slowing",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:12:31.177Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-1-part-4",
+        "message": "supported\nהמקור מגדיר במפורש ש\"דרך עירונית\" היא כל דרך בתחום שיפוט של רשות מקומית/רשויות גובלות, מהתמרור \"כניסה לתחום דרך עירונית\" ועד לתמרור \"קצה תחום דרך עירונית\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-152",
+        "message": "supported\nהמקור מציין במפורש שלרכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך עירונית היא 50 קמ\"ש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-152",
+        "message": "supported\nהמקור מציין במפורש שברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך שאינה עירונית היא 80 קמ\"ש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-151",
+        "message": "supported\nהמקור מציין במפורש שברכב נוסעים פרטי בדרך שאינה עירונית עם שטח הפרדה בנוי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית היא 90 קמ\"ש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-150",
+        "message": "supported\nהמקור מציין במפורש כי המהירות המרבית המותרת לרכב נוסעים פרטי בדרך מהירה, אם לא הוצב תמרור המורה אחרת, היא 110 קמ\"ש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-54-part-1",
+        "message": "supported\nהמקור מצטט במפורש: \"לא ינהג אדם ברחוב משולב או באזור מיתון תנועה במהירות העולה על 30 קמ״ש\", וזה תואם במלואו לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-54-part-1",
+        "message": "supported\n\nהמקור אומר במפורש: \"לא ינהג אדם רכב בקטע המסומן בתמרור, במהירות העולה על הקבוע בתמרור\", וזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-139",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: מהירות סבירה היא מהירות שמאפשרת שליטה ברכב, בהתחשב בכל הנסיבות, ואינה גבוהה מהקבוע בחוק."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-48",
+        "message": "supported\n\nהמקור אומר במפורש שנהג רכב שנעקף יסיט את רכבו ככל האפשר לשפת הכביש ולא יגדיל את מהירותו עד לאחר שהרכב העוקף עבר על פניו."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-135",
+    "official-question-139",
+    "official-question-148",
+    "official-question-150",
+    "official-question-151",
+    "official-question-152",
+    "official-question-36",
+    "official-question-99",
+    "traffic-regs-1-part-4",
+    "traffic-regs-322-part-2",
+    "traffic-regs-363ג",
+    "traffic-regs-364ה",
+    "traffic-regs-48",
+    "traffic-regs-54-part-1",
+    "traffic-regs-54-part-2",
+    "traffic-regs-585א-part-1",
+    "traffic-regs-69",
+    "traffic-regs-72-part-2",
+    "traffic-regs-84-part-1",
+    "traffic-regs-84ב"
+  ],
+  "used_source_ids": [
+    "official-question-36",
+    "official-question-99",
+    "official-question-135",
+    "official-question-139",
+    "official-question-150",
+    "official-question-151",
+    "official-question-152",
+    "traffic-regs-1-part-4",
+    "traffic-regs-48",
+    "traffic-regs-54-part-1",
+    "traffic-regs-54-part-2"
+  ],
+  "official_question_ids": [
+    "135",
+    "139",
+    "150",
+    "151",
+    "152",
+    "36",
+    "99"
+  ],
+  "goal": "להבין איך קובעים מהירות מותרת לרכב נוסעים פרטי, מהי מהירות סבירה, ומתי אסור לעבור את המהירות המרבית גם בזמן עקיפה.",
+  "plain_explanation": [
+    {
+      "text": "המהירות המותרת נקבעת קודם כול לפי סוג הדרך: דרך עירונית, דרך שאינה עירונית, דרך שאינה עירונית עם שטח הפרדה בנוי, או דרך מהירה.",
+      "source_ids": [
+        "traffic-regs-54-part-1",
+        "traffic-regs-1-part-4"
+      ]
+    },
+    {
+      "text": "גם כשיש מהירות מרבית בחוק, הנהג חייב לבחור מהירות סבירה שמאפשרת שליטה ברכב ומתאימה לנסיבות.",
+      "source_ids": [
+        "official-question-139",
+        "traffic-regs-54-part-2"
+      ]
+    },
+    {
+      "text": "אם הוצב תמרור מהירות בקטע הדרך, חייבים לציית למהירות שבתמרור ולא רק לברירת המחדל של החוק.",
+      "source_ids": [
+        "traffic-regs-54-part-1"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "ברכב נוסעים פרטי, אם אין תמרור המורה אחרת: בדרך עירונית המהירות המרבית היא 50 קמ\"ש.",
+      "source_ids": [
+        "official-question-152",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "ברכב נוסעים פרטי, אם אין תמרור המורה אחרת: בדרך שאינה עירונית המהירות המרבית היא 80 קמ\"ש.",
+      "source_ids": [
+        "official-question-152",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "ברכב נוסעים פרטי, אם אין תמרור המורה אחרת: בדרך שאינה עירונית עם שטח הפרדה בנוי המהירות המרבית היא 90 קמ\"ש.",
+      "source_ids": [
+        "official-question-151",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "ברכב נוסעים פרטי, אם אין תמרור המורה אחרת: בדרך מהירה המהירות המרבית היא 110 קמ\"ש.",
+      "source_ids": [
+        "official-question-150",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "ברחוב משולב או באזור מיתון תנועה אסור לעבור 30 קמ\"ש.",
+      "source_ids": [
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "בזמן שעוקפים אותך, עליך לסטות ככל האפשר לשפת הכביש ולא להגביר מהירות עד שהרכב העוקף עבר.",
+      "source_ids": [
+        "traffic-regs-48",
+        "official-question-135"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "זהה את סוג הדרך: עירונית, לא עירונית, לא עירונית עם שטח הפרדה בנוי, או דרך מהירה.",
+      "source_ids": [
+        "traffic-regs-1-part-4",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "בדוק אם יש תמרור מהירות בקטע הדרך; אם כן, המהירות שבתמרור מחייבת.",
+      "source_ids": [
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "אם אין תמרור אחר, קבע את המהירות המרבית לפי סוג הדרך והרכב.",
+      "source_ids": [
+        "traffic-regs-54-part-1",
+        "official-question-150",
+        "official-question-151",
+        "official-question-152"
+      ]
+    },
+    {
+      "text": "בדוק אם אתה ברחוב משולב או באזור מיתון תנועה; שם המהירות המרבית היא 30 קמ\"ש.",
+      "source_ids": [
+        "traffic-regs-54-part-1"
+      ]
+    },
+    {
+      "text": "בחר מהירות סבירה שמתאימה לנסיבות ושומרת על שליטה ברכב, גם אם היא נמוכה מהמהירות המרבית.",
+      "source_ids": [
+        "official-question-139",
+        "traffic-regs-54-part-2"
+      ]
+    },
+    {
+      "text": "לעולם אל תעבור את המהירות המרבית המותרת, גם לא בזמן עקיפה.",
+      "source_ids": [
+        "traffic-regs-54-part-1",
+        "official-question-139"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה נוהג ברכב פרטי בכביש בין-עירוני רגיל ללא תמרור מהירות. המהירות המרבית היא 80 קמ\"ש. אם בהמשך אתה נכנס לדרך מהירה ללא תמרור אחר, המהירות המרבית משתנה ל-110 קמ\"ש. אם התנועה צפופה או הראות מוגבלת, עליך לנסוע לאט יותר כמהירות סבירה.",
+    "source_ids": [
+      "official-question-150",
+      "official-question-152",
+      "official-question-139",
+      "traffic-regs-1-part-4",
+      "traffic-regs-54-part-1"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שמותר לעבור את המהירות המרבית לרגע בזמן עקיפה. לפי הכלל, המהירות הסבירה אינה יכולה להיות גבוהה מן המהירות המותרת, וגם הרכב שנעקף אינו רשאי להגביר מהירות.",
+    "source_ids": [
+      "official-question-139",
+      "traffic-regs-48",
+      "traffic-regs-54-part-1"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "דרך עירונית היא דרך בתחום שיפוט של רשות מקומית, מהכניסה המסומנת לתחום דרך עירונית ועד לתמרור קצה תחום דרך עירונית.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-1-part-4"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך עירונית היא 50 קמ\"ש.",
+      "type": "numeric",
+      "source_ids": [
+        "official-question-152"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך שאינה עירונית היא 80 קמ\"ש.",
+      "type": "numeric",
+      "source_ids": [
+        "official-question-152"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך שאינה עירונית עם שטח הפרדה בנוי היא 90 קמ\"ש.",
+      "type": "numeric",
+      "source_ids": [
+        "official-question-151"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך מהירה היא 110 קמ\"ש.",
+      "type": "numeric",
+      "source_ids": [
+        "official-question-150"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברחוב משולב או באזור מיתון תנועה אסור לנהוג במהירות העולה על 30 קמ\"ש.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-54-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם קטע הדרך מסומן בתמרור מהירות, אסור לנהוג בו במהירות העולה על הקבוע בתמרור.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-54-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מהירות סבירה היא מהירות שמאפשרת לנהג שליטה ברכב, בהתחשב בכל הנסיבות, ואינה גבוהה מן המהירות הרשומה בחוק.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-139"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כאשר רכב עוקף אותך, עליך להסיט את הרכב ככל האפשר לשפת הכביש ולא להגדיל את מהירותך עד לאחר שהרכב העוקף עבר.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-48"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive_lane_diagram",
+    "scenario": "תרשים קבוע של ארבעה מצבים זה לצד זה: דרך עירונית, דרך שאינה עירונית, דרך שאינה עירונית עם שטח הפרדה בנוי, ודרך מהירה. בכל מצב מופיע רכב פרטי ותיבת טקסט למהירות מרבית.",
+    "task": "הלומד לוחץ על כל סוג דרך ורואה את המהירות המרבית המתאימה לרכב פרטי, ואז לוחץ על מתג 'יש תמרור מהירות' כדי לראות שהמהירות בקטע נקבעת לפי התמרור. בפאנל נוסף מופיעה סצנת עקיפה שבה הרכב הנעקף צריך לזוז ימינה ולא להאיץ.",
+    "objects": [
+      {
+        "id": "urban-road",
+        "kind": "road_panel",
+        "label": "דרך עירונית"
+      },
+      {
+        "id": "nonurban-road",
+        "kind": "road_panel",
+        "label": "דרך שאינה עירונית"
+      },
+      {
+        "id": "median-road",
+        "kind": "road_panel",
+        "label": "דרך שאינה עירונית עם שטח הפרדה בנוי"
+      },
+      {
+        "id": "expressway-road",
+        "kind": "road_panel",
+        "label": "דרך מהירה"
+      },
+      {
+        "id": "speed-box",
+        "kind": "text_box",
+        "label": "מהירות מרבית"
+      },
+      {
+        "id": "sign-toggle",
+        "kind": "toggle",
+        "label": "יש תמרור מהירות"
+      },
+      {
+        "id": "overtake-panel",
+        "kind": "lane_scene",
+        "label": "רכב שנעקף"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "highlight",
+        "target": "urban-road"
+      },
+      {
+        "step": 2,
+        "action": "update_text",
+        "target": "speed-box",
+        "value": "50 קמ\"ש"
+      },
+      {
+        "step": 3,
+        "action": "highlight",
+        "target": "nonurban-road"
+      },
+      {
+        "step": 4,
+        "action": "update_text",
+        "target": "speed-box",
+        "value": "80 קמ\"ש"
+      },
+      {
+        "step": 5,
+        "action": "highlight",
+        "target": "median-road"
+      },
+      {
+        "step": 6,
+        "action": "update_text",
+        "target": "speed-box",
+        "value": "90 קמ\"ש"
+      },
+      {
+        "step": 7,
+        "action": "highlight",
+        "target": "expressway-road"
+      },
+      {
+        "step": 8,
+        "action": "update_text",
+        "target": "speed-box",
+        "value": "110 קמ\"ש"
+      },
+      {
+        "step": 9,
+        "action": "toggle_on",
+        "target": "sign-toggle"
+      },
+      {
+        "step": 10,
+        "action": "show_override_note",
+        "target": "speed-box",
+        "value": "אם יש תמרור מהירות בקטע - פועלים לפי התמרור"
+      },
+      {
+        "step": 11,
+        "action": "animate_shift_right",
+        "target": "overtake-panel"
+      },
+      {
+        "step": 12,
+        "action": "show_note",
+        "target": "overtake-panel",
+        "value": "הרכב שנעקף זז ימינה ואינו מגביר מהירות"
+      }
+    ],
+    "visual_family": "overtaking"
+  },
+  "official_questions": [
+    {
+      "id": "135",
+      "official_id": "0135",
+      "category": "חוקי התנועה",
+      "question": "כיצד ינהג נהג רכב שנעקף?",
+      "answers": [
+        "לנהג הנעקף אין עניין ברכב העוקף, והוא ממשיך בנסיעתו כרגיל.",
+        "ימשיך את נסיעתו בלי לשנות את מהירותו ואת נתיב נסיעתו.",
+        "יסטה ככל האפשר לשפת הכביש ולא יגביר את מהירותו.",
+        "יעצור בצד הדרך ויאפשר לתנועה לחלוף על פניו."
+      ],
+      "correct_answer": "יסטה ככל האפשר לשפת הכביש ולא יגביר את מהירותו.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מהירות",
+        "נעקף",
+        "עצור",
+        "נתיב",
+        "מהירותו",
+        "נסיעתו",
+        "בלי",
+        "בנסיעתו",
+        "בצד",
+        "האפשר",
+        "הדרך",
+        "הכביש"
+      ]
+    },
+    {
+      "id": "139",
+      "official_id": "0139",
+      "category": "חוקי התנועה",
+      "question": "מהי מהירות סבירה ?",
+      "answers": [
+        "כל מהירות ובלבד שהנהג שולט שליטה מלאה ברכב.",
+        "מהירות סבירה שתאפשר לנהג שליטה ברכב, בהתחשב בכל הנסיבות ולא גבוהה מהרשום בחוק.",
+        "בכביש סלול – 80 קמ\"ש; בדרך עפר-40 קמ\"ש.",
+        "המהירות המרבית שאליה מסוגל להגיע הרכב בנסיבות הקיימות."
+      ],
+      "correct_answer": "מהירות סבירה שתאפשר לנהג שליטה ברכב, בהתחשב בכל הנסיבות ולא גבוהה מהרשום בחוק.",
+      "correct_answer_index": 1,
+      "image": "/questions/3139.jpg",
+      "image_id": "3139",
+      "keywords": [
+        "מהירות",
+        "שליטה ברכב",
+        "קמ\"ש",
+        "שליטה",
+        "מהירות סבירה",
+        "שול",
+        "סבירה",
+        "בדרך",
+        "בהתחשב",
+        "בחוק",
+        "בכביש",
+        "בנסיבות"
+      ]
+    },
+    {
+      "id": "150",
+      "official_id": "0150",
+      "category": "חוקי התנועה",
+      "question": "מהי המהירות המרבית המותרת לרכב נוסעים פרטי בדרך מהירה (אם לא הוצב תמרור המורה אחרת)?",
+      "answers": [
+        "90 קמ\"ש.",
+        "110 קמ\"ש.",
+        ".80 קמ\"ש",
+        "100 קמ\"ש."
+      ],
+      "correct_answer": "110 קמ\"ש.",
+      "correct_answer_index": 1,
+      "image": "/questions/3139.jpg",
+      "image_id": "3139",
+      "keywords": [
+        "קמ\"ש",
+        "תמרור",
+        "מהירות",
+        "נוסעים",
+        "דרך מהירה",
+        "100",
+        "110",
+        "אחרת",
+        "בדרך",
+        "הוצב",
+        "המהירות",
+        "המורה"
+      ]
+    },
+    {
+      "id": "151",
+      "official_id": "0151",
+      "category": "חוקי התנועה",
+      "question": "מהי המהירות המרבית המותרת לנהיגה ברכב נוסעים פרטי בדרך שאינה עירונית שיש לאורכה שטח הפרדה בנוי (אם לא הוצב תמרור המורה אחרת)?",
+      "answers": [
+        "110 קמ\"ש.",
+        "90 קמ\"ש.",
+        "100 קמ\"ש.",
+        "80 קמ\"ש."
+      ],
+      "correct_answer": "90 קמ\"ש.",
+      "correct_answer_index": 1,
+      "image": "/questions/3139.jpg",
+      "image_id": "3139",
+      "keywords": [
+        "קמ\"ש",
+        "תמרור",
+        "מהירות",
+        "נוסעים",
+        "שטח הפרדה",
+        "100",
+        "110",
+        "אחרת",
+        "בדרך",
+        "בנוי",
+        "הוצב",
+        "המהירות"
+      ]
+    },
+    {
+      "id": "152",
+      "official_id": "0152",
+      "category": "חוקי התנועה",
+      "question": "מהי המהירות המרבית המותרת לנהיגה ברכב נוסעים פרטי (אם לא הוצב תמרור המורה אחרת)?",
+      "answers": [
+        "בדרך עירונית בהתאם לתנאי השטח ובדרך שאינה עירונית - 100 קמ\"ש.",
+        "בדרך עירונית - 50 קמ\"ש; בדרך שאינה עירונית - 70 קמ\"ש.",
+        "בדרך עירונית - 40 קמ\"ש; בדרך שאינה עירונית - 80 קמ\"ש.",
+        "בדרך עירונית - 50 קמ\"ש; בדרך שאינה עירונית - 80 קמ\"ש."
+      ],
+      "correct_answer": "בדרך עירונית - 50 קמ\"ש; בדרך שאינה עירונית - 80 קמ\"ש.",
+      "correct_answer_index": 3,
+      "image": "/questions/3139.jpg",
+      "image_id": "3139",
+      "keywords": [
+        "קמ\"ש",
+        "דרך עירונית",
+        "עירונית",
+        "בדרך",
+        "תמרור",
+        "מהירות",
+        "נוסעים",
+        "שאינה",
+        "100",
+        "אחרת",
+        "בהתאם",
+        "הוצב"
+      ]
+    },
+    {
+      "id": "36",
+      "official_id": "0036",
+      "category": "חוקי התנועה",
+      "question": "הגדר \"רכב אטי\":",
+      "answers": [
+        "רכב מנועי שמהירות הנסיעה המרבית המותרת שנקבעה לו אינה עולה על 50 קמ\"ש.",
+        "רכב מנועי שמהירות הנסיעה המרבית המותרת שנקבעה לו אינה פחותה מ-55 קמ\"ש.",
+        "רכב מנועי שמהירות הנסיעה המרבית המותרת שנקבעה לו אינה עולה על 40 קמ\"ש.",
+        "רכב מנועי שמהירות הנסיעה המרבית המותרת שנקבעה לו אינה עולה על 55 קמ\"ש."
+      ],
+      "correct_answer": "רכב מנועי שמהירות הנסיעה המרבית המותרת שנקבעה לו אינה עולה על 40 קמ\"ש.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מהירות",
+        "קמ\"ש",
+        "נסיעה",
+        "אינה",
+        "המותרת",
+        "המרבית",
+        "הנסיעה",
+        "מנועי",
+        "שמהירות",
+        "שנקבעה",
+        "עולה",
+        "\"רכב"
+      ]
+    },
+    {
+      "id": "99",
+      "official_id": "0099",
+      "category": "חוקי התנועה",
+      "question": "מה המהירות המרבית המותרת לטרקטור משא?",
+      "answers": [
+        "60 קמ\"ש בדרך שאינה עירונית.",
+        "50 קמ\"ש בדרך עירונית.",
+        "70 קמ\"ש.",
+        "40 קמ\"ש."
+      ],
+      "correct_answer": "40 קמ\"ש.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "קמ\"ש",
+        "מהירות",
+        "דרך עירונית",
+        "טרקטור",
+        "בדרך",
+        "עירונית",
+        "המהירות",
+        "המותרת",
+        "המרבית",
+        "התנועה",
+        "חוקי",
+        "לטרקטור"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-36",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0036",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0036: הגדר \"רכב אטי\": תשובה נכונה: רכב מנועי שמהירות הנסיעה המרבית המותרת שנקבעה לו אינה עולה על 40 קמ\"ש. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-99",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0099",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0099: מה המהירות המרבית המותרת לטרקטור משא? תשובה נכונה: 40 קמ\"ש. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-135",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0135",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0135: כיצד ינהג נהג רכב שנעקף? תשובה נכונה: יסטה ככל האפשר לשפת הכביש ולא יגביר את מהירותו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-139",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0139",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0139: מהי מהירות סבירה ? תשובה נכונה: מהירות סבירה שתאפשר לנהג שליטה ברכב, בהתחשב בכל הנסיבות ולא גבוהה מהרשום בחוק. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-150",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0150",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0150: מהי המהירות המרבית המותרת לרכב נוסעים פרטי בדרך מהירה (אם לא הוצב תמרור המורה אחרת)? תשובה נכונה: 110 קמ\"ש. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-151",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0151",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0151: מהי המהירות המרבית המותרת לנהיגה ברכב נוסעים פרטי בדרך שאינה עירונית שיש לאורכה שטח הפרדה בנוי (אם לא הוצב תמרור המורה אחרת)? תשובה נכונה: 90 קמ\"ש. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-152",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0152",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0152: מהי המהירות המרבית המותרת לנהיגה ברכב נוסעים פרטי (אם לא הוצב תמרור המורה אחרת)? תשובה נכונה: בדרך עירונית - 50 קמ\"ש; בדרך שאינה עירונית - 80 קמ\"ש. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-1-part-4",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "1",
+      "section_title": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14, תשס״ו-18, תשס״ז-4, תשס״ז-5, תשס״ז-10, תשס״ח-3, תשס״ח-4, תשס״ח-7, תשס״ח-9, תשס״ט-11, תשס״ט-14, תש״ע-6, תשע״א, תשע״ב-9, תשע״ג-11, תשע״ד-6, תשע״ד-12, תשע״ה-2, תשע״ה-4, תשע״ו-5, תשע״ו-7, תשע״ז-3, תשע״ז-6, תשע״ח-3, תשע״ח-8, תשע״ח-9, תשע״ט-8, תשפ״א-11, תשפ״א-14, תשפ״ב-4, תשפ״ג-7, תשפ״ג-9, תשפ״ד-9, תשפ״ד-16, תשפ״ה-6, תשפ״ו]",
+      "chapter": "פרק ראשון: פרשנות",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#1",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14 ..."
+    },
+    {
+      "source_id": "traffic-regs-48",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "48",
+      "section_title": "רכב שנעקף [תיקון: תש״ל-3, תשל״ו-3, תשמ״ו-4, תשנ״ה-4, תשפ״א-13]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#48",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכב שנעקף [תיקון: תש״ל-3, תשל״ו-3, תשמ״ו-4, תשנ״ה-4, תשפ״א-13] - (א) נוהג רכב שנעקף, יסיט את רכבו עד כמה שאפשר לשפת הכביש כדי לאפשר לרכב העוקף, לעקוף בבטחה ולא יגדיל את מהירות נסיעתו עד לאחר שהרכב העוקף עבר על פניו. (ב) נוהג ברכב המוביל מטען חורג, ואשר אין אפשרות לעקפו עקב תנאי הדרך והתנועה בה, חייב להאיט את מהירות נסיעתו, ובמידת האפשר והצורך לרדת מעבר לשפת הכביש ואף לעצור את הרכב, כדי לתת לכלי רכב הנ ..."
+    },
+    {
+      "source_id": "traffic-regs-54-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "54",
+      "section_title": "מהירות מרבית מותרת [תיקון: תש״ל-3, תשל״א-2, תשל״ג-3, תשל״ה-2, תשל״ח-4, תשל״ט, תש״ם-3, תשמ״ג-2, תשמ״ז, תשמ״ח, תשמ״ט-5, תשנ״א, תשנ״א-11, תשנ״ד, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשנ״ח, תשנ״ט-2, תש״ס-3, תשס״א-2, תשס״ג-4, תשס״ה-4, תשס״ח-4, תשע״א-4, תשע״ב-9, תשע״ד-4]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#54",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מהירות מרבית מותרת [תיקון: תש״ל-3, תשל״א-2, תשל״ג-3, תשל״ה-2, תשל״ח-4, תשל״ט, תש״ם-3, תשמ״ג-2, תשמ״ז, תשמ״ח, תשמ״ט-5, תשנ״א, תשנ״א-11, תשנ״ד, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשנ״ח, תשנ״ט-2, תש״ס-3, תשס״א-2, תשס״ג-4, תשס״ה-4, תשס״ח-4, תשע״א-4, תשע״ב-9, תשע״ד-4] - (א) לא ינהג אדם ברכב בדרך במהירות העולה על הקבוע בטבלה שלהלן: סוג הרכב מקום דרך עירונית דרך עירונית שמוצב בה תמרור 426 או 426פ דרך שאינה ..."
+    },
+    {
+      "source_id": "traffic-regs-54-part-2",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "54",
+      "section_title": "מהירות מרבית מותרת [תיקון: תש״ל-3, תשל״א-2, תשל״ג-3, תשל״ה-2, תשל״ח-4, תשל״ט, תש״ם-3, תשמ״ג-2, תשמ״ז, תשמ״ח, תשמ״ט-5, תשנ״א, תשנ״א-11, תשנ״ד, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשנ״ח, תשנ״ט-2, תש״ס-3, תשס״א-2, תשס״ג-4, תשס״ה-4, תשס״ח-4, תשע״א-4, תשע״ב-9, תשע״ד-4]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#54",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מהירות מרבית מותרת [תיקון: תש״ל-3, תשל״א-2, תשל״ג-3, תשל״ה-2, תשל״ח-4, תשל״ט, תש״ם-3, תשמ״ג-2, תשמ״ז, תשמ״ח, תשמ״ט-5, תשנ״א, תשנ״א-11, תשנ״ד, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשנ״ח, תשנ״ט-2, תש״ס-3, תשס״א-2, תשס״ג-4, תשס״ה-4, תשס״ח-4, תשע״א-4, תשע״ב-9, תשע״ד-4] - (ה2) לא תקבע רשות התימרור המרכזית מהירות מרבית מותרת בדרך מהירה כאמור בתקנת משנה (ה1)(3), אלא לאחר התייעצות עם ראש אגף התנועה של משטרת יש ..."
+    }
+  ],
+  "visual_family": "overtaking"
+}

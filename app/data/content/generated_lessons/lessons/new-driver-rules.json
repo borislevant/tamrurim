@@ -1,0 +1,320 @@
+{
+  "lesson_id": "new-driver-rules",
+  "title": "נהג חדש",
+  "subject": "רישוי, אחריות ומסמכים",
+  "generated_at": "2026-06-01T14:06:13.061Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1674",
+    "official-question-1685",
+    "official-question-266",
+    "official-question-270",
+    "official-question-296",
+    "official-question-398",
+    "official-question-54",
+    "official-question-55",
+    "traffic-regs-15ב",
+    "traffic-regs-173",
+    "traffic-regs-175ג",
+    "traffic-regs-189-part-2",
+    "traffic-regs-207ב",
+    "traffic-regs-212ב",
+    "traffic-regs-213",
+    "traffic-regs-213א",
+    "traffic-regs-216-part-1",
+    "traffic-regs-250-part-1",
+    "traffic-regs-281",
+    "traffic-regs-39טז-part-1"
+  ],
+  "official_question_ids": [
+    "54",
+    "55",
+    "266",
+    "270",
+    "296",
+    "398",
+    "1674",
+    "1685",
+    "1686",
+    "1688"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מהו \"נהג חדש\", כמה זמן חלות עליו חובות מיוחדות, איך מציגים את השלט, מהי תקופת הליווי, ומה קורה אם הוא מורשע בעבירות מסוימות.",
+    "plain_explanation": [
+      {
+        "text": "נהג חדש חייב להציג שלט \"נהג חדש\" בזמן הנהיגה, במקום קבוע וברור מאחור.",
+        "source_ids": [
+          "official-question-54",
+          "official-question-55"
+        ]
+      },
+      {
+        "text": "ברכב נוסעים פרטי, תקופת הליווי של נוהג חדש היא שלושה חודשים מיום קבלת רישיון הנהיגה לראשונה.",
+        "source_ids": [
+          "official-question-266",
+          "traffic-regs-175ג"
+        ]
+      },
+      {
+        "text": "אם נהג חדש מורשע בעבירות מסוימות, רישיון הנהיגה שלו לא יחודש כרישיון רגיל בלי עמידה בתנאים, ולעיתים הוא ייחשב שוב נהג חדש לתקופה נוספת.",
+        "source_ids": [
+          "official-question-1674",
+          "official-question-1685",
+          "official-question-270",
+          "official-question-398",
+          "traffic-regs-207ב"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "שלט \"נהג חדש\" יוצג בחלון האחורי של הרכב, בשוליו התחתונים, כך שייראה לנוהג מאחוריו.",
+        "source_ids": [
+          "official-question-54"
+        ]
+      },
+      {
+        "text": "יש להציג את שלט \"נהג חדש\" במשך שנתיים וכל עוד הנהג הוא \"נוהג חדש\".",
+        "source_ids": [
+          "official-question-55"
+        ]
+      },
+      {
+        "text": "תקופת הליווי לנוהג חדש ברכב נוסעים פרטי היא שלושה חודשים מיום קבלת הרישיון לראשונה.",
+        "source_ids": [
+          "official-question-266"
+        ]
+      },
+      {
+        "text": "מלווה של נוהג חדש אינו רשאי להיות תחת השפעת אלכוהול.",
+        "source_ids": [
+          "official-question-296"
+        ]
+      },
+      {
+        "text": "נהג חדש שהורשע בעבירה מן העבירות המנויות, לא יחודש רישיונו אלא אם כן יעמוד בבחינות ובבדיקות לפי העניין.",
+        "source_ids": [
+          "traffic-regs-207ב"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם אתה עדיין בתוך תקופת \"נהג חדש\" של שנתיים.",
+        "source_ids": [
+          "official-question-55"
+        ]
+      },
+      {
+        "text": "אם אתה נוהג, ודא ששלט \"נהג חדש\" מוצב בחלון האחורי בשוליים התחתונים ונראה לנהג שמאחור.",
+        "source_ids": [
+          "official-question-54"
+        ]
+      },
+      {
+        "text": "אם קיבלת רישיון לראשונה לרכב נוסעים פרטי, בדוק אם אתה עדיין בתוך שלושת חודשי הליווי.",
+        "source_ids": [
+          "official-question-266"
+        ]
+      },
+      {
+        "text": "אם נדרש מלווה, ודא שהמלווה אינו תחת השפעת אלכוהול.",
+        "source_ids": [
+          "official-question-296"
+        ]
+      },
+      {
+        "text": "אם הורשעת בעבירת תעבורה חמורה בתקופת הנהג החדש, בדוק אם חידוש הרישיון יותנה בבחינה עיונית, מעשית או בדיקות רפואיות.",
+        "source_ids": [
+          "traffic-regs-207ב"
+        ]
+      },
+      {
+        "text": "זכור שעבירות מסוימות עלולות למנוע חידוש כרישיון רגיל או להאריך את תקופת הנהג החדש בשנתיים נוספות.",
+        "source_ids": [
+          "official-question-1674",
+          "official-question-1685",
+          "official-question-270",
+          "official-question-398"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהגת קיבלה רישיון ראשון לרכב פרטי לפני חודש. כשהיא יוצאת לנהוג, עליה לוודא שהיא בתקופת ליווי, שהמלווה שלה אינו תחת השפעת אלכוהול, וששלט \"נהג חדש\" מוצב בחלון האחורי בשוליים התחתונים כך שייראה לנהג מאחור.",
+      "source_ids": [
+        "official-question-54",
+        "official-question-266",
+        "official-question-296"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שמספיק לשים את שלט \"נהג חדש\" בכל מקום על השמשה האחורית, או שרק בחודשים הראשונים צריך להציג אותו. לפי השאלות הרשמיות, המקום הוא בשוליים התחתונים של החלון האחורי, והחובה היא במשך שנתיים וכל עוד הנהג הוא נוהג חדש.",
+      "source_ids": [
+        "official-question-54",
+        "official-question-55"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "54",
+      "55",
+      "266",
+      "270",
+      "296",
+      "398",
+      "1674",
+      "1685"
+    ],
+    "claims": [
+      {
+        "text": "שלט \"נהג חדש\" יוצג בחלון האחורי של הרכב, בשוליו התחתונים, כך שייראה לנוהג מאחוריו.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-54"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נהג חייב להציג שלט \"נהג חדש\" במשך שנתיים וכל עוד הוא \"נוהג חדש\".",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-55"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תקופת הליווי לנוהג חדש ברכב נוסעים פרטי היא שלושה חודשים מיום קבלת רישיון הנהיגה לראשונה.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-266"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אדם הנתון תחת השפעת אלכוהול אינו רשאי להיות מלווה של נוהג חדש.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-296"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נהג חדש שהורשע בעבירה מן העבירות המנויות בתוספת השלישית, לא יחודש רישיונו אלא אם כן יעמוד בבחינות ובבדיקות שנקבעו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-207ב"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם בית המשפט לא הטיל פסילה, או הטיל פסילה של עד שלושה חודשים, נדרש מבחן עיוני לצורך חידוש רישיון של נהג חדש במקרים שנקבעו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-207ב"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במקרים מסוימים שנקבעו בתקנה, נוסף על הבחינות יידרשו גם בדיקות רפואיות אצל הרופא המוסמך.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-207ב"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי דפוס השאלות הרשמיות, עבירת מהירות מופרזת עלולה להביא לכך שרשות הרישוי רשאית לזמן את הנהג למבחני נהיגה, ואם יעמוד בהם ייחשב שוב לנוהג חדש למשך שנתיים.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-1674"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי דפוס השאלות הרשמיות, עבירת עקיפה שלא כחוק היא עבירה שבגללה לא יחודש רישיון נהיגה של נוהג חדש כרישיון רגיל.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-270"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי דפוס השאלות הרשמיות, נהיגה במהירות העולה על המותר בחוק היא עבירה שבגללה בתום השנתיים לא יוענק רישיון נהיגה רגיל לנוהג חדש.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-1685"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי דפוס השאלות הרשמיות, אי עצירה לפני מפגש מסילת ברזל כשהנסיבות מחייבות עצירה עלולה להביא להארכת הרישיון בשנתיים כרישיון של נהג חדש.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-398"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_diagram",
+      "scenario": "מבט אחורי על רכב פרטי של נהג חדש עם חלון אחורי, כביש ונהג מאחור.",
+      "task": "התלמיד צריך לזהות את המיקום הנכון של שלט \"נהג חדש\" ולסמן אם הנהג עדיין בתקופת ליווי ובתקופת נהג חדש.",
+      "objects": [
+        {
+          "kind": "car_rear",
+          "id": "new_driver_car",
+          "position": "center"
+        },
+        {
+          "kind": "rear_window",
+          "id": "rear_window",
+          "position": "upper_center_on_car"
+        },
+        {
+          "kind": "label_box",
+          "id": "new_driver_sign_target",
+          "position": "bottom_edge_of_rear_window"
+        },
+        {
+          "kind": "following_car",
+          "id": "car_behind",
+          "position": "lower_center"
+        },
+        {
+          "kind": "text_panel",
+          "id": "status_panel",
+          "position": "right_side"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "rear_window"
+        },
+        {
+          "step": 2,
+          "action": "move_label_to_target",
+          "target": "new_driver_sign_target"
+        },
+        {
+          "step": 3,
+          "action": "show_text",
+          "target": "status_panel",
+          "text": "שלט בחלון האחורי, בשוליים התחתונים, נראה לנהג מאחור"
+        },
+        {
+          "step": 4,
+          "action": "show_checklist",
+          "target": "status_panel",
+          "text": "בדיקה: 1. בתוך שנתיים? 2. בתוך 3 חודשי ליווי? 3. המלווה לא תחת השפעת אלכוהול?"
+        }
+      ]
+    }
+  }
+}

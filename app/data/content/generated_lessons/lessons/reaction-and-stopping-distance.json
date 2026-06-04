@@ -1,0 +1,334 @@
+{
+  "lesson_id": "reaction-and-stopping-distance",
+  "title": "זמן תגובה ומרחק עצירה",
+  "subject": "בטיחות ונהיגה מונעת",
+  "generated_at": "2026-06-01T14:43:14.940Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-146",
+    "official-question-166",
+    "official-question-198",
+    "official-question-223",
+    "official-question-249",
+    "official-question-654",
+    "official-question-660",
+    "official-question-805",
+    "traffic-regs-136",
+    "traffic-regs-168א-part-1",
+    "traffic-regs-266-part-2",
+    "traffic-regs-28",
+    "traffic-regs-324-part-1",
+    "traffic-regs-331",
+    "traffic-regs-339",
+    "traffic-regs-342",
+    "traffic-regs-344-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-56",
+    "traffic-regs-64-part-1"
+  ],
+  "official_question_ids": [
+    "146",
+    "166",
+    "198",
+    "223",
+    "249",
+    "654",
+    "660",
+    "805",
+    "809",
+    "810",
+    "811",
+    "812",
+    "813",
+    "815",
+    "816",
+    "819",
+    "820",
+    "844",
+    "868",
+    "1076",
+    "1332",
+    "1490",
+    "1491",
+    "1531",
+    "1555",
+    "1753"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מהו זמן/מרחק תגובה, מהו מרחק בלימה ומהו מרחק עצירה, ולדעת איך נהיגה מונעת ומהירות נמוכה יותר מסייעות לעצור בבטחה.",
+    "plain_explanation": [
+      {
+        "text": "מרחק הבלימה הוא המרחק שהרכב עובר מרגע הפעלת הבלמים ועד לעצירה הסופית.",
+        "source_ids": [
+          "official-question-654"
+        ]
+      },
+      {
+        "text": "מרחק העצירה גדול תמיד ממרחק הבלימה.",
+        "source_ids": [
+          "official-question-660"
+        ]
+      },
+      {
+        "text": "במצבים מסוכנים, נסיעה במהירות נמוכה נותנת יתרון כי מרחקי התגובה, הבלימה והעצירה קצרים יותר.",
+        "source_ids": [
+          "official-question-805"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "מרחק הבלימה מתחיל רק מרגע שהבלמים הופעלו, לא מרגע זיהוי הסכנה.",
+        "source_ids": [
+          "official-question-654"
+        ]
+      },
+      {
+        "text": "מרחק העצירה תמיד גדול ממרחק הבלימה, כי העצירה כוללת יותר מאשר רק את שלב הבלימה.",
+        "source_ids": [
+          "official-question-660"
+        ]
+      },
+      {
+        "text": "ככל שנוסעים לאט יותר במצב מסוכן, מרחקי התגובה, הבלימה והעצירה קצרים יותר.",
+        "source_ids": [
+          "official-question-805"
+        ]
+      },
+      {
+        "text": "אות לבלימה ניתן באמצעות אורות הבלימה.",
+        "source_ids": [
+          "official-question-166",
+          "traffic-regs-342"
+        ]
+      },
+      {
+        "text": "בלימת חירום שלא לצורך מניעת תאונה מותרת רק לצורך ניסוי בלמים, ורק אם אין בכך הפרעה או סיכון לאחרים.",
+        "source_ids": [
+          "official-question-146"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה מוקדם ככל האפשר מצב מסוכן או שינוי בתנועה לפניך.",
+        "source_ids": [
+          "official-question-805"
+        ]
+      },
+      {
+        "text": "הבן שהרכב ימשיך להתקדם גם לפני תחילת הבלימה וגם בזמן הבלימה עצמה.",
+        "source_ids": [
+          "official-question-654",
+          "official-question-660"
+        ]
+      },
+      {
+        "text": "הפחת מהירות מוקדם, במיוחד כשיש סיכון, כדי לקצר את מרחקי התגובה, הבלימה והעצירה.",
+        "source_ids": [
+          "official-question-805"
+        ]
+      },
+      {
+        "text": "בעת בלימה, ודא שאות הבלימה ניתן לרכב שמאחור באמצעות אורות הבלימה.",
+        "source_ids": [
+          "official-question-166",
+          "traffic-regs-342"
+        ]
+      },
+      {
+        "text": "אל תבצע בלימת חירום לניסוי או לבדיקה אם הדבר עלול להפריע לעוברי דרך או לסכן אותם.",
+        "source_ids": [
+          "official-question-146"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע בכביש עירוני ורואה לפתע האטה לפניך. אם תזהה מוקדם את הסכנה ותפחית מהירות, מרחקי התגובה, הבלימה והעצירה יהיו קצרים יותר, והרכב שמאחוריך יקבל אות לבלימה דרך אורות הבלימה.",
+      "source_ids": [
+        "official-question-805",
+        "official-question-166",
+        "traffic-regs-342"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שהרכב נעצר מיד כשנוגעים בבלם, או שמרחק הבלימה שווה למרחק העצירה. בפועל, מרחק הבלימה נמשך עד העצירה הסופית, ומרחק העצירה תמיד גדול יותר.",
+      "source_ids": [
+        "official-question-654",
+        "official-question-660"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "654",
+      "660",
+      "805",
+      "166",
+      "146"
+    ],
+    "claims": [
+      {
+        "text": "מרחק הבלימה הוא המרחק שהרכב עובר מרגע הפעלת הבלמים ועד לעצירתו הסופית של הרכב.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-654"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מרחק העצירה גדול תמיד ממרחק הבלימה.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-660"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בנסיעה במהירות נמוכה במצבים מסוכנים, מרחקי התגובה, הבלימה והעצירה כולם קצרים יותר.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-805"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אות לבלימה ניתן בהדלקת אורות הבלימה.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-166"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב, למעט החריגים המנויים בתקנה, יותקנו שני פנסי בלימה אדומים בשני צדי הרכב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-342"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "פנסי הבלימה ייראו באור היום במזג אוויר נאה ממרחק של 30 מטרים לפחות.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-342"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "פנסי הבלימה ייראו בזמן תאורה במזג אוויר נאה ממרחק של 150 מטרים לפחות.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-342"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בלימת חירום שלא לצורך מניעת תאונת דרכים מותרת לצורך ניסוי בלמים בלבד, ובלבד שהדבר לא יפריע לעוברי דרך אחרים ולא יסכן אותם.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-146"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_timeline_interaction",
+      "scenario": "המחשה של שלבי עצירה של רכב: זיהוי סכנה, תגובת הנהג, הפעלת בלמים, עצירה סופית.",
+      "task": "להציג קו זמן אופקי עם רכב שנע משמאל לימין. המשתמש לוחץ על כפתור 'מהירות נמוכה' או 'מהירות גבוהה' ורואה שהמקטעים של תגובה, בלימה ועצירה מתארכים או מתקצרים בהתאם.",
+      "objects": [
+        {
+          "id": "road",
+          "kind": "line",
+          "x1": 40,
+          "y1": 180,
+          "x2": 760,
+          "y2": 180
+        },
+        {
+          "id": "car",
+          "kind": "rect",
+          "x": 60,
+          "y": 150,
+          "width": 70,
+          "height": 30
+        },
+        {
+          "id": "hazard",
+          "kind": "triangle",
+          "x": 260,
+          "y": 140,
+          "size": 24
+        },
+        {
+          "id": "reaction_segment",
+          "kind": "line",
+          "x1": 260,
+          "y1": 210,
+          "x2": 360,
+          "y2": 210
+        },
+        {
+          "id": "braking_segment",
+          "kind": "line",
+          "x1": 360,
+          "y1": 210,
+          "x2": 520,
+          "y2": 210
+        },
+        {
+          "id": "stop_marker",
+          "kind": "line",
+          "x1": 520,
+          "y1": 130,
+          "x2": 520,
+          "y2": 190
+        },
+        {
+          "id": "brake_lights",
+          "kind": "circle_pair",
+          "attached_to": "car"
+        },
+        {
+          "id": "labels",
+          "kind": "text_group"
+        },
+        {
+          "id": "speed_toggle",
+          "kind": "button_group",
+          "options": [
+            "מהירות נמוכה",
+            "מהירות גבוהה"
+          ]
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "הרכב נע עד לנקודת זיהוי הסכנה."
+        },
+        {
+          "step": 2,
+          "action": "מקטע 'מרחק תגובה' נצבע בצהוב בזמן שהרכב ממשיך לנוע בלי בלימה."
+        },
+        {
+          "step": 3,
+          "action": "אורות הבלימה נדלקים באדום ומקטע 'מרחק בלימה' נצבע באדום."
+        },
+        {
+          "step": 4,
+          "action": "הרכב נעצר בקו העצירה הסופי, ומופיעה כותרת: 'מרחק העצירה = תגובה + בלימה'."
+        },
+        {
+          "step": 5,
+          "action": "בבחירת 'מהירות גבוהה' שני המקטעים מתארכים; בבחירת 'מהירות נמוכה' הם מתקצרים."
+        }
+      ]
+    }
+  }
+}

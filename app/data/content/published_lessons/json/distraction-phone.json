@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "lesson_id": "distraction-phone",
+  "title": "הסחות דעת וטלפון",
+  "subject": "בטיחות ונהיגה מונעת",
+  "subject_id": "safety_defensive_driving",
+  "subtopic_id": "distraction_phone_and_attention",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:44:29.841Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-28",
+        "message": "supported\nהמקור מצטט במפורש: \"נוהג רכב חייב להחזיק בידיו את ההגה או הכידון כל עוד הרכב בתנועה\", ולכן תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-28",
+        "message": "supported\nהמקור אומר במפורש שמותר להסיר יד אחת מן ההגה או הכידון אם צריך לעשות בה דבר להבטחת פעולתו התקינה של הרכב או לקיום כללי התנועה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-1717",
+        "message": "supported\nהמקור מציין במפורש שמותר להוריד יד אחת מההגה בעת הנהיגה לצורך החלפת הילוכים, ולכן הוא תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-75",
+        "message": "supported\nהמקור מציין במפורש שהאיסור להסיר יד מההגה כולל חריגים עבור החלפת הילוך, איתות במחוון הכיוון, והבטחת פעולתו התקינה של הרכב; לכן החלק הנטען על איתות והבטחת פעולה תקינה נתמך במלואו."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-28",
+        "message": "supported\n\nהמקור מצטט במפורש: \"בעת שהרכב בתנועה, הנוהג ברכב לא יאחז בטלפון קבוע או נייד\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-28",
+        "message": "supported\nהמקור קובע במפורש שבעת שהרכב בתנועה הנהג לא יאחז בטלפון ולא ישתמש בו אלא באמצעות דיבורית."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-28",
+        "message": "supported\nהמקור מגדיר במפורש ש״דיבורית״ היא התקן המאפשר שימוש בטלפון בלא אחיזה בו, וקובע שאם ההתקן מצוי בטלפון, הטלפון יונח ברכב באופן יציב המונע את נפילתו."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-28",
+        "message": "supported\nהמקור קובע במפורש כי בעת שהרכב בתנועה הנהג \"לא ישלח או יקרא מסרון (s.m.s)\", ולכן הוא תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "official-question-399",
+        "message": "supported\nהמקור מצטט במפורש את השאלה הרשמית ואת התשובה: \"הדבר אסור לחלוטין, פסול ומסוכן\", ולכן תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "official-question-1071",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה שיש להתאים את תנוחת הישיבה לפני תחילת הנהיגה כדי לשלוט היטב על אמצעי התפעול ולשפר את שדה הראייה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-1071",
+    "official-question-1717",
+    "official-question-399",
+    "official-question-75",
+    "official-question-76",
+    "traffic-regs-1-part-6",
+    "traffic-regs-168א-part-2",
+    "traffic-regs-206ב",
+    "traffic-regs-28",
+    "traffic-regs-324-part-1",
+    "traffic-regs-339",
+    "traffic-regs-364ד-part-2",
+    "traffic-regs-364ד-part-4",
+    "traffic-regs-39א",
+    "traffic-regs-587ב-part-1",
+    "traffic-regs-587ב1",
+    "traffic-regs-74-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-75",
+    "official-question-76",
+    "official-question-399",
+    "official-question-1071",
+    "official-question-1717",
+    "traffic-regs-28"
+  ],
+  "official_question_ids": [
+    "75",
+    "76",
+    "399",
+    "1071",
+    "1717"
+  ],
+  "goal": "להבין כיצד להימנע מהסחות דעת בנהיגה, ובעיקר מה מותר ואסור לגבי טלפון נייד והסרת יד מההגה.",
+  "plain_explanation": [
+    {
+      "text": "בזמן שהרכב בתנועה הנהג צריך לשלוט ברכב ולהחזיק בהגה. לכן שימוש בטלפון ביד יוצר הסחת דעת ופוגע בשליטה.",
+      "source_ids": [
+        "traffic-regs-28"
+      ]
+    },
+    {
+      "text": "מותר להשתמש בטלפון בזמן נהיגה רק באמצעות דיבורית, כלומר בלי לאחוז בטלפון, ואם הדיבורית נמצאת בטלפון עצמו עליו להיות מונח ברכב באופן יציב המונע את נפילתו.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-76"
+      ]
+    },
+    {
+      "text": "קריאה או שליחה של מסרון בזמן נהיגה אסורות לחלוטין, והדבר גם מסוכן.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-399"
+      ]
+    },
+    {
+      "text": "לפני תחילת הנהיגה חשוב להתאים את תנוחת הישיבה כדי לשלוט היטב באמצעי התפעול ולשפר את שדה הראייה, וכך להפחית הסחות דעת מיותרות בזמן הנהיגה.",
+      "source_ids": [
+        "official-question-1071"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "כל עוד הרכב בתנועה, חייבים להחזיק בידיים את ההגה או הכידון.",
+      "source_ids": [
+        "traffic-regs-28"
+      ]
+    },
+    {
+      "text": "מותר להסיר יד אחת מההגה רק לצורך הבטחת פעולתו התקינה של הרכב או לקיום כללי התנועה, כגון החלפת הילוך או איתות.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-75",
+        "official-question-1717"
+      ]
+    },
+    {
+      "text": "אסור לאחוז בטלפון קבוע או נייד בזמן שהרכב בתנועה.",
+      "source_ids": [
+        "traffic-regs-28"
+      ]
+    },
+    {
+      "text": "מותר להשתמש בטלפון בזמן נהיגה רק באמצעות דיבורית ללא אחיזה בטלפון.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-76"
+      ]
+    },
+    {
+      "text": "אסור לשלוח או לקרוא מסרון בזמן נהיגה.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-399"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "לפני תחילת הנסיעה כוון את המושב ותנוחת הישיבה כך שתשלוט היטב ברכב ותראה טוב את הדרך.",
+      "source_ids": [
+        "official-question-1071"
+      ]
+    },
+    {
+      "text": "אם הרכב בתנועה, שמור את הידיים על ההגה ואל תוריד יד לצורך טלפון.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-75"
+      ]
+    },
+    {
+      "text": "אם יש צורך בשיחה, השתמש רק בדיבורית בלי לאחוז בטלפון.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-76"
+      ]
+    },
+    {
+      "text": "אם מתקבל מסרון או הודעה, אל תקרא ואל תשלח בזמן הנהיגה.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-399"
+      ]
+    },
+    {
+      "text": "הסר יד אחת מההגה רק אם צריך להחליף הילוך, לאותת או להבטיח את פעולתו התקינה של הרכב.",
+      "source_ids": [
+        "traffic-regs-28",
+        "official-question-1717",
+        "official-question-75"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה נוסע בעיר והטלפון מצלצל. הפעולה הנכונה היא להמשיך להחזיק בהגה, לא לאחוז בטלפון, ואם יש דיבורית להשתמש בה ללא אחיזה. אם נכנסת הודעת SMS, אסור לקרוא או לשלוח אותה בזמן הנהיגה.",
+    "source_ids": [
+      "traffic-regs-28",
+      "official-question-76",
+      "official-question-399"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שמותר להוריד יד אחת מההגה כדי לענות לטלפון או לבדוק הודעה. זה אסור; הורדת יד מותרת רק לצרכים מוגבלים כמו החלפת הילוך, איתות או הבטחת פעולתו התקינה של הרכב.",
+    "source_ids": [
+      "traffic-regs-28",
+      "official-question-75",
+      "official-question-1717"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "נוהג רכב חייב להחזיק בידיו את ההגה או הכידון כל עוד הרכב בתנועה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-28"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מותר להסיר יד אחת מן ההגה או הכידון אם צריך לעשות בה דבר להבטחת פעולתו התקינה של הרכב או לקיום כללי התנועה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-28"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי מודגש שהחלפת הילוכים היא מקרה מותר להורדת יד אחת מההגה בעת הנהיגה.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-1717"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי מודגש שגם איתות במחוון הכיוון והבטחת פעולתו התקינה של הרכב הם חריגים לאיסור הסרת יד מההגה.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-75"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בעת שהרכב בתנועה, הנהג לא יאחז בטלפון קבוע או נייד.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-28"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בעת שהרכב בתנועה, מותר להשתמש בטלפון רק באמצעות דיבורית.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-28"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "דיבורית היא התקן המאפשר שימוש בטלפון בלא אחיזה בו; אם ההתקן מצוי בטלפון, הטלפון חייב להיות מונח ברכב באופן יציב המונע את נפילתו.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-28"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לשלוח או לקרוא מסרון (SMS) בזמן שהרכב בתנועה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-28"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במאגר השאלות הרשמי נקבע ששליחת מסרון בזמן הנהיגה אסורה לחלוטין, פסולה ומסוכנת.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-399"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לפני תחילת הנהיגה יש להתאים את תנוחת הישיבה כדי לשלוט היטב על אמצעי התפעול של הרכב ולשפר את שדה הראייה.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1071"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interaction",
+    "scenario": "מבט על תא נהג ברכב פרטי בזמן נסיעה עירונית, עם הגה, לוח מחוונים, טלפון במתקן, וטלפון נוסף ביד הנהג כאפשרות שגויה.",
+    "task": "הלומד צריך ללחוץ רק על הפעולות המותרות בזמן נהיגה: ידיים על ההגה, החלפת הילוך, איתות, ושיחה בדיבורית ללא אחיזה. לחיצה על אחיזת טלפון או קריאת SMS מסומנת כשגויה.",
+    "objects": [
+      {
+        "id": "steering_wheel",
+        "shape": "circle",
+        "label": "הגה"
+      },
+      {
+        "id": "left_hand",
+        "shape": "path",
+        "label": "יד שמאל"
+      },
+      {
+        "id": "right_hand",
+        "shape": "path",
+        "label": "יד ימין"
+      },
+      {
+        "id": "gear_lever",
+        "shape": "rect",
+        "label": "ידית הילוכים"
+      },
+      {
+        "id": "turn_signal",
+        "shape": "lever",
+        "label": "מחוון כיוון"
+      },
+      {
+        "id": "phone_in_hand",
+        "shape": "rect",
+        "label": "טלפון ביד"
+      },
+      {
+        "id": "phone_mount",
+        "shape": "rect",
+        "label": "טלפון במתקן יציב"
+      },
+      {
+        "id": "sms_popup",
+        "shape": "bubble",
+        "label": "SMS"
+      },
+      {
+        "id": "seat",
+        "shape": "rect",
+        "label": "מושב נהג"
+      },
+      {
+        "id": "road_view",
+        "shape": "rect",
+        "label": "שדה ראייה"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "הצג מושב ושדה ראייה עם הדגשה על כיוון תנוחת ישיבה לפני נסיעה."
+      },
+      {
+        "step": 2,
+        "action": "הצג שתי ידיים על ההגה כסימון ירוק."
+      },
+      {
+        "step": 3,
+        "action": "העבר יד אחת לידית ההילוכים ואז חזרה להגה כסימון מותר."
+      },
+      {
+        "step": 4,
+        "action": "העבר יד אחת למחוון הכיוון ואז חזרה להגה כסימון מותר."
+      },
+      {
+        "step": 5,
+        "action": "הצג טלפון ביד הנהג בצבע אדום עם סימן איסור."
+      },
+      {
+        "step": 6,
+        "action": "הצג חלון SMS אדום עם סימן איסור על קריאה ושליחה."
+      },
+      {
+        "step": 7,
+        "action": "הצג טלפון במתקן יציב ושיחה בדיבורית בצבע ירוק."
+      }
+    ],
+    "visual_family": "generic_sequence"
+  },
+  "official_questions": [
+    {
+      "id": "75",
+      "official_id": "0075",
+      "category": "חוקי התנועה",
+      "question": "האם מותר להסיר את אחת הידיים מההגה או מהכידון בעת הנהיגה?",
+      "answers": [
+        "מותר, אבל רק לצורך כיוון מקלט הרדיו או הפעלת המצית.",
+        "אסור, פרט להחלפת הילוך או לאיתות במחוון הכיוון (וינקר) או להבטחת פעולתו התקינה של הרכב.",
+        "אסור בכל מקרה.",
+        "מותר, לצורך שימוש בטלפון נייד."
+      ],
+      "correct_answer": "אסור, פרט להחלפת הילוך או לאיתות במחוון הכיוון (וינקר) או להבטחת פעולתו התקינה של הרכב.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נייד",
+        "הגה",
+        "טלפון",
+        "כידון",
+        "לצורך",
+        "אבל",
+        "אחת",
+        "בטלפון",
+        "במחוון",
+        "בעת",
+        "הידיים",
+        "הילוך"
+      ]
+    },
+    {
+      "id": "76",
+      "official_id": "0076",
+      "category": "חוקי התנועה",
+      "question": "באיזה אופן מותר להשתמש במכשיר הטלפון הנייד בעת הנהיגה?",
+      "answers": [
+        "רק באמצעות דיבורית המאפשרת שימוש בטלפון ללא אחיזה בו.",
+        "כשהנוהג מחזיק במכשיר ביד ימין.",
+        "רק באמצעות אוזניות המחוברות לשתי האוזניים.",
+        "אסור לחלוטין להשתמש בטלפון בעת הנהיגה."
+      ],
+      "correct_answer": "רק באמצעות דיבורית המאפשרת שימוש בטלפון ללא אחיזה בו.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "טלפון",
+        "אחיזה",
+        "ימין",
+        "נייד",
+        "באמצעות",
+        "בטלפון",
+        "במכשיר",
+        "בעת",
+        "הנהיגה",
+        "להשתמש",
+        "אוזניות",
+        "אופן"
+      ]
+    },
+    {
+      "id": "399",
+      "official_id": "0399",
+      "category": "חוקי התנועה",
+      "question": "האם רשאי נהג לשלוח מסרון (SMS) באמצעות הטלפון בזמן הנהיגה?",
+      "answers": [
+        "מותר לקרוא, אבל אסור לשלוח מסרון בטלפון.",
+        "הדבר אסור לחלוטין, פסול ומסוכן.",
+        "הנהג רשאי לשלוח ורשאי לקרוא, בתנאי שהדבר נעשה בזהירות.",
+        "מותר לשלוח, אבל אסור לקרוא מסרון בטלפון."
+      ],
+      "correct_answer": "הדבר אסור לחלוטין, פסול ומסוכן.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "טלפון",
+        "לשלוח",
+        "לקרוא",
+        "מסרון",
+        "אבל",
+        "בטלפון",
+        "באמצעות",
+        "בזהירות",
+        "בזמן",
+        "בתנאי",
+        "הדבר",
+        "הטלפון"
+      ]
+    },
+    {
+      "id": "1071",
+      "official_id": "1071",
+      "category": "בטיחות",
+      "question": "מדוע יש להתאים את תנוחת הישיבה של הנהג לפני תחילת הנהיגה ברכב?",
+      "answers": [
+        "כדי למנוע כאבי רגליים, הנגרמים עקב ישיבה ממושכת בכיסא הנהג.",
+        "כדי לשלוט היטב על אמצעי התפעול של הרכב ולשפר את שדה הראייה.",
+        "כדי להגיע ביתר קלות אל הרדיו או אל הטלפון הנייד בעת הנהיגה.",
+        "לא נחוצה כל התאמה. התאמת תנוחת הישיבה נדרשת רק לנשים בהיריון."
+      ],
+      "correct_answer": "כדי לשלוט היטב על אמצעי התפעול של הרכב ולשפר את שדה הראייה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "טלפון",
+        "כדי",
+        "נייד",
+        "הישיבה",
+        "הנהג",
+        "הנהיגה",
+        "תנוחת",
+        "אמצעי",
+        "בהיריון",
+        "בטיחות",
+        "ביתר",
+        "בכיסא"
+      ]
+    },
+    {
+      "id": "1717",
+      "official_id": "1717",
+      "category": "חוקי התנועה",
+      "question": "מותר להוריד יד אחת מעל ההגה בעת הנהיגה לצורך:",
+      "answers": [
+        "החלפת הילוכים.",
+        "קבלת שיחה בטלפון נייד.",
+        "כיוון המושב של הנוסע שליד הנהג.",
+        "קריאה או שליחה של מסרון (SMS)."
+      ],
+      "correct_answer": "החלפת הילוכים.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נייד",
+        "הגה",
+        "טלפון",
+        "אחת",
+        "בטלפון",
+        "בעת",
+        "ההגה",
+        "החלפת",
+        "הילוכים",
+        "המושב",
+        "הנהג",
+        "הנהיגה"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-75",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0075",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0075: האם מותר להסיר את אחת הידיים מההגה או מהכידון בעת הנהיגה? תשובה נכונה: אסור, פרט להחלפת הילוך או לאיתות במחוון הכיוון (וינקר) או להבטחת פעולתו התקינה של הרכב. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-76",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0076",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0076: באיזה אופן מותר להשתמש במכשיר הטלפון הנייד בעת הנהיגה? תשובה נכונה: רק באמצעות דיבורית המאפשרת שימוש בטלפון ללא אחיזה בו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-399",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0399",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0399: האם רשאי נהג לשלוח מסרון (SMS) באמצעות הטלפון בזמן הנהיגה? תשובה נכונה: הדבר אסור לחלוטין, פסול ומסוכן. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-1071",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1071",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1071: מדוע יש להתאים את תנוחת הישיבה של הנהג לפני תחילת הנהיגה ברכב? תשובה נכונה: כדי לשלוט היטב על אמצעי התפעול של הרכב ולשפר את שדה הראייה. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-1717",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1717",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1717: מותר להוריד יד אחת מעל ההגה בעת הנהיגה לצורך: תשובה נכונה: החלפת הילוכים. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-28",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "28",
+      "section_title": "חובה להחזיק בהגה או בכידון [תיקון: תש״ל-3, תש״ל-10, תשנ״ד-7, תשנ״ח, תשס״ח-4, תשפ״ה-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#28",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "חובה להחזיק בהגה או בכידון [תיקון: תש״ל-3, תש״ל-10, תשנ״ד-7, תשנ״ח, תשס״ח-4, תשפ״ה-9] - (א) נוהג רכב חייב להחזיק בידיו את ההגה או הכידון כל עוד הרכב בתנועה; אולם רשאי הוא להסיר יד אחת מן ההגה או הכידון אם עליו לעשות בה דבר להבטחת פעולתו התקינה של הרכב או לקיום כללי התנועה. (ב) (1) בעת שהרכב בתנועה, הנוהג ברכב - (א) לא יאחז בטלפון קבוע או נייד, ולא ישתמש בהם ברכב אלא באמצעות דיבורית; (ב) לא ישלח או יקר ..."
+    }
+  ],
+  "visual_family": "generic_sequence"
+}

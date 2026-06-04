@@ -1,0 +1,298 @@
+{
+  "lesson_id": "sign-groups-and-hierarchy",
+  "title": "קבוצות תמרורים ומשמעותן",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "generated_at": "2026-06-01T14:37:53.910Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1356",
+    "official-question-1772",
+    "official-question-310",
+    "official-question-691",
+    "sign-board-901",
+    "traffic-regs-1--part-1",
+    "traffic-regs-19ב",
+    "traffic-regs-2--part-1",
+    "traffic-regs-3-",
+    "traffic-regs-334",
+    "traffic-regs-344-part-1",
+    "traffic-regs-345",
+    "traffic-regs-383א",
+    "traffic-regs-383ה",
+    "traffic-regs-7-",
+    "traffic-regs-72-part-2"
+  ],
+  "official_question_ids": [
+    "310",
+    "691",
+    "1356",
+    "1772"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מהן קבוצות התמרורים והסימונים שצריך לזהות במבחן ובדרך, ובעיקר: צורה מיוחדת של תמרורים מסוימים, משמעות צבע כתום, והעובדה שסימון חוקי על הכביש נחשב גם הוא לתמרור.",
+    "plain_explanation": [
+      {
+        "text": "לא כל התמרורים נראים אותו דבר: יש תמרורים בעלי צורה מיוחדת כדי להבליט אותם ולאפשר לזהות ולפרש אותם נכון גם בראות גרועה.",
+        "source_ids": [
+          "official-question-310"
+        ]
+      },
+      {
+        "text": "סימון שנעשה על פני הכביש לפי החוק נחשב תמיד לתמרור, ולכן צריך לציית גם לסימונים על הדרך ולא רק לשלטים עומדים.",
+        "source_ids": [
+          "official-question-1772"
+        ]
+      },
+      {
+        "text": "כאשר תמרורים או סימונים על הכביש מופיעים בצבע כתום, המשמעות היא אתר עבודה בדרך.",
+        "source_ids": [
+          "official-question-691",
+          "sign-board-901"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "סימון חוקי על גבי הכביש נחשב תמיד לתמרור.",
+        "source_ids": [
+          "official-question-1772"
+        ]
+      },
+      {
+        "text": "צבע כתום בתמרורים או בסימון על הכביש מציין אתר עבודה בדרך.",
+        "source_ids": [
+          "official-question-691",
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "באתר עבודה, אם סומן סימון בצבע כתום, יש לנסוע על פיו.",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "יש תמרורים בעלי צורה מיוחדת כדי שיהיה קל יותר להבחין בהם ולפרש אותם נכון גם בראות גרועה.",
+        "source_ids": [
+          "official-question-310"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם ההכוונה בדרך היא משלט עומד, מסימון על הכביש, או משניהם.",
+        "source_ids": [
+          "official-question-1772"
+        ]
+      },
+      {
+        "text": "אם יש סימון חוקי על הכביש, התייחס אליו כתמרור מחייב.",
+        "source_ids": [
+          "official-question-1772"
+        ]
+      },
+      {
+        "text": "אם אתה רואה צבע כתום בתמרור או בסימון, זהו אתר עבודה בדרך.",
+        "source_ids": [
+          "official-question-691",
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "באתר עבודה, אם יש סימון כתום, סע לפי הסימון הכתום.",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      },
+      {
+        "text": "אם תמרור נראה בצורה חריגה או מיוחדת, זכור שהמטרה היא להבליט אותו כדי שתזהה אותו נכון גם בתנאי ראות פחות טובים.",
+        "source_ids": [
+          "official-question-310"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לקטע כביש שבו יש קווים וסימונים כתומים על הדרך. גם אם אתה רגיל לסימונים הרגילים, כאן עליך להבין שמדובר באתר עבודה ולנסוע לפי הסימון הכתום שסומן במקום.",
+      "source_ids": [
+        "official-question-691",
+        "sign-board-901",
+        "official-question-1772"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שרק שלט עומד בצד הדרך הוא תמרור. במבחן ובדרך גם סימון חוקי על פני הכביש נחשב תמיד לתמרור.",
+      "source_ids": [
+        "official-question-1772"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "901",
+        "name": "אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן",
+        "source_ids": [
+          "sign-board-901"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "310",
+      "691",
+      "1772"
+    ],
+    "claims": [
+      {
+        "text": "סימון על גבי הכביש שנעשה על פי החוק נחשב תמיד לתמרור.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-1772"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר התמרורים או הסימון שעל הכביש בצבע כתום, הם מסמנים אתר של עבודה בדרך.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-691",
+          "sign-board-901"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 901 מורה: אתר עבודה בדרך, וסע על פי הסימון בצבע כתום אם סומן.",
+        "type": "obligation",
+        "source_ids": [
+          "sign-board-901"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "יש תמרורים השונים בצורתם המיוחדת מיתר התמרורים כדי להבליטם וכדי להבחין בהם ולפרש אותם נכון גם בראות גרועה.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-310"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי נשאל במפורש האם סימון חוקי על הכביש נחשב לתמרור, והתשובה הנכונה היא: תמיד.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-1772"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי נשאל במפורש מה משמעות צבע כתום בתמרורים או בסימון על הכביש, והתשובה הנכונה היא: אתר עבודה בדרך.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-691"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי נשאלת גם הסיבה לצורה המיוחדת של תמרורים מסוימים: כדי להבליטם ולאפשר זיהוי ופירוש נכון גם בראות גרועה.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-310"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_road_scene",
+      "scenario": "קטע כביש עם שני אזורים: אזור רגיל ואזור אתר עבודה. באזור העבודה מופיע תמרור 901 בצד הדרך וסימוני נתיב כתומים על הכביש.",
+      "task": "הלומד לוחץ על כל רכיב שהוא 'תמרור' לפי החוק: שלט עומד, קו סימון על הכביש, וסימון כתום באתר עבודה. לאחר מכן הוא בוחר לפי איזה סימון לנסוע באזור העבודה.",
+      "objects": [
+        {
+          "kind": "road",
+          "x": 0,
+          "y": 180,
+          "width": 800,
+          "height": 180
+        },
+        {
+          "kind": "lane_marking_white",
+          "x": 120,
+          "y": 260,
+          "width": 220,
+          "height": 8
+        },
+        {
+          "kind": "work_zone_overlay_orange",
+          "x": 420,
+          "y": 230,
+          "width": 220,
+          "height": 40
+        },
+        {
+          "kind": "sign",
+          "sign_id": "901",
+          "x": 680,
+          "y": 110
+        },
+        {
+          "kind": "car",
+          "x": 80,
+          "y": 250,
+          "width": 90,
+          "height": 40
+        },
+        {
+          "kind": "label",
+          "x": 420,
+          "y": 205,
+          "text": "סימון כתום"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "lane_marking_white",
+          "caption": "גם סימון על הכביש נחשב לתמרור."
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "sign",
+          "caption": "תמרור 901: אתר עבודה בדרך."
+        },
+        {
+          "step": 3,
+          "action": "highlight",
+          "target": "work_zone_overlay_orange",
+          "caption": "באתר עבודה סע לפי הסימון הכתום, אם סומן."
+        },
+        {
+          "step": 4,
+          "action": "move",
+          "target": "car",
+          "path": [
+            [
+              80,
+              250
+            ],
+            [
+              300,
+              250
+            ],
+            [
+              470,
+              240
+            ],
+            [
+              620,
+              240
+            ]
+          ],
+          "caption": "הרכב משנה מסלול ונוסע לפי הסימון הכתום."
+        }
+      ]
+    }
+  }
+}

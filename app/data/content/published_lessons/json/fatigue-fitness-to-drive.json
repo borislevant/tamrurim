@@ -1,0 +1,717 @@
+{
+  "version": 1,
+  "lesson_id": "fatigue-fitness-to-drive",
+  "title": "עייפות וכשירות לנהיגה",
+  "subject": "בטיחות ונהיגה מונעת",
+  "subject_id": "safety_defensive_driving",
+  "subtopic_id": "fatigue_health_and_fitness_to_drive",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:45:25.188Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-1508",
+        "message": "supported\nהמקור מציין במפורש כי בנהיגה רצופה במשך שעות רבות הסכנות הן עייפות וסכנת הירדמות של הנהג."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-1704",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: תאונות עקב עייפות עלולות להתרחש כאשר רמת הערנות של הנהג יורדת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-856",
+        "message": "supported\nהמקור אומר במפורש שיש להתגבר על עייפות בזמן הנהיגה באמצעות מנוחה מספקת לפני תחילת הנהיגה, ולכן הטענה נתמכת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-1509",
+        "message": "supported\n\nהמקור מציין במפורש שמתגברים על עייפות בזמן הנהיגה באמצעות מנוחה מספקת לפני תחילת הנהיגה, ולכן הטענה נתמכת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-856",
+        "message": "supported\nהמקור אומר במפורש שיש להתגבר על עייפות באמצעות הפסקות למנוחה והתרעננות במשך הנהיגה; זה תואם את הטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-1509",
+        "message": "supported\nהמקור אומר במפורש שיש להתגבר על עייפות באמצעות מנוחה מספקת לפני הנהיגה ובהפסקות ארוכות למנוחה במשך שעות הנהיגה, ולכן הוא תומך בטענה על ביצוע הפסקות למנוחה והתרעננות במהלך הנהיגה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-857",
+        "message": "supported\n\nהמקור אומר במפורש שהפסקה קצרה להתרעננות יכולה להפיג עייפות \"כן - לפרק זמן קצר\", וזה תואם בדיוק לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-1510",
+        "message": "supported\nהמקור אומר במפורש שהפסקה להתרעננות יכולה להפיג את העייפות \"לזמן קצר\", שזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-1518",
+        "message": "supported\nהמקור מציין במפורש: \"הפתרון היעיל לבעיית העייפות של הנהג\" הוא \"לעצור ולנוח\", בדיוק כפי שבטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-856",
+        "message": "supported\nהמקור מציין במפורש שבשאלה הרשמית התשובה הנכונה להתגברות על עייפות היא מנוחה מספקת לפני הנהיגה והפסקות למנוחה והתרעננות במהלך הנהיגה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-1509",
+        "message": "supported\nהמקור מציין במפורש שבשאלה הרשמית התשובה הנכונה להתגברות על עייפות היא מנוחה מספקת לפני הנהיגה והפסקות ארוכות במהלך שעות הנהיגה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-857",
+        "message": "supported\n\nהמקור קובע במפורש שהתשובה הנכונה היא שהפסקה קצרה מפיגה עייפות רק \"לפרק זמן קצר\", ולכן טענות על פתרון מלא או לזמן ארוך אינן תואמות."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-1510",
+        "message": "supported — המקור אומר במפורש שהתשובה הנכונה היא שהפסקה יכולה להפיג עייפות רק לזמן קצר, ולכן טענות על פתרון מלא או לזמן ארוך אינן תואמות."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-1508",
+    "official-question-1509",
+    "official-question-1510",
+    "official-question-1518",
+    "official-question-1704",
+    "official-question-856",
+    "official-question-857",
+    "traffic-regs-168-part-1",
+    "traffic-regs-168א-part-1",
+    "traffic-regs-168א-part-2",
+    "traffic-regs-168א-part-3",
+    "traffic-regs-250-part-1",
+    "traffic-regs-364ד-part-2",
+    "traffic-regs-364ד-part-3",
+    "traffic-regs-584א",
+    "traffic-regs-585א-part-1",
+    "traffic-regs-585א-part-2",
+    "traffic-regs-587ב-part-1",
+    "traffic-regs-95ה-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-856",
+    "official-question-857",
+    "official-question-1508",
+    "official-question-1509",
+    "official-question-1510",
+    "official-question-1518",
+    "official-question-1704"
+  ],
+  "official_question_ids": [
+    "856",
+    "857",
+    "1508",
+    "1509",
+    "1510",
+    "1518",
+    "1704"
+  ],
+  "goal": "להבין למה עייפות פוגעת בכשירות לנהיגה, איך מזהים את הסיכון, ומה הפעולה הבטוחה והיעילה כשעייפים.",
+  "plain_explanation": [
+    {
+      "text": "נהיגה רצופה במשך שעות רבות עלולה לגרום לעייפות ואף לסכנת הירדמות של הנהג.",
+      "source_ids": [
+        "official-question-1508"
+      ]
+    },
+    {
+      "text": "כאשר רמת הערנות של הנהג יורדת, הסיכון לתאונה עולה.",
+      "source_ids": [
+        "official-question-1704"
+      ]
+    },
+    {
+      "text": "הדרך להתמודד עם עייפות היא מנוחה מספקת לפני הנהיגה והפסקות למנוחה והתרעננות במהלך הנהיגה.",
+      "source_ids": [
+        "official-question-856",
+        "official-question-1509"
+      ]
+    },
+    {
+      "text": "הפסקה קצרה יכולה לעזור, אבל רק לזמן קצר; הפתרון היעיל הוא לעצור ולנוח.",
+      "source_ids": [
+        "official-question-857",
+        "official-question-1510",
+        "official-question-1518"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "אל תצא לנהיגה כשאין לך מנוחה מספקת מראש.",
+      "source_ids": [
+        "official-question-856",
+        "official-question-1509"
+      ]
+    },
+    {
+      "text": "בנהיגה ממושכת צריך לשלב הפסקות למנוחה והתרעננות.",
+      "source_ids": [
+        "official-question-856",
+        "official-question-1509"
+      ]
+    },
+    {
+      "text": "אם אתה מרגיש עייף, הפתרון היעיל הוא לעצור ולנוח.",
+      "source_ids": [
+        "official-question-1518"
+      ]
+    },
+    {
+      "text": "הפסקה קצרה אינה פותרת את הבעיה לזמן ארוך; היא יכולה לעזור רק לזמן קצר.",
+      "source_ids": [
+        "official-question-857",
+        "official-question-1510"
+      ]
+    },
+    {
+      "text": "ירידה בערנות היא סימן מסוכן לכשירות נהיגה נמוכה.",
+      "source_ids": [
+        "official-question-1704"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "לפני היציאה שאל את עצמך אם נחתי מספיק.",
+      "source_ids": [
+        "official-question-856",
+        "official-question-1509"
+      ]
+    },
+    {
+      "text": "אם צפויה נהיגה ארוכה, תכנן מראש עצירות למנוחה והתרעננות.",
+      "source_ids": [
+        "official-question-856",
+        "official-question-1509"
+      ]
+    },
+    {
+      "text": "במהלך הנהיגה בדוק אם רמת הערנות שלך יורדת.",
+      "source_ids": [
+        "official-question-1704"
+      ]
+    },
+    {
+      "text": "אם מופיעה עייפות, אל תסמוך על המשך נהיגה רצופה.",
+      "source_ids": [
+        "official-question-1508",
+        "official-question-1704"
+      ]
+    },
+    {
+      "text": "אפשר לבצע הפסקה קצרה להתרעננות, אך להבין שהיא עוזרת רק לזמן קצר.",
+      "source_ids": [
+        "official-question-857",
+        "official-question-1510"
+      ]
+    },
+    {
+      "text": "אם העייפות נמשכת או מורגשת בבירור, עצור ונוח.",
+      "source_ids": [
+        "official-question-1518"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג נוסע כבר שעות רבות ומתחיל להרגיש ירידה בערנות. הפעולה הבטוחה היא לא להמשיך בתקווה שזה יעבור, אלא לעצור ולנוח; אם עשה הפסקת התרעננות קצרה, עליו לזכור שהיא עשויה לעזור רק לזמן קצר.",
+    "source_ids": [
+      "official-question-1508",
+      "official-question-1704",
+      "official-question-1510",
+      "official-question-1518"
+    ]
+  },
+  "common_trap": {
+    "text": "הטעות הנפוצה היא לחשוב שהפסקה קצרה פותרת את העייפות לגמרי או לזמן ארוך. לפי השאלות הרשמיות, היא יכולה לעזור רק לזמן קצר, והפתרון היעיל הוא לעצור ולנוח.",
+    "source_ids": [
+      "official-question-857",
+      "official-question-1510",
+      "official-question-1518"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "נהיגה רצופה במשך שעות רבות עלולה לגרום לעייפות ולסכנת הירדמות של הנהג.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1508"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "תאונות עקב עייפות עלולות להתרחש כאשר רמת הערנות של הנהג יורדת.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1704"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כדי להתגבר על עייפות בזמן הנהיגה יש צורך במנוחה מספקת לפני תחילת הנהיגה.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-856",
+        "official-question-1509"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כדי להתגבר על עייפות בזמן הנהיגה יש לבצע הפסקות למנוחה והתרעננות במהלך הנהיגה.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-856",
+        "official-question-1509"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "הפסקה קצרה להתרעננות יכולה להפיג עייפות רק לפרק זמן קצר.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-857",
+        "official-question-1510"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "הפתרון היעיל לבעיית העייפות של הנהג הוא לעצור ולנוח.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1518"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי, תשובות שמציגות מנוחה לפני הנהיגה והפסקות במהלך הנהיגה מזוהות כפתרון הנכון לעייפות.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-856",
+        "official-question-1509"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי, תשובות שטוענות שהפסקה קצרה פותרת עייפות לחלוטין או לזמן ארוך אינן תואמות את התשובה הנכונה.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-857",
+        "official-question-1510"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive_timeline",
+    "scenario": "נהג פרטי בנסיעה ארוכה עובר ממצב ערנות למצב עייפות, ובוחר בין המשך נהיגה, הפסקה קצרה או עצירה למנוחה.",
+    "task": "הלומד לוחץ על שלבים בציר זמן: לפני היציאה, אחרי שעות נהיגה, ירידה בערנות, הפסקה קצרה, עצירה למנוחה. בכל לחיצה מוצגת תוצאה בטיחותית קצרה.",
+    "objects": [
+      {
+        "id": "car",
+        "shape": "rectangle_with_wheels",
+        "label": "רכב"
+      },
+      {
+        "id": "driver",
+        "shape": "circle_head_icon",
+        "label": "נהג"
+      },
+      {
+        "id": "alert_meter",
+        "shape": "horizontal_gauge",
+        "label": "רמת ערנות"
+      },
+      {
+        "id": "timeline",
+        "shape": "horizontal_line_with_5_nodes",
+        "label": "שלבי החלטה"
+      },
+      {
+        "id": "rest_stop",
+        "shape": "bench_icon",
+        "label": "מנוחה"
+      },
+      {
+        "id": "short_break",
+        "shape": "cup_icon",
+        "label": "התרעננות קצרה"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "הצג מד ערנות גבוה ליד שלב 'לפני היציאה לאחר מנוחה'."
+      },
+      {
+        "step": 2,
+        "action": "הזז את הרכב לאורך הציר לשלב 'נהיגה רצופה במשך שעות רבות' והורד את מד הערנות."
+      },
+      {
+        "step": 3,
+        "action": "הדגש באדום את שלב 'ירידה בערנות' והצג אזהרה 'סיכון לתאונה'."
+      },
+      {
+        "step": 4,
+        "action": "בלחיצה על 'הפסקה קצרה', העלה מעט את מד הערנות והצג טקסט 'עוזר לזמן קצר'."
+      },
+      {
+        "step": 5,
+        "action": "בלחיצה על 'עצירה למנוחה', החזר את מד הערנות למצב גבוה והצג טקסט 'הפתרון היעיל'."
+      }
+    ],
+    "visual_family": "speed_risk"
+  },
+  "official_questions": [
+    {
+      "id": "856",
+      "official_id": "0856",
+      "category": "בטיחות",
+      "question": "כיצד נתגבר על בעיית העייפות בזמן הנהיגה?",
+      "answers": [
+        "נגביר את המהירות כדי לקצר את זמן הנסיעה ולהגיע הביתה מוקדם.",
+        "במנוחה מספקת לפני תחילת הנהיגה ובהפסקות למנוחה והתרעננות במשך הנהיגה.",
+        "בעזרת קפה שחור, הפותר כל בעיה.",
+        "הפסקה קצרה וארוחה דשנה יפיגו את העייפות למשך תקופה ארוכה."
+      ],
+      "correct_answer": "במנוחה מספקת לפני תחילת הנהיגה ובהפסקות למנוחה והתרעננות במשך הנהיגה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מהירות",
+        "עייפות",
+        "הנהיגה",
+        "נסיעה",
+        "העייפות",
+        "ארוכה",
+        "בזמן",
+        "בטיחות",
+        "במנוחה",
+        "במשך",
+        "בעזרת",
+        "בעיה"
+      ]
+    },
+    {
+      "id": "857",
+      "official_id": "0857",
+      "category": "בטיחות",
+      "question": "האם הפסקה קצרה להתרעננות בזמן הנהיגה יכולה להפיג עייפות?",
+      "answers": [
+        "כן. הפסקה קצרה תמנע את העייפות לחלוטין.",
+        "כן – לפרק זמן קצר.",
+        "כן. הפסקה של כמה דקות מאפשרת נהיגה רצופה במשך שעות רבות.",
+        "לא. הפסקה קצרה אינה יעילה כלל בהקטנת העייפות."
+      ],
+      "correct_answer": "כן – לפרק זמן קצר.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עייפות",
+        "הפסקה",
+        "קצרה",
+        "העייפות",
+        "אינה",
+        "בהקטנת",
+        "בזמן",
+        "בטיחות",
+        "במשך",
+        "דקות",
+        "הנהיגה",
+        "זמן"
+      ]
+    },
+    {
+      "id": "1508",
+      "official_id": "1508",
+      "category": "בטיחות",
+      "question": "מה הן הסכנות הצפויות בנהיגה רצופה במשך שעות רבות?",
+      "answers": [
+        "התחממות ובלאי מואץ של צמיגי הרכב.",
+        "חימום יתר של מנוע הרכב.",
+        "עבירה על חוק הביטוח.",
+        "עייפות וסכנת הירדמות של הנהג."
+      ],
+      "correct_answer": "עייפות וסכנת הירדמות של הנהג.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עייפות",
+        "ביטוח",
+        "צמיג",
+        "הרכב",
+        "בטיחות",
+        "במשך",
+        "בנהיגה",
+        "הביטוח",
+        "הירדמות",
+        "הנהג",
+        "הסכנות",
+        "הצפויות"
+      ]
+    },
+    {
+      "id": "1509",
+      "official_id": "1509",
+      "category": "בטיחות",
+      "question": "כיצד נתגבר על בעיית העייפות בזמן הנהיגה?",
+      "answers": [
+        "בהפסקה קצרה ובארוחה דשנה – אלו יפיגו את העייפות למשך תקופה ארוכה, להגברת הבטיחות.",
+        "בפעילות גופנית המפיגה את העייפות למשך שעות רבות.",
+        "במנוחה מספקת לפני תחילת הנהיגה ובהפסקות ארוכות למנוחה במשך שעות הנהיגה.",
+        "בנהיגה במהירות נמוכה עד להפגת העייפות."
+      ],
+      "correct_answer": "במנוחה מספקת לפני תחילת הנהיגה ובהפסקות ארוכות למנוחה במשך שעות הנהיגה.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עייפות",
+        "מהירות",
+        "העייפות",
+        "הנהיגה",
+        "למשך",
+        "שעות",
+        "אלו",
+        "ארוכה",
+        "ארוכות",
+        "בהפסקה",
+        "בזמן",
+        "בטיחות"
+      ]
+    },
+    {
+      "id": "1510",
+      "official_id": "1510",
+      "category": "בטיחות",
+      "question": "האם הפסקה להתרעננות מחוץ לרכב יכולה להפיג את העייפות בזמן הנהיגה?",
+      "answers": [
+        "יכולה, לזמן קצר.",
+        "יכולה להפיג את העייפות לחלוטין.",
+        "יכולה, לזמן ארוך.",
+        "בהחלט, ולזמן ארוך – והיא עדיפה ממנוחה מחוץ לרכב."
+      ],
+      "correct_answer": "יכולה, לזמן קצר.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עייפות",
+        "יכולה",
+        "ארוך",
+        "העייפות",
+        "להפיג",
+        "לזמן",
+        "לרכב",
+        "מחוץ",
+        "בהחלט",
+        "בזמן",
+        "בטיחות",
+        "הנהיגה"
+      ]
+    },
+    {
+      "id": "1518",
+      "official_id": "1518",
+      "category": "בטיחות",
+      "question": "מהו הפתרון היעיל לבעיית העייפות של הנהג?",
+      "answers": [
+        "להפעיל מגבים ולפתור תשבץ היגיון.",
+        "לעצור ולנוח.",
+        "להפעיל פנסי ערפל.",
+        "להתאים את המהירות למצב העייפות (לנסוע לאט יותר ככל שהנהג עייף יותר."
+      ],
+      "correct_answer": "לעצור ולנוח.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ערפל",
+        "מהירות",
+        "עייפות",
+        "עצור",
+        "פנס",
+        "העייפות",
+        "יותר",
+        "להפעיל",
+        "בטיחות",
+        "היגיון",
+        "היעיל",
+        "המהירות"
+      ]
+    },
+    {
+      "id": "1704",
+      "official_id": "1704",
+      "category": "בטיחות",
+      "question": "תאונות הנגרמות בשל עייפותו של נהג עלולות להתרחש:",
+      "answers": [
+        "רק בדרכים שבהן עליות תלולות וארוכות.",
+        "רק בדרכים שבהן ירידות תלולות וארוכות.",
+        "בדרכים צרות ומפותלות בלבד, ולא בקטעי דרך ישרים, רחבים ונוחים.",
+        "כאשר רמת הערנות של הנהג יורדת."
+      ],
+      "correct_answer": "כאשר רמת הערנות של הנהג יורדת.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בדרכים",
+        "עייפות",
+        "וארוכות",
+        "שבהן",
+        "תלולות",
+        "בטיחות",
+        "בלבד",
+        "בקטעי",
+        "בשל",
+        "הנגרמות",
+        "הנהג",
+        "הערנות"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-856",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0856",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0856: כיצד נתגבר על בעיית העייפות בזמן הנהיגה? תשובה נכונה: במנוחה מספקת לפני תחילת הנהיגה ובהפסקות למנוחה והתרעננות במשך הנהיגה. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-857",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0857",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0857: האם הפסקה קצרה להתרעננות בזמן הנהיגה יכולה להפיג עייפות? תשובה נכונה: כן - לפרק זמן קצר. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-1508",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1508",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1508: מה הן הסכנות הצפויות בנהיגה רצופה במשך שעות רבות? תשובה נכונה: עייפות וסכנת הירדמות של הנהג. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-1509",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1509",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1509: כיצד נתגבר על בעיית העייפות בזמן הנהיגה? תשובה נכונה: במנוחה מספקת לפני תחילת הנהיגה ובהפסקות ארוכות למנוחה במשך שעות הנהיגה. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-1510",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1510",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1510: האם הפסקה להתרעננות מחוץ לרכב יכולה להפיג את העייפות בזמן הנהיגה? תשובה נכונה: יכולה, לזמן קצר. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-1518",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1518",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1518: מהו הפתרון היעיל לבעיית העייפות של הנהג? תשובה נכונה: לעצור ולנוח. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-1704",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1704",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1704: תאונות הנגרמות בשל עייפותו של נהג עלולות להתרחש: תשובה נכונה: כאשר רמת הערנות של הנהג יורדת. קטגוריה: בטיחות"
+    }
+  ],
+  "visual_family": "speed_risk"
+}

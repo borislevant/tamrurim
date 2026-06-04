@@ -1,0 +1,290 @@
+{
+  "lesson_id": "following-distance",
+  "title": "ריווח ושמירת מרחק",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:13:36.296Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-138",
+    "official-question-1707",
+    "official-question-818",
+    "official-question-970",
+    "traffic-regs-168א-part-2",
+    "traffic-regs-266-part-1",
+    "traffic-regs-266-part-2",
+    "traffic-regs-28",
+    "traffic-regs-314א2-part-3",
+    "traffic-regs-339",
+    "traffic-regs-344-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-485",
+    "traffic-regs-49",
+    "traffic-regs-50",
+    "traffic-regs-83ג-part-1"
+  ],
+  "official_question_ids": [
+    "138",
+    "818",
+    "970",
+    "1707"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מהו המרחק המינימלי שחייבים לשמור מהרכב שלפנים, איך מתאימים את הריווח לתנאי הדרך, ומה עושים במיוחד כשנוסעים אחרי רכב כבד או בשיירה.",
+    "plain_explanation": [
+      {
+        "text": "שמירת מרחק היא לא רק מספר קבוע: צריך להשאיר ריווח שמאפשר לעצור בכל עת ולמנוע תאונה, לפי המהירות, מצב הדרך, הראות והתנועה.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "החוק קובע מינימום ברור: באותו נתיב צריך לשמור מירווח זמן של שנייה אחת לפחות מהרכב שלפנים.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "כשנוסעים אחרי משאית או רכב כבד, לא נצמדים אליו. שומרים מרחק שמאפשר עצירה בטוחה ונוהגים לאט ובסבלנות.",
+        "source_ids": [
+          "official-question-1707",
+          "official-question-970"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "אסור לנסוע בעקבות רכב אחר בלי ריווח שמאפשר לעצור בכל עת ולמנוע תאונה.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "המינימום החוקי באותו נתיב הוא מירווח זמן של שנייה אחת לפחות.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "את המרחק צריך להתאים למהירות הנסיעה של שני כלי הרכב, למצב הדרך, לראות ולתנועה.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "בדרך שאינה עירונית, כשנוסעים זה אחר זה, צריך להשאיר ריווח מספיק גם כדי לאפשר זרימה תקינה של התנועה.",
+        "source_ids": [
+          "traffic-regs-50"
+        ]
+      },
+      {
+        "text": "בדרך שאינה עירונית, הריווח צריך לאפשר לרכב מהיר יותר שמגיע מאחור להיכנס לרווח בלי סיכון.",
+        "source_ids": [
+          "traffic-regs-50"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם אתה נוסע אחרי רכב אחר באותו נתיב.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "השאר לפחות מירווח זמן של שנייה אחת מהרכב שלפניך.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "שאל את עצמך אם בריווח הזה תוכל לעצור בכל עת בלי לפגוע ברכב שלפנים.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "אם המהירות, הדרך, הראות או התנועה מקשות על עצירה בטוחה, הגדל את המרחק מעבר למינימום.",
+        "source_ids": [
+          "traffic-regs-49"
+        ]
+      },
+      {
+        "text": "אם אתה נוסע אחרי רכב כבד, נהג לאט ובסבלנות ושמור מרחק שמאפשר עצירה בטוחה.",
+        "source_ids": [
+          "official-question-970",
+          "official-question-1707"
+        ]
+      },
+      {
+        "text": "מחוץ לעיר, אם יש שיירה של כלי רכב, השאר ריווח מספיק גם לטובת זרימת התנועה והשתלבות בטוחה של רכב מהיר יותר.",
+        "source_ids": [
+          "traffic-regs-50"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע בכביש בין-עירוני מאחורי משאית גדולה. גם אם המהירות אינה גבוהה, אינך נצמד אליה: אתה שומר לפחות שנייה אחת של מירווח זמן, ובמידת הצורך יותר, כדי שתוכל לעצור בבטחה ולנהוג באטיות ובסבלנות.",
+      "source_ids": [
+        "traffic-regs-49",
+        "official-question-970",
+        "official-question-1707"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שמאחורי משאית צריך מרחק קבוע של פי שניים או פי שלושה מהחוק. במקורות כאן אין כלל כזה; הדרישה היא לפחות שנייה אחת, ובפועל לשמור מרחק שמאפשר עצירה בטוחה לפי התנאים.",
+      "source_ids": [
+        "traffic-regs-49",
+        "official-question-1707"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "138",
+      "818",
+      "970",
+      "1707"
+    ],
+    "claims": [
+      {
+        "text": "נוהג רכב חייב לשמור ריווח המאפשר לעצור בכל עת ולמנוע תאונה, בהתחשב במהירות, במצב הדרך, בראות ובתנועה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-49"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר נוסעים אחרי רכב אחר באותו נתיב, המינימום החוקי הוא מירווח זמן של שנייה אחת לפחות.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-49"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "השאלה הרשמית 0138 בודקת הכרה בכך שהרווח המינימלי על פי החוק הוא מרחק נסיעה של שנייה אחת לפחות.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-138"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר נוסעים מאחורי משאית גדולה, יש לשמור מרחק המאפשר עצירה בטוחה, ולא פחות ממרחק שנייה אחת של נסיעה.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-1707"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נסיעה בעקבות רכב כבד מחייבת שמירת מרחק ונסיעה אטית וסבלנית.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-970"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "שמירת מרחק מתאים מהרכב שלפנים מאפיינת נהיגה רגועה יותר, בפחות לחץ, שאינה גורמת לעייפות ושמונעת סכנות.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-818"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך שאינה דרך עירונית, כשכלי רכב נוסעים זה אחר זה, צריך לשמור ריווח מספיק כדי להבטיח זרימה תקינה של התנועה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-50"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך שאינה דרך עירונית, הריווח צריך לאפשר לרכב הבא מאחוריו ומהיר יותר להיכנס לאותו ריווח ללא סיכון.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-50"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_timeline_gap_demo",
+      "scenario": "כביש דו-נתיבי ישר. רכב מוביל נוסע בנתיב הימני, ומאחוריו רכב לומד. בגרסה נוספת מופיעה משאית במקום הרכב המוביל.",
+      "task": "להמחיש מירווח זמן של שנייה אחת לפחות, ואז להראות הגדלת מרחק כאשר מדובר במשאית או כאשר רוצים עצירה בטוחה בתנאים קשים יותר.",
+      "objects": [
+        {
+          "kind": "road",
+          "lanes": 2,
+          "direction": "same_direction"
+        },
+        {
+          "kind": "vehicle",
+          "id": "lead_car",
+          "lane": 1,
+          "x": 520,
+          "y": 140
+        },
+        {
+          "kind": "vehicle",
+          "id": "student_car",
+          "lane": 1,
+          "x": 360,
+          "y": 140
+        },
+        {
+          "kind": "vehicle",
+          "id": "truck",
+          "lane": 1,
+          "x": 520,
+          "y": 260,
+          "visible": false
+        },
+        {
+          "kind": "landmark",
+          "id": "pole",
+          "x": 620,
+          "y": 80
+        },
+        {
+          "kind": "label",
+          "id": "timer_label",
+          "text": "1 שנייה לפחות"
+        },
+        {
+          "kind": "gap_band",
+          "id": "safe_gap",
+          "between": [
+            "lead_car",
+            "student_car"
+          ]
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "הזז את lead_car ואת student_car ימינה במהירות קבועה; כאשר lead_car חולף על פני pole, הפעל טיימר חזותי של שנייה אחת."
+        },
+        {
+          "step": 2,
+          "action": "סמן אם student_car מגיע אל pole לפני סיום הטיימר כ'קרוב מדי', ואם אחרי סיום הטיימר כ'מינימום חוקי או יותר'."
+        },
+        {
+          "step": 3,
+          "action": "החלף את lead_car ב-truck ושמור את אותו מבחן זמן; הוסף טקסט: 'מאחורי רכב כבד - שמור מרחק המאפשר עצירה בטוחה, נהג לאט ובסבלנות'."
+        },
+        {
+          "step": 4,
+          "action": "הגדל חזותית את gap_band כדי להמחיש התאמה לתנאי דרך, ראות ותנועה, בלי להציג מספרים נוספים."
+        }
+      ]
+    }
+  }
+}

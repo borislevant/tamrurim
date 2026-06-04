@@ -1,0 +1,369 @@
+{
+  "lesson_id": "traffic-lights",
+  "title": "רמזורים",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "generated_at": "2026-06-01T14:42:00.800Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-432",
+    "official-question-433",
+    "official-question-518",
+    "official-question-651",
+    "official-question-665",
+    "official-question-666",
+    "official-question-69",
+    "official-question-93",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "traffic-regs-100",
+    "traffic-regs-142",
+    "traffic-regs-334",
+    "traffic-regs-344-part-1",
+    "traffic-regs-36",
+    "traffic-regs-62",
+    "traffic-regs-64-part-1",
+    "traffic-regs-64-part-2",
+    "traffic-regs-72-part-1"
+  ],
+  "official_question_ids": [
+    "69",
+    "93",
+    "432",
+    "433",
+    "518",
+    "651",
+    "665",
+    "666",
+    "667",
+    "668",
+    "669",
+    "672",
+    "673",
+    "674",
+    "747",
+    "759",
+    "1321",
+    "1711",
+    "1750",
+    "1787"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין איך לנהוג נכון מול רמזורים בצומת: מה פירוש האורות, מתי מותר להיכנס לצומת, ומה קורה כשיש גם תמרורים.",
+    "plain_explanation": [
+      {
+        "text": "רמזור קובע את אופן הנהיגה בצומת מרומזר. הנהג חייב לציית לאותות שברמזור, ולא להיכנס לצומת אלא לאחר שהופיע אור ירוק.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אור אדום פירושו עצור ואל תמשיך בנסיעה כל עוד האור האדום דולק. אור ירוק מאפשר להתקדם אם הצומת פנוי.",
+        "source_ids": [
+          "official-question-665",
+          "official-question-666"
+        ]
+      },
+      {
+        "text": "אור ירוק מהבהב הוא אזהרה מוקדמת: האור הירוק עומד להסתיים בתוך שלוש שניות, וברמזור תקין הוא יהבהב שלוש פעמים לפני שיתחלף לצהוב.",
+        "source_ids": [
+          "official-question-518",
+          "official-question-93"
+        ]
+      },
+      {
+        "text": "כאשר האור הצהוב מהבהב, נוהגים בזהירות, ובמקרה הצורך אף עוצרים, נותנים להולך רגל להשלים חצייה בבטחה ונותנים זכות קדימה לפי המצב בצומת.",
+        "source_ids": [
+          "traffic-regs-64-part-2"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "בצומת שבו התנועה מוסדרת על ידי רמזור, מצייתים לרמזור ולא נכנסים לצומת אלא לאחר שהופיע אור ירוק.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אור אדום: עצור ואל תמשיך בנסיעה כל עוד האור האדום דולק.",
+        "source_ids": [
+          "official-question-665"
+        ]
+      },
+      {
+        "text": "אור ירוק: מותר להתקדם אם הצומת פנוי.",
+        "source_ids": [
+          "official-question-666"
+        ]
+      },
+      {
+        "text": "אור ירוק מהבהב: האור הירוק עומד להסתיים בתוך שלוש שניות.",
+        "source_ids": [
+          "official-question-518"
+        ]
+      },
+      {
+        "text": "ברמזור תקין האור הירוק יהבהב שלוש פעמים לפני שיתחלף לאור הצהוב.",
+        "source_ids": [
+          "official-question-93"
+        ]
+      },
+      {
+        "text": "הוראת רמזור, פרט לאור צהוב מהבהב, עדיפה מהוראת תמרור שמשמעותו מתן זכות קדימה.",
+        "source_ids": [
+          "official-question-69"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "כשאתה מתקרב לצומת, בדוק אם התנועה מוסדרת על ידי רמזור.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אם יש אור אדום — עצור ואל תמשיך כל עוד הוא דולק.",
+        "source_ids": [
+          "official-question-665"
+        ]
+      },
+      {
+        "text": "אם יש אור ירוק — התקדם רק אם הצומת פנוי.",
+        "source_ids": [
+          "official-question-666"
+        ]
+      },
+      {
+        "text": "אם הירוק מתחיל להבהב — הבן שהוא עומד להסתיים בתוך שלוש שניות והיערך לעצירה בטוחה.",
+        "source_ids": [
+          "official-question-518"
+        ]
+      },
+      {
+        "text": "אם האור הצהוב מהבהב — האט, ובמקרה הצורך עצור, אפשר להולך רגל להשלים חצייה בבטחה ותן זכות קדימה לפי המצב בצומת.",
+        "source_ids": [
+          "traffic-regs-64-part-2"
+        ]
+      },
+      {
+        "text": "אם יש גם תמרור זכות קדימה או עצור וגם רמזור פעיל — בדרך כלל פועלים לפי הרמזור, חוץ מהמקרה של אור צהוב מהבהב.",
+        "source_ids": [
+          "official-question-69",
+          "traffic-regs-64-part-2"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לצומת מרומזר ורואה אור ירוק. אם הצומת פנוי, אתה רשאי להתקדם. אם הירוק מתחיל להבהב, זה סימן שהוא עומד להסתיים בתוך שלוש שניות, ולכן אין להאיץ כדי \"להספיק\" אלא להיערך בהתאם למצב הדרך.",
+      "source_ids": [
+        "official-question-666",
+        "official-question-518"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שתמרור \"עצור\" או \"תן זכות קדימה\" תמיד גובר על רמזור. בפועל, הוראת רמזור עדיפה, פרט למצב של אור צהוב מהבהב.",
+      "source_ids": [
+        "official-question-69"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "301",
+        "name": "תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+        "source_ids": [
+          "sign-board-301"
+        ]
+      },
+      {
+        "sign_id": "302",
+        "name": "עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+        "source_ids": [
+          "sign-board-302"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "69",
+      "93",
+      "432",
+      "433",
+      "518",
+      "665",
+      "666"
+    ],
+    "claims": [
+      {
+        "text": "בצומת שבו התנועה מוסדרת על ידי רמזור, הנהג חייב לציית לאותות שברמזור ולא ייכנס לצומת אלא לאחר שהופיע אור ירוק.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אור אדום ברמזור פירושו: עצור, ואל תמשיך בנסיעה כל עוד דולק האור האדום.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-665"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אור ירוק ברמזור מאפשר להתקדם אם הצומת פנוי.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-666"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר האור הירוק מתחיל להבהב, זה סימן שהאור הירוק עומד להסתיים בתוך שלוש שניות.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-518"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברמזור תקין האור הירוק יהבהב שלוש פעמים לפני שיתחלף לאור הצהוב.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-93"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר ברמזור אור צהוב מהבהב, הנהג יאט ובמקרה הצורך אף יעצור כדי לאפשר להולך רגל להשלים את החצייה בבטחה.",
+        "type": "safety",
+        "source_ids": [
+          "traffic-regs-64-part-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר ברמזור אור צהוב מהבהב, הנהג ייתן זכות קדימה לרכב אחר שנכנס לצומת מכביש אחר, או לרכב הבא אל הצומת.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הוראת רמזור, פרט לאור צהוב מהבהב, עדיפה מהוראת תמרור שמשמעותו מתן זכות קדימה.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-69"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "התמרור המתאר רמזור לפניך מזהיר: זהירות, רמזור לפניך.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-432"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר מוצב תמרור אזהרה על רמזור לפניך, יש להמשיך בזהירות ולפעול בהתאם לאור שיופיע ברמזור.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-433"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_intersection_sequence",
+      "scenario": "צומת פשוט עם שני כבישים מצטלבים, קו עצירה, מעבר חצייה, רכב מתקרב ורמזור אחד בכיוון הנסיעה.",
+      "task": "הלומד לוחץ על מצב הרמזור המוצג ובוחר פעולה נכונה: עצור, התקדם אם הצומת פנוי, או האט ותן זכות קדימה.",
+      "objects": [
+        {
+          "kind": "road",
+          "x": 0,
+          "y": 140,
+          "width": 800,
+          "height": 120
+        },
+        {
+          "kind": "cross_road",
+          "x": 340,
+          "y": 0,
+          "width": 120,
+          "height": 400
+        },
+        {
+          "kind": "stop_line",
+          "x": 300,
+          "y": 190,
+          "width": 8,
+          "height": 60
+        },
+        {
+          "kind": "crosswalk",
+          "x": 315,
+          "y": 170,
+          "width": 20,
+          "height": 100
+        },
+        {
+          "kind": "traffic_light",
+          "x": 260,
+          "y": 110,
+          "state_sequence": [
+            "red",
+            "green",
+            "green_blink_1",
+            "green_blink_2",
+            "green_blink_3",
+            "yellow_blink"
+          ]
+        },
+        {
+          "kind": "car",
+          "x": 180,
+          "y": 205,
+          "direction": "right"
+        },
+        {
+          "kind": "pedestrian",
+          "x": 325,
+          "y": 150
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "light_state": "red",
+          "car_action": "stop_before_line",
+          "caption": "אדום: עצור."
+        },
+        {
+          "step": 2,
+          "light_state": "green",
+          "car_action": "move_if_junction_clear",
+          "caption": "ירוק: התקדם אם הצומת פנוי."
+        },
+        {
+          "step": 3,
+          "light_state": "green_blink_1",
+          "car_action": "prepare_to_stop",
+          "caption": "ירוק מהבהב: האור עומד להסתיים."
+        },
+        {
+          "step": 4,
+          "light_state": "yellow_blink",
+          "car_action": "slow_and_yield",
+          "caption": "צהוב מהבהב: האט, אפשר להולך רגל להשלים חצייה ותן זכות קדימה לפי המצב."
+        }
+      ]
+    }
+  }
+}

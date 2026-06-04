@@ -1,0 +1,360 @@
+{
+  "lesson_id": "u-turn-and-reversing",
+  "title": "פניית פרסה ונסיעה לאחור",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:16:15.504Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-117",
+    "official-question-120",
+    "official-question-236",
+    "official-question-256",
+    "official-question-793",
+    "official-question-794",
+    "official-question-795",
+    "official-question-796",
+    "traffic-regs-107",
+    "traffic-regs-28",
+    "traffic-regs-348",
+    "traffic-regs-4-part-1",
+    "traffic-regs-4-part-4",
+    "traffic-regs-43",
+    "traffic-regs-44",
+    "traffic-regs-47-part-1",
+    "traffic-regs-510",
+    "traffic-regs-584א",
+    "traffic-regs-64-part-1",
+    "traffic-regs-83ג-part-1"
+  ],
+  "official_question_ids": [
+    "117",
+    "120",
+    "236",
+    "256",
+    "793",
+    "794",
+    "795",
+    "796",
+    "798",
+    "799",
+    "800",
+    "801",
+    "875",
+    "877",
+    "889",
+    "1560",
+    "1783"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי מותר לבצע פניית פרסה ומתי מותרת נסיעה לאחור, ואילו תנאים וזהירויות חייבים להתקיים כדי לא לסכן או להפריע לאחרים.",
+    "plain_explanation": [
+      {
+        "text": "פניית פרסה היא פנייה שבה הנהג מסתובב וחוזר לנסוע בכיוון שממנו הגיע.",
+        "source_ids": [
+          "traffic-regs-44",
+          "official-question-793"
+        ]
+      },
+      {
+        "text": "פניית פרסה מותרת רק כשאין בה הפרעה לתנועה או סיכון לעוברי דרך, ורק אם אין תמרור או סימון האוסר זאת.",
+        "source_ids": [
+          "traffic-regs-44",
+          "official-question-117"
+        ]
+      },
+      {
+        "text": "נסיעה לאחור מותרת רק אם יש צורך, ורק בתנאי שלא ייגרמו סיכון, פגיעה, הטרדה או הפרעה לעוברי דרך אחרים.",
+        "source_ids": [
+          "official-question-120"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "אסור לבצע פניית פרסה כשמתקרבים לעקומה, לפסגה תלולה, או במקום שבו הרכב אינו נראה לנהגים אחרים המתקרבים מכל צד.",
+        "source_ids": [
+          "traffic-regs-44"
+        ]
+      },
+      {
+        "text": "מותר לפנות פניית פרסה לשמאל מנתיב לפנייה שמאלה, וגם מנתיב אחר, כל עוד אין תמרור או סימון האוסר פניית פרסה.",
+        "source_ids": [
+          "traffic-regs-44"
+        ]
+      },
+      {
+        "text": "בצומת ללא תמרור זכות קדימה או עצור, נהג שפונה שמאלה או מבצע פניית פרסה שמאלה חייב לתת זכות קדימה לרכב הבא ממולו והנמצא בצומת או קרוב לצומת.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "בזמן נסיעה לאחור, הנהג פטור מחגירת חגורת בטיחות.",
+        "source_ids": [
+          "traffic-regs-83ג-part-1",
+          "official-question-236"
+        ]
+      },
+      {
+        "text": "פנס לנסיעה אחורנית מותר להפעיל רק בשעת נסיעה אחורנית.",
+        "source_ids": [
+          "traffic-regs-107"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "קודם שאל את עצמך אם בכלל יש צורך בפניית פרסה או בנסיעה לאחור.",
+        "source_ids": [
+          "official-question-120"
+        ]
+      },
+      {
+        "text": "בדוק אם יש תמרור או סימון האוסר פניית פרסה, או סימון/תמרור המחייב כיוון נסיעה אחר שאינו שמאלה או פרסה.",
+        "source_ids": [
+          "traffic-regs-44",
+          "official-question-117"
+        ]
+      },
+      {
+        "text": "ודא שהמקום גלוי היטב: לא ליד עקומה, לא ליד פסגה תלולה, ולא במקום שבו נהגים אחרים לא יראו אותך.",
+        "source_ids": [
+          "traffic-regs-44"
+        ]
+      },
+      {
+        "text": "הערך אם הפעולה תגרום סיכון, פגיעה, הטרדה או הפרעה לעוברי דרך או לכלי רכב אחרים.",
+        "source_ids": [
+          "traffic-regs-44",
+          "official-question-120"
+        ]
+      },
+      {
+        "text": "אם אתה פונה שמאלה או מבצע פניית פרסה בצומת, תן זכות קדימה לרכב הבא ממול כשנדרש.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "בנסיעה לאחור, החזק שליטה מלאה ברכב; כל עוד הרכב בתנועה יש להחזיק בידיים את ההגה, למעט המקרים המותרים בתקנה.",
+        "source_ids": [
+          "traffic-regs-28"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג מגיע לצומת ורוצה לחזור לכיוון שממנו הגיע. אם אין תמרור או סימון האוסר פניית פרסה, המקום גלוי, אין הפרעה לתנועה ואין סיכון לעוברי דרך, הוא יכול לבצע פניית פרסה. אם מגיע רכב ממול בצומת או קרוב אליו, עליו לתת לו זכות קדימה.",
+      "source_ids": [
+        "traffic-regs-44",
+        "traffic-regs-64-part-1",
+        "official-question-117"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם אין תמרור מפורש של 'אסור פניית פרסה' אז תמיד מותר להסתובב. זה לא נכון: גם בלי תמרור, אסור לבצע פניית פרסה אם יש סיכון, הפרעה, עקומה, פסגה תלולה או חוסר נראות לנהגים אחרים.",
+      "source_ids": [
+        "traffic-regs-44",
+        "official-question-795"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "117",
+      "120",
+      "236",
+      "793",
+      "794",
+      "795",
+      "796"
+    ],
+    "claims": [
+      {
+        "text": "פניית פרסה היא פנייה שכתוצאה ממנה הנהג חוזר על עקבותיו ונוסע בכיוון הנגדי.",
+        "type": "explanatory",
+        "source_ids": [
+          "traffic-regs-44",
+          "official-question-793"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לבצע פניית פרסה כשמתקרבים לעקומה או לפסגה תלולה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-44"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לבצע פניית פרסה במקום שבו הרכב אינו נראה לעיני נהג אחר המתקרב מכל צד שהוא.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-44"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר לפנות פניית פרסה לשמאל מנתיב לפנייה שמאלה ומכל נתיב אחר שלא הוצב בו תמרור או סימון האוסר פניית פרסה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-44"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור או סימון המחייב נסיעה בכיוון מסוים בלבד, שאינו פנייה שמאלה או פניית פרסה, נחשב כאוסר פניית פרסה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-44"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בצומת ללא תמרור זכות קדימה או עצור, נהג הפונה שמאלה או בפניית פרסה שמאלה חייב לתת זכות קדימה לרכב הבא ממולו והנמצא בצומת או קרוב לצומת.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נסיעה לאחור מותרת אם יש צורך, ובתנאי שלא ייגרמו סיכון או פגיעה, הטרדה או הפרעה לעוברי דרך אחרים.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-120"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הנוהג ברכב בשעת נסיעה לאחור פטור מחגירת חגורת בטיחות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-83ג-part-1",
+          "official-question-236"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור להשתמש בפנס לנסיעה אחורנית אלא בשעת נסיעה אחורנית.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-107"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב משנת ייצור 1986 או לאחריה, למעט החריגים המנויים בתקנה, אור הפנס לנסיעה אחורנית יהיה לבן ויאיר את הדרך מאחורי הרכב למרחק שלא יעלה על 10 מטרים.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-348"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "פנס לנסיעה אחורנית מופעל באופן אוטומטי עם הפעלת ההילוך האחורי.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-348"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive",
+      "scenario": "צומת פשוט עם שני כיווני נסיעה, רכב תלמיד מתקרב ורוצה לבצע פניית פרסה או נסיעה לאחור.",
+      "task": "הלומד לוחץ על תנאים שמתקיימים במסך, והאיור מציג אם הפעולה מותרת או אסורה לפי הכללים.",
+      "objects": [
+        {
+          "id": "road_main",
+          "shape": "rect",
+          "x": 0,
+          "y": 120,
+          "width": 800,
+          "height": 160
+        },
+        {
+          "id": "center_line",
+          "shape": "line",
+          "x1": 0,
+          "y1": 200,
+          "x2": 800,
+          "y2": 200
+        },
+        {
+          "id": "student_car",
+          "shape": "rect",
+          "x": 300,
+          "y": 215,
+          "width": 70,
+          "height": 30
+        },
+        {
+          "id": "oncoming_car",
+          "shape": "rect",
+          "x": 470,
+          "y": 155,
+          "width": 70,
+          "height": 30
+        },
+        {
+          "id": "u_turn_arrow",
+          "shape": "path",
+          "from": "student_car",
+          "style": "curved_left_u_turn"
+        },
+        {
+          "id": "reverse_arrow",
+          "shape": "path",
+          "from": "student_car",
+          "style": "short_backward_arrow"
+        },
+        {
+          "id": "visibility_zone",
+          "shape": "overlay",
+          "style": "toggle_hidden_or_clear"
+        },
+        {
+          "id": "sign_area",
+          "shape": "rect",
+          "x": 620,
+          "y": 70,
+          "width": 100,
+          "height": 100
+        },
+        {
+          "id": "status_text",
+          "shape": "text",
+          "x": 400,
+          "y": 40
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "הצג את הרכב ואת שתי האפשרויות: פניית פרסה או נסיעה לאחור."
+        },
+        {
+          "step": 2,
+          "action": "החלף מצבים בלחיצה: יש/אין תמרור אוסר, יש/אין רכב ממול, יש/אין שדה ראייה תקין."
+        },
+        {
+          "step": 3,
+          "action": "אם נבחרה פניית פרסה ויש תמרור אוסר, עקומה/פסגה, חוסר נראות או הפרעה לתנועה, צבע את החץ באדום והצג 'אסור'."
+        },
+        {
+          "step": 4,
+          "action": "אם נבחרה פניית פרסה וכל התנאים תקינים, צבע את החץ בירוק והצג 'מותר, בכפוף לזכות קדימה לרכב ממול כשנדרש'."
+        },
+        {
+          "step": 5,
+          "action": "אם נבחרה נסיעה לאחור והמשתמש מסמן 'יש צורך' ו'אין סיכון/פגיעה/הטרדה/הפרעה', צבע את חץ הרוורס בירוק; אחרת באדום."
+        }
+      ]
+    }
+  }
+}

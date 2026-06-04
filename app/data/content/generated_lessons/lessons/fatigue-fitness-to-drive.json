@@ -1,0 +1,308 @@
+{
+  "lesson_id": "fatigue-fitness-to-drive",
+  "title": "עייפות וכשירות לנהיגה",
+  "subject": "בטיחות ונהיגה מונעת",
+  "generated_at": "2026-06-01T14:45:25.188Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1508",
+    "official-question-1509",
+    "official-question-1510",
+    "official-question-1518",
+    "official-question-1704",
+    "official-question-856",
+    "official-question-857",
+    "traffic-regs-168-part-1",
+    "traffic-regs-168א-part-1",
+    "traffic-regs-168א-part-2",
+    "traffic-regs-168א-part-3",
+    "traffic-regs-250-part-1",
+    "traffic-regs-364ד-part-2",
+    "traffic-regs-364ד-part-3",
+    "traffic-regs-584א",
+    "traffic-regs-585א-part-1",
+    "traffic-regs-585א-part-2",
+    "traffic-regs-587ב-part-1",
+    "traffic-regs-95ה-part-1"
+  ],
+  "official_question_ids": [
+    "856",
+    "857",
+    "1508",
+    "1509",
+    "1510",
+    "1518",
+    "1704"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין למה עייפות פוגעת בכשירות לנהיגה, איך מזהים את הסיכון, ומה הפעולה הבטוחה והיעילה כשעייפים.",
+    "plain_explanation": [
+      {
+        "text": "נהיגה רצופה במשך שעות רבות עלולה לגרום לעייפות ואף לסכנת הירדמות של הנהג.",
+        "source_ids": [
+          "official-question-1508"
+        ]
+      },
+      {
+        "text": "כאשר רמת הערנות של הנהג יורדת, הסיכון לתאונה עולה.",
+        "source_ids": [
+          "official-question-1704"
+        ]
+      },
+      {
+        "text": "הדרך להתמודד עם עייפות היא מנוחה מספקת לפני הנהיגה והפסקות למנוחה והתרעננות במהלך הנהיגה.",
+        "source_ids": [
+          "official-question-856",
+          "official-question-1509"
+        ]
+      },
+      {
+        "text": "הפסקה קצרה יכולה לעזור, אבל רק לזמן קצר; הפתרון היעיל הוא לעצור ולנוח.",
+        "source_ids": [
+          "official-question-857",
+          "official-question-1510",
+          "official-question-1518"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "אל תצא לנהיגה כשאין לך מנוחה מספקת מראש.",
+        "source_ids": [
+          "official-question-856",
+          "official-question-1509"
+        ]
+      },
+      {
+        "text": "בנהיגה ממושכת צריך לשלב הפסקות למנוחה והתרעננות.",
+        "source_ids": [
+          "official-question-856",
+          "official-question-1509"
+        ]
+      },
+      {
+        "text": "אם אתה מרגיש עייף, הפתרון היעיל הוא לעצור ולנוח.",
+        "source_ids": [
+          "official-question-1518"
+        ]
+      },
+      {
+        "text": "הפסקה קצרה אינה פותרת את הבעיה לזמן ארוך; היא יכולה לעזור רק לזמן קצר.",
+        "source_ids": [
+          "official-question-857",
+          "official-question-1510"
+        ]
+      },
+      {
+        "text": "ירידה בערנות היא סימן מסוכן לכשירות נהיגה נמוכה.",
+        "source_ids": [
+          "official-question-1704"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "לפני היציאה שאל את עצמך אם נחתי מספיק.",
+        "source_ids": [
+          "official-question-856",
+          "official-question-1509"
+        ]
+      },
+      {
+        "text": "אם צפויה נהיגה ארוכה, תכנן מראש עצירות למנוחה והתרעננות.",
+        "source_ids": [
+          "official-question-856",
+          "official-question-1509"
+        ]
+      },
+      {
+        "text": "במהלך הנהיגה בדוק אם רמת הערנות שלך יורדת.",
+        "source_ids": [
+          "official-question-1704"
+        ]
+      },
+      {
+        "text": "אם מופיעה עייפות, אל תסמוך על המשך נהיגה רצופה.",
+        "source_ids": [
+          "official-question-1508",
+          "official-question-1704"
+        ]
+      },
+      {
+        "text": "אפשר לבצע הפסקה קצרה להתרעננות, אך להבין שהיא עוזרת רק לזמן קצר.",
+        "source_ids": [
+          "official-question-857",
+          "official-question-1510"
+        ]
+      },
+      {
+        "text": "אם העייפות נמשכת או מורגשת בבירור, עצור ונוח.",
+        "source_ids": [
+          "official-question-1518"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג נוסע כבר שעות רבות ומתחיל להרגיש ירידה בערנות. הפעולה הבטוחה היא לא להמשיך בתקווה שזה יעבור, אלא לעצור ולנוח; אם עשה הפסקת התרעננות קצרה, עליו לזכור שהיא עשויה לעזור רק לזמן קצר.",
+      "source_ids": [
+        "official-question-1508",
+        "official-question-1704",
+        "official-question-1510",
+        "official-question-1518"
+      ]
+    },
+    "common_trap": {
+      "text": "הטעות הנפוצה היא לחשוב שהפסקה קצרה פותרת את העייפות לגמרי או לזמן ארוך. לפי השאלות הרשמיות, היא יכולה לעזור רק לזמן קצר, והפתרון היעיל הוא לעצור ולנוח.",
+      "source_ids": [
+        "official-question-857",
+        "official-question-1510",
+        "official-question-1518"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "856",
+      "857",
+      "1508",
+      "1509",
+      "1510",
+      "1518",
+      "1704"
+    ],
+    "claims": [
+      {
+        "text": "נהיגה רצופה במשך שעות רבות עלולה לגרום לעייפות ולסכנת הירדמות של הנהג.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1508"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תאונות עקב עייפות עלולות להתרחש כאשר רמת הערנות של הנהג יורדת.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1704"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כדי להתגבר על עייפות בזמן הנהיגה יש צורך במנוחה מספקת לפני תחילת הנהיגה.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-856",
+          "official-question-1509"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כדי להתגבר על עייפות בזמן הנהיגה יש לבצע הפסקות למנוחה והתרעננות במהלך הנהיגה.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-856",
+          "official-question-1509"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הפסקה קצרה להתרעננות יכולה להפיג עייפות רק לפרק זמן קצר.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-857",
+          "official-question-1510"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הפתרון היעיל לבעיית העייפות של הנהג הוא לעצור ולנוח.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1518"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי, תשובות שמציגות מנוחה לפני הנהיגה והפסקות במהלך הנהיגה מזוהות כפתרון הנכון לעייפות.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-856",
+          "official-question-1509"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במבחן הרשמי, תשובות שטוענות שהפסקה קצרה פותרת עייפות לחלוטין או לזמן ארוך אינן תואמות את התשובה הנכונה.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-857",
+          "official-question-1510"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_timeline",
+      "scenario": "נהג פרטי בנסיעה ארוכה עובר ממצב ערנות למצב עייפות, ובוחר בין המשך נהיגה, הפסקה קצרה או עצירה למנוחה.",
+      "task": "הלומד לוחץ על שלבים בציר זמן: לפני היציאה, אחרי שעות נהיגה, ירידה בערנות, הפסקה קצרה, עצירה למנוחה. בכל לחיצה מוצגת תוצאה בטיחותית קצרה.",
+      "objects": [
+        {
+          "id": "car",
+          "shape": "rectangle_with_wheels",
+          "label": "רכב"
+        },
+        {
+          "id": "driver",
+          "shape": "circle_head_icon",
+          "label": "נהג"
+        },
+        {
+          "id": "alert_meter",
+          "shape": "horizontal_gauge",
+          "label": "רמת ערנות"
+        },
+        {
+          "id": "timeline",
+          "shape": "horizontal_line_with_5_nodes",
+          "label": "שלבי החלטה"
+        },
+        {
+          "id": "rest_stop",
+          "shape": "bench_icon",
+          "label": "מנוחה"
+        },
+        {
+          "id": "short_break",
+          "shape": "cup_icon",
+          "label": "התרעננות קצרה"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "הצג מד ערנות גבוה ליד שלב 'לפני היציאה לאחר מנוחה'."
+        },
+        {
+          "step": 2,
+          "action": "הזז את הרכב לאורך הציר לשלב 'נהיגה רצופה במשך שעות רבות' והורד את מד הערנות."
+        },
+        {
+          "step": 3,
+          "action": "הדגש באדום את שלב 'ירידה בערנות' והצג אזהרה 'סיכון לתאונה'."
+        },
+        {
+          "step": 4,
+          "action": "בלחיצה על 'הפסקה קצרה', העלה מעט את מד הערנות והצג טקסט 'עוזר לזמן קצר'."
+        },
+        {
+          "step": 5,
+          "action": "בלחיצה על 'עצירה למנוחה', החזר את מד הערנות למצב גבוה והצג טקסט 'הפתרון היעיל'."
+        }
+      ]
+    }
+  }
+}

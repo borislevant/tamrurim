@@ -1,0 +1,281 @@
+{
+  "lesson_id": "turning-left",
+  "title": "פנייה שמאלה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:15:39.694Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-559",
+    "official-question-716",
+    "official-question-791",
+    "official-question-891",
+    "traffic-regs-1-part-10",
+    "traffic-regs-271-part-1",
+    "traffic-regs-344-part-1",
+    "traffic-regs-345",
+    "traffic-regs-4-part-1",
+    "traffic-regs-40",
+    "traffic-regs-43",
+    "traffic-regs-44",
+    "traffic-regs-47-part-1",
+    "traffic-regs-49",
+    "traffic-regs-54-part-1",
+    "traffic-regs-64-part-1"
+  ],
+  "official_question_ids": [
+    "559",
+    "716",
+    "791",
+    "891"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין איך מבצעים פנייה שמאלה כחוק: מאיזה נתיב מתחילים, לאיזה נתיב נכנסים, ומתי חייבים לתת זכות קדימה.",
+    "plain_explanation": [
+      {
+        "text": "בפנייה שמאלה חשוב לבחור נכון את מיקום הרכב לפני הפנייה וגם את הנתיב שאליו נכנסים אחרי הפנייה.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      },
+      {
+        "text": "בצומת בלי תמרור זכות קדימה או עצור, רכב שפונה שמאלה חייב לתת זכות קדימה לרכב הבא ממולו שנמצא בצומת או קרוב אליו.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אם יש סימון על הכביש שמורה אחרת, הסימון גובר על כללי ברירת המחדל של פנייה שמאלה.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "מכביש חד-סטרי מתחילים פנייה שמאלה כשהרכב נמצא בצד שמאל של הכביש.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      },
+      {
+        "text": "מכביש דו-סטרי בלי כמה נתיבים באותו כיוון, מתחילים פנייה שמאלה ככל האפשר קרוב לאמצע הכביש, בלי להפריע לתנועה.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      },
+      {
+        "text": "מכביש דו-סטרי שיש בו שני נתיבים או יותר בכיוון הנסיעה, פונים שמאלה מהנתיב השמאלי ביותר בכיוון הנסיעה.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      },
+      {
+        "text": "בכניסה לכביש חד-סטרי או לכביש דו-סטרי עם שני נתיבים או יותר בכיוון הנסיעה, נכנסים לנתיב השמאלי ביותר בכיוון הנסיעה.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      },
+      {
+        "text": "בצומת ללא תמרור מתאים, פונה שמאלה נותן זכות קדימה לרכב הבא ממולו, נוסף לכלל זכות הקדימה לרכב הבא מימין.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם יש סימון או הוראה מיוחדת על הכביש; אם כן, פעל לפיהם.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      },
+      {
+        "text": "בחר את מיקום ההתחלה לפי סוג הכביש: בצד שמאל בכביש חד-סטרי, קרוב לאמצע בכביש דו-סטרי, או מהנתיב השמאלי ביותר כשיש כמה נתיבים באותו כיוון.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      },
+      {
+        "text": "אל תסטה לנתיב אחר אם הסטייה עלולה לגרום להפרעה או לסיכון.",
+        "source_ids": [
+          "traffic-regs-40"
+        ]
+      },
+      {
+        "text": "בהתקרבות לצומת בלי תמרור זכות קדימה או עצור, תן זכות קדימה לרכב הבא מימין.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "אם אתה פונה שמאלה, תן זכות קדימה גם לרכב הבא ממול ונמצא בצומת או קרוב אליו.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "היכנס אחרי הפנייה לנתיב השמאלי ביותר המתאים, אלא אם סומן אחרת.",
+        "source_ids": [
+          "traffic-regs-43"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לצומת בלי תמרורים ומתכוון לפנות שמאלה. קודם אתה בודק אם יש רכב מימין, ואחר כך נותן זכות קדימה גם לרכב הבא ממול. רק לאחר שהדרך פנויה אתה משלים את הפנייה ונכנס לנתיב השמאלי ביותר בכיוון הנסיעה, אם לא סומן אחרת.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "traffic-regs-43"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שמספיק להגיע לצומת מהכיוון הנכון. בפועל, גם אם אתה בנתיב הנכון לפנייה שמאלה, עדיין עליך לתת זכות קדימה לרכב הבא ממול בצומת לא מוסדר.",
+      "source_ids": [
+        "traffic-regs-43",
+        "traffic-regs-64-part-1"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "559",
+      "716",
+      "791",
+      "891"
+    ],
+    "claims": [
+      {
+        "text": "בכביש חד-סטרי, פנייה שמאלה מתחילה כאשר הרכב נמצא בצד שמאל של הכביש.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-43"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש דו-סטרי, פנייה שמאלה מתחילה ככל האפשר קרוב לאמצע הכביש, ובלבד שלא תופרע התנועה מכל כיוון אחר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-43"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש דו-סטרי שיש בו שני נתיבים או יותר בכיוון הנסיעה, פנייה שמאלה תיעשה מהנתיב השמאלי ביותר שבכיוון הנסיעה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-43"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לאחר פנייה שמאלה לכביש חד-סטרי, יש להיכנס לנתיב השמאלי ביותר שבכיוון הנסיעה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-43"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לאחר פנייה שמאלה לכביש דו-סטרי שיש בו שני נתיבים או יותר בכיוון הנסיעה, יש להיכנס לנתיב השמאלי ביותר שבכיוון הנסיעה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-43"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם סומן בכביש אחרת, הוראות הסימון גוברות על כללי ברירת המחדל של פנייה שמאלה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-43"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בצומת שאין בו תמרור המורה על מתן זכות קדימה או עצירה, יש לתת זכות קדימה לרכב הבא מימין.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב הפונה שמאלה בצומת לא מוסדר חייב לתת זכות קדימה לרכב הבא ממולו והנמצא בצומת או קרוב לצומת.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לסטות מנתיב הנסיעה אם הסטייה עלולה לגרום להפרעה או לסיכון.",
+        "type": "safety",
+        "source_ids": [
+          "traffic-regs-40"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_intersection_decision",
+      "scenario": "צומת בצורת פלוס עם רכב לומד שמגיע מלמטה ופונה שמאלה, רכב אחד ממול ורכב אחד מימין, ללא תמרורים.",
+      "task": "התלמיד לוחץ לפי הסדר על כלי הרכב שצריכים לקבל זכות קדימה לפני השלמת הפנייה שמאלה, ואז על הנתיב הנכון לכניסה אחרי הפנייה.",
+      "objects": [
+        {
+          "kind": "road",
+          "shape": "horizontal_and_vertical_two_way_intersection",
+          "lanes": 1
+        },
+        {
+          "kind": "car",
+          "id": "learner",
+          "position": "bottom_approach",
+          "heading": "north",
+          "intent": "left_turn"
+        },
+        {
+          "kind": "car",
+          "id": "oncoming",
+          "position": "top_approach",
+          "heading": "south",
+          "intent": "straight"
+        },
+        {
+          "kind": "car",
+          "id": "right_side",
+          "position": "right_approach",
+          "heading": "west",
+          "intent": "straight"
+        },
+        {
+          "kind": "highlight",
+          "id": "entry_lane_after_turn",
+          "position": "left_road_near_lane",
+          "style": "green_outline"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "right_side"
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "oncoming"
+        },
+        {
+          "step": 3,
+          "action": "move",
+          "target": "learner",
+          "path": "left_turn_arc_to_leftmost_valid_entry"
+        }
+      ]
+    }
+  }
+}

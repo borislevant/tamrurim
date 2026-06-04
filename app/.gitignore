@@ -1,7 +1,24 @@
 node_modules
 dist
 dist-ssr
+.env
+.env.local
+.env.*.local
 *.local
 .DS_Store
 .vite
 *.tsbuildinfo
+
+# Lesson-authoring pipeline: heavy, regenerable intermediates.
+# We keep the final lessons + manifest + validation report (below this dir),
+# but not the multi-MB raw/intermediate stages.
+data/content/questions.json
+data/content/source_chunks.json
+data/content/topic_map.json
+data/content/lesson_clusters.json
+data/content/lesson_source_retrieval.json
+data/content/lesson_generation_plan.json
+data/content/sources.json
+data/content/generated_lessons/inputs/
+data/content/generated_lessons/prompts/
+data/content/generated_lessons/raw/

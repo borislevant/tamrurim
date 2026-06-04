@@ -1,0 +1,389 @@
+{
+  "lesson_id": "speed-limits",
+  "title": "מהירות מותרת",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:12:31.177Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-135",
+    "official-question-139",
+    "official-question-148",
+    "official-question-150",
+    "official-question-151",
+    "official-question-152",
+    "official-question-36",
+    "official-question-99",
+    "traffic-regs-1-part-4",
+    "traffic-regs-322-part-2",
+    "traffic-regs-363ג",
+    "traffic-regs-364ה",
+    "traffic-regs-48",
+    "traffic-regs-54-part-1",
+    "traffic-regs-54-part-2",
+    "traffic-regs-585א-part-1",
+    "traffic-regs-69",
+    "traffic-regs-72-part-2",
+    "traffic-regs-84-part-1",
+    "traffic-regs-84ב"
+  ],
+  "official_question_ids": [
+    "36",
+    "99",
+    "135",
+    "139",
+    "148",
+    "150",
+    "151",
+    "152",
+    "154",
+    "258",
+    "304",
+    "348",
+    "388",
+    "444",
+    "479",
+    "780",
+    "802",
+    "803",
+    "937",
+    "941",
+    "1383",
+    "1471",
+    "1484",
+    "1486",
+    "1540",
+    "1574",
+    "1687",
+    "1713",
+    "1755"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין איך קובעים מהירות מותרת לרכב נוסעים פרטי, מהי מהירות סבירה, ומתי אסור לעבור את המהירות המרבית גם בזמן עקיפה.",
+    "plain_explanation": [
+      {
+        "text": "המהירות המותרת נקבעת קודם כול לפי סוג הדרך: דרך עירונית, דרך שאינה עירונית, דרך שאינה עירונית עם שטח הפרדה בנוי, או דרך מהירה.",
+        "source_ids": [
+          "traffic-regs-54-part-1",
+          "traffic-regs-1-part-4"
+        ]
+      },
+      {
+        "text": "גם כשיש מהירות מרבית בחוק, הנהג חייב לבחור מהירות סבירה שמאפשרת שליטה ברכב ומתאימה לנסיבות.",
+        "source_ids": [
+          "official-question-139",
+          "traffic-regs-54-part-2"
+        ]
+      },
+      {
+        "text": "אם הוצב תמרור מהירות בקטע הדרך, חייבים לציית למהירות שבתמרור ולא רק לברירת המחדל של החוק.",
+        "source_ids": [
+          "traffic-regs-54-part-1"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "ברכב נוסעים פרטי, אם אין תמרור המורה אחרת: בדרך עירונית המהירות המרבית היא 50 קמ\"ש.",
+        "source_ids": [
+          "official-question-152",
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "ברכב נוסעים פרטי, אם אין תמרור המורה אחרת: בדרך שאינה עירונית המהירות המרבית היא 80 קמ\"ש.",
+        "source_ids": [
+          "official-question-152",
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "ברכב נוסעים פרטי, אם אין תמרור המורה אחרת: בדרך שאינה עירונית עם שטח הפרדה בנוי המהירות המרבית היא 90 קמ\"ש.",
+        "source_ids": [
+          "official-question-151",
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "ברכב נוסעים פרטי, אם אין תמרור המורה אחרת: בדרך מהירה המהירות המרבית היא 110 קמ\"ש.",
+        "source_ids": [
+          "official-question-150",
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "ברחוב משולב או באזור מיתון תנועה אסור לעבור 30 קמ\"ש.",
+        "source_ids": [
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "בזמן שעוקפים אותך, עליך לסטות ככל האפשר לשפת הכביש ולא להגביר מהירות עד שהרכב העוקף עבר.",
+        "source_ids": [
+          "traffic-regs-48",
+          "official-question-135"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה את סוג הדרך: עירונית, לא עירונית, לא עירונית עם שטח הפרדה בנוי, או דרך מהירה.",
+        "source_ids": [
+          "traffic-regs-1-part-4",
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "בדוק אם יש תמרור מהירות בקטע הדרך; אם כן, המהירות שבתמרור מחייבת.",
+        "source_ids": [
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "אם אין תמרור אחר, קבע את המהירות המרבית לפי סוג הדרך והרכב.",
+        "source_ids": [
+          "traffic-regs-54-part-1",
+          "official-question-150",
+          "official-question-151",
+          "official-question-152"
+        ]
+      },
+      {
+        "text": "בדוק אם אתה ברחוב משולב או באזור מיתון תנועה; שם המהירות המרבית היא 30 קמ\"ש.",
+        "source_ids": [
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "בחר מהירות סבירה שמתאימה לנסיבות ושומרת על שליטה ברכב, גם אם היא נמוכה מהמהירות המרבית.",
+        "source_ids": [
+          "official-question-139",
+          "traffic-regs-54-part-2"
+        ]
+      },
+      {
+        "text": "לעולם אל תעבור את המהירות המרבית המותרת, גם לא בזמן עקיפה.",
+        "source_ids": [
+          "traffic-regs-54-part-1",
+          "official-question-139"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוהג ברכב פרטי בכביש בין-עירוני רגיל ללא תמרור מהירות. המהירות המרבית היא 80 קמ\"ש. אם בהמשך אתה נכנס לדרך מהירה ללא תמרור אחר, המהירות המרבית משתנה ל-110 קמ\"ש. אם התנועה צפופה או הראות מוגבלת, עליך לנסוע לאט יותר כמהירות סבירה.",
+      "source_ids": [
+        "official-question-150",
+        "official-question-152",
+        "official-question-139",
+        "traffic-regs-1-part-4",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שמותר לעבור את המהירות המרבית לרגע בזמן עקיפה. לפי הכלל, המהירות הסבירה אינה יכולה להיות גבוהה מן המהירות המותרת, וגם הרכב שנעקף אינו רשאי להגביר מהירות.",
+      "source_ids": [
+        "official-question-139",
+        "traffic-regs-48",
+        "traffic-regs-54-part-1"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "135",
+      "139",
+      "150",
+      "151",
+      "152",
+      "36",
+      "99"
+    ],
+    "claims": [
+      {
+        "text": "דרך עירונית היא דרך בתחום שיפוט של רשות מקומית, מהכניסה המסומנת לתחום דרך עירונית ועד לתמרור קצה תחום דרך עירונית.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-4"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך עירונית היא 50 קמ\"ש.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-152"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך שאינה עירונית היא 80 קמ\"ש.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-152"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך שאינה עירונית עם שטח הפרדה בנוי היא 90 קמ\"ש.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-151"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך מהירה היא 110 קמ\"ש.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-150"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברחוב משולב או באזור מיתון תנועה אסור לנהוג במהירות העולה על 30 קמ\"ש.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-54-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם קטע הדרך מסומן בתמרור מהירות, אסור לנהוג בו במהירות העולה על הקבוע בתמרור.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-54-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מהירות סבירה היא מהירות שמאפשרת לנהג שליטה ברכב, בהתחשב בכל הנסיבות, ואינה גבוהה מן המהירות הרשומה בחוק.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-139"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר רכב עוקף אותך, עליך להסיט את הרכב ככל האפשר לשפת הכביש ולא להגדיל את מהירותך עד לאחר שהרכב העוקף עבר.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-48"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_lane_diagram",
+      "scenario": "תרשים קבוע של ארבעה מצבים זה לצד זה: דרך עירונית, דרך שאינה עירונית, דרך שאינה עירונית עם שטח הפרדה בנוי, ודרך מהירה. בכל מצב מופיע רכב פרטי ותיבת טקסט למהירות מרבית.",
+      "task": "הלומד לוחץ על כל סוג דרך ורואה את המהירות המרבית המתאימה לרכב פרטי, ואז לוחץ על מתג 'יש תמרור מהירות' כדי לראות שהמהירות בקטע נקבעת לפי התמרור. בפאנל נוסף מופיעה סצנת עקיפה שבה הרכב הנעקף צריך לזוז ימינה ולא להאיץ.",
+      "objects": [
+        {
+          "id": "urban-road",
+          "kind": "road_panel",
+          "label": "דרך עירונית"
+        },
+        {
+          "id": "nonurban-road",
+          "kind": "road_panel",
+          "label": "דרך שאינה עירונית"
+        },
+        {
+          "id": "median-road",
+          "kind": "road_panel",
+          "label": "דרך שאינה עירונית עם שטח הפרדה בנוי"
+        },
+        {
+          "id": "expressway-road",
+          "kind": "road_panel",
+          "label": "דרך מהירה"
+        },
+        {
+          "id": "speed-box",
+          "kind": "text_box",
+          "label": "מהירות מרבית"
+        },
+        {
+          "id": "sign-toggle",
+          "kind": "toggle",
+          "label": "יש תמרור מהירות"
+        },
+        {
+          "id": "overtake-panel",
+          "kind": "lane_scene",
+          "label": "רכב שנעקף"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "urban-road"
+        },
+        {
+          "step": 2,
+          "action": "update_text",
+          "target": "speed-box",
+          "value": "50 קמ\"ש"
+        },
+        {
+          "step": 3,
+          "action": "highlight",
+          "target": "nonurban-road"
+        },
+        {
+          "step": 4,
+          "action": "update_text",
+          "target": "speed-box",
+          "value": "80 קמ\"ש"
+        },
+        {
+          "step": 5,
+          "action": "highlight",
+          "target": "median-road"
+        },
+        {
+          "step": 6,
+          "action": "update_text",
+          "target": "speed-box",
+          "value": "90 קמ\"ש"
+        },
+        {
+          "step": 7,
+          "action": "highlight",
+          "target": "expressway-road"
+        },
+        {
+          "step": 8,
+          "action": "update_text",
+          "target": "speed-box",
+          "value": "110 קמ\"ש"
+        },
+        {
+          "step": 9,
+          "action": "toggle_on",
+          "target": "sign-toggle"
+        },
+        {
+          "step": 10,
+          "action": "show_override_note",
+          "target": "speed-box",
+          "value": "אם יש תמרור מהירות בקטע - פועלים לפי התמרור"
+        },
+        {
+          "step": 11,
+          "action": "animate_shift_right",
+          "target": "overtake-panel"
+        },
+        {
+          "step": 12,
+          "action": "show_note",
+          "target": "overtake-panel",
+          "value": "הרכב שנעקף זז ימינה ואינו מגביר מהירות"
+        }
+      ]
+    }
+  }
+}

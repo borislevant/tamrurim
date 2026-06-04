@@ -1,0 +1,342 @@
+{
+  "lesson_id": "reasonable-speed-and-slowing",
+  "title": "מהירות סבירה והאטה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:13:07.178Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-121",
+    "official-question-123",
+    "official-question-142",
+    "official-question-143",
+    "official-question-144",
+    "official-question-155",
+    "official-question-169",
+    "official-question-332",
+    "traffic-regs-1-part-4",
+    "traffic-regs-28",
+    "traffic-regs-324-part-1",
+    "traffic-regs-344-part-1",
+    "traffic-regs-4-part-1",
+    "traffic-regs-43",
+    "traffic-regs-47-part-1",
+    "traffic-regs-48",
+    "traffic-regs-52",
+    "traffic-regs-54-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-83ג-part-1"
+  ],
+  "official_question_ids": [
+    "121",
+    "123",
+    "142",
+    "143",
+    "144",
+    "155",
+    "169",
+    "332",
+    "480",
+    "731",
+    "831",
+    "874",
+    "901",
+    "927",
+    "936",
+    "946",
+    "947",
+    "1530",
+    "1559",
+    "1563",
+    "1678",
+    "1715"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי חייבים להאט, איך לבחור מהירות סבירה לפי הסכנה בדרך, ומתי צריך אף להיות מוכן לעצירה.",
+    "plain_explanation": [
+      {
+        "text": "מהירות סבירה אינה רק המהירות המרבית המותרת. גם אם מותר לנסוע במהירות מסוימת, חייבים להאט בכל מצב שבו צפויה סכנה לעוברי דרך או לרכוש.",
+        "source_ids": [
+          "traffic-regs-52",
+          "traffic-regs-54-part-1"
+        ]
+      },
+      {
+        "text": "החובה להאט חלה במיוחד במצבים שבהם שדה הראייה מוגבל, הדרך אינה פנויה, יש הולכי רגל, ילדים, בעלי חיים, עקומה, ירידה, גשר צר, מעבר חציה, אוטובוס בתחנה או מנהרה.",
+        "source_ids": [
+          "traffic-regs-52"
+        ]
+      },
+      {
+        "text": "לפעמים האטה אינה מספיקה, והחוק דורש להיות מוכנים לעצור ואף לעצור בפועל אם צריך, למשל כשיש סכנה, כשיוצאים ממקום שאינו דרך, או כשמתקרבים למפגש מסילת ברזל.",
+        "source_ids": [
+          "traffic-regs-52",
+          "traffic-regs-64-part-1",
+          "official-question-155"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "חייבים להאט, ובמידת הצורך אף לעצור, בכל מקרה שבו צפויה סכנה לעוברי דרך או לרכוש.",
+        "source_ids": [
+          "traffic-regs-52"
+        ]
+      },
+      {
+        "text": "חייבים להאט כשהראות מוגבלת, כשהדרך אינה פנויה, בעקומות חדות, בקרבת מעבר חציה, פסגה, גשר צר, ירידה תלולה או ארוכה ובמנהרה.",
+        "source_ids": [
+          "traffic-regs-52"
+        ]
+      },
+      {
+        "text": "חייבים להאט בפוגשך או בעוקפך בעלי חיים.",
+        "source_ids": [
+          "traffic-regs-52",
+          "official-question-143"
+        ]
+      },
+      {
+        "text": "בהתקרבות למפגש מסילת ברזל יש להאט עד כדי יכולת עצירה לפני המסילה.",
+        "source_ids": [
+          "official-question-155",
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "כאשר נוסעים בעקבות רכב המאותת, יש לאפשר לו לבצע את הפעולה שלשמה אותת, להאט ואף לעצור אם צריך.",
+        "source_ids": [
+          "official-question-169"
+        ]
+      },
+      {
+        "text": "במפגש חזיתי בדרך צרה ומישורית יש להאט ולהסיט את הרכב לשפת הכביש ואף מעבר לכך כדי למנוע התנגשות.",
+        "source_ids": [
+          "official-question-121"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם יש סכנה צפויה לעוברי דרך, לרכוש או לרכבך.",
+        "source_ids": [
+          "traffic-regs-52"
+        ]
+      },
+      {
+        "text": "בדוק אם שדה הראייה מוגבל, הדרך אינה פנויה, או שאתה מתקרב לעקומה, פסגה, מעבר חציה, גשר צר, ירידה, מנהרה או אזור עם הולכי רגל.",
+        "source_ids": [
+          "traffic-regs-52"
+        ]
+      },
+      {
+        "text": "אם יש ילדים, בעלי חיים, אוטובוס בתחנה או רכב מסיע ילדים שנעצר, האט מיד.",
+        "source_ids": [
+          "traffic-regs-52"
+        ]
+      },
+      {
+        "text": "אם הרכב שלפניך מאותת, אפשר לו להשלים את פעולתו; האט ואף עצור אם צריך.",
+        "source_ids": [
+          "official-question-169"
+        ]
+      },
+      {
+        "text": "אם אתה מתקרב למפגש מסילת ברזל, האט עד כדי יכולת עצירה לפני המסילה.",
+        "source_ids": [
+          "official-question-155"
+        ]
+      },
+      {
+        "text": "בחר מהירות שמתאימה למצב בפועל, גם אם היא נמוכה מהמהירות המרבית המותרת.",
+        "source_ids": [
+          "traffic-regs-52",
+          "traffic-regs-54-part-1"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע בדרך דו-סטרית ומתקרב לעקומה חדה. שדה הראייה מוגבל, ומעבר לעקומה נראה אוטובוס עומד בתחנה. הפעולה הנכונה היא להאט לפני הכניסה לעקומה, להמשיך במהירות נמוכה וזהירה, ולהיות מוכן לעצירה אם יופיעו הולכי רגל או סכנה נוספת.",
+      "source_ids": [
+        "traffic-regs-52"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם אינך עובר את המהירות המרבית המותרת, אינך חייב להאט. זה לא נכון: החובה להאט נקבעת לפי הסכנה בדרך, לא רק לפי המספר שעל התמרור או בתקנה.",
+      "source_ids": [
+        "traffic-regs-52",
+        "traffic-regs-54-part-1",
+        "official-question-332"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "121",
+      "142",
+      "143",
+      "144",
+      "155",
+      "169",
+      "332"
+    ],
+    "claims": [
+      {
+        "text": "נהג חייב להאט את מהירות הנסיעה, ובמידת הצורך אף לעצור, בכל מקרה שבו צפויה סכנה לעוברי דרך או לרכוש.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-52"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חובת ההאטה חלה במיוחד בדרך שאינה פנויה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-52"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חובת ההאטה חלה כשהראות בדרך מוגבלת מכל סיבה שהיא.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-52"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חובת ההאטה חלה בהיכנסו לעקומות חדות ובנסיעה בהן.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-52"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חובת ההאטה חלה בהתקרבות למעבר חציה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-52"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חובת ההאטה חלה בפוגשך או בעוקפך בעלי חיים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-52"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בהתקרבות למפגש מסילת ברזל יש להאט עד כדי יכולת עצירה לפני המסילה.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-155"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר נוסעים בעקבות רכב המאותת, יש לאפשר לו לבצע את הפעולה שלשמה אותת, להאט ואף לעצור אם צריך.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-169"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך צרה ומישורית, כאשר שני כלי רכב נפגשים זה מול זה, יש להאט ולהסיט את הרכב לשפת הכביש ואף מעבר לכך כדי למנוע התנגשות.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-121"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מבחן התיאוריה מדגיש שהעיקרון המרכזי הוא: האטה נדרשת בכל מצב שבו צפויה סכנה, ולא רק במקומות מסוימים בלבד.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-332",
+          "traffic-regs-52"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_sequence",
+      "scenario": "כביש דו-סטרי עם שלושה מצבים מתחלפים: עקומה חדה, מעבר חציה, ומפגש עם בעלי חיים.",
+      "task": "הלומד לוחץ על כל מצב שבו חייבים להאט; לאחר הלחיצה מוצג הסבר קצר 'להאט' או 'להאט ואף לעצור אם צריך'.",
+      "objects": [
+        {
+          "id": "road",
+          "kind": "two_way_road",
+          "position": "center"
+        },
+        {
+          "id": "curve_zone",
+          "kind": "curve",
+          "position": "left"
+        },
+        {
+          "id": "crosswalk_zone",
+          "kind": "crosswalk",
+          "position": "center"
+        },
+        {
+          "id": "animals_zone",
+          "kind": "animal_pair",
+          "position": "right"
+        },
+        {
+          "id": "car",
+          "kind": "car_top_view",
+          "position": "bottom_center"
+        },
+        {
+          "id": "speed_label",
+          "kind": "text_label",
+          "position": "top_center"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "curve_zone"
+        },
+        {
+          "step": 2,
+          "action": "show_text",
+          "target": "speed_label",
+          "text": "שדה ראייה מוגבל/עקומה: להאט"
+        },
+        {
+          "step": 3,
+          "action": "highlight",
+          "target": "crosswalk_zone"
+        },
+        {
+          "step": 4,
+          "action": "show_text",
+          "target": "speed_label",
+          "text": "מעבר חציה: להאט ולהיות מוכן לעצירה"
+        },
+        {
+          "step": 5,
+          "action": "highlight",
+          "target": "animals_zone"
+        },
+        {
+          "step": 6,
+          "action": "show_text",
+          "target": "speed_label",
+          "text": "בעלי חיים: להאט"
+        }
+      ]
+    }
+  }
+}

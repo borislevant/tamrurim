@@ -1,0 +1,340 @@
+{
+  "lesson_id": "railway-crossings",
+  "title": "מפגש מסילת ברזל",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:36:13.973Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-156",
+    "official-question-157",
+    "official-question-158",
+    "official-question-160",
+    "official-question-162",
+    "official-question-1677",
+    "official-question-24",
+    "traffic-regs-1-part-11",
+    "traffic-regs-1-part-4",
+    "traffic-regs-1-part-8",
+    "traffic-regs-117",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-55",
+    "traffic-regs-56",
+    "traffic-regs-58",
+    "traffic-regs-63",
+    "traffic-regs-65",
+    "traffic-regs-72-part-1"
+  ],
+  "official_question_ids": [
+    "24",
+    "156",
+    "157",
+    "158",
+    "160",
+    "162",
+    "1677"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין איך מתקרבים למפגש מסילת ברזל, מתי חייבים להאט או לעצור, היכן עוצרים, ומתי אסור להיכנס או להמשיך בנסיעה.",
+    "plain_explanation": [
+      {
+        "text": "מפגש מסילת ברזל הוא מקום שבו דרך ומסילת ברזל חוצים זו את זו במפלס אחד, והוא מסומן בתמרור שנקבע לכך.",
+        "source_ids": [
+          "official-question-24"
+        ]
+      },
+      {
+        "text": "כאשר מתקרבים למפגש מסילת ברזל חייבים להאט עד כדי אפשרות לעצור מיד לפני המסילה, גם אם יש מחסום או אמצעי אזהרה שאינם פועלים.",
+        "source_ids": [
+          "traffic-regs-55"
+        ]
+      },
+      {
+        "text": "אם יש רכבת מתקרבת, אות אזהרה, תמרור עצור או מחסום שחוסם או מתחיל לנוע, חייבים לעצור ולא להמשיך עד שמותר לעבור.",
+        "source_ids": [
+          "traffic-regs-56"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "בהתקרבות למפגש מסילת ברזל המוגן במחסום ומוצב בו רמזור, חובה להאט תמיד.",
+        "source_ids": [
+          "official-question-156",
+          "traffic-regs-55"
+        ]
+      },
+      {
+        "text": "כשיש חובת עצירה, עוצרים לפני קו העצירה; אם אין קו עצירה - לפני המחסום; אם אין מחסום - לפחות ארבעה מטרים לפני פס המסילה הקרוב.",
+        "source_ids": [
+          "traffic-regs-56",
+          "official-question-157"
+        ]
+      },
+      {
+        "text": "אם רכבת מתקרבת נראית, נשמעת או משמיעה אות אזהרה - חייבים לעצור לפני המפגש עד שהרכבת תחלוף.",
+        "source_ids": [
+          "traffic-regs-56",
+          "official-question-158"
+        ]
+      },
+      {
+        "text": "אם ניתן אות אזהרה לפני שהגעת למפגש - עצור ואל תמשיך בנסיעה.",
+        "source_ids": [
+          "traffic-regs-56",
+          "official-question-162"
+        ]
+      },
+      {
+        "text": "אסור להמשיך בנסיעה כל עוד המחסום נמצא בתנועה לכל כיוון או כשהוא במצב אופקי.",
+        "source_ids": [
+          "traffic-regs-56",
+          "official-question-160"
+        ]
+      },
+      {
+        "text": "לא נכנסים למפגש מסילת ברזל אם אין אפשרות לעבור ולהמשיך בנסיעה ללא הפרעה, גם אם הרמזור מתיר כניסה.",
+        "source_ids": [
+          "traffic-regs-65"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה שאתה מתקרב למפגש מסילת ברזל והאט למהירות שמאפשרת עצירה מיידית לפני המסילה.",
+        "source_ids": [
+          "traffic-regs-55",
+          "official-question-24"
+        ]
+      },
+      {
+        "text": "בדוק אם יש רכבת מתקרבת, אות אזהרה, תמרור עצור או מחסום שחוסם את הדרך או מתחיל לנוע.",
+        "source_ids": [
+          "traffic-regs-56"
+        ]
+      },
+      {
+        "text": "אם יש חובת עצירה - עצור במקום הנכון: לפני קו העצירה, ואם אין - לפני המחסום, ואם אין מחסום - לפחות ארבעה מטרים לפני הפס הקרוב.",
+        "source_ids": [
+          "traffic-regs-56",
+          "official-question-157"
+        ]
+      },
+      {
+        "text": "אל תמשיך כל עוד המחסום בתנועה או אופקי, או כל עוד אות האזהרה נמשך, או כל עוד הרכבת לא חלפה.",
+        "source_ids": [
+          "traffic-regs-56",
+          "official-question-160",
+          "official-question-158"
+        ]
+      },
+      {
+        "text": "היכנס למפגש רק אם ברור שתוכל לעבור אותו ולהמשיך בנסיעה בלי להיתקע עליו.",
+        "source_ids": [
+          "traffic-regs-65",
+          "traffic-regs-55"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב למפגש עם מחסום ורמזור. גם אם המחסום עדיין פתוח, אתה מאט. פתאום מתחיל אות אזהרה והמחסום מתחיל לרדת. עליך לעצור לפני קו העצירה, ואם אין קו - לפני המחסום, ולא להמשיך עד שהאות ייפסק והמחסום ייפתח.",
+      "source_ids": [
+        "traffic-regs-55",
+        "traffic-regs-56",
+        "official-question-156",
+        "official-question-160",
+        "official-question-162"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם המחסום רק התחיל לעלות או לרדת, או אם הרכבת עדיין רחוקה, מותר להספיק לעבור. זה אסור: כל עוד המחסום בתנועה או אופקי, או כשיש אות אזהרה או רכבת מתקרבת, לא ממשיכים בנסיעה.",
+      "source_ids": [
+        "traffic-regs-56",
+        "official-question-160",
+        "official-question-158",
+        "official-question-162"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "24",
+      "156",
+      "157",
+      "158",
+      "160",
+      "162",
+      "1677"
+    ],
+    "claims": [
+      {
+        "text": "מפגש מסילת ברזל הוא מקום שדרך ומסילת ברזל חוצים זו את זו במפלס אחד והוא מסומן בתמרור שנקבע לכך.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-24"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב המתקרב למפגש מסילת ברזל חייב להאט את מהירות רכבו עד כדי אפשרות לעצור על אתר לפני המסילה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-55"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חובת ההאטה חלה גם במפגש המוגן במחסום או המסומן באות אזהרה, גם כשהמחסום או אות האזהרה אינם פועלים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-55"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר רכבת מתקרבת נראית, נשמעת או משמיעה אות אזהרה, חייבים לעצור לפני המפגש.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-56",
+          "official-question-158"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר ניתן אות אזהרה על התקרבות רכבת, חייבים לעצור ולא להמשיך בנסיעה עד שפסק אות האזהרה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-56",
+          "official-question-162"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר המחסום חוסם את הדרך או חלק ממנה, או מתחיל להתנועע לקראת חסימת הדרך או פתיחתה, חייבים לעצור.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-56"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור להמשיך בנסיעה כל עוד המחסום נמצא בתנועה לכל כיוון או כשהוא במצב אופקי.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-160",
+          "traffic-regs-56"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא ייכנס נוהג רכב למפגש מסילת ברזל אלא אם ביכולתו לעבור ולהמשיך בנסיעתו ללא הפרעה, גם אם הרמזור מתיר כניסה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-65"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות רכב בתחום הדרך מעשרים מטרים מהפס הקרוב ביותר של מפגש מסילת הברזל עד עשרים מטרים אחרי המפגש, אלא אם מדובר בחריגים שבתקנה.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive",
+      "scenario": "כביש חד-נתיבי מתקרב למפגש מסילת ברזל עם קו עצירה, מחסום, רמזור אזהרה ומסילה אחת.",
+      "task": "הלומד לוחץ לפי הסדר על: האטה, זיהוי אות אזהרה, בחירת מקום עצירה נכון, והחלטה מתי מותר להמשיך.",
+      "objects": [
+        {
+          "kind": "road",
+          "x": 0,
+          "y": 180,
+          "width": 800,
+          "height": 120
+        },
+        {
+          "kind": "rail",
+          "x": 520,
+          "y": 120,
+          "width": 20,
+          "height": 240
+        },
+        {
+          "kind": "stop_line",
+          "x": 460,
+          "y": 180,
+          "width": 8,
+          "height": 120
+        },
+        {
+          "kind": "barrier",
+          "x": 500,
+          "y": 170,
+          "length": 90,
+          "angle_closed": 0,
+          "angle_open": -75
+        },
+        {
+          "kind": "warning_light",
+          "x": 490,
+          "y": 150,
+          "state_options": [
+            "off",
+            "flashing_red"
+          ]
+        },
+        {
+          "kind": "car",
+          "x": 180,
+          "y": 220,
+          "width": 70,
+          "height": 36
+        },
+        {
+          "kind": "train",
+          "x": 620,
+          "y": 80,
+          "width": 140,
+          "height": 50
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "car_moves_toward_crossing_slowly"
+        },
+        {
+          "step": 2,
+          "action": "warning_light_changes_to_flashing_red"
+        },
+        {
+          "step": 3,
+          "action": "barrier_starts_descending"
+        },
+        {
+          "step": 4,
+          "action": "learner_must_place_car_before_stop_line"
+        },
+        {
+          "step": 5,
+          "action": "train_passes_on_rail"
+        },
+        {
+          "step": 6,
+          "action": "warning_light_turns_off_and_barrier_opens"
+        },
+        {
+          "step": 7,
+          "action": "learner_allows_car_to_cross_only_when_exit_is_clear"
+        }
+      ]
+    }
+  }
+}

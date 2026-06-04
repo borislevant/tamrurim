@@ -1,0 +1,364 @@
+{
+  "lesson_id": "tires-grip",
+  "title": "צמיגים ואחיזת כביש",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "generated_at": "2026-06-01T14:49:28.620Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-671",
+    "official-question-688",
+    "official-question-838",
+    "official-question-840",
+    "official-question-843",
+    "official-question-847",
+    "official-question-855",
+    "official-question-873",
+    "traffic-regs-1-part-14",
+    "traffic-regs-266-part-1",
+    "traffic-regs-314א",
+    "traffic-regs-318א-part-1",
+    "traffic-regs-320",
+    "traffic-regs-321",
+    "traffic-regs-322-part-1",
+    "traffic-regs-322-part-2",
+    "traffic-regs-324-part-1",
+    "traffic-regs-324-part-2",
+    "traffic-regs-364ג",
+    "traffic-regs-74-part-1"
+  ],
+  "official_question_ids": [
+    "671",
+    "688",
+    "838",
+    "840",
+    "843",
+    "847",
+    "855",
+    "873",
+    "989",
+    "992",
+    "994",
+    "1001",
+    "1003",
+    "1008",
+    "1017",
+    "1018",
+    "1024",
+    "1025",
+    "1026",
+    "1027",
+    "1028",
+    "1029",
+    "1030",
+    "1031",
+    "1032",
+    "1033",
+    "1035",
+    "1038",
+    "1047",
+    "1049",
+    "1051",
+    "1052",
+    "1054",
+    "1066",
+    "1068",
+    "1288",
+    "1292",
+    "1295",
+    "1468",
+    "1476",
+    "1501",
+    "1503",
+    "1558",
+    "1656",
+    "1673",
+    "1701",
+    "1708",
+    "1773",
+    "1792"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין איך מצב הצמיגים ואופן השימוש ברכב משפיעים על אחיזת הכביש, החלקה ובטיחות הנסיעה, ומה חייב להיות תקין וחוקי בצמיגי הרכב.",
+    "plain_explanation": [
+      {
+        "text": "אחיזת כביש היא היכולת של הצמיג להיצמד לדרך. החלקה נגרמת כאשר כוחות הבלימה או כוח ההתמדה מתגברים על כוח האחיזה של הצמיג בכביש.",
+        "source_ids": [
+          "official-question-843"
+        ]
+      },
+      {
+        "text": "בכביש רטוב סכנת ההחלקה גדלה כאשר הצמיגים שחוקים יותר, ולכן מצב הסוליה והחריצים חשוב מאוד לבטיחות.",
+        "source_ids": [
+          "official-question-671",
+          "traffic-regs-322-part-1"
+        ]
+      },
+      {
+        "text": "החלקה יכולה להיגרם גם בגלל בלימה לא נכונה או בגלל גורמים מחליקים על פני הכביש, כמו שינויי מצע או לכלוך על הדרך.",
+        "source_ids": [
+          "official-question-847",
+          "official-question-838"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "בצמיגי הרכב חייב להיות לחץ אוויר במידה שקבע יצרן הרכב.",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ]
+      },
+      {
+        "text": "הצמיגים ברכב חייבים להתאים לייעוד הרכב, למבנה ולכושר ההעמסה שקבע יצרן הרכב, ולמידות שנרשמו ברישיון הרכב.",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ]
+      },
+      {
+        "text": "על אותו סרן אסור להרכיב צמיגים שונים במידה, בכושר העמסה או במבנה.",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ]
+      },
+      {
+        "text": "עומק החריצים או הפרופיל בצמיג פנאומטי, כולל גלגל חילוף, לא יפחת מ-2 מ\"מ.",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ]
+      },
+      {
+        "text": "אם הורכב גלגל חילוף שונה בגלל תקר, מותר להשתמש בו רק כדי להגיע למוסך הקרוב לתיקון התקר.",
+        "source_ids": [
+          "traffic-regs-322-part-2"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "לפני נסיעה, ודא שהצמיגים מתאימים למידות ולהוראות יצרן הרכב ושעל אותו סרן הם באותה מידה ומבנה.",
+        "source_ids": [
+          "traffic-regs-322-part-1",
+          "official-question-688"
+        ]
+      },
+      {
+        "text": "בדוק שמצב הסוליה תקין ושעומק החריצים אינו פחות מהמינימום החוקי.",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ]
+      },
+      {
+        "text": "בכביש רטוב או כשיש חשש למשטח מחליק, זכור שהאחיזה קטנה יותר ושצמיגים שחוקים מגדילים את סכנת ההחלקה.",
+        "source_ids": [
+          "official-question-671",
+          "official-question-847"
+        ]
+      },
+      {
+        "text": "הימנע מבלימה לא נכונה או חזקה על משטחים בעלי חיכוך שונה, כי הדבר עלול לגרום לסחרור.",
+        "source_ids": [
+          "official-question-838",
+          "official-question-847"
+        ]
+      },
+      {
+        "text": "אם יש תקר והורכב גלגל חילוף שונה, סע רק עד המוסך הקרוב לתיקון.",
+        "source_ids": [
+          "traffic-regs-322-part-2"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע בכביש רטוב, והרכב יורד מעט לשול. אם תבלום על הכביש ועל השול בו-זמנית, עלול להיווצר סחרור בגלל הבדל במקדמי החיכוך בין המשטחים. הסיכון גדל עוד יותר אם הצמיגים שחוקים.",
+      "source_ids": [
+        "official-question-838",
+        "official-question-671"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שמספיק שכל הצמיגים יהיו \"דומים\". בפועל, על אותו סרן אסור להרכיב צמיגים שונים במידה, בכושר העמסה או במבנה.",
+      "source_ids": [
+        "traffic-regs-322-part-1",
+        "official-question-688"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "671",
+      "688",
+      "838",
+      "840",
+      "843",
+      "847",
+      "1501"
+    ],
+    "claims": [
+      {
+        "text": "סכנת ההחלקה בכביש רטוב גדולה יותר ככל שהצמיגים שחוקים יותר.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-671"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "החלקת רכב נגרמת כאשר כוחות הבלימה או כוח ההתמדה מתגברים על כוח האחיזה של הצמיג בכביש.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-843"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "סיבות להחלקת רכב כוללות בלימה לא נכונה והימצאות גורמי החלקה על פני הכביש.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-847"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעת בלימה בירידה בלתי מתוכננת אל שול הדרך קיימת סכנת סחרור בגלל בלימה על סוגי מצע בעלי מקדמי חיכוך שונים.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-838"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך הררית הסכנות הצפויות כוללות אבדן כושר הבלימה, התנגשות חזיתית וירידה מהכביש.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-840"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בגלגלי רכב יותקנו צמיגי גומי פנאומטיים ובהם לחץ אוויר במידה שקבע יצרן הרכב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הצמיגים ברכב חייבים להתאים לייעוד הרכב, למבנה ולכושר ההעמסה שקבע יצרן הרכב, ולמידות שנרשמו ברישיון הרכב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "עובד מפעל לתיקון צמיגים ואבובים לא יתקין צמיגים שחלפו 6 שנים ממועד ייצורם, ואם הם משומשים - 24 חודשים ממועד ייצורם.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "עומק החריצים או הפרופיל בצמיג פנאומטי, לרבות בגלגל חילוף, לא יפחת מ-2 מ\"מ.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "על סרן אחד ברכב מנועי לא יורכבו צמיגים שונים במידה, בכושר העמסה ובמבנה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-322-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם נגרם תקר, מותר להרכיב על אותו סרן גלגל חילוף במידה שונה רק לצורך נסיעה אל המוסך הקרוב לתיקון התקר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-322-part-2"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "interactive_svg",
+      "scenario": "השוואת אחיזת כביש בין שני מצבים: צמיג תקין מול צמיג שחוק על כביש רטוב, ובנוסף מצב של בלימה כששני גלגלים על הכביש ושניים על שול הדרך.",
+      "task": "הלומד לוחץ על כפתורים: 'צמיג תקין', 'צמיג שחוק', 'בלימה על שול'. בכל לחיצה מוצגת רמת אחיזה, כיוון הכוחות, ותוצאת הסיכון: אחיזה טובה, החלקה, או סחרור.",
+      "objects": [
+        {
+          "id": "road",
+          "shape": "rect",
+          "label": "כביש רטוב"
+        },
+        {
+          "id": "shoulder",
+          "shape": "rect",
+          "label": "שול הדרך"
+        },
+        {
+          "id": "car",
+          "shape": "top_view_car",
+          "label": "רכב"
+        },
+        {
+          "id": "tire_good",
+          "shape": "tire_with_deep_tread",
+          "label": "צמיג תקין"
+        },
+        {
+          "id": "tire_worn",
+          "shape": "tire_with_shallow_tread",
+          "label": "צמיג שחוק"
+        },
+        {
+          "id": "force_arrows",
+          "shape": "arrows",
+          "label": "כוחות בלימה ואחיזה"
+        },
+        {
+          "id": "risk_meter",
+          "shape": "gauge",
+          "label": "מד סיכון"
+        }
+      ],
+      "animation_steps": [
+        {
+          "on": "צמיג תקין",
+          "show": [
+            "tire_good",
+            "force_arrows",
+            "risk_meter"
+          ],
+          "effect": "חיצי האחיזה ארוכים יותר מחיצי הבלימה; מד הסיכון מצביע על נמוך-בינוני"
+        },
+        {
+          "on": "צמיג שחוק",
+          "show": [
+            "tire_worn",
+            "force_arrows",
+            "risk_meter"
+          ],
+          "effect": "חיצי האחיזה מתקצרים; מד הסיכון עולה; מופיע טקסט 'סכנת החלקה גדלה'"
+        },
+        {
+          "on": "בלימה על שול",
+          "show": [
+            "road",
+            "shoulder",
+            "car",
+            "force_arrows",
+            "risk_meter"
+          ],
+          "effect": "בצד אחד של הרכב חיצי חיכוך שונים; הרכב מסתובב מעט סביב מרכזו; מופיע טקסט 'סכנת סחרור בגלל מקדמי חיכוך שונים'"
+        }
+      ]
+    }
+  }
+}

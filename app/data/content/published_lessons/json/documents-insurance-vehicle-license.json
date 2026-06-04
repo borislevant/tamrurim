@@ -1,0 +1,793 @@
+{
+  "version": 1,
+  "lesson_id": "documents-insurance-vehicle-license",
+  "title": "מסמכים, ביטוח ורישיון רכב",
+  "subject": "רישוי, אחריות ומסמכים",
+  "subject_id": "licensing_responsibility_documents",
+  "subtopic_id": "documents_insurance_and_vehicle_license",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:07:55.016Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-49",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את אותה רשימת תעודות ואת הדרישה שיהיו בתוקף בעת הנהיגה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-51",
+        "message": "supported\nהמקור אומר במפורש שנהג חייב להציג לפני שוטר את מסמכי הרכב המקוריים, במקום ובזמן שיקבע השוטר."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-23",
+        "message": "supported\n\nהמקור קובע במפורש שחייבים לציית גם להוראות שנותן \"שוטר צבאי במדים\" וגם לאותות הניתנים על ידו, בדומה לשוטר במדים."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-64",
+        "message": "supported\nהמקור מציין במפורש: \"כן, כמו לשוטר אזרחי\", ולכן תומך ישירות ומלא בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-5",
+        "message": "supported\nהמקור אומר במפורש ששוטר רשאי לעכב נהג שעבר עבירה לעיניו ללא צו, אם הנהג אינו מוסר את שמו ומענו או אינו מציג את רישיונו כנדרש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-145",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את החובה למסור במקום את כל הפרטים שצוינו, במקרה של תאונה או פגיעה שגרמה נזק לרכב אחר או לרכוש בלבד."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-145",
+        "message": "supported\nהמקור קובע במפורש שאם הרכב שניזוק עמד ללא השגחה או שבעל הרכוש/הממונה לא היה במקום, הנהג חייב להשאיר הודעה בכתב במקום בולט לעין עם הפרטים המנויים בתקנת משנה (א)."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-145",
+        "message": "supported\n\nהמקור קובע במפורש שיש להודיע למשטרה תוך 24 שעות, למעט אם הפרטים נמסרו לשוטר שהזדמן למקום ושמו או מספרו ידועים לנהג."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-279",
+        "message": "supported\nהמקור אומר במפורש שאין חובה להודיע לתחנת המשטרה כאשר שוטר הזדמן למקום ופרטי המקרה הובאו לידיעתו."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-308-part-1",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את תקנת משנה (ד): אסור להשתמש ברכב שנמסרה עליו הודעת אי-שימוש, למעט לנסיעה לתיקון, למילוי התנאים שפורטו, או להבאה לבדיקה נוספת, ורק אם הדבר הותר בהודעה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-41",
+        "message": "supported\nהמקור קובע שרכב עם הודעת אי־שימוש אסור בתנועה, אלא אם תנועתו אושרה בטופס ההורדה; זה תואם את הטענה שהשימוש מותר רק למטרות שאושרו בהודעה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-1496",
+    "official-question-279",
+    "official-question-346",
+    "official-question-41",
+    "official-question-49",
+    "official-question-5",
+    "official-question-51",
+    "official-question-64",
+    "traffic-regs-144",
+    "traffic-regs-145",
+    "traffic-regs-180",
+    "traffic-regs-23",
+    "traffic-regs-273-part-1",
+    "traffic-regs-275",
+    "traffic-regs-307",
+    "traffic-regs-308-part-1",
+    "traffic-regs-309-part-1",
+    "traffic-regs-4-part-4",
+    "traffic-regs-585א-part-1",
+    "traffic-regs-9"
+  ],
+  "used_source_ids": [
+    "official-question-5",
+    "official-question-41",
+    "official-question-49",
+    "official-question-51",
+    "official-question-64",
+    "official-question-279",
+    "official-question-346",
+    "official-question-1496",
+    "traffic-regs-23",
+    "traffic-regs-145",
+    "traffic-regs-308-part-1"
+  ],
+  "official_question_ids": [
+    "5",
+    "41",
+    "49",
+    "51",
+    "64",
+    "279",
+    "346",
+    "1496"
+  ],
+  "goal": "להבין אילו מסמכים חייבים להיות עם הנהג, מתי ואיך מציגים אותם, מה עושים אחרי פגיעה ברכב או ברכוש, ומה המשמעות של הודעת אי-שימוש ברכב.",
+  "plain_explanation": [
+    {
+      "text": "בעת הנהיגה הנהג חייב להחזיק מסמכים תקפים: רישיון נהיגה, רישיון רכב, תעודת ביטוח חובה, וכל תעודה אחרת שניתנה על פי דין.",
+      "source_ids": [
+        "official-question-49"
+      ]
+    },
+    {
+      "text": "אם שוטר דורש, הנהג חייב להציג את מסמכי הרכב המקוריים במקום ובזמן שהשוטר קובע, וחובה לציית גם לשוטר צבאי במדים.",
+      "source_ids": [
+        "official-question-51",
+        "traffic-regs-23"
+      ]
+    },
+    {
+      "text": "אם פגעת ברכב חונה או ברכוש ובעליו לא נמצא, צריך להשאיר הודעה בכתב עם הפרטים הנדרשים ולדווח למשטרה בתוך 24 שעות, אלא אם שוטר הגיע למקום ופרטי המקרה נמסרו לו.",
+      "source_ids": [
+        "traffic-regs-145",
+        "official-question-279"
+      ]
+    },
+    {
+      "text": "אם בוחן או שוטר בעל תעודת בוחן מצא ליקויים מסוכנים או תנאים שלא מולאו, אפשר למסור הודעת אי-שימוש לרכב. רכב כזה אסור לשימוש, חוץ מהמקרים שהותרו בהודעה.",
+      "source_ids": [
+        "traffic-regs-308-part-1",
+        "official-question-346"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "חייבים להחזיק בעת הנהיגה רישיון נהיגה, רישיון רכב, תעודת ביטוח חובה, וכל תעודה אחרת שניתנה על פי דין — כשהן בתוקף.",
+      "source_ids": [
+        "official-question-49"
+      ]
+    },
+    {
+      "text": "חייבים להציג לשוטר את מסמכי הרכב המקוריים במקום ובזמן שיקבע.",
+      "source_ids": [
+        "official-question-51"
+      ]
+    },
+    {
+      "text": "אם פגעת ברכב או ברכוש ובעליו אינו במקום, יש להשאיר הודעה בכתב במקום בולט עם הפרטים הנדרשים.",
+      "source_ids": [
+        "traffic-regs-145"
+      ]
+    },
+    {
+      "text": "במקרה כזה יש להודיע לתחנת המשטרה הקרובה בתוך 24 שעות, אלא אם שוטר הזדמן למקום ופרטי המקרה הובאו לידיעתו.",
+      "source_ids": [
+        "traffic-regs-145",
+        "official-question-279"
+      ]
+    },
+    {
+      "text": "רכב שנמסרה עליו הודעת אי-שימוש אסור לנוע בדרך, אלא רק כפי שהותר בהודעה.",
+      "source_ids": [
+        "traffic-regs-308-part-1",
+        "official-question-41"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "לפני נסיעה בדוק שיש איתך מסמכים תקפים: רישיון נהיגה, רישיון רכב ותעודת ביטוח חובה.",
+      "source_ids": [
+        "official-question-49"
+      ]
+    },
+    {
+      "text": "אם שוטר או שוטר צבאי במדים דורש מסמכים או נותן הוראה — ציית והצג את המסמכים המקוריים כפי שנדרש.",
+      "source_ids": [
+        "traffic-regs-23",
+        "official-question-51",
+        "official-question-64"
+      ]
+    },
+    {
+      "text": "אם הייתה פגיעה רק ברכב או ברכוש, מסור במקום את פרטיך, פרטי הרכב ופרטי הביטוח למי שזכאי לקבלם או לשוטר שנמצא במקום.",
+      "source_ids": [
+        "traffic-regs-145"
+      ]
+    },
+    {
+      "text": "אם הבעלים לא נמצא, השאר הודעה בכתב במקום בולט על הרכב או הרכוש שנפגע.",
+      "source_ids": [
+        "traffic-regs-145"
+      ]
+    },
+    {
+      "text": "לאחר מכן דווח למשטרה בתוך 24 שעות, אלא אם שוטר כבר קיבל את פרטי המקרה במקום.",
+      "source_ids": [
+        "traffic-regs-145",
+        "official-question-279"
+      ]
+    },
+    {
+      "text": "אם נמסרה לרכב הודעת אי-שימוש, אל תנהג בו אלא רק לנסיעה שהותרה בהודעה, כגון לתיקון או לבדיקה נוספת.",
+      "source_ids": [
+        "traffic-regs-308-part-1"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג יצא מחניה ופגע ברכב חונה שבעליו לא היה במקום. עליו להשאיר על הרכב שנפגע הודעה בכתב עם שמו ומענו, מספר רישיון הנהיגה, מספר הרישום של רכבו, שם בעל הרכב ומענו, מספר תעודת הביטוח ושם החברה המבטחת, ולאחר מכן להודיע למשטרה בתוך 24 שעות. אם שוטר הגיע למקום וקיבל את פרטי המקרה, אין חובה נוספת להודיע לתחנת המשטרה.",
+    "source_ids": [
+      "traffic-regs-145",
+      "official-question-279"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שמספיק להשאיר פתק על הרכב שנפגע. לפי הכלל, כשבעל הרכב או הרכוש לא נמצא צריך גם להודיע למשטרה בתוך 24 שעות, אלא אם שוטר קיבל את הפרטים במקום.",
+    "source_ids": [
+      "traffic-regs-145",
+      "official-question-279"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "בעת הנהיגה חייבים להיות בידי הנהג רישיון נהיגה, רישיון רכב, תעודת ביטוח חובה, וכן כל תעודה אחרת שניתנה על פי דין, כשהן בתוקף.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-49"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נהג חייב להציג לפני שוטר את מסמכי הרכב המקוריים במקום ובזמן שיקבע השוטר.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-51"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "חובה לציית להוראות ולאותות של שוטר צבאי במדים כמו לשוטר אזרחי.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-23",
+        "official-question-64"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם נהג עבר עבירה לעיני שוטר ואינו מוסר את שמו ומענו או אינו מציג את רישיונו כנדרש, השוטר רשאי לעכב אותו גם בלי צו.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-5"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בתאונה או פגיעה שגרמה נזק לרכב אחר או לרכוש בלבד, הנהג חייב למסור במקום את שמו ומענו, מספר רישיון הנהיגה, מספר הרישום של הרכב, שם בעליו ומענו, מספר תעודת הביטוח ושם החברה המבטחת.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-145"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם הרכב האחר שניזוק עמד ללא השגחה או שבעל הרכוש לא היה במקום, הנהג חייב להשאיר הודעה בכתב במקום בולט לעין עם הפרטים הנדרשים.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-145"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אין חובה להודיע לתחנת המשטרה אם שוטר הזדמן למקום ופרטי המקרה הובאו לידיעתו.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-145",
+        "official-question-279"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רכב שנמסרה עליו הודעת אי-שימוש אסור לשימוש, אלא לשם נסיעה לתיקון, למילוי התנאים שפורטו, או להבאה לבדיקה נוספת, ורק אם שימוש כזה הותר בהודעה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-308-part-1",
+        "official-question-41"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_flowchart",
+    "scenario": "נהג ברכב פרטי פגע ברכב חונה, ולאחר מכן שוטר עוצר אותו לבדיקת מסמכים.",
+    "task": "הלומד לוחץ לפי הסדר על הפעולות הנכונות: הצגת מסמכים מקוריים, השארת הודעה בכתב, דיווח למשטרה בתוך 24 שעות או סימון חריגת 'שוטר קיבל פרטים במקום', ואז החלטה אם מותר לנסוע ברכב שקיבל הודעת אי-שימוש.",
+    "objects": [
+      {
+        "id": "driver",
+        "shape": "rect",
+        "label": "נהג"
+      },
+      {
+        "id": "docs",
+        "shape": "rect",
+        "label": "רישיון נהיגה + רישיון רכב + ביטוח חובה"
+      },
+      {
+        "id": "police",
+        "shape": "rect",
+        "label": "שוטר / שוטר צבאי"
+      },
+      {
+        "id": "parked_car",
+        "shape": "rect",
+        "label": "רכב חונה שנפגע"
+      },
+      {
+        "id": "note",
+        "shape": "rect",
+        "label": "הודעה בכתב עם פרטים"
+      },
+      {
+        "id": "report24",
+        "shape": "diamond",
+        "label": "דיווח למשטרה בתוך 24 שעות?"
+      },
+      {
+        "id": "officer_on_scene",
+        "shape": "diamond",
+        "label": "שוטר קיבל פרטים במקום?"
+      },
+      {
+        "id": "no_use_notice",
+        "shape": "rect",
+        "label": "הודעת אי-שימוש"
+      }
+    ],
+    "animation_steps": [
+      "הדגש את המסמכים התקפים ליד הנהג.",
+      "הצג חץ מהשוטר אל הנהג והבהב את הכיתוב 'הצג מקור'.",
+      "הצג פגיעה ברכב החונה והעבר פתק אל שמשת הרכב.",
+      "הצג הסתעפות: אם שוטר קיבל פרטים במקום -> דלג על דיווח; אחרת -> סמן '24 שעות'.",
+      "הצג הודעת אי-שימוש על רכב והאפיר את הרכב, למעט חץ קטן ל'תיקון/בדיקה' אם הותר."
+    ],
+    "visual_family": "decision_flow"
+  },
+  "official_questions": [
+    {
+      "id": "5",
+      "official_id": "0005",
+      "category": "חוקי התנועה",
+      "question": "האם שוטר רשאי לעכב נהג שעבר עבירה לעיניו, בלא צו?",
+      "answers": [
+        "רשאי, רק אם הנהג עבר עבירה שסיכנה עוברי דרך בפועל.",
+        "אינו רשאי בשום מקרה.",
+        "רשאי, אבל רק באישור שופט.",
+        "רשאי, אם הנהג אינו מוסר את שמו ומענו או אינו מציג את רישיונו כנדרש."
+      ],
+      "correct_answer": "רשאי, אם הנהג אינו מוסר את שמו ומענו או אינו מציג את רישיונו כנדרש.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "שוטר",
+        "אינו",
+        "הנהג",
+        "עבירה",
+        "אבל",
+        "באישור",
+        "בלא",
+        "בפועל",
+        "בשום",
+        "התנועה",
+        "ומענו",
+        "חוקי"
+      ]
+    },
+    {
+      "id": "41",
+      "official_id": "0041",
+      "category": "חוקי התנועה",
+      "question": "רכב שניתנה עליו הודעת אי שימוש ברכב (הורדה מהכביש):",
+      "answers": [
+        "נאסר עליו לנוע ללא אישור חברת הביטוח.",
+        "רשאי לנוע ללא הגבלה אם אין בו סכנת בטיחות לתנועה.",
+        "נאסר עליו לנוע בדרך, אלא אם כן אושרה תנועתו בטופס ההורדה.",
+        "רשאי לנוע עד שבוע ימים מיום שהורד מהכביש."
+      ],
+      "correct_answer": "נאסר עליו לנוע בדרך, אלא אם כן אושרה תנועתו בטופס ההורדה.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "לנוע",
+        "ביטוח",
+        "עליו",
+        "ללא",
+        "מהכביש",
+        "נאסר",
+        "אושרה",
+        "אישור",
+        "אלא",
+        "בדרך",
+        "בטופס",
+        "בטיחות"
+      ]
+    },
+    {
+      "id": "49",
+      "official_id": "0049",
+      "category": "חוקי התנועה",
+      "question": "אילו תעודות חייבות להיות בידי הנהג בעת הנהיגה?",
+      "answers": [
+        "תעודת זהות, רישיון נהיגה, תעודת ביטוח מקיף ואישור בדבר הסדר גרירה בעת תקלה.",
+        "רישיון נהיגה ורישיון רכב בלבד.",
+        "רישיון נהיגה, רישיון רכב, תעודת ביטוח חובה, וכן כל תעודה אחרת שניתנה על פי דין, כשהן בתוקף.",
+        "תעודת זהות, רישיון נהיגה ותעודה המעידה על תקינות הרכב החתומה על ידי מנהל מוסך."
+      ],
+      "correct_answer": "רישיון נהיגה, רישיון רכב, תעודת ביטוח חובה, וכן כל תעודה אחרת שניתנה על פי דין, כשהן בתוקף.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "רישיון נהיגה",
+        "ביטוח",
+        "רישיון רכב",
+        "תעודת ביטוח",
+        "רישיון",
+        "גרירה",
+        "נהיגה",
+        "תעודות",
+        "תעודת",
+        "תקלה",
+        "בעת",
+        "זהות"
+      ]
+    },
+    {
+      "id": "51",
+      "official_id": "0051",
+      "category": "חוקי התנועה",
+      "question": "האם נהג חייב להציג לפני שוטר את מסמכי הרכב המקוריים?",
+      "answers": [
+        "כן. בזמן שיקבע הנוהג ברכב.",
+        "לא. ניתן להסתפק בצילום המתאים למקור.",
+        "כן. במקום ובזמן שיקבע השוטר.",
+        "לא. ניתן להסתפק בצילום החתום בידי בעל הרכב."
+      ],
+      "correct_answer": "כן. במקום ובזמן שיקבע השוטר.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "שוטר",
+        "בעל הרכב",
+        "בצילום",
+        "הרכב",
+        "להסתפק",
+        "ניתן",
+        "שיקבע",
+        "בזמן",
+        "בידי",
+        "במקום",
+        "בעל",
+        "החתום"
+      ]
+    },
+    {
+      "id": "64",
+      "official_id": "0064",
+      "category": "חוקי התנועה",
+      "question": "האם חובה לציית להוראות ולאותות של שוטר צבאי במדים?",
+      "answers": [
+        "לא - פרט להוראה של עצירת רכב.",
+        "בדרך כלל לא.",
+        "לא - רק להוראה של הצגת רישיון נהיגה.",
+        "כן, כמו לשוטר אזרחי."
+      ],
+      "correct_answer": "כן, כמו לשוטר אזרחי.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "שוטר",
+        "הצגת",
+        "ראות",
+        "רישיון נהיגה",
+        "להוראה",
+        "אזרחי",
+        "בדרך",
+        "במדים",
+        "התנועה",
+        "ולאותות",
+        "חובה",
+        "חוקי"
+      ]
+    },
+    {
+      "id": "279",
+      "official_id": "0279",
+      "category": "חוקי התנועה",
+      "question": "מתי אין חובה להודיע לתחנת המשטרה על פגיעה ברכב או ברכוש שבעליהם לא נכחו בזמן הפגיעה?",
+      "answers": [
+        "כשהפגיעה קלה והנזק הנגרם לרכב או לרכוש אינו גדול.",
+        "כשמודיעים על המקרה לחברת הביטוח במועד ובזמן הנקוב בחוק.",
+        "כאשר מזמינים שמאי רכב, המוכר לצורך העניין על ידי המשטרה.",
+        "כששוטר מזדמן למקום האירוע, ופרטי המקרה הובאו לידיעתו."
+      ],
+      "correct_answer": "כששוטר מזדמן למקום האירוע, ופרטי המקרה הובאו לידיעתו.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "משטרה",
+        "שוטר",
+        "ביטוח",
+        "נזק",
+        "המקרה",
+        "המשטרה",
+        "אינו",
+        "בזמן",
+        "בחוק",
+        "במועד",
+        "ברכוש",
+        "גדול"
+      ]
+    },
+    {
+      "id": "346",
+      "official_id": "0346",
+      "category": "חוקי התנועה",
+      "question": "בוחן רכב או שוטר הנושא עמו תעודת בוחן, שמצא ברכב ליקויים טכניים, רשאי:",
+      "answers": [
+        "למסור הודעה לנהג על הפסקת השימוש ברכב ולקחת את רישיון הרכב.",
+        "אין הוא רשאי לעשות דבר. אין בסמכותו של בוחן או של שוטר לבדוק רכב בדרך.",
+        "להזמין את בעל הרכב לבירור באיגוד המוסכים.",
+        "לשלוח את הרכב למכון רישוי למבחן חצי שנתי נוסף."
+      ],
+      "correct_answer": "למסור הודעה לנהג על הפסקת השימוש ברכב ולקחת את רישיון הרכב.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "שוטר",
+        "הודעה",
+        "ליקויים",
+        "בוחן",
+        "בעל הרכב",
+        "הרכב",
+        "באיגוד",
+        "בדרך",
+        "בסמכותו",
+        "בעל",
+        "דבר",
+        "המוסכים"
+      ]
+    },
+    {
+      "id": "1496",
+      "official_id": "1496",
+      "category": "חוקי התנועה",
+      "question": "כיצד יפעל נהג רכב אם בנסיעתו פגע ברכב חונה שבעליו אינו נוכח במקום?",
+      "answers": [
+        "ישאיר הודעה בכתב על הרכב שבו פגע ובה פרטיו, פרטי רכבו ופרטי תעודת הביטוח שלו, וידווח למשטרה בתוך 24 שעות.",
+        "ימתין עד לבואו של נציג חברת הביטוח שלו וידווח למשטרה בתוך 48 שעות.",
+        "יודיע לתחנת המשטרה על התאונה, בתוך שבעה ימים.",
+        "ימתין במקום עד שיגיע בעל הרכב שנפגע."
+      ],
+      "correct_answer": "ישאיר הודעה בכתב על הרכב שבו פגע ובה פרטיו, פרטי רכבו ופרטי תעודת הביטוח שלו, וידווח למשטרה בתוך 24 שעות.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "משטרה",
+        "ביטוח",
+        "הודעה",
+        "בעל הרכב",
+        "בתוך",
+        "נפגע",
+        "תאונה",
+        "במקום",
+        "הביטוח",
+        "הרכב",
+        "וידווח",
+        "ימתין"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-5",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0005",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0005: האם שוטר רשאי לעכב נהג שעבר עבירה לעיניו, בלא צו? תשובה נכונה: רשאי, אם הנהג אינו מוסר את שמו ומענו או אינו מציג את רישיונו כנדרש. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-41",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0041",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0041: רכב שניתנה עליו הודעת אי שימוש ברכב (הורדה מהכביש): תשובה נכונה: נאסר עליו לנוע בדרך, אלא אם כן אושרה תנועתו בטופס ההורדה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-49",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0049",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0049: אילו תעודות חייבות להיות בידי הנהג בעת הנהיגה? תשובה נכונה: רישיון נהיגה, רישיון רכב, תעודת ביטוח חובה, וכן כל תעודה אחרת שניתנה על פי דין, כשהן בתוקף. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-51",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0051",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0051: האם נהג חייב להציג לפני שוטר את מסמכי הרכב המקוריים? תשובה נכונה: כן. במקום ובזמן שיקבע השוטר. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-64",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0064",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0064: האם חובה לציית להוראות ולאותות של שוטר צבאי במדים? תשובה נכונה: כן, כמו לשוטר אזרחי. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-279",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0279",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0279: מתי אין חובה להודיע לתחנת המשטרה על פגיעה ברכב או ברכוש שבעליהם לא נכחו בזמן הפגיעה? תשובה נכונה: כששוטר מזדמן למקום האירוע, ופרטי המקרה הובאו לידיעתו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-346",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0346",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0346: בוחן רכב או שוטר הנושא עמו תעודת בוחן, שמצא ברכב ליקויים טכניים, רשאי: תשובה נכונה: למסור הודעה לנהג על הפסקת השימוש ברכב ולקחת את רישיון הרכב. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-1496",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1496",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1496: כיצד יפעל נהג רכב אם בנסיעתו פגע ברכב חונה שבעליו אינו נוכח במקום? תשובה נכונה: ישאיר הודעה בכתב על הרכב שבו פגע ובה פרטיו, פרטי רכבו ופרטי תעודת הביטוח שלו, וידווח למשטרה בתוך 24 שעות. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-23",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "23",
+      "section_title": "ציות לשוטר, פקח ועובד חברת נתיבי ישראל בע״מ [תיקון: תש״ל-3, תשל״ב-4, תשל״ז-6, תשמ״ג-2, תשנ״ה-4, תשנ״ח, תשס״א-6, תשס״ג-4, תשס״ו-6, תשס״ז-11, תשע״א, תשע״ד-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#23",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "ציות לשוטר, פקח ועובד חברת נתיבי ישראל בע״מ [תיקון: תש״ל-3, תשל״ב-4, תשל״ז-6, תשמ״ג-2, תשנ״ה-4, תשנ״ח, תשס״א-6, תשס״ג-4, תשס״ו-6, תשס״ז-11, תשע״א, תשע״ד-9] - (א) עובר דרך חייב לציית - (1) להוראות שנותן שוטר במדים, שוטר שהזדהה בתעודת מינוי, או אדם הנמנה עם הג״א כשהוא בתפקיד רשמי בפועל מטעם משטרת ישראל ובמדים, או שיש עליו סימן זיהוי חיצוני בולט אחר שאושר, או שוטר צבאי במדים או פקח עירוני במדים שהוא עובד ..."
+    },
+    {
+      "source_id": "traffic-regs-145",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "145",
+      "section_title": "תאונת דרכים שתוצאתה נזק לרכב אחר או לרכוש אחר [תיקון: תש״ל-3, תשע״ט-10]",
+      "chapter": "פרק רביעי: תאונות",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#145",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "תאונת דרכים שתוצאתה נזק לרכב אחר או לרכוש אחר [תיקון: תש״ל-3, תשע״ט-10] - (א) נוהג רכב המעורב בתאונה או בפגיעה ברכב אחר, או ברכוש אחר, שאינו רכב, הנמצא על הדרך או סמוך לה, ונגרם נזק לרכב האחר או לרכוש האמור בלבד, ימסור בו במקום לנוהג הרכב האחר או לבעל הרכוש או לממונה עליו או לשוטר שהזדמן למקום את שמו ומענו, את מספר רשיון הנהיגה שלו ואת מספר הרישום של הרכב שהוא נוהג בו ושם בעליו ומענו, וכן את מספר תעוד ..."
+    },
+    {
+      "source_id": "traffic-regs-308-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "308",
+      "section_title": "הודעת אי- שימוש [תיקון: תשכ״א, תשכ״ו-7, תשל״ב-4, תשל״ג-3, תשל״ז-6, תשל״ח-4, תש״ם-3, תשמ״א-5, תשמ״ב-4, תשמ״ד-4, תשמ״ו, תשנ״ט-4, תשס״ט-13, תשע״ט-10]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#308",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הודעת אי- שימוש [תיקון: תשכ״א, תשכ״ו-7, תשל״ב-4, תשל״ג-3, תשל״ז-6, תשל״ח-4, תש״ם-3, תשמ״א-5, תשמ״ב-4, תשמ״ד-4, תשמ״ו, תשנ״ט-4, תשס״ט-13, תשע״ט-10] - (א) סבור בוחן או שוטר הנושאים עמם תעודה כאמור בתקנה 307(א) כי רכב שניתן עליו רשיון רכב עלול לסכן את התנועה או לא נתמלאו בו תנאים שנקבעו לגביו כדין, ימסור לנוהג בו או למי שמחזיק בפועל ברכב הודעה (להלן - הודעת אי שימוש), בה יפורטו הפגמים ברכב או התנאים שלא ..."
+    }
+  ],
+  "visual_family": "decision_flow"
+}

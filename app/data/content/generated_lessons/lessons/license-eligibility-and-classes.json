@@ -1,0 +1,369 @@
+{
+  "lesson_id": "license-eligibility-and-classes",
+  "title": "זכאות לרישיון ודרגות רישיון",
+  "subject": "רישוי, אחריות ומסמכים",
+  "generated_at": "2026-06-01T14:05:07.425Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-2",
+    "official-question-237",
+    "official-question-3",
+    "official-question-70",
+    "official-question-71",
+    "official-question-9",
+    "official-question-91",
+    "official-question-92",
+    "traffic-regs-173",
+    "traffic-regs-180",
+    "traffic-regs-181",
+    "traffic-regs-189-part-2",
+    "traffic-regs-190א2",
+    "traffic-regs-213",
+    "traffic-regs-213א",
+    "traffic-regs-213ג",
+    "traffic-regs-216-part-1",
+    "traffic-regs-216-part-2",
+    "traffic-regs-250-part-1",
+    "traffic-regs-585א-part-1"
+  ],
+  "official_question_ids": [
+    "2",
+    "3",
+    "9",
+    "70",
+    "71",
+    "91",
+    "92",
+    "237",
+    "267",
+    "291",
+    "323",
+    "327",
+    "335",
+    "336",
+    "339"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי מותר לנהוג, מה כוללת דרגת רישיון B, מתי אסור לאפשר נהיגה, ומה המשמעות של תוקף רישיון, חידושו ופסילתו.",
+    "plain_explanation": [
+      {
+        "text": "מותר לנהוג ברכב מנועי רק אם לנהג יש רישיון נהיגה תקף שמתאים לאותו סוג רכב.",
+        "source_ids": [
+          "official-question-2"
+        ]
+      },
+      {
+        "text": "רישיון דרגה B אינו \"רישיון לכל רכב\". הוא מתיר נהיגה רק בסוגי רכב מסוימים ובמגבלות משקל, נוסעים ושימוש שנקבעו בתקנות.",
+        "source_ids": [
+          "traffic-regs-180",
+          "official-question-91"
+        ]
+      },
+      {
+        "text": "גם כשיש רישיון תקף, אסור לנהוג אם המצב הגופני או הנפשי עלול לסכן אחרים, ואסור לבעל רכב להרשות נהיגה למי שאין לו רישיון מתאים ותקף.",
+        "source_ids": [
+          "official-question-71",
+          "official-question-3"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "נהיגה מותרת רק עם רישיון נהיגה תקף לאותו סוג רכב.",
+        "source_ids": [
+          "official-question-2"
+        ]
+      },
+      {
+        "text": "בעל רכב או מי שהשליטה על הרכב בידיו חייב לא להרשות נהיגה למי שאין לו רישיון נהיגה תקף לאותו סוג רכב.",
+        "source_ids": [
+          "official-question-3"
+        ]
+      },
+      {
+        "text": "בעל רישיון תקף לסוג רכב מסוים רשאי לנהוג ברכב מאותו סוג רק אם הוא בקיא בהפעלתו ובשימוש בו.",
+        "source_ids": [
+          "official-question-70"
+        ]
+      },
+      {
+        "text": "אסור לנהוג בכל רכב כאשר המצב הגופני או הנפשי עלול לסכן עוברי דרך אחרים.",
+        "source_ids": [
+          "official-question-71"
+        ]
+      },
+      {
+        "text": "רישיון דרגה B מתיר בדרך כלל נהיגה ברכב עד 3,500 ק\"ג ועד 8 נוסעים מלבד הנהג, למעט מונית, רכב סיור ואוטובוס ציבורי.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "אם רישיון נהיגה לא היה תקף יותר משנה, לא יחודש אלא אם בעליו עמד בבדיקות ובמבחנים כפי שתורה רשות הרישוי.",
+        "source_ids": [
+          "official-question-92"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק קודם אם יש לך רישיון נהיגה תקף.",
+        "source_ids": [
+          "official-question-2"
+        ]
+      },
+      {
+        "text": "בדוק אם דרגת הרישיון שלך מתאימה לסוג הרכב שאתה עומד לנהוג בו.",
+        "source_ids": [
+          "official-question-2",
+          "traffic-regs-180",
+          "traffic-regs-181"
+        ]
+      },
+      {
+        "text": "אם מדובר בדרגה B, ודא שהרכב נכנס למגבלות הדרגה מבחינת סוג הרכב, משקל מותר ומספר נוסעים.",
+        "source_ids": [
+          "traffic-regs-180"
+        ]
+      },
+      {
+        "text": "ודא שאתה בקיא בהפעלת הרכב ובשימוש בו, גם אם הוא מאותו סוג שמותר לך לנהוג בו.",
+        "source_ids": [
+          "official-question-70"
+        ]
+      },
+      {
+        "text": "בדוק את מצבך הגופני והנפשי; אם הוא עלול לסכן אחרים, אל תנהג.",
+        "source_ids": [
+          "official-question-71"
+        ]
+      },
+      {
+        "text": "אם אתה בעל הרכב או שולט בו, אל תאפשר נהיגה למי שאין לו רישיון תקף ומתאים.",
+        "source_ids": [
+          "official-question-3"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג עם רישיון דרגה B רוצה לנהוג ברכב פרטי שמשקלו הכולל המותר 3,400 ק\"ג ובו 8 נוסעים מלבד הנהג. אם רישיונו תקף, הוא בקיא בהפעלת הרכב ומצבו הגופני והנפשי תקין — הנהיגה מותרת. אם הרישיון נפסל או שאינו תקף, הנהיגה אסורה.",
+      "source_ids": [
+        "traffic-regs-180",
+        "official-question-2",
+        "official-question-70",
+        "official-question-71",
+        "official-question-9"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שדרגה B מתירה נהיגה בכל רכב קטן או בכל רכב עד משקל מסוים. בפועל יש מגבלות מדויקות, ויש גם כלי רכב שמוחרגים, כמו מונית, רכב סיור ואוטובוס ציבורי.",
+      "source_ids": [
+        "traffic-regs-180"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "2",
+      "3",
+      "70",
+      "71",
+      "91",
+      "92",
+      "237",
+      "9"
+    ],
+    "claims": [
+      {
+        "text": "מותר לנהוג ברכב מנועי רק כאשר לנהג יש רישיון נהיגה תקף לאותו סוג רכב.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעל רכב או מי שהשליטה על הרכב בידיו חייב לא להרשות נהיגה למי שאין לו רישיון נהיגה תקף לאותו סוג רכב.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-3"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעל רישיון נהיגה תקף לסוג רכב מסוים רשאי לנהוג בכל רכב מאותו סוג, בתנאי שהוא בקיא בהפעלתו ובשימוש בו.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-70"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לנהוג בכל רכב כאשר מצבו הגופני או הנפשי של הנהג עלול לסכן עוברי דרך אחרים.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-71"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נהיגה בזמן שרישיון הנהיגה נפסל עלולה להביא לעד שלוש שנות מאסר, בנוסף על עונשים אחרים.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-9"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בית משפט רשאי להטיל על נהג שהורשע בעבירת תנועה פסילת רישיון נהיגה, מאסר, קנס כספי ועונשים אחרים שנקבעו בחוק.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-237"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רישיון נהיגה דרגה B מתיר נהיגה ברכב מנועי שמשקלו הכולל המותר אינו עולה על 3,500 ק\"ג ושמספר הנוסעים בו, מלבד הנהג, אינו עולה על 8, למעט מונית, רכב סיור ואוטובוס ציבורי.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רישיון נהיגה דרגה B מתיר גם נהיגה בטרקטורון וברכב זעיר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעל רישיון דרגה B רשאי לנהוג ברכב מנועי עם אבזרים מיוחדים שצוין ברישיון הרכב שלו כי הוא רכב רפואי מיוחד, אם משקלו הכולל אינו עולה על 5,000 ק\"ג ומספר הנוסעים בו, מלבד הנהג, אינו עולה על 8.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בעל רישיון דרגה B רשאי לנהוג ברכב כאמור בתקנה 180(א)(1) גם אם צמוד אליו גרור, ובלבד שהמשקל הכולל המותר של הרכב והגרור יחד לא יעלה על 5,000 ק\"ג.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-180"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם רישיון נהיגה לא היה תקף במשך יותר משנה, לא יחודש אלא אם כן בעליו עמד בבדיקות ובמבחנים כפי שתורה רשות הרישוי.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-92"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רשות הרישוי מזמינה בעל רישיון נהיגה להשתלמות בנהיגה בשנה שבה מלאו חמש שנים מיום שקיבל לראשונה את רישיון הנהיגה, למעט מי שהוא בעל רישיון לפי תקנה 179 בלבד, וחידוש הרישיון לאחר ההזמנה מותנה בהצגת אישור על מעבר ההשתלמות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-213"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "interactive_decision_tree",
+      "scenario": "בדיקת זכאות לנהיגה ברכב עבור מחזיק רישיון דרגה B",
+      "task": "התלמיד לוחץ על תשובות כן/לא לאורך עץ החלטה: רישיון תקף? סוג רכב מתאים? משקל ומספר נוסעים מתאימים? בקיאות בהפעלה? מצב גופני/נפשי תקין? בסוף מתקבלת תוצאה: מותר לנהוג / אסור לנהוג / אסור להרשות נהיגה.",
+      "objects": [
+        {
+          "id": "node_license_valid",
+          "kind": "decision_node",
+          "text": "האם יש רישיון נהיגה תקף?"
+        },
+        {
+          "id": "node_vehicle_type",
+          "kind": "decision_node",
+          "text": "האם דרגת הרישיון מתאימה לסוג הרכב?"
+        },
+        {
+          "id": "node_b_limits",
+          "kind": "decision_node",
+          "text": "אם זו דרגה B: האם המשקל, מספר הנוסעים והשימוש מתאימים?"
+        },
+        {
+          "id": "node_skill",
+          "kind": "decision_node",
+          "text": "האם הנהג בקיא בהפעלת הרכב?"
+        },
+        {
+          "id": "node_health",
+          "kind": "decision_node",
+          "text": "האם המצב הגופני והנפשי אינו מסכן אחרים?"
+        },
+        {
+          "id": "result_allowed",
+          "kind": "result_node",
+          "text": "מותר לנהוג",
+          "source_ids": [
+            "official-question-2",
+            "traffic-regs-180"
+          ]
+        },
+        {
+          "id": "result_forbidden",
+          "kind": "result_node",
+          "text": "אסור לנהוג",
+          "source_ids": [
+            "official-question-2",
+            "official-question-71"
+          ]
+        },
+        {
+          "id": "result_do_not_allow",
+          "kind": "result_node",
+          "text": "אסור לבעל הרכב להרשות נהיגה",
+          "source_ids": [
+            "official-question-3"
+          ]
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "node_license_valid"
+        },
+        {
+          "step": 2,
+          "action": "branch_on_answer",
+          "target": "node_vehicle_type"
+        },
+        {
+          "step": 3,
+          "action": "branch_on_answer",
+          "target": "node_b_limits"
+        },
+        {
+          "step": 4,
+          "action": "branch_on_answer",
+          "target": "node_skill"
+        },
+        {
+          "step": 5,
+          "action": "branch_on_answer",
+          "target": "node_health"
+        },
+        {
+          "step": 6,
+          "action": "show_result",
+          "target": "result_allowed"
+        }
+      ]
+    }
+  }
+}

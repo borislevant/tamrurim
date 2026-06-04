@@ -1,0 +1,1152 @@
+{
+  "version": 1,
+  "lesson_id": "priority-signs",
+  "title": "תמרורי זכות קדימה",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "subject_id": "signs_lights_markings",
+  "subtopic_id": "priority_signs",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:39:06.821Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור אומר במפורש שאם לא הוצב תמרור למתן זכות קדימה או עצירה לפני הצומת בכיוון הנסיעה, יש לתת זכות קדימה לכלי רכב הבאים מימין."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה: נוהג רכב הפונה שמאלה או בפניית פרסה לשמאל בצומת חייב לתת זכות קדימה לרכב הבא ממולו שנמצא בצומת או קרוב לצומת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור מצטט במפורש: \"נוהג רכב היוצא מדרך עפר ועומד להיכנס לדרך סלולה או לחצותה יתן זכות קדימה לרכב המתקרב בדרך הסלולה\", שזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה: ביציאה מחצרים/דרך גישה לבית/תחנת דלק או מקום שאינו דרך, הנהג חייב להאט ואף לעצור במידת הצורך כדי לאפשר להולכי רגל לעבור בבטחה לפני שיעלה על המדרכה או על שול הדרך."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור מצטט במפורש שביציאה \"מכל מקום שאינו דרך\" אל דרך/כביש, הנהג \"יאיט ויתן זכות קדימה לכלי רכב המתקרבים באותו כביש לפני שייכנס לכביש\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "sign-board-301",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה: תמרור 301 מחייב לתת זכות קדימה לתנועה בדרך החוצה, להאט, ואין חובה לעצור אלא אם יש צורך."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\nהמקור קובע במפורש שלפני תמרור המציין מתן זכות קדימה לתנועה בדרך החוצה הנהג \"יאט\" ו\"ובמקרה הצורך יעצור\" כדי לתת זכות קדימה; כלומר אין חובת עצירה תמידית אלא רק לפי הצורך."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "sign-board-302",
+        "message": "supported\nהמקור מצטט במפורש: \"עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה\", ולכן הוא תומך בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור מצטט במפורש: \"נוהג רכב המתקרב לצומת שלפניו מוצב תמרור המציין חובה לעצור... ויתן את זכות הקדימה לרכב אחר המתקרב או הנכנס לצומת מכביש אחר.\""
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-181",
+        "message": "supported\nהמקור מצטט במפורש את אותה הוראה בדיוק: \"עצור ותן זכות קדימה לרכב הנכנס או המתקרב לצומת מכביש אחר\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור מצטט במפורש: \"יעצור במקום שיוכל לראות את התנועה בדרך החוצה, ואם סומן קו עצירה - לפני קו העצירה\", שזה תואם את הטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "sign-board-303",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את נוסח הטענה: תמרור 303 במעגל תנועה מורה לתת זכות קדימה לתנועה החוצה את דרכך במעגל התנועה ולעבור את המעגל מצידו הימני."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-161",
+    "official-question-173",
+    "official-question-177",
+    "official-question-180",
+    "official-question-181",
+    "official-question-183",
+    "official-question-184",
+    "official-question-8",
+    "sign-board-121",
+    "sign-board-135",
+    "sign-board-150",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "sign-board-307",
+    "sign-board-308",
+    "sign-board-309",
+    "sign-board-310",
+    "sign-board-504",
+    "traffic-regs-64-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-173",
+    "official-question-177",
+    "official-question-180",
+    "official-question-181",
+    "official-question-183",
+    "official-question-184",
+    "official-question-387",
+    "official-question-403",
+    "official-question-404",
+    "official-question-533",
+    "official-question-534",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "sign-board-307",
+    "sign-board-308",
+    "sign-board-309",
+    "sign-board-310",
+    "traffic-regs-64-part-1"
+  ],
+  "official_question_ids": [
+    "173",
+    "177",
+    "180",
+    "181",
+    "183",
+    "184",
+    "403",
+    "404",
+    "387",
+    "533",
+    "534"
+  ],
+  "goal": "להבין איך לזהות תמרורי זכות קדימה ולפעול נכון בצומת, ביציאה ממקום שאינו דרך, ובמעגל תנועה.",
+  "plain_explanation": [
+    {
+      "text": "תמרורי זכות קדימה קובעים אם עליך לתת זכות קדימה, לעצור ולתת זכות קדימה, או אם לך יש זכות קדימה בדרך.",
+      "source_ids": [
+        "sign-board-301",
+        "sign-board-302",
+        "sign-board-309",
+        "sign-board-310"
+      ]
+    },
+    {
+      "text": "כשאין תמרור שמורה אחרת בצומת, הכלל הבסיסי הוא לתת זכות קדימה לרכב הבא מימין.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "תמרור \"תן זכות קדימה\" מחייב להאט, ובמקרה הצורך גם לעצור, כדי לאפשר לתנועה בדרך החוצה להמשיך בלי הפרעה.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "sign-board-301"
+      ]
+    },
+    {
+      "text": "תמרור \"עצור\" מחייב עצירה במקום שממנו אפשר לראות את התנועה בדרך החוצה, ואם יש קו עצירה - עוצרים לפניו.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "בצומת ללא תמרור זכות קדימה או עצור בכיוון נסיעתך, תן זכות קדימה לרכב הבא מימין.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "אם אתה פונה שמאלה או מבצע פניית פרסה לשמאל בצומת, תן זכות קדימה לרכב הבא ממול שנמצא בצומת או קרוב אליו.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "ביציאה מחצרים, מדרך גישה לבית, מתחנת דלק או ממקום שאינו דרך: האט ואף עצור לפי הצורך להולכי רגל, ולאחר מכן תן זכות קדימה לכלי הרכב בכביש.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-173",
+        "official-question-177"
+      ]
+    },
+    {
+      "text": "בתמרור 301 יש להאט ולתת זכות קדימה לתנועה בדרך החוצה; אין חובה לעצור אם אין צורך.",
+      "source_ids": [
+        "sign-board-301",
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "בתמרור 302 חובה לעצור ולתת זכות קדימה לרכב המתקרב או הנכנס לצומת מכביש אחר.",
+      "source_ids": [
+        "sign-board-302",
+        "traffic-regs-64-part-1",
+        "official-question-181",
+        "official-question-184"
+      ]
+    },
+    {
+      "text": "במעגל תנועה יש לתת זכות קדימה לתנועה שבמעגל ולעבור את המעגל מצידו הימני.",
+      "source_ids": [
+        "sign-board-303"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "בדוק אם יש בצומת תמרור זכות קדימה, תמרור עצור, או רמזור.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "sign-board-301",
+        "sign-board-302"
+      ]
+    },
+    {
+      "text": "אם יש רמזור פעיל, ציית לאותות הרמזור לפני כל כלל אחר של זכות קדימה בצומת.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "אם יש תמרור 302, עצור במקום שממנו תוכל לראות את הדרך החוצה; אם יש קו עצירה, עצור לפניו.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-183"
+      ]
+    },
+    {
+      "text": "אם יש תמרור 301, האט ובמקרה הצורך עצור כדי לתת זכות קדימה לתנועה בדרך החוצה.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "sign-board-301"
+      ]
+    },
+    {
+      "text": "אם אין תמרור שמורה אחרת, תן זכות קדימה לרכב הבא מימין.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "אם אתה יוצא ממקום שאינו דרך אל כביש, האט, אפשר להולכי רגל לעבור בבטחה, ואז תן זכות קדימה לרכב בכביש.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-173",
+        "official-question-177"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מתקרב לצומת שלפניו מוצב תמרור 302. עליך לעצור במקום שממנו תוכל לראות את התנועה בדרך החוצה, ואם יש קו עצירה - לפני הקו, ואז לתת זכות קדימה לרכב המתקרב או הנכנס לצומת מכביש אחר.",
+    "source_ids": [
+      "sign-board-302",
+      "traffic-regs-64-part-1",
+      "official-question-181",
+      "official-question-183"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שתמרור \"תן זכות קדימה\" מחייב עצירה תמיד. לפי המקור, צריך להאט, ולעצור רק אם יש צורך כדי לתת זכות קדימה.",
+    "source_ids": [
+      "sign-board-301",
+      "traffic-regs-64-part-1"
+    ]
+  },
+  "related_signs": [
+    {
+      "sign_id": "301",
+      "name": "תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+      "source_ids": [
+        "sign-board-301"
+      ]
+    },
+    {
+      "sign_id": "302",
+      "name": "עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+      "source_ids": [
+        "sign-board-302"
+      ]
+    },
+    {
+      "sign_id": "303",
+      "name": "מעגל תנועה",
+      "source_ids": [
+        "sign-board-303"
+      ]
+    },
+    {
+      "sign_id": "307",
+      "name": "תן זכות קדימה בקטע דרך צרה לתנועה מהכיוון הנגדי",
+      "source_ids": [
+        "sign-board-307"
+      ]
+    },
+    {
+      "sign_id": "308",
+      "name": "לך זכות קדימה בקטע דרך צרה לגבי התנועה מהכיוון הנגדי",
+      "source_ids": [
+        "sign-board-308"
+      ]
+    },
+    {
+      "sign_id": "309",
+      "name": "לך זכות קדימה בדרך",
+      "source_ids": [
+        "sign-board-309"
+      ]
+    },
+    {
+      "sign_id": "310",
+      "name": "קצה הדרך שבה יש לך זכות קדימה",
+      "source_ids": [
+        "sign-board-310"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "כאשר אין תמרור המורה על מתן זכות קדימה או על עצירה לפני הצומת בכיוון הנסיעה, יש לתת זכות קדימה לכלי רכב הבאים מימין.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נוהג רכב הפונה שמאלה או פונה פניית פרסה לשמאל בצומת חייב לתת זכות קדימה לרכב הבא ממול שנמצא בצומת או קרוב לצומת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נוהג רכב היוצא מדרך עפר ונכנס לדרך סלולה או חוצה אותה חייב לתת זכות קדימה לרכב המתקרב בדרך הסלולה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ביציאה מחצרים, מדרך גישה לבית, מתחנת דלק או ממקום שאינו דרך, יש להאט ואף לעצור במידת הצורך כדי לאפשר להולכי רגל לעבור בבטחה לפני העלייה על המדרכה או על שול הדרך.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ביציאה ממקום שאינו דרך אל כביש, יש להאט ולתת זכות קדימה לכלי רכב המתקרבים באותו כביש לפני הכניסה אליו.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "תמרור 301 מורה לתת זכות קדימה לתנועה בדרך החוצה, ולהאט; אין חובה לעצור אלא אם יש צורך.",
+      "type": "obligation",
+      "source_ids": [
+        "sign-board-301",
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "תמרור 302 מורה: עצור ותן זכות קדימה לתנועה בדרך החוצה.",
+      "type": "obligation",
+      "source_ids": [
+        "sign-board-302"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כאשר מתקרבים לצומת שלפניו מוצב תמרור עצור, יש לעצור ולתת זכות קדימה לרכב הנכנס או המתקרב לצומת מכביש אחר.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-181"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בצומת עם תמרור עצור, מקום העצירה הוא במקום שבו אפשר לראות את התנועה בדרך החוצה בלי להיכנס לצומת; אם סומן קו עצירה, עוצרים לפני קו העצירה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "תמרור 303 במעגל תנועה מורה לתת זכות קדימה לתנועה החוצה את דרכך במעגל התנועה ולעבור את המעגל מצידו הימני.",
+      "type": "obligation",
+      "source_ids": [
+        "sign-board-303"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive_priority_junction",
+    "scenario": "צומת T עם שלושה מצבים מתחלפים: תמרור 301, תמרור 302, וללא תמרור. בנוסף כפתור למעבר למעגל תנועה עם תמרור 303.",
+    "task": "הלומד לוחץ על הרכב שצריך להמתין ועל נקודת העצירה הנכונה. לאחר מכן מוצג הסבר קצר על זכות הקדימה בכל מצב.",
+    "objects": [
+      {
+        "kind": "road",
+        "shape": "t_junction",
+        "lanes": 1
+      },
+      {
+        "kind": "road",
+        "shape": "roundabout",
+        "lanes": 1
+      },
+      {
+        "kind": "car",
+        "id": "learner_car",
+        "position": "bottom_approach"
+      },
+      {
+        "kind": "car",
+        "id": "cross_traffic_left",
+        "position": "left_approach"
+      },
+      {
+        "kind": "car",
+        "id": "cross_traffic_right",
+        "position": "right_approach"
+      },
+      {
+        "kind": "sign",
+        "id": "301",
+        "position": "before_junction_right_side"
+      },
+      {
+        "kind": "sign",
+        "id": "302",
+        "position": "before_junction_right_side"
+      },
+      {
+        "kind": "sign",
+        "id": "303",
+        "position": "before_roundabout_entry"
+      },
+      {
+        "kind": "line",
+        "id": "stop_line",
+        "position": "before_junction"
+      },
+      {
+        "kind": "highlight",
+        "id": "safe_stop_point",
+        "position": "viewpoint_before_conflict_area"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "show_state",
+        "state": "301_at_junction"
+      },
+      {
+        "step": 2,
+        "action": "animate_cross_traffic",
+        "vehicles": [
+          "cross_traffic_left",
+          "cross_traffic_right"
+        ]
+      },
+      {
+        "step": 3,
+        "action": "prompt_click",
+        "target": "who_has_priority_and_if_stop_needed"
+      },
+      {
+        "step": 4,
+        "action": "show_state",
+        "state": "302_at_junction_with_stop_line"
+      },
+      {
+        "step": 5,
+        "action": "prompt_click",
+        "target": "correct_stop_point"
+      },
+      {
+        "step": 6,
+        "action": "show_state",
+        "state": "no_sign_right_priority"
+      },
+      {
+        "step": 7,
+        "action": "show_state",
+        "state": "roundabout_303"
+      }
+    ],
+    "visual_family": "sign_priority"
+  },
+  "official_questions": [
+    {
+      "id": "173",
+      "official_id": "0173",
+      "category": "חוקי התנועה",
+      "question": "כיצד עליך לנהוג ביציאה מחצרים או מדרך גישה לבית, כשאתה עומד לעלות על המדרכה?",
+      "answers": [
+        "עצור תמיד ותן זכות קדימה להולכי הרגל החוצים את הכביש.",
+        "האט ואף עצור אם צריך, כדי לאפשר להולכי הרגל לעבור בבטחה.",
+        "ביציאה מחצרים או מדרך גישה לבית יש לנקוט את הכלל \"מגיע ראשון יוצא ראשון\". הולכי הרגל יחכו.",
+        "עצור תמיד ותן זכות קדימה לכלי הרכב הבאים משמאל ומתקרבים אל היציאה."
+      ],
+      "correct_answer": "האט ואף עצור אם צריך, כדי לאפשר להולכי הרגל לעבור בבטחה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עצור",
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "לנהוג",
+        "הרגל",
+        "מדרכה",
+        "ביציאה",
+        "גישה",
+        "ותן",
+        "זכות",
+        "לבית",
+        "להולכי"
+      ]
+    },
+    {
+      "id": "177",
+      "official_id": "0177",
+      "category": "חוקי התנועה",
+      "question": "כיצד עליך לנהוג ביציאה מחצרים או מתחנת דלק?",
+      "answers": [
+        "עצור ותן זכות קדימה לכלי הרכב הבאים משמאל ומתקרבים אל היציאה.",
+        "האט ואף עצור, אם צריך, כדי לאפשר להולכי הרגל לעבור בבטחה.",
+        "ביציאה מחצרים או מתחנת דלק מתקיים הכלל \"מגיע ראשון, יוצא ראשון\". הולכי רגל יחכו.",
+        "אין כללים ברורים כיצד לנהוג ביציאה מחצרים או מתחנות דלק."
+      ],
+      "correct_answer": "האט ואף עצור, אם צריך, כדי לאפשר להולכי הרגל לעבור בבטחה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עצור",
+        "לנהוג",
+        "הולכי רגל",
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "ביציאה",
+        "דלק",
+        "מחצרים",
+        "מתחנת",
+        "\"מגיע",
+        "בבטחה",
+        "ברורים"
+      ]
+    },
+    {
+      "id": "180",
+      "official_id": "0180",
+      "category": "תמרורים",
+      "question": "כיצד תנהג על פי המצב בתמונה שלפניך?",
+      "answers": [
+        "האץ לצורך מתן זכות קדימה לרכב שמימין.",
+        "עבור במהירות את המקום והשתלב בתנועה.",
+        "תן זכות קדימה לתנועה בכביש שמשמאלך.",
+        "עצור ותן זכות קדימה."
+      ],
+      "correct_answer": "תן זכות קדימה לתנועה בכביש שמשמאלך.",
+      "correct_answer_index": 2,
+      "image": "/questions/3180.jpg",
+      "image_id": "3180",
+      "keywords": [
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "עצור",
+        "מהירות",
+        "תמרור",
+        "תמרורים",
+        "זכות",
+        "ימין",
+        "קדימה",
+        "בכביש",
+        "במהירות",
+        "בתמונה"
+      ]
+    },
+    {
+      "id": "181",
+      "official_id": "0181",
+      "category": "תמרורים",
+      "question": "כיצד תנהג כאשר אתה מתקרב לצומת שלפניו מוצב תמרור \"עצור\"?",
+      "answers": [
+        "עליך לעצור רק אם שוטר נתן הוראה.",
+        "עליך לעצור רק אם כלי רכב נעים מימין, בדרך החוצה.",
+        "תן זכות קדימה לרכב (אחר) הנכנס או מתקרב לצומת מכביש אחר.",
+        "עצור ותן זכות קדימה לרכב הנכנס או המתקרב לצומת מכביש אחר."
+      ],
+      "correct_answer": "עצור ותן זכות קדימה לרכב הנכנס או המתקרב לצומת מכביש אחר.",
+      "correct_answer_index": 3,
+      "image": "/questions/3181.jpg",
+      "image_id": "3181",
+      "keywords": [
+        "עצור",
+        "תמרור",
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "צומת",
+        "שוטר",
+        "תמרורים",
+        "אחר",
+        "ימין",
+        "לצומת",
+        "הנכנס",
+        "זכות"
+      ]
+    },
+    {
+      "id": "183",
+      "official_id": "0183",
+      "category": "תמרורים",
+      "question": "היכן תעצור על פי הנראה בתמונה?",
+      "answers": [
+        "במקום שבו תוכל לראות את התנועה בדרך החוצה (בלי להיכנס לצומת).",
+        "לפני העמוד שעליו מוצב התמרור.",
+        "לפני מעבר החצייה בכל מקרה.",
+        "לפחות עשרה מטרים לפני הצומת."
+      ],
+      "correct_answer": "במקום שבו תוכל לראות את התנועה בדרך החוצה (בלי להיכנס לצומת).",
+      "correct_answer_index": 0,
+      "image": "/questions/3183.jpg",
+      "image_id": "3183",
+      "keywords": [
+        "תמרור",
+        "עצור",
+        "צומת",
+        "תמרורים",
+        "חצייה",
+        "ראות",
+        "בדרך",
+        "בלי",
+        "במקום",
+        "בתמונה",
+        "החוצה",
+        "החצייה"
+      ]
+    },
+    {
+      "id": "184",
+      "official_id": "0184",
+      "category": "תמרורים",
+      "question": "מה מורה התמרור?",
+      "answers": [
+        "האט ותן זכות קדימה.",
+        "תן זכות קדימה (אין צורך לעצור).",
+        "עצור ותן זכות קדימה.",
+        "עצור לרגע, בדוק את מצב התנועה והמשך בנסיעתך."
+      ],
+      "correct_answer": "עצור ותן זכות קדימה.",
+      "correct_answer_index": 2,
+      "image": "/questions/3184.jpg",
+      "image_id": "3184",
+      "keywords": [
+        "עצור",
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "תמרור",
+        "תמרורים",
+        "זכות",
+        "קדימה",
+        "ותן",
+        "בדוק",
+        "בנסיעתך",
+        "האט",
+        "התמרור"
+      ]
+    },
+    {
+      "id": "403",
+      "official_id": "0403",
+      "category": "תמרורים",
+      "question": "איזה תמרור המוצב לפני צומת מחייב מתן זכות קדימה?",
+      "answers": [
+        "310",
+        "308",
+        "504",
+        "301"
+      ],
+      "correct_answer": "301",
+      "correct_answer_index": 3,
+      "image": "/questions/3403.jpg",
+      "image_id": "3403",
+      "keywords": [
+        "תמרור",
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "צומת",
+        "תמרורים",
+        "301",
+        "308",
+        "310",
+        "504",
+        "איזה",
+        "המוצב",
+        "זכות"
+      ]
+    },
+    {
+      "id": "404",
+      "official_id": "0404",
+      "category": "תמרורים",
+      "question": "איזה תמרור מחייב לעצור ולתת זכות קדימה לרכב המתקרב מכל כיוון?",
+      "answers": [
+        "302",
+        "309",
+        "308",
+        "303"
+      ],
+      "correct_answer": "302",
+      "correct_answer_index": 0,
+      "image": "/questions/3404.jpg",
+      "image_id": "3404",
+      "keywords": [
+        "תמרור",
+        "זכות קדימה",
+        "עצור",
+        "תמרורים",
+        "302",
+        "303",
+        "308",
+        "309",
+        "איזה",
+        "המתקרב",
+        "ולתת",
+        "זכות"
+      ]
+    },
+    {
+      "id": "387",
+      "official_id": "0387",
+      "category": "תמרורים",
+      "question": "איזה תמרור מורה על מתן זכות קדימה במעגל תנועה?",
+      "answers": [
+        "307",
+        "303",
+        "121",
+        "301"
+      ],
+      "correct_answer": "303",
+      "correct_answer_index": 1,
+      "image": "/questions/3387.jpg",
+      "image_id": "3387",
+      "keywords": [
+        "תמרור",
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "תמרורים",
+        "121",
+        "301",
+        "303",
+        "307",
+        "איזה",
+        "במעגל",
+        "זכות",
+        "מורה"
+      ]
+    },
+    {
+      "id": "533",
+      "official_id": "0533",
+      "category": "תמרורים",
+      "question": "מה פירוש התמרור?",
+      "answers": [
+        "עצור ותן זכות קדימה לרכב המתקרב מולך.",
+        "תן זכות קדימה לתנועה בדרך החוצה שלפניך.",
+        "סכנה כללית.",
+        "תן זכות קדימה לכל רכב המתקרב אל הצומת."
+      ],
+      "correct_answer": "תן זכות קדימה לתנועה בדרך החוצה שלפניך.",
+      "correct_answer_index": 1,
+      "image": "/questions/3443.jpg",
+      "image_id": "3443",
+      "keywords": [
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "תמרור",
+        "עצור",
+        "תמרורים",
+        "זכות",
+        "צומת",
+        "קדימה",
+        "המתקרב",
+        "בדרך",
+        "החוצה",
+        "הצומת"
+      ]
+    },
+    {
+      "id": "534",
+      "official_id": "0534",
+      "category": "תמרורים",
+      "question": "כיצד יש לנהוג כשמוצב התמרור?",
+      "answers": [
+        "סע! לך זכות קדימה בצומת שלפניך.",
+        "יש לעצור ולהמשיך בנסיעה: לך יש זכות קדימה בצומת.",
+        "יש לעצור עצירה מוחלטת ולהסתכל ימינה ושמאלה ולבחון את התנועה המגיעה.",
+        "יש לאפשר לרכב בדרך החוצה להמשיך בתנועתו ללא שינוי במהירותו ובמסלול נסיעתו."
+      ],
+      "correct_answer": "יש לאפשר לרכב בדרך החוצה להמשיך בתנועתו ללא שינוי במהירותו ובמסלול נסיעתו.",
+      "correct_answer_index": 3,
+      "image": "/questions/3443.jpg",
+      "image_id": "3443",
+      "keywords": [
+        "זכות קדימה",
+        "עצור",
+        "תמרור",
+        "מהירות",
+        "צומת",
+        "ימינה",
+        "לנהוג",
+        "עצירה",
+        "תמרורים",
+        "נסיעה",
+        "שמאלה",
+        "בצומת"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-173",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0173",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0173: כיצד עליך לנהוג ביציאה מחצרים או מדרך גישה לבית, כשאתה עומד לעלות על המדרכה? תשובה נכונה: האט ואף עצור אם צריך, כדי לאפשר להולכי הרגל לעבור בבטחה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-177",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0177",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0177: כיצד עליך לנהוג ביציאה מחצרים או מתחנת דלק? תשובה נכונה: האט ואף עצור, אם צריך, כדי לאפשר להולכי הרגל לעבור בבטחה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-180",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0180",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0180: כיצד תנהג על פי המצב בתמונה שלפניך? תשובה נכונה: תן זכות קדימה לתנועה בכביש שמשמאלך. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-181",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0181",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0181: כיצד תנהג כאשר אתה מתקרב לצומת שלפניו מוצב תמרור \"עצור\"? תשובה נכונה: עצור ותן זכות קדימה לרכב הנכנס או המתקרב לצומת מכביש אחר. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-183",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0183",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0183: היכן תעצור על פי הנראה בתמונה? תשובה נכונה: במקום שבו תוכל לראות את התנועה בדרך החוצה (בלי להיכנס לצומת). קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-184",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0184",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0184: מה מורה התמרור? תשובה נכונה: עצור ותן זכות קדימה. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-387",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0387",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0387: איזה תמרור מורה על מתן זכות קדימה במעגל תנועה? תשובה נכונה: 303 קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-403",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0403",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0403: איזה תמרור המוצב לפני צומת מחייב מתן זכות קדימה? תשובה נכונה: 301 קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-404",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0404",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0404: איזה תמרור מחייב לעצור ולתת זכות קדימה לרכב המתקרב מכל כיוון? תשובה נכונה: 302 קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-533",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0533",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0533: מה פירוש התמרור? תשובה נכונה: תן זכות קדימה לתנועה בדרך החוצה שלפניך. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "official-question-534",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0534",
+      "section_title": "תמרורים",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0534: כיצד יש לנהוג כשמוצב התמרור? תשובה נכונה: יש לאפשר לרכב בדרך החוצה להמשיך בתנועתו ללא שינוי במהירותו ובמסלול נסיעתו. קטגוריה: תמרורים"
+    },
+    {
+      "source_id": "sign-board-301",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 301",
+      "section_title": "תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+      "chapter": "",
+      "url": "/signs/301.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 301. זכות קדימה. תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה. תן זכות קדימה לתנועה החוצה - האט, אך לא חובה לעצור.."
+    },
+    {
+      "source_id": "sign-board-302",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 302",
+      "section_title": "עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+      "chapter": "",
+      "url": "/signs/302.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 302. זכות קדימה. עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה. עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה.."
+    },
+    {
+      "source_id": "sign-board-303",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 303",
+      "section_title": "מעגל תנועה",
+      "chapter": "",
+      "url": "/signs/303.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 303. זכות קדימה. מעגל תנועה. תן זכות קדימה לתנועה החוצה את דרכך במעגל התנועה או במסילה. עבור את מעגל התנועה מצידו הימני."
+    },
+    {
+      "source_id": "sign-board-307",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 307",
+      "section_title": "תן זכות קדימה בקטע דרך צרה לתנועה מהכיוון הנגדי",
+      "chapter": "",
+      "url": "/signs/307.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 307. זכות קדימה. תן זכות קדימה בקטע דרך צרה לתנועה מהכיוון הנגדי. דרך צרה - תן זכות קדימה לרכב ממולך.."
+    },
+    {
+      "source_id": "sign-board-308",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 308",
+      "section_title": "לך זכות קדימה בקטע דרך צרה לגבי התנועה מהכיוון הנגדי",
+      "chapter": "",
+      "url": "/signs/308.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 308. זכות קדימה. לך זכות קדימה בקטע דרך צרה לגבי התנועה מהכיוון הנגדי. לך זכות קדימה בקטע דרך צרה לגבי התנועה מהכיוון הנגדי.."
+    },
+    {
+      "source_id": "sign-board-309",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 309",
+      "section_title": "לך זכות קדימה בדרך",
+      "chapter": "",
+      "url": "/signs/309.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 309. זכות קדימה. לך זכות קדימה בדרך. לך זכות קדימה בדרך.."
+    },
+    {
+      "source_id": "sign-board-310",
+      "parent_source_id": "signs-v1-local",
+      "title": "לוח התמרורים - מאגר תמרורים מקומי",
+      "section": "תמרור 310",
+      "section_title": "קצה הדרך שבה יש לך זכות קדימה",
+      "chapter": "",
+      "url": "/signs/310.svg",
+      "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+      "claim_types": [
+        "sign",
+        "road_marking",
+        "traffic_light"
+      ],
+      "text_excerpt": "תמרור 310. זכות קדימה. קצה הדרך שבה יש לך זכות קדימה. קצה הדרך שבה יש לך זכות קדימה.."
+    },
+    {
+      "source_id": "traffic-regs-64-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "64",
+      "section_title": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#64",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11] - (א) לא הוצב תמרור המורה על מתן זכות קדימה בצומת או על עצירה לפני הצומת בכיוון הנסיעה של נוהג הרכב, יחולו הוראות אלה: (1) נתקרבו לצומת כמה כלי רכב מצדדים שונים, יתן נוהג רכב את זכות הקדימה לכלי רכב הבאים מימין; (2) נוהג רכב המתקרב לצומת או הנמצא בצומת ועומד לפנות שמאלה א ..."
+    }
+  ],
+  "visual_family": "sign_priority"
+}

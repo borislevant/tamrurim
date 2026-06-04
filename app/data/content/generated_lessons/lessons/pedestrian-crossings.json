@@ -1,0 +1,324 @@
+{
+  "lesson_id": "pedestrian-crossings",
+  "title": "הולכי רגל ומעברי חצייה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:34:30.648Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-132",
+    "official-question-163",
+    "official-question-189",
+    "official-question-190",
+    "official-question-23",
+    "official-question-42",
+    "official-question-6",
+    "official-question-87",
+    "traffic-regs-1-part-15",
+    "traffic-regs-1-part-7",
+    "traffic-regs-1-part-8",
+    "traffic-regs-110",
+    "traffic-regs-113",
+    "traffic-regs-129",
+    "traffic-regs-36",
+    "traffic-regs-47-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-64-part-2",
+    "traffic-regs-67",
+    "traffic-regs-72-part-1"
+  ],
+  "official_question_ids": [
+    "6",
+    "23",
+    "42",
+    "87",
+    "132",
+    "163",
+    "189",
+    "190",
+    "206",
+    "775",
+    "778",
+    "893",
+    "897",
+    "900",
+    "918",
+    "924",
+    "974",
+    "1379",
+    "1536",
+    "1747",
+    "1758",
+    "1768",
+    "1785"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין איך נוהגים נכון ובטוח ליד הולכי רגל ומעברי חצייה: מתי מאטים, מתי עוצרים, מתי נותנים זכות קדימה, ומה אסור לעשות ליד מעבר חצייה.",
+    "plain_explanation": [
+      {
+        "text": "מעבר חצייה הוא חלק מהכביש המסומן כמיועד לחצייה של הולכי רגל.",
+        "source_ids": [
+          "traffic-regs-1-part-8",
+          "official-question-23"
+        ]
+      },
+      {
+        "text": "כאשר מתקרבים למעבר חצייה, הנהג חייב לשים לב לא רק להולך רגל שכבר חוצה, אלא גם להולך רגל שעומד סמוך למעבר וניכר שהוא עומד לחצות.",
+        "source_ids": [
+          "traffic-regs-67"
+        ]
+      },
+      {
+        "text": "אם מעבר החצייה מחולק על ידי שטח הפרדה, מתייחסים לכל חלק שלו כאל מעבר נפרד.",
+        "source_ids": [
+          "traffic-regs-67",
+          "official-question-190"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "בהתקרבות למעבר חצייה שבו הולכי רגל חוצים, יש לאפשר להם להשלים את החצייה בבטחה, ואם צריך גם לעצור.",
+        "source_ids": [
+          "traffic-regs-67",
+          "official-question-189"
+        ]
+      },
+      {
+        "text": "אם הולך רגל עומד על המדרכה סמוך למעבר החצייה וניכר שהוא מתכוון לחצות, יש להאט ולתת לו זכות קדימה.",
+        "source_ids": [
+          "traffic-regs-67"
+        ]
+      },
+      {
+        "text": "אם רכב בנתיב אחר האט לפני מעבר חצייה, גם אתה חייב להאט; ואם הוא עצר, גם אתה חייב לעצור.",
+        "source_ids": [
+          "traffic-regs-67"
+        ]
+      },
+      {
+        "text": "אסור לעקוף, לנסות לעקוף, או לסטות כדי לעקוף רכב כאשר מתקרבים למעבר חצייה ועד שעוברים אותו.",
+        "source_ids": [
+          "traffic-regs-47-part-1",
+          "official-question-132"
+        ]
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות רכב בתוך מעבר חצייה או בתחום 12 מטרים לפניו, אלא אם הדבר נדרש למניעת תאונה או לקיום הוראה מהתקנות או אם סומן אחרת בתמרור.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "כאשר יוצאים מחצרים או ממקום שאינו דרך וחוצים מדרכה, יש להאט ואף לעצור במידת הצורך כדי לאפשר להולכי רגל לעבור בבטחה.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-87"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה אם לפניך מעבר חצייה מסומן על הכביש.",
+        "source_ids": [
+          "traffic-regs-1-part-8",
+          "official-question-23"
+        ]
+      },
+      {
+        "text": "האט בהתקרבות למעבר ובדוק אם יש הולך רגל שחוצה או עומד סמוך למעבר וניכר שהוא מתכוון לחצות.",
+        "source_ids": [
+          "traffic-regs-67"
+        ]
+      },
+      {
+        "text": "אם הולך רגל חוצה, אפשר לו להשלים את החצייה בבטחה; אם צריך, עצור.",
+        "source_ids": [
+          "traffic-regs-67",
+          "official-question-189"
+        ]
+      },
+      {
+        "text": "אם רכב בנתיב אחר האט או עצר לפני המעבר, פעל בהתאם: האט, ואם הוא עצר גם אתה עצור.",
+        "source_ids": [
+          "traffic-regs-67"
+        ]
+      },
+      {
+        "text": "אל תעקוף ואל תנסה לעקוף רכב אחר לפני מעבר החצייה ועד לאחר שעברת אותו.",
+        "source_ids": [
+          "traffic-regs-47-part-1",
+          "official-question-132"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב למעבר חצייה. בנתיב שלידך רכב מאט לפני המעבר, ועל המדרכה עומד הולך רגל סמוך למעבר ונראה שהוא עומד לחצות. עליך להאט, להיות מוכן לעצירה, ואם הרכב האחר עצר גם אתה חייב לעצור, ולתת להולך הרגל זכות קדימה.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם אין כרגע הולך רגל בתוך הסימון, מותר להמשיך כרגיל או לעקוף רכב שעצר לפני המעבר. בפועל, גם הולך רגל שעומד סמוך למעבר ומתכוון לחצות מחייב האטה ומתן זכות קדימה, ואסור לעקוף לפני המעבר.",
+      "source_ids": [
+        "traffic-regs-67",
+        "traffic-regs-47-part-1",
+        "official-question-132"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "6",
+      "23",
+      "87",
+      "132",
+      "189",
+      "190"
+    ],
+    "claims": [
+      {
+        "text": "מעבר חצייה הוא חלק מהכביש המסומן כמיועד לחצייה של הולכי רגל.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-8",
+          "official-question-23"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב המתקרב למעבר חצייה והולכי רגל חוצים בו חייב לאפשר להם להשלים את החצייה בבטחה, ואם יש צורך בכך יעצור את רכבו.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-67",
+          "official-question-189"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב המתקרב למעבר חצייה חייב להאט אם הולך רגל עומד על המדרכה סמוך למעבר וניכר שבכוונתו לחצות, ולתת לו זכות קדימה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-67"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם רכב בנתיב אחר האט לפני מעבר חצייה, גם הנהג המתקרב חייב להאט; ואם הרכב האחר עצר, עליו לעצור גם כן.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-67"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף, לנסות לעקוף, או לסטות שמאלה או ימינה כדי לעקוף רכב כאשר מתקרבים אל מעבר חצייה ועד שעוברים את מקום מעבר החצייה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מעבר חצייה המחולק על ידי שטח הפרדה נחשב לשני מעברי חצייה נפרדים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-67",
+          "official-question-190"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר נהג יוצא מחצרים או ממקום שאינו דרך ועומד לעלות על מדרכה או על שול הדרך, עליו להאט ואף לעצור במידת הצורך כדי לאפשר להולכי רגל לעבור בבטחה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר לנהוג על המדרכה רק לשם חצייתה לצורך כניסה לחצרים או יציאה מהם.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-87"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "סיכון הולך רגל במעבר חצייה הוא עבירה שבגינה קצין משטרה רשאי לפסול רישיון נהיגה ל-30 יום.",
+        "type": "numeric",
+        "source_ids": [
+          "official-question-6"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive",
+      "scenario": "כביש דו-נתיבי עם מעבר חצייה מסומן, מדרכה משני הצדדים, רכב תלמיד בנתיב ימין, רכב נוסף בנתיב שמאל, והולך רגל עומד סמוך למעבר.",
+      "task": "הלומד לוחץ לפי סדר הפעולות הנכון: האטה, בדיקת הולך רגל, עצירה אם צריך, ומתן זכות קדימה. לאחר מכן מוצג מצב נוסף שבו רכב בנתיב השני עוצר לפני המעבר, והלומד צריך לבחור שגם רכבו יעצור.",
+      "objects": [
+        {
+          "id": "road",
+          "kind": "rectangle",
+          "position": "center"
+        },
+        {
+          "id": "crosswalk",
+          "kind": "zebra_marking",
+          "position": "mid_road"
+        },
+        {
+          "id": "median_optional",
+          "kind": "divider_island",
+          "position": "center_variant"
+        },
+        {
+          "id": "student_car",
+          "kind": "car",
+          "position": "right_lane_approach"
+        },
+        {
+          "id": "other_car",
+          "kind": "car",
+          "position": "left_lane_approach"
+        },
+        {
+          "id": "pedestrian",
+          "kind": "person",
+          "position": "sidewalk_near_crosswalk"
+        },
+        {
+          "id": "labels",
+          "kind": "text_annotations",
+          "position": "top_and_bottom"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "הולך הרגל מופיע על המדרכה סמוך למעבר."
+        },
+        {
+          "step": 2,
+          "action": "הרכב בנתיב האחר מאט ואז עוצר לפני המעבר."
+        },
+        {
+          "step": 3,
+          "action": "אם הלומד בוחר האטה ועצירה, הולך הרגל מתחיל לחצות."
+        },
+        {
+          "step": 4,
+          "action": "מוצג סימון טקסטואלי: 'אפשר להולך הרגל להשלים את החצייה בבטחה'."
+        },
+        {
+          "step": 5,
+          "action": "בגרסה נוספת נוסף שטח הפרדה, והמעבר מוצג כשני חלקים נפרדים."
+        }
+      ]
+    }
+  }
+}

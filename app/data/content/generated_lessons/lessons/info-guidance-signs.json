@@ -1,0 +1,462 @@
+{
+  "lesson_id": "info-guidance-signs",
+  "title": "תמרורי מודיעין והדרכה",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "generated_at": "2026-06-01T14:40:33.370Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-358",
+    "official-question-362",
+    "official-question-363",
+    "official-question-396",
+    "official-question-401",
+    "official-question-419",
+    "official-question-423",
+    "official-question-459",
+    "sign-board-101",
+    "sign-board-109",
+    "sign-board-111",
+    "sign-board-130",
+    "sign-board-131",
+    "sign-board-144",
+    "sign-board-145",
+    "sign-board-150",
+    "sign-board-151",
+    "sign-board-217",
+    "sign-board-219",
+    "sign-board-424"
+  ],
+  "official_question_ids": [
+    "358",
+    "362",
+    "363",
+    "396",
+    "401",
+    "419",
+    "423",
+    "459",
+    "464",
+    "477",
+    "483",
+    "500",
+    "504",
+    "514",
+    "519",
+    "529",
+    "532",
+    "598",
+    "599",
+    "600",
+    "602",
+    "603",
+    "605",
+    "618",
+    "625",
+    "629",
+    "632",
+    "685",
+    "786",
+    "960",
+    "961",
+    "1007",
+    "1036",
+    "1073",
+    "1078",
+    "1123",
+    "1219",
+    "1237",
+    "1348",
+    "1390",
+    "1403",
+    "1801",
+    "1802"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מהו תפקידם של תמרורי מודיעין והדרכה, ולהבדיל בינם לבין תמרורי אזהרה, הוריה ואיסור לפי הדוגמאות והשאלות הרשמיות.",
+    "plain_explanation": [
+      {
+        "text": "תמרור מודיעין נועד לספק מידע על מקומות ועל כיוונים.",
+        "source_ids": [
+          "official-question-401"
+        ]
+      },
+      {
+        "text": "לא כל תמרור שמציג מידע על הדרך הוא תמרור מודיעין; יש תמרורים שמזהירים על סכנה או שינוי בדרך, כמו כביש צר, פסי האטה או תנועת אופניים.",
+        "source_ids": [
+          "sign-board-109",
+          "sign-board-111",
+          "sign-board-144",
+          "official-question-419"
+        ]
+      },
+      {
+        "text": "במבחן חשוב לזהות אם התמרור רק מודיע ומכוון, או שהוא מזהיר, מחייב או מגביל.",
+        "source_ids": [
+          "official-question-401",
+          "sign-board-217",
+          "sign-board-219",
+          "sign-board-424"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "המטרה של תמרור מודיעין היא לתת מידע על מקומות ועל כיוונים.",
+        "source_ids": [
+          "official-question-401"
+        ]
+      },
+      {
+        "text": "תמרור 424 מציין אזור דרכים עירוניות.",
+        "source_ids": [
+          "sign-board-424"
+        ]
+      },
+      {
+        "text": "לפי השאלה הרשמית, תוקפו של תמרור 424 אינו פג בצומת הקרוב.",
+        "source_ids": [
+          "sign-board-424"
+        ]
+      },
+      {
+        "text": "תמרור 219 הוא תמרור הוריה: דרך לרכב מנועי בלבד.",
+        "source_ids": [
+          "sign-board-219"
+        ]
+      },
+      {
+        "text": "תמרור 217 מציין קצה הדרך המהירה.",
+        "source_ids": [
+          "sign-board-217"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "קודם שאל את עצמך: האם התמרור נותן מידע על יעד, מקום או כיוון, או שהוא מזהיר/מחייב?",
+        "source_ids": [
+          "official-question-401",
+          "sign-board-217",
+          "sign-board-219",
+          "sign-board-144"
+        ]
+      },
+      {
+        "text": "אם התמרור מתאר סכנה או מצב דרך, התייחס אליו כתמרור אזהרה והכן את הנהיגה בהתאם.",
+        "source_ids": [
+          "sign-board-101",
+          "sign-board-109",
+          "sign-board-111",
+          "sign-board-144",
+          "sign-board-150",
+          "sign-board-151"
+        ]
+      },
+      {
+        "text": "אם התמרור מציין אזור, בדוק אם מדובר בתמרור שחל גם מעבר לצומת הקרוב, כמו תמרור 424 לפי השאלה הרשמית.",
+        "source_ids": [
+          "official-question-396",
+          "sign-board-424"
+        ]
+      },
+      {
+        "text": "אם מופיע תמרור על שינוי במספר הנתיבים, זהו תמרור 622 לפי השאלות הרשמיות, ולא תמרורי האזהרה 109 או 145.",
+        "source_ids": [
+          "official-question-358"
+        ]
+      },
+      {
+        "text": "כאשר אתה רואה תמרור אזהרה כמו פסי האטה או כביש משובש, האט והגבר ערנות.",
+        "source_ids": [
+          "official-question-363",
+          "sign-board-101",
+          "sign-board-144"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע ורואה תמרור 424 בכניסה לאזור. אל תניח שהתוקף שלו יסתיים בצומת הקרוב, כי לפי השאלה הרשמית זהו התמרור שתוקפו לא יפוג בצומת הקרוב.",
+      "source_ids": [
+        "official-question-396",
+        "sign-board-424"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שכל תמרור שמספר משהו על הדרך הוא תמרור מודיעין. למשל, תמרור על תנועת אופניים בדרך או על פסי האטה הוא תמרור אזהרה, לא תמרור מודיעין.",
+      "source_ids": [
+        "official-question-401",
+        "official-question-419",
+        "sign-board-144"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "144",
+        "name": "פסי האטה",
+        "source_ids": [
+          "sign-board-144"
+        ]
+      },
+      {
+        "sign_id": "217",
+        "name": "קצה הדרך המהירה",
+        "source_ids": [
+          "sign-board-217"
+        ]
+      },
+      {
+        "sign_id": "219",
+        "name": "דרך לרכב מנועי בלבד",
+        "source_ids": [
+          "sign-board-219"
+        ]
+      },
+      {
+        "sign_id": "424",
+        "name": "אזור דרכים עירוניות",
+        "source_ids": [
+          "sign-board-424"
+        ]
+      },
+      {
+        "sign_id": "109",
+        "name": "הכביש הולך וצר משני צדדיו",
+        "source_ids": [
+          "sign-board-109"
+        ]
+      },
+      {
+        "sign_id": "111",
+        "name": "הכביש הולך וצר מצד שמאל",
+        "source_ids": [
+          "sign-board-111"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "358",
+      "363",
+      "396",
+      "401",
+      "419",
+      "423",
+      "459"
+    ],
+    "claims": [
+      {
+        "text": "מטרתו של תמרור מודיעין היא לספק מידע על מקומות ועל כיוונים.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-401"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 622 מודיע על שינוי במספר הנתיבים בכביש.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-358"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 144 הוא תמרור אזהרה על פסי האטה.",
+        "type": "safety",
+        "source_ids": [
+          "sign-board-144"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 101 הוא תמרור אזהרה על כביש משובש.",
+        "type": "safety",
+        "source_ids": [
+          "sign-board-101"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי השאלה הרשמית, המשותף לתמרורים 101 ו-144 הוא ששניהם ממליצים לנהג להאט את נסיעתו ולהגביר את הערנות.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-363"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 424 מציין אזור דרכים עירוניות.",
+        "type": "legal",
+        "source_ids": [
+          "sign-board-424"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי השאלה הרשמית, תמרור 424 הוא התמרור שתוקפו לא יפוג בצומת הקרוב.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-396"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 219 הוא תמרור הוריה שמשמעותו דרך לרכב מנועי בלבד.",
+        "type": "obligation",
+        "source_ids": [
+          "sign-board-219"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 217 מציין קצה הדרך המהירה.",
+        "type": "legal",
+        "source_ids": [
+          "sign-board-217"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי השאלה הרשמית, פירוש התמרור בשאלה 0423 הוא צומת הסתעפות ימינה.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-423"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי השאלה הרשמית, פירוש התמרור בשאלה 0459 הוא מקום מפגש מסילת ברזל - יותר ממסילה אחת.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-459"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_diagram",
+      "scenario": "מסך לימוד המשווה בין תמרור מודיעין, תמרור אזהרה ותמרור הוריה/איסור באמצעות דוגמאות מהמקורות.",
+      "task": "התלמיד לוחץ על כל תמרור ורואה אם הוא 'מודיע', 'מזהיר' או 'מורה/מגביל'.",
+      "objects": [
+        {
+          "id": "panel_info",
+          "shape": "rect",
+          "label": "מודיעין",
+          "x": 40,
+          "y": 40,
+          "w": 180,
+          "h": 220
+        },
+        {
+          "id": "panel_warning",
+          "shape": "rect",
+          "label": "אזהרה",
+          "x": 250,
+          "y": 40,
+          "w": 180,
+          "h": 220
+        },
+        {
+          "id": "panel_instruction",
+          "shape": "rect",
+          "label": "הוריה/איסור",
+          "x": 460,
+          "y": 40,
+          "w": 180,
+          "h": 220
+        },
+        {
+          "id": "sign_424",
+          "shape": "sign_placeholder",
+          "label": "424 אזור דרכים עירוניות",
+          "x": 70,
+          "y": 100,
+          "w": 120,
+          "h": 60
+        },
+        {
+          "id": "sign_144",
+          "shape": "triangle_placeholder",
+          "label": "144 פסי האטה",
+          "x": 280,
+          "y": 100,
+          "w": 120,
+          "h": 60
+        },
+        {
+          "id": "sign_101",
+          "shape": "triangle_placeholder",
+          "label": "101 כביש משובש",
+          "x": 280,
+          "y": 180,
+          "w": 120,
+          "h": 60
+        },
+        {
+          "id": "sign_219",
+          "shape": "circle_placeholder",
+          "label": "219 דרך לרכב מנועי בלבד",
+          "x": 490,
+          "y": 100,
+          "w": 120,
+          "h": 60
+        },
+        {
+          "id": "sign_217",
+          "shape": "circle_placeholder",
+          "label": "217 קצה הדרך המהירה",
+          "x": 490,
+          "y": 180,
+          "w": 120,
+          "h": 60
+        }
+      ],
+      "animation_steps": [
+        {
+          "at_ms": 0,
+          "action": "highlight",
+          "target": "sign_424"
+        },
+        {
+          "at_ms": 800,
+          "action": "show_label",
+          "target": "panel_info"
+        },
+        {
+          "at_ms": 1600,
+          "action": "highlight",
+          "target": "sign_144"
+        },
+        {
+          "at_ms": 2400,
+          "action": "highlight",
+          "target": "sign_101"
+        },
+        {
+          "at_ms": 3200,
+          "action": "show_label",
+          "target": "panel_warning"
+        },
+        {
+          "at_ms": 4000,
+          "action": "highlight",
+          "target": "sign_219"
+        },
+        {
+          "at_ms": 4800,
+          "action": "highlight",
+          "target": "sign_217"
+        },
+        {
+          "at_ms": 5600,
+          "action": "show_label",
+          "target": "panel_instruction"
+        }
+      ]
+    }
+  }
+}

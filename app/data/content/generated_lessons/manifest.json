@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "generated_at": "2026-06-01T16:25:45.291Z",
+  "dry_run": false,
+  "model": "gpt-5.4",
+  "base_url": "https://api.openai.com/v1",
+  "requested_lesson": null,
+  "limit": null,
+  "max_chunk_chars": 1800,
+  "max_output_tokens": 12000,
+  "temperature": 0.2,
+  "reuse_raw": false,
+  "lesson_count": 61,
+  "results": [
+    {
+      "lesson_id": "license-eligibility-and-classes",
+      "title": "זכאות לרישיון ודרגות רישיון",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/license-eligibility-and-classes.json"
+    },
+    {
+      "lesson_id": "class-b-license",
+      "title": "רישיון דרגה B ומה מותר לנהוג",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/class-b-license.json"
+    },
+    {
+      "lesson_id": "new-driver-rules",
+      "title": "נהג חדש",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/new-driver-rules.json"
+    },
+    {
+      "lesson_id": "accompanied-driving",
+      "title": "נהיגה עם מלווה",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/accompanied-driving.json"
+    },
+    {
+      "lesson_id": "young-driver-passenger-limit",
+      "title": "הגבלת נוסעים לנהג צעיר",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/young-driver-passenger-limit.json"
+    },
+    {
+      "lesson_id": "documents-insurance-vehicle-license",
+      "title": "מסמכים, ביטוח ורישיון רכב",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/documents-insurance-vehicle-license.json"
+    },
+    {
+      "lesson_id": "owner-responsibility",
+      "title": "אחריות בעל הרכב",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/owner-responsibility.json"
+    },
+    {
+      "lesson_id": "medical-fitness-reporting",
+      "title": "כשירות רפואית וחובת דיווח",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/medical-fitness-reporting.json"
+    },
+    {
+      "lesson_id": "disqualification-fines-points",
+      "title": "פסילה, קנסות ושיטת הניקוד",
+      "subject": "רישוי, אחריות ומסמכים",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/disqualification-fines-points.json"
+    },
+    {
+      "lesson_id": "road-language-basic-definitions",
+      "title": "שפת הדרך והגדרות בסיס",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/road-language-basic-definitions.json"
+    },
+    {
+      "lesson_id": "general-road-user-duty",
+      "title": "חובת עובר דרך והתנהגות כללית",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/general-road-user-duty.json"
+    },
+    {
+      "lesson_id": "obedience-hierarchy",
+      "title": "מדרג הציות בדרך",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/obedience-hierarchy.json"
+    },
+    {
+      "lesson_id": "right-side-lane-discipline",
+      "title": "נסיעה בצד ימין ושימוש בנתיבים",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/right-side-lane-discipline.json"
+    },
+    {
+      "lesson_id": "speed-limits",
+      "title": "מהירות מותרת",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/speed-limits.json"
+    },
+    {
+      "lesson_id": "reasonable-speed-and-slowing",
+      "title": "מהירות סבירה והאטה",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/reasonable-speed-and-slowing.json"
+    },
+    {
+      "lesson_id": "following-distance",
+      "title": "ריווח ושמירת מרחק",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/following-distance.json"
+    },
+    {
+      "lesson_id": "signaling",
+      "title": "איתות ומתן אות",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/signaling.json"
+    },
+    {
+      "lesson_id": "lane-change-and-deviation",
+      "title": "סטייה מנתיב",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/lane-change-and-deviation.json"
+    },
+    {
+      "lesson_id": "turning-right",
+      "title": "פנייה ימינה",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/turning-right.json"
+    },
+    {
+      "lesson_id": "turning-left",
+      "title": "פנייה שמאלה",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/turning-left.json"
+    },
+    {
+      "lesson_id": "u-turn-and-reversing",
+      "title": "פניית פרסה ונסיעה לאחור",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/u-turn-and-reversing.json"
+    },
+    {
+      "lesson_id": "narrow-road-and-hill-meeting",
+      "title": "פגישה בדרך צרה ובדרך תלולה",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/narrow-road-and-hill-meeting.json"
+    },
+    {
+      "lesson_id": "overtaking-rules",
+      "title": "עקיפה ומעבר על פני רכב",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/overtaking-rules.json"
+    },
+    {
+      "lesson_id": "overtaking-forbidden",
+      "title": "מתי אסור לעקוף",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/overtaking-forbidden.json"
+    },
+    {
+      "lesson_id": "right-of-way-general",
+      "title": "זכות קדימה בצומת",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/right-of-way-general.json"
+    },
+    {
+      "lesson_id": "stop-and-yield-intersections",
+      "title": "תמרור עצור ותן זכות קדימה בצומת",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/stop-and-yield-intersections.json"
+    },
+    {
+      "lesson_id": "pedestrian-crossings",
+      "title": "הולכי רגל ומעברי חצייה",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/pedestrian-crossings.json"
+    },
+    {
+      "lesson_id": "parking-stopping-general",
+      "title": "חניה, עצירה ועמידה",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/parking-stopping-general.json"
+    },
+    {
+      "lesson_id": "parking-forbidden-distances",
+      "title": "מקומות ומרחקים שאסור לחנות בהם",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/parking-forbidden-distances.json"
+    },
+    {
+      "lesson_id": "railway-crossings",
+      "title": "מפגש מסילת ברזל",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/railway-crossings.json"
+    },
+    {
+      "lesson_id": "emergency-vehicles",
+      "title": "רכב ביטחון",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/emergency-vehicles.json"
+    },
+    {
+      "lesson_id": "passengers-cargo-towing",
+      "title": "נוסעים, מטען וגרירה",
+      "subject": "חוקי הדרך והתנהגות בתנועה",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/passengers-cargo-towing.json"
+    },
+    {
+      "lesson_id": "sign-groups-and-hierarchy",
+      "title": "קבוצות תמרורים ומשמעותן",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/sign-groups-and-hierarchy.json"
+    },
+    {
+      "lesson_id": "warning-signs",
+      "title": "תמרורי אזהרה",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/warning-signs.json"
+    },
+    {
+      "lesson_id": "priority-signs",
+      "title": "תמרורי זכות קדימה",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/priority-signs.json"
+    },
+    {
+      "lesson_id": "prohibition-signs",
+      "title": "תמרורי איסור והגבלה",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/prohibition-signs.json"
+    },
+    {
+      "lesson_id": "mandatory-signs",
+      "title": "תמרורי הוריה",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/mandatory-signs.json"
+    },
+    {
+      "lesson_id": "info-guidance-signs",
+      "title": "תמרורי מודיעין והדרכה",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/info-guidance-signs.json"
+    },
+    {
+      "lesson_id": "public-transport-signs",
+      "title": "תמרורי תחבורה ציבורית",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/public-transport-signs.json"
+    },
+    {
+      "lesson_id": "work-zone-signs",
+      "title": "תמרורים באתר עבודה",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/work-zone-signs.json"
+    },
+    {
+      "lesson_id": "traffic-lights",
+      "title": "רמזורים",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/traffic-lights.json"
+    },
+    {
+      "lesson_id": "road-markings",
+      "title": "סימוני דרך",
+      "subject": "תמרורים, רמזורים וסימוני דרך",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/road-markings.json"
+    },
+    {
+      "lesson_id": "reaction-and-stopping-distance",
+      "title": "זמן תגובה ומרחק עצירה",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/reaction-and-stopping-distance.json"
+    },
+    {
+      "lesson_id": "speed-risk-defensive-driving",
+      "title": "מהירות, סיכון ונהיגה מונעת",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/speed-risk-defensive-driving.json"
+    },
+    {
+      "lesson_id": "distraction-phone",
+      "title": "הסחות דעת וטלפון",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/distraction-phone.json"
+    },
+    {
+      "lesson_id": "alcohol-drugs-medication",
+      "title": "אלכוהול, סמים ותרופות",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/alcohol-drugs-medication.json"
+    },
+    {
+      "lesson_id": "fatigue-fitness-to-drive",
+      "title": "עייפות וכשירות לנהיגה",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/fatigue-fitness-to-drive.json"
+    },
+    {
+      "lesson_id": "night-weather-visibility",
+      "title": "לילה, מזג אוויר וראות",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/night-weather-visibility.json"
+    },
+    {
+      "lesson_id": "vulnerable-road-users",
+      "title": "משתמשי דרך פגיעים",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/vulnerable-road-users.json"
+    },
+    {
+      "lesson_id": "seatbelts-child-restraints",
+      "title": "חגורות בטיחות ומושבי ילדים",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/seatbelts-child-restraints.json"
+    },
+    {
+      "lesson_id": "accident-duties",
+      "title": "תאונת דרכים וחובות הנהג",
+      "subject": "בטיחות ונהיגה מונעת",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/accident-duties.json"
+    },
+    {
+      "lesson_id": "vehicle-control-visibility",
+      "title": "שליטה ברכב, מראות וראות",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/vehicle-control-visibility.json"
+    },
+    {
+      "lesson_id": "brakes",
+      "title": "בלמים ונורות אזהרה",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/brakes.json"
+    },
+    {
+      "lesson_id": "tires-grip",
+      "title": "צמיגים ואחיזת כביש",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/tires-grip.json"
+    },
+    {
+      "lesson_id": "vehicle-lights-lamps",
+      "title": "אורות ופנסים ברכב",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/vehicle-lights-lamps.json"
+    },
+    {
+      "lesson_id": "warning-lights-dashboard",
+      "title": "נורות אזהרה ומחוונים",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/warning-lights-dashboard.json"
+    },
+    {
+      "lesson_id": "mandatory-equipment-breakdowns",
+      "title": "ציוד חובה ותקלות בדרך",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/mandatory-equipment-breakdowns.json"
+    },
+    {
+      "lesson_id": "vehicle-safety-systems",
+      "title": "מערכות בטיחות ברכב",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/vehicle-safety-systems.json"
+    },
+    {
+      "lesson_id": "vehicle-test-roadworthiness",
+      "title": "טסט, תחזוקה ומצב הרכב",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/vehicle-test-roadworthiness.json"
+    },
+    {
+      "lesson_id": "engine-fuel-transmission",
+      "title": "מנוע, דלק ותיבת הילוכים",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/engine-fuel-transmission.json"
+    },
+    {
+      "lesson_id": "special-vehicles",
+      "title": "כלי רכב מיוחדים",
+      "subject": "הכרת הרכב ותפעול בטוח",
+      "status": "skipped_existing",
+      "output_path": "data/content/generated_lessons/lessons/special-vehicles.json"
+    }
+  ]
+}

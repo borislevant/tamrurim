@@ -1,0 +1,333 @@
+---
+lesson_id: "work-zone-signs"
+title: "תמרורים באתר עבודה"
+subject: "תמרורים, רמזורים וסימוני דרך"
+subject_id: "signs_lights_markings"
+subtopic_id: "work_zone_and_public_transport_signs"
+generated_at: "2026-06-01T14:41:27.533Z"
+exported_at: "2026-06-01T22:05:45.200Z"
+official_question_count: 1
+source_count: 3
+visual_type: "svg_sequence"
+---
+
+export const lessonMeta = {
+  "lesson_id": "work-zone-signs",
+  "title": "תמרורים באתר עבודה",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "subject_id": "signs_lights_markings",
+  "subtopic_id": "work_zone_and_public_transport_signs",
+  "official_question_count": 1,
+  "source_count": 3,
+  "visual_type": "svg_sequence"
+};
+
+export const visualSpec = {
+  "type": "svg_sequence",
+  "scenario": "כביש דו-נתיבי המתקרב לאתר עבודה עם תמרור התחלה ותמרור סיום.",
+  "task": "הלומד צריך לזהות מתי להתחיל לנסוע לפי הסימון הכתום ומתי אתר העבודה מסתיים.",
+  "objects": [
+    {
+      "kind": "road",
+      "x": 0,
+      "y": 180,
+      "width": 800,
+      "height": 140
+    },
+    {
+      "kind": "sign",
+      "sign_id": "901",
+      "x": 140,
+      "y": 120
+    },
+    {
+      "kind": "orange_lane_marking",
+      "x": 220,
+      "y": 220,
+      "width": 260,
+      "height": 20
+    },
+    {
+      "kind": "work_zone_cones",
+      "x": 320,
+      "y": 205,
+      "count": 5
+    },
+    {
+      "kind": "car",
+      "x": 80,
+      "y": 235,
+      "direction": "right"
+    },
+    {
+      "kind": "sign",
+      "sign_id": "902",
+      "x": 620,
+      "y": 120
+    }
+  ],
+  "animation_steps": [
+    {
+      "step": 1,
+      "action": "highlight",
+      "target": "sign_901"
+    },
+    {
+      "step": 2,
+      "action": "highlight",
+      "target": "orange_lane_marking"
+    },
+    {
+      "step": 3,
+      "action": "move_car_along_path",
+      "target": "car",
+      "path": "follow_orange_marking"
+    },
+    {
+      "step": 4,
+      "action": "highlight",
+      "target": "sign_902"
+    }
+  ]
+};
+
+export const officialQuestions = [
+  {
+    "id": "416",
+    "official_id": "0416",
+    "category": "תמרורים",
+    "question": "מה פירוש התמרור?",
+    "answers": [
+      "זהירות, אבנים מתדרדרות.",
+      "זהירות, פסי האטה לפניך.",
+      "עבודות בדרך.",
+      "עבודות ארכאולוגיות לפניך."
+    ],
+    "correct_answer": "עבודות בדרך.",
+    "correct_answer_index": 2,
+    "image": "/questions/3416.jpg",
+    "image_id": "3416",
+    "keywords": [
+      "תמרור",
+      "עבודות",
+      "האטה",
+      "תמרורים",
+      "זהירות",
+      "לפניך",
+      "אבנים",
+      "ארכאולוגיות",
+      "בדרך",
+      "התמרור",
+      "מתדרדרות",
+      "פירוש"
+    ]
+  }
+];
+
+export const sourceRefs = [
+  {
+    "source_id": "official-question-416",
+    "parent_source_id": "official-theory-question-bank-he",
+    "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+    "section": "שאלה 0416",
+    "section_title": "תמרורים",
+    "chapter": "",
+    "url": "https://data.gov.il/dataset/tqhe",
+    "source_status": "official_data_gov_il_question_bank",
+    "claim_types": [
+      "official_question",
+      "answer_key",
+      "exam_category"
+    ],
+    "text_excerpt": "שאלה 0416: מה פירוש התמרור? תשובה נכונה: עבודות בדרך. קטגוריה: תמרורים"
+  },
+  {
+    "source_id": "sign-board-901",
+    "parent_source_id": "signs-v1-local",
+    "title": "לוח התמרורים - מאגר תמרורים מקומי",
+    "section": "תמרור 901",
+    "section_title": "אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן",
+    "chapter": "",
+    "url": "/signs/901.svg",
+    "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+    "claim_types": [
+      "sign",
+      "road_marking",
+      "traffic_light"
+    ],
+    "text_excerpt": "תמרור 901. תמרורים באתר עבודה. אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן. אתר עבודה: אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן.."
+  },
+  {
+    "source_id": "sign-board-902",
+    "parent_source_id": "signs-v1-local",
+    "title": "לוח התמרורים - מאגר תמרורים מקומי",
+    "section": "תמרור 902",
+    "section_title": "קצה אתר עבודה",
+    "chapter": "",
+    "url": "/signs/902.svg",
+    "source_status": "local_sign_dataset_derived_from_road_sign_assets_pending_official_pdf_verification",
+    "claim_types": [
+      "sign",
+      "road_marking",
+      "traffic_light"
+    ],
+    "text_excerpt": "תמרור 902. תמרורים באתר עבודה. קצה אתר עבודה. אתר עבודה: קצה אתר עבודה.."
+  }
+];
+
+<article dir="rtl">
+
+# תמרורים באתר עבודה
+
+**מטרה:** להכיר את תמרורי אתר העבודה ולהבין איך לנהוג כשמופיע תמרור אתר עבודה, כולל הבחנה בינו לבין תמרורי אזהרה אחרים.
+
+## הסבר פשוט
+
+- תמרור 901 מודיע שיש אתר עבודה בדרך. אם יש סימון כתום, נוסעים לפי הסימון הכתום. [`sign-board-901`](#source-sign-board-901)
+- תמרור 902 מודיע על קצה אתר העבודה, כלומר סוף המקטע שבו הוצב הסדר התנועה של אתר העבודה. [`sign-board-902`](#source-sign-board-902)
+- במבחן חשוב לא להתבלבל בין תמרור אתר עבודה לבין תמרור אזהרה כללי של "עבודות בדרך". [`official-question-416`](#source-official-question-416) [`sign-board-901`](#source-sign-board-901) [`sign-board-902`](#source-sign-board-902)
+
+## כללים שחייבים לזכור
+
+- כשרואים תמרור 901, המשמעות היא אתר עבודה בדרך. [`sign-board-901`](#source-sign-board-901)
+- אם סומן סימון כתום באתר העבודה, יש לנסוע על פי הסימון הכתום. [`sign-board-901`](#source-sign-board-901)
+- תמרור 902 מציין את קצה אתר העבודה. [`sign-board-902`](#source-sign-board-902)
+- אל תחליף בין "אתר עבודה בדרך" לבין "עבודות בדרך" — אלה אינם אותו ניסוח. [`official-question-416`](#source-official-question-416) [`sign-board-901`](#source-sign-board-901)
+
+## צעדי החלטה
+
+1. זהה אם התמרור הוא 901 או 902. [`sign-board-901`](#source-sign-board-901) [`sign-board-902`](#source-sign-board-902)
+2. אם זה תמרור 901, הבן שנכנסת לאתר עבודה בדרך. [`sign-board-901`](#source-sign-board-901)
+3. חפש אם יש על הכביש סימון בצבע כתום. [`sign-board-901`](#source-sign-board-901)
+4. אם יש סימון כתום, סע לפי הסימון הכתום. [`sign-board-901`](#source-sign-board-901)
+5. אם מופיע תמרור 902, הבן שהגעת לקצה אתר העבודה. [`sign-board-902`](#source-sign-board-902)
+
+## תרחיש לדוגמה
+
+אתה מתקרב למקטע כביש ורואה תמרור 901. על פני הדרך מסומנים קווים כתומים שמסיטים את הנתיב. במקרה כזה עליך לנסוע לפי הסימון הכתום עד שתראה תמרור 902 שמציין את קצה אתר העבודה. [`sign-board-901`](#source-sign-board-901) [`sign-board-902`](#source-sign-board-902)
+
+## מלכודת נפוצה
+
+טעות נפוצה היא לחשוב שכל תמרור שקשור לעבודות בדרך הוא אותו תמרור. במבחן יכולים לשאול על "עבודות בדרך" כתמרור אזהרה, אבל תמרור 901 הוא דווקא "אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן". [`official-question-416`](#source-official-question-416) [`sign-board-901`](#source-sign-board-901)
+
+## תמרורים קשורים
+
+- **901** - אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן [`sign-board-901`](#source-sign-board-901)
+- **902** - קצה אתר עבודה [`sign-board-902`](#source-sign-board-902)
+
+## המחשה אינטראקטיבית
+
+- סוג: `svg_sequence`
+- תרחיש: כביש דו-נתיבי המתקרב לאתר עבודה עם תמרור התחלה ותמרור סיום.
+- משימה: הלומד צריך לזהות מתי להתחיל לנסוע לפי הסימון הכתום ומתי אתר העבודה מסתיים.
+
+```json
+{
+  "type": "svg_sequence",
+  "scenario": "כביש דו-נתיבי המתקרב לאתר עבודה עם תמרור התחלה ותמרור סיום.",
+  "task": "הלומד צריך לזהות מתי להתחיל לנסוע לפי הסימון הכתום ומתי אתר העבודה מסתיים.",
+  "objects": [
+    {
+      "kind": "road",
+      "x": 0,
+      "y": 180,
+      "width": 800,
+      "height": 140
+    },
+    {
+      "kind": "sign",
+      "sign_id": "901",
+      "x": 140,
+      "y": 120
+    },
+    {
+      "kind": "orange_lane_marking",
+      "x": 220,
+      "y": 220,
+      "width": 260,
+      "height": 20
+    },
+    {
+      "kind": "work_zone_cones",
+      "x": 320,
+      "y": 205,
+      "count": 5
+    },
+    {
+      "kind": "car",
+      "x": 80,
+      "y": 235,
+      "direction": "right"
+    },
+    {
+      "kind": "sign",
+      "sign_id": "902",
+      "x": 620,
+      "y": 120
+    }
+  ],
+  "animation_steps": [
+    {
+      "step": 1,
+      "action": "highlight",
+      "target": "sign_901"
+    },
+    {
+      "step": 2,
+      "action": "highlight",
+      "target": "orange_lane_marking"
+    },
+    {
+      "step": 3,
+      "action": "move_car_along_path",
+      "target": "car",
+      "path": "follow_orange_marking"
+    },
+    {
+      "step": 4,
+      "action": "highlight",
+      "target": "sign_902"
+    }
+  ]
+}
+```
+
+## שאלות רשמיות לתרגול
+
+### שאלה 0416
+
+![תמונה לשאלה 416](/questions/3416.jpg)
+
+מה פירוש התמרור? [`official-question-416`](#source-official-question-416)
+
+1. זהירות, אבנים מתדרדרות.
+2. זהירות, פסי האטה לפניך.
+3. עבודות בדרך.
+4. עבודות ארכאולוגיות לפניך.
+
+<details>
+<summary>תשובה נכונה</summary>
+
+עבודות בדרך.
+
+</details>
+
+## טענות מקור
+
+- תמרור 901 שייך לקבוצת התמרורים של אתר עבודה. [`sign-board-901`](#source-sign-board-901) _explanatory_
+- תמרור 901 פירושו: אתר עבודה בדרך. [`sign-board-901`](#source-sign-board-901) _explanatory_
+- אם סומן סימון בצבע כתום באתר עבודה, יש לנסוע על פי הסימון הכתום. [`sign-board-901`](#source-sign-board-901) _obligation_
+- תמרור 902 פירושו: קצה אתר עבודה. [`sign-board-902`](#source-sign-board-902) _explanatory_
+- בשאלה רשמית 0416 התשובה הנכונה לפירוש התמרור היא "עבודות בדרך". [`official-question-416`](#source-official-question-416) _exam_pattern_
+
+## מקורות
+
+- <a id="source-official-question-416"></a>`official-question-416` - מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב - סעיף שאלה 0416 [קישור](https://data.gov.il/dataset/tqhe)
+  שאלה 0416: מה פירוש התמרור? תשובה נכונה: עבודות בדרך. קטגוריה: תמרורים
+- <a id="source-sign-board-901"></a>`sign-board-901` - לוח התמרורים - מאגר תמרורים מקומי - סעיף תמרור 901 [קישור](/signs/901.svg)
+  תמרור 901. תמרורים באתר עבודה. אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן. אתר עבודה: אתר עבודה בדרך. סע על פי הסימון בצבע כתום, אם סומן..
+- <a id="source-sign-board-902"></a>`sign-board-902` - לוח התמרורים - מאגר תמרורים מקומי - סעיף תמרור 902 [קישור](/signs/902.svg)
+  תמרור 902. תמרורים באתר עבודה. קצה אתר עבודה. אתר עבודה: קצה אתר עבודה..
+
+
+</article>

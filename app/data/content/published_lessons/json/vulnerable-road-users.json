@@ -1,0 +1,804 @@
+{
+  "version": 1,
+  "lesson_id": "vulnerable-road-users",
+  "title": "משתמשי דרך פגיעים",
+  "subject": "בטיחות ונהיגה מונעת",
+  "subject_id": "safety_defensive_driving",
+  "subtopic_id": "vulnerable_road_users",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:46:30.396Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-34",
+        "message": "supported\nהמקור מצטט בדיוק את אותה ההגדרה, כולל ייעוד הדרך והצבת התמרור בכניסה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-272",
+        "message": "supported\nהמקור מצטט במפורש: \"קרוב ככל האפשר לשפתו הימנית\", וזהה לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-129",
+        "message": "supported\n\nהמקור מצטט במדויק את נוסח הטענה: \"לא ירכב אדם על אופניים על מדרכה או על חלק מהדרך המיועד להולכי רגל בלבד.\""
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-129",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את הטענה: אם הוקצה שביל אופניים וסומן בתמרור מתאים, רוכב אופניים לא ירכב בכל חלק אחר של הדרך אלא בשביל האופניים."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-67",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את הטענה: נהג המתקרב למעבר חצייה חייב לאפשר להולכי רגל החוצים להשלים את החצייה בבטחה, ואם יש צורך בכך יעצור."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-67",
+        "message": "supported\nהמקור מצטט במפורש: אם הולך רגל עומד סמוך למעבר חצייה וניכר שבכוונתו לחצות, הנהג \"יאט את רכבו\" ו\"ייתן לו זכות קדימה\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור אומר במפורש שאם לא הוצב תמרור זכות קדימה או עצור בכיוון הנסיעה, יש לתת זכות קדימה לכלי רכב הבאים מימין."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור מצטט במפורש: \"נוהג רכב... ועומד לפנות שמאלה... יתן זכות קדימה לרכב הבא ממולו והנמצא בצומת או קרוב לצומת\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "official-question-706",
+        "message": "supported\nהמקור מצטט במפורש את שאלת המבחן הרשמית וקובע: \"כן, תמיד\" לגבי חובת רכב 3 לתת זכות קדימה לרוכב האופניים במעגל התנועה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "official-question-725",
+        "message": "supported - המקור אומר במפורש: \"אפשר לרוכב האופניים להמשיך בנסיעה ופנה ימינה מאחוריו\", וזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 10,
+        "source_id": "official-question-782",
+        "message": "supported - המקור מצטט כמעט מילה במילה את הטענה: במהלך פנייה ימינה עלול להיכנס מימין רכב דו־גלגלי."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-272",
+    "official-question-34",
+    "official-question-703",
+    "official-question-705",
+    "official-question-706",
+    "official-question-725",
+    "official-question-782",
+    "official-question-839",
+    "traffic-regs-1-part-1",
+    "traffic-regs-1-part-2",
+    "traffic-regs-1-part-7",
+    "traffic-regs-113",
+    "traffic-regs-122א",
+    "traffic-regs-129",
+    "traffic-regs-39טז-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-67",
+    "traffic-regs-83",
+    "traffic-regs-83א"
+  ],
+  "used_source_ids": [
+    "official-question-34",
+    "official-question-272",
+    "official-question-703",
+    "official-question-705",
+    "official-question-706",
+    "official-question-725",
+    "official-question-782",
+    "traffic-regs-64-part-1",
+    "traffic-regs-67",
+    "traffic-regs-129"
+  ],
+  "official_question_ids": [
+    "34",
+    "272",
+    "703",
+    "705",
+    "706",
+    "725",
+    "782"
+  ],
+  "goal": "להבין מי הם משתמשי הדרך הפגיעים בהקשר של אופניים, הולכי רגל וילדים, ואיך נוהגים לידם בזהירות ובמתן זכות קדימה לפי המצבים הנפוצים במבחן ובדרך.",
+  "plain_explanation": [
+    {
+      "text": "משתמשי דרך פגיעים הם מי שעלולים להיפגע יותר בקלות מרכב, כמו הולכי רגל, ילדים ורוכבי אופניים. לכן הנהג צריך לצפות אותם, להאט ולמנוע מצב של פגיעה.",
+      "source_ids": [
+        "traffic-regs-67",
+        "traffic-regs-129",
+        "official-question-782"
+      ]
+    },
+    {
+      "text": "רוכב אופניים הוא חלק מהתנועה בדרך. במצבי זכות קדימה בצומת ובמעגל תנועה צריך להתייחס אליו כמו אל משתמש דרך שיש לתת לו זכות קדימה לפי הכללים.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-703",
+        "official-question-705",
+        "official-question-706"
+      ]
+    },
+    {
+      "text": "בפנייה ימינה יש סיכון מיוחד: רכב דו-גלגלי או רוכב אופניים עלול להימצא מימין לרכב. לכן לא חותכים את דרכו, אלא מאפשרים לו להמשיך ופונים מאחוריו כשצריך.",
+      "source_ids": [
+        "official-question-725",
+        "official-question-782"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "רוכב אופניים לא ירכב על מדרכה או על חלק מהדרך המיועד להולכי רגל בלבד; מותר רק להוביל אופניים על המדרכה אם אין בכך הפרעה להולכי רגל.",
+      "source_ids": [
+        "traffic-regs-129"
+      ]
+    },
+    {
+      "text": "אם יש שביל אופניים מסומן, רוכב האופניים חייב לרכוב בו ולא בחלק אחר של הדרך.",
+      "source_ids": [
+        "traffic-regs-129"
+      ]
+    },
+    {
+      "text": "בדרך שאינה עירונית, כאשר השול פנוי ומיוצב באספלט, רוכב אופניים ירכב בשול קרוב ככל הניתן לשפתו הימנית.",
+      "source_ids": [
+        "traffic-regs-129",
+        "official-question-272"
+      ]
+    },
+    {
+      "text": "נהג המתקרב למעבר חצייה חייב לאפשר להולכי רגל להשלים חצייה בבטחה, ובמידת הצורך לעצור.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    {
+      "text": "אם הולך רגל עומד סמוך למעבר חצייה וניכר שהוא מתכוון לחצות, יש להאט ולתת לו זכות קדימה.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    {
+      "text": "כשפונים ימינה ליד רוכב אופניים, מאפשרים לו להמשיך בנסיעה ופונים ימינה מאחוריו.",
+      "source_ids": [
+        "official-question-725"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "סרוק מוקדם את ימין הדרך, המדרכה, מעבר החצייה ושולי הכביש כדי לזהות הולכי רגל, ילדים ורוכבי אופניים.",
+      "source_ids": [
+        "traffic-regs-67",
+        "traffic-regs-129",
+        "official-question-782"
+      ]
+    },
+    {
+      "text": "אם אתה מתקרב למעבר חצייה, האט; אם הולכי רגל חוצים או עומדים לחצות, תן להם להשלים את החצייה בבטחה ובמידת הצורך עצור.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    {
+      "text": "אם אתה מתקרב לצומת בלי תמרור זכות קדימה או עצור, תן זכות קדימה לרכב הבא מימין; אם אתה פונה שמאלה, תן זכות קדימה לרכב הבא ממול.",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ]
+    },
+    {
+      "text": "התייחס לרוכב אופניים בצומת ובמעגל תנועה לפי כללי זכות הקדימה, ואל תניח שהוא \"פחות חשוב\" מרכב מנועי.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-706"
+      ]
+    },
+    {
+      "text": "לפני פנייה ימינה, בדוק אם רוכב אופניים או רכב דו-גלגלי נמצא מימינך או עלול להיכנס מימין במהלך הפנייה.",
+      "source_ids": [
+        "official-question-782"
+      ]
+    },
+    {
+      "text": "אם רוכב אופניים ממשיך ישר מימינך בזמן שאתה פונה ימינה, אפשר לו להמשיך ופנה מאחוריו.",
+      "source_ids": [
+        "official-question-725"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מתקרב לצומת ומתכוון לפנות ימינה. מימינך נוסע רוכב אופניים ישר. הפעולה הנכונה היא לא לחתוך לפניו, אלא לאפשר לו להמשיך בנסיעה ולפנות ימינה מאחוריו.",
+    "source_ids": [
+      "official-question-725",
+      "official-question-782"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שרכב מנועי תמיד קודם לרוכב אופניים, או שבפנייה ימינה אפשר \"להספיק לפניו\". במבחן ובדרך זה מסוכן: רוכב אופניים או רכב דו-גלגלי עלול להיות מימין לך, ולעיתים אתה חייב לתת לו זכות קדימה.",
+    "source_ids": [
+      "official-question-706",
+      "official-question-725",
+      "official-question-782",
+      "traffic-regs-64-part-1"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "רחוב משולב הוא דרך המיועדת למשחקי ילדים, להולכי רגל ולרכב, שבכניסה אליה הוצב תמרור המורה על \"רחוב משולב\".",
+      "type": "legal",
+      "source_ids": [
+        "official-question-34"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רוכב אופניים ינהג קרוב ככל האפשר לשפתו הימנית.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-272"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לא ירכב אדם על אופניים על מדרכה או על חלק מהדרך המיועד להולכי רגל בלבד.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-129"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם הוקצה שביל אופניים וסומן בתמרור מתאים, רוכב אופניים לא ירכב בכל חלק אחר של הדרך אלא בשביל האופניים.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-129"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במעבר חצייה, נהג המתקרב והולכי רגל חוצים בו חייב לאפשר להם להשלים את החצייה בבטחה, ואם יש צורך בכך יעצור.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-67"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם הולך רגל עומד על המדרכה סמוך למעבר חצייה וניכר שבכוונתו לחצות, הנהג חייב להאט ולתת לו זכות קדימה.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-67"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בצומת ללא תמרור זכות קדימה או עצור, נותנים זכות קדימה לרכב הבא מימין.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נהג הפונה שמאלה בצומת חייב לתת זכות קדימה לרכב הבא ממולו והנמצא בצומת או קרוב לצומת.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במעגל תנועה, לפי שאלת המבחן הרשמית, רכב 3 חייב לתת זכות קדימה לרוכב האופניים תמיד.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-706"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כשפונים ימינה בצומת ורוכב אופניים ממשיך בנסיעה, יש לאפשר לו להמשיך ולפנות ימינה מאחוריו.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-725"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במהלך פנייה ימינה עלול להיכנס מימין רכב דו-גלגלי.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-782"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interaction",
+    "scenario": "צומת עירוני פשוט עם רכב פרטי המתקרב לפנייה ימינה, רוכב אופניים מימין שממשיך ישר, ומעבר חצייה עם הולך רגל סמוך למדרכה.",
+    "task": "הלומד לוחץ לפי סדר על אזורי הסיכון ועל הפעולה הנכונה: 1. רוכב האופניים מימין, 2. הולך הרגל ליד מעבר החצייה, 3. בחירה במסלול פנייה מאחורי האופניים.",
+    "objects": [
+      {
+        "id": "car",
+        "kind": "vehicle",
+        "position": {
+          "x": 220,
+          "y": 220
+        },
+        "direction": "east"
+      },
+      {
+        "id": "bicycle",
+        "kind": "cyclist",
+        "position": {
+          "x": 300,
+          "y": 190
+        },
+        "direction": "north"
+      },
+      {
+        "id": "crosswalk",
+        "kind": "crosswalk",
+        "position": {
+          "x": 340,
+          "y": 140
+        }
+      },
+      {
+        "id": "pedestrian",
+        "kind": "pedestrian",
+        "position": {
+          "x": 360,
+          "y": 120
+        },
+        "direction": "toward_crosswalk"
+      },
+      {
+        "id": "right_turn_path_wrong",
+        "kind": "path",
+        "position": {
+          "x": 280,
+          "y": 200
+        },
+        "style": "red_dashed"
+      },
+      {
+        "id": "right_turn_path_correct",
+        "kind": "path",
+        "position": {
+          "x": 250,
+          "y": 240
+        },
+        "style": "green_solid"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "highlight",
+        "target": "bicycle"
+      },
+      {
+        "step": 2,
+        "action": "highlight",
+        "target": "pedestrian"
+      },
+      {
+        "step": 3,
+        "action": "show_choice",
+        "target": "right_turn_path_wrong"
+      },
+      {
+        "step": 4,
+        "action": "show_choice",
+        "target": "right_turn_path_correct"
+      },
+      {
+        "step": 5,
+        "action": "move",
+        "target": "car",
+        "path_ref": "right_turn_path_correct"
+      }
+    ],
+    "visual_family": "speed_risk"
+  },
+  "official_questions": [
+    {
+      "id": "34",
+      "official_id": "0034",
+      "category": "חוקי התנועה",
+      "question": "הגדר \"רחוב משולב\":",
+      "answers": [
+        "רחוב ראשי שבו משתלבים כלי רכב מרחובות צדדיים.",
+        "דרך המיועדת למשחקי ילדים, להולכי רגל ולרכב, שבכניסה אליה הוצב תמרור המורה על \"רחוב משולב\".",
+        "שביל המיועד למשחקי ילדים, שהכניסה אליו מותרת להולכי רגל ולרכב דו-גלגלי בלבד.",
+        "כביש שבו התנועה מאפשרת השתלבות כלי רכב מסוגים שונים."
+      ],
+      "correct_answer": "דרך המיועדת למשחקי ילדים, להולכי רגל ולרכב, שבכניסה אליה הוצב תמרור המורה על \"רחוב משולב\".",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ילדים",
+        "הולכי רגל",
+        "תמרור",
+        "ילד",
+        "שול",
+        "\"רחוב",
+        "התנועה",
+        "ולרכב",
+        "כלי",
+        "להולכי",
+        "למשחקי",
+        "משולב\""
+      ]
+    },
+    {
+      "id": "272",
+      "official_id": "0272",
+      "category": "חוקי התנועה",
+      "question": "באיזה חלק של הכביש ינהג רוכב אופניים?",
+      "answers": [
+        "קרוב ככל האפשר לשפתו הימנית.",
+        "במקום שבו נוסע כל רכב אחר.",
+        "קרוב ככל האפשר לשפתו השמאלית כאשר פניו אל מול התנועה.",
+        "בשום חלק. הרכיבה על אופניים אינה מותרת בכביש כלל."
+      ],
+      "correct_answer": "קרוב ככל האפשר לשפתו הימנית.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "אופניים",
+        "רוכב אופניים",
+        "האפשר",
+        "התנועה",
+        "חלק",
+        "ככל",
+        "לשפתו",
+        "קרוב",
+        "אחר",
+        "אינה",
+        "באיזה",
+        "בכביש"
+      ]
+    },
+    {
+      "id": "703",
+      "official_id": "0703",
+      "category": "חוקי התנועה",
+      "question": "אתה נוהג ברכב 3. מהו סדר כניסת כלי הרכב לצומת, על פי כללי מתן זכות הקדימה?",
+      "answers": [
+        "הרכב הפרטי האדום ייכנס ראשון (1) ואחריו האופניים (2).",
+        "רוכב האופניים ייכנס ראשון (2) ואחריו הרכב הפרטי האדום (1).",
+        "רוכב האופניים ייכנס ראשון (2) ואחריו הרכב שאתה נוהג בו (3).",
+        "הרכב שאתה נוהג בו ייכנס ראשון (3) ואחריו הרכב הפרטי האדום (1)."
+      ],
+      "correct_answer": "רוכב האופניים ייכנס ראשון (2) ואחריו הרכב הפרטי האדום (1).",
+      "correct_answer_index": 1,
+      "image": "/questions/3703.jpg",
+      "image_id": "3703",
+      "keywords": [
+        "אופניים",
+        "הרכב",
+        "ואחריו",
+        "ייכנס",
+        "ראשון",
+        "האדום",
+        "האופניים",
+        "הפרטי",
+        "צומת",
+        "רוכב",
+        "שאתה",
+        "אתה"
+      ]
+    },
+    {
+      "id": "705",
+      "official_id": "0705",
+      "category": "חוקי התנועה",
+      "question": "אני נוהג ברכב 3. מהו סדר הכניסה לצומת שאליו אני מתקרב, על פי כללי מתן זכות הקדימה (הרכב האדום אינו רכב ביטחון)?",
+      "answers": [
+        "הרכב האדום (2), הרכב שאני נוהג בו (3), רוכב האופניים (1).",
+        "רוכב האופניים (1), הרכב האדום (2), הרכב שאני נוהג בו (3).",
+        "הרכב שאני נוהג בו (3), הרכב האדום (2), רוכב האופניים (1).",
+        "הרכב שאני נוהג בו (3), רוכב האופניים (1), הרכב האדום (2)."
+      ],
+      "correct_answer": "הרכב שאני נוהג בו (3), הרכב האדום (2), רוכב האופניים (1).",
+      "correct_answer_index": 2,
+      "image": "/questions/3705.jpg",
+      "image_id": "3705",
+      "keywords": [
+        "אופניים",
+        "הרכב",
+        "האדום",
+        "האופניים",
+        "רוכב",
+        "שאני",
+        "כניסה לצומת",
+        "צומת",
+        "רכב ביטחון",
+        "אני",
+        "אינו",
+        "ביטחון"
+      ]
+    },
+    {
+      "id": "706",
+      "official_id": "0706",
+      "category": "חוקי התנועה",
+      "question": "האם אתה (רכב 3) חייב לתת זכות קדימה לרוכב האופניים (2) במעגל התנועה?",
+      "answers": [
+        "לא, כי רוכב האופניים ייתן תמיד זכות קדימה לרכב אחר.",
+        "כן, תמיד.",
+        "לא. על רוכב אופניים לא חלים כללי זכות קדימה במעגל תנועה.",
+        "לא חייב - תלוי ברצון הטוב שלך."
+      ],
+      "correct_answer": "כן, תמיד.",
+      "correct_answer_index": 1,
+      "image": "/questions/3706.jpg",
+      "image_id": "3706",
+      "keywords": [
+        "זכות קדימה",
+        "אופניים",
+        "זכות",
+        "קדימה",
+        "רוכב אופניים",
+        "במעגל",
+        "האופניים",
+        "התנועה",
+        "רוכב",
+        "תמיד",
+        "אחר",
+        "אתה"
+      ]
+    },
+    {
+      "id": "725",
+      "official_id": "0725",
+      "category": "חוקי התנועה",
+      "question": "כיצד תנהג (רכב 3) כשאתה פונה ימינה בצומת שלפניך?",
+      "answers": [
+        "עקוף את רוכב האופניים (1) בזריזות ובזהירות. הוא ימתין.",
+        "צפור בחזקה לרוכב האופניים (1) כדי שיאפשר לך להשלים את הפנייה ימינה.",
+        "היכנס (3) למרכז הצומת, ובכך תמנע פגיעה באופניים (1) מצד הרכב הכחול (2).",
+        "אפשר לרוכב האופניים (1) להמשיך בנסיעה ופנה ימינה מאחוריו."
+      ],
+      "correct_answer": "אפשר לרוכב האופניים (1) להמשיך בנסיעה ופנה ימינה מאחוריו.",
+      "correct_answer_index": 3,
+      "image": "/questions/3725.jpg",
+      "image_id": "3725",
+      "keywords": [
+        "אופניים",
+        "ימינה",
+        "צומת",
+        "האופניים",
+        "נסיעה",
+        "פנייה",
+        "לרוכב",
+        "אפשר",
+        "באופניים",
+        "בזריזות",
+        "בחזקה",
+        "בנסיעה"
+      ]
+    },
+    {
+      "id": "782",
+      "official_id": "0782",
+      "category": "בטיחות",
+      "question": "מהי הסכנה הצפויה לנוהג ברכב הפונה ימינה, במהלך ביצוע הפנייה?",
+      "answers": [
+        "אין כל בעיה, כי הולכי רגל ונוהגים ברכב דו-גלגלי לא ייכנסו מימין לרכב הפונה ימינה עקב מרווח גדול.",
+        "אין כל סכנה, כי כל משתמשי הדרך מכירים את החוק ויודעים כי אין להימצא מצדו הימני של רכב הפונה ימינה.",
+        "במהלך הפנייה עלול להיכנס מימינו רכב דו-גלגלי.",
+        "לא תיתכן סכנה במהלך הפנייה, מכיוון שהחוק מתיר פניית רכב דו-גלגלי ורכב אחר בו בזמן."
+      ],
+      "correct_answer": "במהלך הפנייה עלול להיכנס מימינו רכב דו-גלגלי.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ימינה",
+        "פנייה",
+        "הולכי רגל",
+        "במהלך",
+        "דו-גלגלי",
+        "הפונה",
+        "הפנייה",
+        "ימין",
+        "סכנה",
+        "אחר",
+        "בזמן",
+        "בטיחות"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-34",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0034",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0034: הגדר \"רחוב משולב\": תשובה נכונה: דרך המיועדת למשחקי ילדים, להולכי רגל ולרכב, שבכניסה אליה הוצב תמרור המורה על \"רחוב משולב\". קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-272",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0272",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0272: באיזה חלק של הכביש ינהג רוכב אופניים? תשובה נכונה: קרוב ככל האפשר לשפתו הימנית. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-703",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0703",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0703: אתה נוהג ברכב 3. מהו סדר כניסת כלי הרכב לצומת, על פי כללי מתן זכות הקדימה? תשובה נכונה: רוכב האופניים ייכנס ראשון (2) ואחריו הרכב הפרטי האדום (1). קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-705",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0705",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0705: אני נוהג ברכב 3. מהו סדר הכניסה לצומת שאליו אני מתקרב, על פי כללי מתן זכות הקדימה (הרכב האדום אינו רכב ביטחון)? תשובה נכונה: הרכב שאני נוהג בו (3), הרכב האדום (2), רוכב האופניים (1). קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-706",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0706",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0706: האם אתה (רכב 3) חייב לתת זכות קדימה לרוכב האופניים (2) במעגל התנועה? תשובה נכונה: כן, תמיד. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-725",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0725",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0725: כיצד תנהג (רכב 3) כשאתה פונה ימינה בצומת שלפניך? תשובה נכונה: אפשר לרוכב האופניים (1) להמשיך בנסיעה ופנה ימינה מאחוריו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-782",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0782",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0782: מהי הסכנה הצפויה לנוהג ברכב הפונה ימינה, במהלך ביצוע הפנייה? תשובה נכונה: במהלך הפנייה עלול להיכנס מימינו רכב דו-גלגלי. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "traffic-regs-64-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "64",
+      "section_title": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#64",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11] - (א) לא הוצב תמרור המורה על מתן זכות קדימה בצומת או על עצירה לפני הצומת בכיוון הנסיעה של נוהג הרכב, יחולו הוראות אלה: (1) נתקרבו לצומת כמה כלי רכב מצדדים שונים, יתן נוהג רכב את זכות הקדימה לכלי רכב הבאים מימין; (2) נוהג רכב המתקרב לצומת או הנמצא בצומת ועומד לפנות שמאלה א ..."
+    },
+    {
+      "source_id": "traffic-regs-67",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "67",
+      "section_title": "הולכי רגל במעבר חציה [תיקון: תש״ל-3, תשע״ה-2]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#67",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הולכי רגל במעבר חציה [תיקון: תש״ל-3, תשע״ה-2] - (א) נוהג רכב המתקרב למעבר חציה, והולכי רגל חוצים במעבר, יאפשר להם להשלים את החציה בבטחה ואם יש צורך בכך יעצור את רכבו לשם כך. (א1) נוהג רכב המתקרב למעבר חצייה, יאט את רכבו אם הולך רגל עומד על המדרכה בסמוך למעבר החצייה ואם ניכר שבכוונתו של הולך הרגל לחצות את הכביש, ייתן לו זכות קדימה. (א2) התקרב נוהג רכב למעבר חצייה ובנתיב אחר האט רכב לפני מעבר החצייה, יא ..."
+    },
+    {
+      "source_id": "traffic-regs-129",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "129",
+      "section_title": "רכיבה על אופניים במקומות מסויימים [תיקון: תש״ל-3, תשס״ח-4, תשע״ד-12, תשע״ה, תשע״ו-3, תשע״ו-7]",
+      "chapter": "פרק שלישי: הולכי רגל, אופנוע, גלגינוע, אופניים ובעלי-חיים",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#129",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכיבה על אופניים במקומות מסויימים [תיקון: תש״ל-3, תשס״ח-4, תשע״ד-12, תשע״ה, תשע״ו-3, תשע״ו-7] - (א) לא ירכב אדם על אופניים על מדרכה או על חלק מהדרך המיועד להולכי רגל בלבד; אולם מותר להולך רגל להוביל אופניים על המדרכה אם אין בכך הפרעה להולכי רגל. (ב) הוקצה בדרך שביל אופניים וסומן בתמרור מתאים לא ירכב רוכב אופניים בכל חלק אחר של הדרך אלא בשביל האופניים. (ג) לא ירכב אדם על אופניים במנהרה. (ד) (נמחקה). (ה ..."
+    }
+  ],
+  "visual_family": "speed_risk"
+}

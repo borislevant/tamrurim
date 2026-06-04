@@ -1,0 +1,366 @@
+{
+  "lesson_id": "vulnerable-road-users",
+  "title": "משתמשי דרך פגיעים",
+  "subject": "בטיחות ונהיגה מונעת",
+  "generated_at": "2026-06-01T14:46:30.396Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-272",
+    "official-question-34",
+    "official-question-703",
+    "official-question-705",
+    "official-question-706",
+    "official-question-725",
+    "official-question-782",
+    "official-question-839",
+    "traffic-regs-1-part-1",
+    "traffic-regs-1-part-2",
+    "traffic-regs-1-part-7",
+    "traffic-regs-113",
+    "traffic-regs-122א",
+    "traffic-regs-129",
+    "traffic-regs-39טז-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-67",
+    "traffic-regs-83",
+    "traffic-regs-83א"
+  ],
+  "official_question_ids": [
+    "34",
+    "272",
+    "703",
+    "705",
+    "706",
+    "725",
+    "782",
+    "839",
+    "879",
+    "892",
+    "898",
+    "907",
+    "921",
+    "954",
+    "977",
+    "1183",
+    "1399"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מי הם משתמשי הדרך הפגיעים בהקשר של אופניים, הולכי רגל וילדים, ואיך נוהגים לידם בזהירות ובמתן זכות קדימה לפי המצבים הנפוצים במבחן ובדרך.",
+    "plain_explanation": [
+      {
+        "text": "משתמשי דרך פגיעים הם מי שעלולים להיפגע יותר בקלות מרכב, כמו הולכי רגל, ילדים ורוכבי אופניים. לכן הנהג צריך לצפות אותם, להאט ולמנוע מצב של פגיעה.",
+        "source_ids": [
+          "traffic-regs-67",
+          "traffic-regs-129",
+          "official-question-782"
+        ]
+      },
+      {
+        "text": "רוכב אופניים הוא חלק מהתנועה בדרך. במצבי זכות קדימה בצומת ובמעגל תנועה צריך להתייחס אליו כמו אל משתמש דרך שיש לתת לו זכות קדימה לפי הכללים.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-703",
+          "official-question-705",
+          "official-question-706"
+        ]
+      },
+      {
+        "text": "בפנייה ימינה יש סיכון מיוחד: רכב דו-גלגלי או רוכב אופניים עלול להימצא מימין לרכב. לכן לא חותכים את דרכו, אלא מאפשרים לו להמשיך ופונים מאחוריו כשצריך.",
+        "source_ids": [
+          "official-question-725",
+          "official-question-782"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "רוכב אופניים לא ירכב על מדרכה או על חלק מהדרך המיועד להולכי רגל בלבד; מותר רק להוביל אופניים על המדרכה אם אין בכך הפרעה להולכי רגל.",
+        "source_ids": [
+          "traffic-regs-129"
+        ]
+      },
+      {
+        "text": "אם יש שביל אופניים מסומן, רוכב האופניים חייב לרכוב בו ולא בחלק אחר של הדרך.",
+        "source_ids": [
+          "traffic-regs-129"
+        ]
+      },
+      {
+        "text": "בדרך שאינה עירונית, כאשר השול פנוי ומיוצב באספלט, רוכב אופניים ירכב בשול קרוב ככל הניתן לשפתו הימנית.",
+        "source_ids": [
+          "traffic-regs-129",
+          "official-question-272"
+        ]
+      },
+      {
+        "text": "נהג המתקרב למעבר חצייה חייב לאפשר להולכי רגל להשלים חצייה בבטחה, ובמידת הצורך לעצור.",
+        "source_ids": [
+          "traffic-regs-67"
+        ]
+      },
+      {
+        "text": "אם הולך רגל עומד סמוך למעבר חצייה וניכר שהוא מתכוון לחצות, יש להאט ולתת לו זכות קדימה.",
+        "source_ids": [
+          "traffic-regs-67"
+        ]
+      },
+      {
+        "text": "כשפונים ימינה ליד רוכב אופניים, מאפשרים לו להמשיך בנסיעה ופונים ימינה מאחוריו.",
+        "source_ids": [
+          "official-question-725"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "סרוק מוקדם את ימין הדרך, המדרכה, מעבר החצייה ושולי הכביש כדי לזהות הולכי רגל, ילדים ורוכבי אופניים.",
+        "source_ids": [
+          "traffic-regs-67",
+          "traffic-regs-129",
+          "official-question-782"
+        ]
+      },
+      {
+        "text": "אם אתה מתקרב למעבר חצייה, האט; אם הולכי רגל חוצים או עומדים לחצות, תן להם להשלים את החצייה בבטחה ובמידת הצורך עצור.",
+        "source_ids": [
+          "traffic-regs-67"
+        ]
+      },
+      {
+        "text": "אם אתה מתקרב לצומת בלי תמרור זכות קדימה או עצור, תן זכות קדימה לרכב הבא מימין; אם אתה פונה שמאלה, תן זכות קדימה לרכב הבא ממול.",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "התייחס לרוכב אופניים בצומת ובמעגל תנועה לפי כללי זכות הקדימה, ואל תניח שהוא \"פחות חשוב\" מרכב מנועי.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-706"
+        ]
+      },
+      {
+        "text": "לפני פנייה ימינה, בדוק אם רוכב אופניים או רכב דו-גלגלי נמצא מימינך או עלול להיכנס מימין במהלך הפנייה.",
+        "source_ids": [
+          "official-question-782"
+        ]
+      },
+      {
+        "text": "אם רוכב אופניים ממשיך ישר מימינך בזמן שאתה פונה ימינה, אפשר לו להמשיך ופנה מאחוריו.",
+        "source_ids": [
+          "official-question-725"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לצומת ומתכוון לפנות ימינה. מימינך נוסע רוכב אופניים ישר. הפעולה הנכונה היא לא לחתוך לפניו, אלא לאפשר לו להמשיך בנסיעה ולפנות ימינה מאחוריו.",
+      "source_ids": [
+        "official-question-725",
+        "official-question-782"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שרכב מנועי תמיד קודם לרוכב אופניים, או שבפנייה ימינה אפשר \"להספיק לפניו\". במבחן ובדרך זה מסוכן: רוכב אופניים או רכב דו-גלגלי עלול להיות מימין לך, ולעיתים אתה חייב לתת לו זכות קדימה.",
+      "source_ids": [
+        "official-question-706",
+        "official-question-725",
+        "official-question-782",
+        "traffic-regs-64-part-1"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "34",
+      "272",
+      "703",
+      "705",
+      "706",
+      "725",
+      "782"
+    ],
+    "claims": [
+      {
+        "text": "רחוב משולב הוא דרך המיועדת למשחקי ילדים, להולכי רגל ולרכב, שבכניסה אליה הוצב תמרור המורה על \"רחוב משולב\".",
+        "type": "legal",
+        "source_ids": [
+          "official-question-34"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רוכב אופניים ינהג קרוב ככל האפשר לשפתו הימנית.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-272"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא ירכב אדם על אופניים על מדרכה או על חלק מהדרך המיועד להולכי רגל בלבד.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-129"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם הוקצה שביל אופניים וסומן בתמרור מתאים, רוכב אופניים לא ירכב בכל חלק אחר של הדרך אלא בשביל האופניים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-129"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במעבר חצייה, נהג המתקרב והולכי רגל חוצים בו חייב לאפשר להם להשלים את החצייה בבטחה, ואם יש צורך בכך יעצור.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-67"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם הולך רגל עומד על המדרכה סמוך למעבר חצייה וניכר שבכוונתו לחצות, הנהג חייב להאט ולתת לו זכות קדימה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-67"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בצומת ללא תמרור זכות קדימה או עצור, נותנים זכות קדימה לרכב הבא מימין.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נהג הפונה שמאלה בצומת חייב לתת זכות קדימה לרכב הבא ממולו והנמצא בצומת או קרוב לצומת.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במעגל תנועה, לפי שאלת המבחן הרשמית, רכב 3 חייב לתת זכות קדימה לרוכב האופניים תמיד.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-706"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כשפונים ימינה בצומת ורוכב אופניים ממשיך בנסיעה, יש לאפשר לו להמשיך ולפנות ימינה מאחוריו.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-725"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במהלך פנייה ימינה עלול להיכנס מימין רכב דו-גלגלי.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-782"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interaction",
+      "scenario": "צומת עירוני פשוט עם רכב פרטי המתקרב לפנייה ימינה, רוכב אופניים מימין שממשיך ישר, ומעבר חצייה עם הולך רגל סמוך למדרכה.",
+      "task": "הלומד לוחץ לפי סדר על אזורי הסיכון ועל הפעולה הנכונה: 1. רוכב האופניים מימין, 2. הולך הרגל ליד מעבר החצייה, 3. בחירה במסלול פנייה מאחורי האופניים.",
+      "objects": [
+        {
+          "id": "car",
+          "kind": "vehicle",
+          "position": {
+            "x": 220,
+            "y": 220
+          },
+          "direction": "east"
+        },
+        {
+          "id": "bicycle",
+          "kind": "cyclist",
+          "position": {
+            "x": 300,
+            "y": 190
+          },
+          "direction": "north"
+        },
+        {
+          "id": "crosswalk",
+          "kind": "crosswalk",
+          "position": {
+            "x": 340,
+            "y": 140
+          }
+        },
+        {
+          "id": "pedestrian",
+          "kind": "pedestrian",
+          "position": {
+            "x": 360,
+            "y": 120
+          },
+          "direction": "toward_crosswalk"
+        },
+        {
+          "id": "right_turn_path_wrong",
+          "kind": "path",
+          "position": {
+            "x": 280,
+            "y": 200
+          },
+          "style": "red_dashed"
+        },
+        {
+          "id": "right_turn_path_correct",
+          "kind": "path",
+          "position": {
+            "x": 250,
+            "y": 240
+          },
+          "style": "green_solid"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "bicycle"
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "pedestrian"
+        },
+        {
+          "step": 3,
+          "action": "show_choice",
+          "target": "right_turn_path_wrong"
+        },
+        {
+          "step": 4,
+          "action": "show_choice",
+          "target": "right_turn_path_correct"
+        },
+        {
+          "step": 5,
+          "action": "move",
+          "target": "car",
+          "path_ref": "right_turn_path_correct"
+        }
+      ]
+    }
+  }
+}

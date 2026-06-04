@@ -1,0 +1,867 @@
+{
+  "version": 1,
+  "lesson_id": "vehicle-safety-systems",
+  "title": "מערכות בטיחות ברכב",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "subject_id": "vehicle_safe_operation",
+  "subtopic_id": "maintenance_test_and_vehicle_condition",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:51:44.024Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-1002",
+        "message": "supported\nהמקור מציין במפורש שתפקידה של מערכת ESP הוא \"לצמצם את סכנת ההחלקה של הרכב\", בדיוק כפי שנאמר בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-1004",
+        "message": "supported\nהמקור מציין במפורש שמערכת ESP היא המערכת שעוזרת לייצב את הרכב בזמן החלקה ובסכנת התהפכות."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-324-part-2",
+        "message": "supported\n\nהמקור מגדיר במפורש ש״מערכת בקרת יציבות״ היא מערכת אלקטרונית המשפרת את יציבות הרכב כשהוא בתנועה, לרבות באמצעות התערבות בבלמים ובמנוע."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-1011",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה שה־SRS היא מערכת למיתון הפגיעות בנוסעי הרכב על ידי ניפוח כריות בזמן התנגשות."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-1009",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את הטענה: אי חגירת חגורות בטיחות עלולה לגרום לכריות האוויר לסכן את הנוסעים בעת התנפחותן."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-1691",
+        "message": "supported\nהמקור מצטט במפורש את אותו ניסוח בדיוק: חגירת חגורת בטיחות כנדרש מצמצמת את הפגיעה בחוגר בעת תאונה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-696",
+        "message": "supported\nהמקור מציין במפורש שאביזרים המקטינים את חומרת הפגיעה הם חגורות בטיחות, משענות ראש וכריות אוויר — אותם אביזרים שבטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-1082",
+        "message": "supported\nהמקור מציין במפורש שהתשובה הנכונה היא \"חגורות בטיחות, כריות אוויר ומשענות ראש\", בדיוק כפי שבטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-1012",
+        "message": "supported\nהמקור מציין במפורש כי \"הטיית גב המושב לאחור במידה מוגזמת\" היא מה שעלול לפגוע ביעילותן ובתפקודן של חגורות הבטיחות."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-364א-part-2",
+        "message": "supported\nהמקור מצטט במפורש: \"חגורות הבטיחות תהיינה, בכל עת, במצב תקין וראוי לשימוש\", וזהה לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "traffic-regs-330ב-part-1",
+        "message": "supported\n\nהמקור אומר במפורש שלא יירשם רכב שמועד עלייתו לכביש הוא מ־1 בינואר 2010 אלא אם הותקנה בו מערכת בקרת יציבות, ומוסיף במפורש שיש חריגים בתקנת משנה (ב), כפי שנאמר בתביעה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 10,
+        "source_id": "traffic-regs-83א",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: אסור להסיע ילד במושב בטיחות או במושב מגביה מול כרית אוויר, אלא אם כן מנגנון ההפעלה נותק."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-1002",
+    "official-question-1004",
+    "official-question-1009",
+    "official-question-1011",
+    "official-question-1012",
+    "official-question-1082",
+    "official-question-1691",
+    "official-question-696",
+    "traffic-regs-23-",
+    "traffic-regs-282-part-7",
+    "traffic-regs-31-",
+    "traffic-regs-324-part-2",
+    "traffic-regs-330ב-part-1",
+    "traffic-regs-330ב-part-2",
+    "traffic-regs-364א-part-1",
+    "traffic-regs-364א-part-2",
+    "traffic-regs-4-part-3",
+    "traffic-regs-584א",
+    "traffic-regs-83א",
+    "traffic-regs-83ג-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-696",
+    "official-question-1002",
+    "official-question-1004",
+    "official-question-1009",
+    "official-question-1011",
+    "official-question-1012",
+    "official-question-1082",
+    "official-question-1691",
+    "traffic-regs-83א",
+    "traffic-regs-282-part-7",
+    "traffic-regs-324-part-2",
+    "traffic-regs-330ב-part-1",
+    "traffic-regs-330ב-part-2",
+    "traffic-regs-364א-part-2"
+  ],
+  "official_question_ids": [
+    "696",
+    "1002",
+    "1004",
+    "1009",
+    "1011",
+    "1012",
+    "1082",
+    "1691"
+  ],
+  "goal": "להכיר את מערכות הבטיחות העיקריות ברכב ולדעת איך הן מפחיתות פגיעה או מסייעות ליציבות, ומה חשוב לעשות כדי שלא לפגוע ביעילותן.",
+  "plain_explanation": [
+    {
+      "text": "מערכת בקרת יציבות (ESP) נועדה לשפר את יציבות הרכב בזמן תנועה ולצמצם את סכנת ההחלקה.",
+      "source_ids": [
+        "official-question-1002",
+        "official-question-1004",
+        "traffic-regs-324-part-2"
+      ]
+    },
+    {
+      "text": "כריות אוויר (SRS) הן מערכת שממתנת את הפגיעה בנוסעי הרכב על ידי ניפוח כריות בזמן התנגשות.",
+      "source_ids": [
+        "official-question-1011"
+      ]
+    },
+    {
+      "text": "חגורות בטיחות, כריות אוויר ומשענות ראש הם אביזרים שמקטינים או ממתנים את חומרת הפגיעה בתאונת דרכים.",
+      "source_ids": [
+        "official-question-696",
+        "official-question-1082",
+        "official-question-1691",
+        "traffic-regs-282-part-7"
+      ]
+    },
+    {
+      "text": "מערכות הבטיחות פועלות טוב יותר כשהנוסעים חגורים נכון ויושבים בתנוחה מתאימה; למשל, הטיית גב המושב לאחור במידה מוגזמת עלולה לפגוע ביעילות חגורת הבטיחות.",
+      "source_ids": [
+        "official-question-1012",
+        "official-question-1009"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "חגירת חגורת בטיחות כנדרש מצמצמת את הפגיעה בחוגר בעת תאונה.",
+      "source_ids": [
+        "official-question-1691"
+      ]
+    },
+    {
+      "text": "אי חגירת חגורת בטיחות עלולה לגרום לכריות האוויר לסכן את הנוסעים בעת התנפחותן.",
+      "source_ids": [
+        "official-question-1009"
+      ]
+    },
+    {
+      "text": "חגורות הבטיחות ברכב צריכות להיות בכל עת במצב תקין וראוי לשימוש.",
+      "source_ids": [
+        "traffic-regs-364א-part-2"
+      ]
+    },
+    {
+      "text": "ברכב שמועד עלייתו לכביש הוא מ-1 בינואר 2010, לא יירשם הרכב אלא אם הותקנה בו מערכת בקרת יציבות, בכפוף לחריגים שבתקנה.",
+      "source_ids": [
+        "traffic-regs-330ב-part-1",
+        "traffic-regs-330ב-part-2"
+      ]
+    },
+    {
+      "text": "ילד לא יוסע במושב בטיחות או במושב מגביה במקום שיש מולו כרית אוויר, אלא אם נותק המנגנון להפעלתה.",
+      "source_ids": [
+        "traffic-regs-83א"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "לפני נסיעה, ודא שכל הנוסעים חגורים בחגורות בטיחות.",
+      "source_ids": [
+        "official-question-1691",
+        "official-question-1009"
+      ]
+    },
+    {
+      "text": "כוון את גב המושב כך שלא יהיה מוטה לאחור במידה מוגזמת.",
+      "source_ids": [
+        "official-question-1012"
+      ]
+    },
+    {
+      "text": "אם יש ילד במושב בטיחות או במושב מגביה מול כרית אוויר, ודא שמנגנון כרית האוויר מנותק.",
+      "source_ids": [
+        "traffic-regs-83א"
+      ]
+    },
+    {
+      "text": "הבן ש-ESP מסייע לייצב את הרכב ולהפחית סכנת החלקה, במיוחד במצבי אובדן יציבות.",
+      "source_ids": [
+        "official-question-1002",
+        "official-question-1004",
+        "traffic-regs-324-part-2"
+      ]
+    },
+    {
+      "text": "זכור שכריות אוויר אינן תחליף לחגורות בטיחות אלא אמצעי שממתן פגיעה בזמן התנגשות.",
+      "source_ids": [
+        "official-question-1011",
+        "official-question-1009"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג יוצא לנסיעה, חוגר חגורה, מוודא שגם הנוסעים חגורים, מסדר את גב המושב בזווית תקינה, ויודע שאם הרכב יתחיל להחליק מערכת ESP נועדה לסייע לייצובו. אם יש ילד במושב בטיחות מול כרית אוויר, עליו לוודא שהכרית מנותקת.",
+    "source_ids": [
+      "official-question-1691",
+      "official-question-1012",
+      "official-question-1002",
+      "official-question-1004",
+      "traffic-regs-83א"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שכרית אוויר לבדה מספיקה. לפי השאלות הרשמיות, בלי חגורת בטיחות כרית האוויר עלולה אפילו לסכן את הנוסע בעת התנפחותה.",
+    "source_ids": [
+      "official-question-1009",
+      "official-question-1011"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "תפקידה של מערכת ESP הוא לצמצם את סכנת ההחלקה של הרכב.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1002"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מערכת ESP עוזרת לייצב את הרכב בזמן החלקה ובסכנת התהפכות.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1004"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מערכת בקרת יציבות היא מערכת אלקטרונית המשפרת את יציבות הרכב כשהוא בתנועה, בין השאר באמצעות התערבות בבלמים ובמנוע.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-324-part-2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כריות אוויר מסוג SRS הן מערכת למיתון הפגיעות בנוסעי הרכב על ידי ניפוח כריות בזמן התנגשות.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1011"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אי חגירת חגורות בטיחות עלולה לגרום לכריות האוויר לסכן את הנוסעים בעת התנפחותן.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1009"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "חגירת חגורת בטיחות כנדרש מצמצמת את הפגיעה בחוגר בעת תאונה.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1691"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אביזרים הממתנים את חומרת הפגיעה בנוסעים בתאונת דרכים הם חגורות בטיחות, כריות אוויר ומשענות ראש.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-696",
+        "official-question-1082"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "הטיית גב המושב לאחור במידה מוגזמת עלולה לפגוע ביעילותן ובתפקודן של חגורות הבטיחות.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1012"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "חגורות הבטיחות תהיינה בכל עת במצב תקין וראוי לשימוש.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-364א-part-2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לא יירשם רכב שמועד עלייתו לכביש הוא מ-1 בינואר 2010 אלא אם כן הותקנה בו מערכת בקרת יציבות, בכפוף לחריגים שבתקנה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-330ב-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לא יסיע אדם ילד במושב בטיחות או במושב מגביה במקום שיש מולו כרית אוויר, אלא אם כן נותק המנגנון להפעלתה.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-83א"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive_dashboard",
+    "scenario": "תא נוסעים פשוט של רכב פרטי במבט צד, עם נהג, נוסע קדמי וילד במושב בטיחות; לצד הרכב מופיע אייקון של רכב מחליק עם סימון ESP.",
+    "task": "הלומד לוחץ על פריטים בטוחים ולא בטוחים: חגורה סגורה, גב מושב בזווית תקינה, כרית אוויר מול ילד מנותקת, וסמל ESP. לאחר כל לחיצה מוצג מצב נכון/שגוי.",
+    "objects": [
+      {
+        "id": "driver_seatbelt",
+        "kind": "seatbelt",
+        "state": "fastened"
+      },
+      {
+        "id": "front_passenger_seatbelt",
+        "kind": "seatbelt",
+        "state": "unfastened"
+      },
+      {
+        "id": "seat_back_angle",
+        "kind": "seat",
+        "state": "too_reclined"
+      },
+      {
+        "id": "child_seat",
+        "kind": "child_restraint",
+        "state": "installed_front"
+      },
+      {
+        "id": "airbag_switch",
+        "kind": "toggle",
+        "state": "on"
+      },
+      {
+        "id": "esp_icon",
+        "kind": "indicator",
+        "state": "visible"
+      },
+      {
+        "id": "headrests",
+        "kind": "head_restraints",
+        "state": "present"
+      }
+    ],
+    "animation_steps": [
+      "הצג תחילה את כל האובייקטים במצב התחלתי.",
+      "בלחיצה על חגורת הנוסע הקדמי, החלף בין unfastened ל-fastened וצבע אדום/ירוק בהתאם.",
+      "בלחיצה על גב המושב, החלף בין too_reclined ל-upright והצג טקסט קצר על יעילות החגורה.",
+      "בלחיצה על מתג כרית האוויר, החלף בין on ל-off; אם הילד במושב קדמי והמתג on, הצג שגיאה.",
+      "בלחיצה על אייקון ESP, הפעל אנימציה קצרה של רכב שמתחיל להחליק ואז מתייצב."
+    ],
+    "visual_family": "vehicle_lights"
+  },
+  "official_questions": [
+    {
+      "id": "696",
+      "official_id": "0696",
+      "category": "הכרת הרכב",
+      "question": "אילו אביזרים מקטינים את חומרת הפגיעה בנוסעים בתאונת דרכים?",
+      "answers": [
+        "חגורות בטיחות, משענות ראש וכריות אוויר.",
+        "פנסי ערפל ומושבים אורתופדיים.",
+        "מגבים אחוריים ומשענות הראש.",
+        "דוושות הבלם והמצמד."
+      ],
+      "correct_answer": "חגורות בטיחות, משענות ראש וכריות אוויר.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ערפל",
+        "חגורות",
+        "בלם",
+        "נוסעים",
+        "פנס",
+        "תאונת דרכים",
+        "אביזרים",
+        "אוויר",
+        "אורתופדיים",
+        "אחוריים",
+        "אילו",
+        "בטיחות"
+      ]
+    },
+    {
+      "id": "1002",
+      "official_id": "1002",
+      "category": "הכרת הרכב",
+      "question": "מה תפקידה של מערכת בקרת יציבות אלקטרונית ברכב, אי-אס-פי (ESP)?",
+      "answers": [
+        "למנוע את נעילת הגלגלים.",
+        "לצמצם את סכנת ההחלקה של הרכב.",
+        "להקטין את כמות הגזים השרופים הנפלטים מהמנוע.",
+        "לשלוט בצריכת הדלק של המנוע."
+      ],
+      "correct_answer": "לצמצם את סכנת ההחלקה של הרכב.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "הרכב",
+        "אי-אס-פי",
+        "אלקטרונית",
+        "בצריכת",
+        "בקרת",
+        "הגזים",
+        "הגלגלים",
+        "הדלק",
+        "ההחלקה",
+        "הכרת",
+        "המנוע",
+        "הנפלטים"
+      ]
+    },
+    {
+      "id": "1004",
+      "official_id": "1004",
+      "category": "הכרת הרכב",
+      "question": "איזו מערכת עוזרת לייצב את הרכב בזמן החלקה ובסכנת התהפכות?",
+      "answers": [
+        "מערכת בקרת מהירות.",
+        "מערכת בקרה של תצרוכת הדלק של המנוע.",
+        "מערכת בקרת יציבות אי-אס– פי-. (ESP).",
+        "מערכת האיתות."
+      ],
+      "correct_answer": "מערכת בקרת יציבות אי-אס– פי-. (ESP).",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מהירות",
+        "מערכת",
+        "בקרת",
+        "הרכב",
+        "אי-אס",
+        "איזו",
+        "בזמן",
+        "בקרה",
+        "האיתות",
+        "הדלק",
+        "החלקה",
+        "הכרת"
+      ]
+    },
+    {
+      "id": "1009",
+      "official_id": "1009",
+      "category": "הכרת הרכב",
+      "question": "מה הקשר בין תפקוד כריות אוויר לחגורות הבטיחות ברכב בעת תאונה?",
+      "answers": [
+        "כרית האוויר פועלת רק כשהחגורה אינה פועלת.",
+        "אין קשר בין תפקוד כריות האוויר לחגורות הבטיחות.",
+        "אי חגירת חגורות בטיחות עלולה לגרום לכריות לסכן את הנוסעים בעת התנפחותן.",
+        "כריות האוויר אינן מופעלות כאשר חגורות הבטיחות ברכב אינן בשימוש."
+      ],
+      "correct_answer": "אי חגירת חגורות בטיחות עלולה לגרום לכריות לסכן את הנוסעים בעת התנפחותן.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "חגורות",
+        "תאונה",
+        "האוויר",
+        "הבטיחות",
+        "כריות",
+        "נוסעים",
+        "אינן",
+        "בין",
+        "בעת",
+        "לחגורות",
+        "פועלת",
+        "תפקוד"
+      ]
+    },
+    {
+      "id": "1011",
+      "official_id": "1011",
+      "category": "הכרת הרכב",
+      "question": "מהי מערכת בטיחות מסוג כריות אוויר מתנפחות, אס-אר-אס (SRS)?",
+      "answers": [
+        "זו מערכת כריות אוויר המאזנת את הרכב בסיבובים מסוכנים.",
+        "זו מערכת המקררת את הבלמים בזמן בלימות חירום.",
+        "זו מערכת של כריות אוויר חיצוניות המתנפחות כדי לשפר את איכות הנסיעה.",
+        "זו מערכת למיתון הפגיעות בנוסעי הרכב על ידי ניפוח כריות בזמן התנגשות."
+      ],
+      "correct_answer": "זו מערכת למיתון הפגיעות בנוסעי הרכב על ידי ניפוח כריות בזמן התנגשות.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מערכת",
+        "כריות",
+        "אוויר",
+        "בלמים",
+        "הרכב",
+        "נסיעה",
+        "בזמן",
+        "איכות",
+        "אס-אר-אס",
+        "בטיחות",
+        "בלימות",
+        "בנוסעי"
+      ]
+    },
+    {
+      "id": "1012",
+      "official_id": "1012",
+      "category": "הכרת הרכב",
+      "question": "מה עלול לפגוע ביעילותן ובתפקודן של חגורות הבטיחות בזמן נסיעה ברכב?",
+      "answers": [
+        "הטיית גב המושב לאחור במידה מוגזמת.",
+        "נהיגה בלבוש רב שכבתי וחם מדי.",
+        "נסיעה בכביש משובש.",
+        "עייפות ונטייה של הנהג לנמנום."
+      ],
+      "correct_answer": "הטיית גב המושב לאחור במידה מוגזמת.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נסיעה",
+        "חגורות",
+        "עייפות",
+        "בזמן",
+        "ביעילותן",
+        "בכביש",
+        "בלבוש",
+        "במידה",
+        "הבטיחות",
+        "הטיית",
+        "הכרת",
+        "המושב"
+      ]
+    },
+    {
+      "id": "1082",
+      "official_id": "1082",
+      "category": "בטיחות",
+      "question": "אביזרים הממתנים את חומרת הפגיעה בנוסעים בתאונת דרכים הם:",
+      "answers": [
+        "מגבים אחוריים ומשענות הראש.",
+        "פנסי ערפל ומושבים אורתופדיים.",
+        "חגורות בטיחות, כריות אוויר ומשענות ראש.",
+        "משענות הראש ונווטן (מערכת ניווט-ג'י-פי-אס - GPS)."
+      ],
+      "correct_answer": "חגורות בטיחות, כריות אוויר ומשענות ראש.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ערפל",
+        "חגורות",
+        "נוסעים",
+        "פנס",
+        "תאונת דרכים",
+        "בטיחות",
+        "הראש",
+        "ומשענות",
+        "אביזרים",
+        "אוויר",
+        "אורתופדיים",
+        "אחוריים"
+      ]
+    },
+    {
+      "id": "1691",
+      "official_id": "1691",
+      "category": "הכרת הרכב",
+      "question": "חגירת חגורת בטיחות כנדרש:",
+      "answers": [
+        "מקטינה את תנודות הנהג במושבו ומונעת תאונה.",
+        "שומרת על ערנות הנהג.",
+        "שומרת על ישיבה זקופה של הנהג.",
+        "מצמצמת את הפגיעה בחוגר בעת תאונה."
+      ],
+      "correct_answer": "מצמצמת את הפגיעה בחוגר בעת תאונה.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "תאונה",
+        "הנהג",
+        "חגורת בטיחות",
+        "שומרת",
+        "בחוגר",
+        "בטיחות",
+        "במושבו",
+        "בעת",
+        "הכרת",
+        "הפגיעה",
+        "הרכב",
+        "ומונעת"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-696",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0696",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0696: אילו אביזרים מקטינים את חומרת הפגיעה בנוסעים בתאונת דרכים? תשובה נכונה: חגורות בטיחות, משענות ראש וכריות אוויר. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1002",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1002",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1002: מה תפקידה של מערכת בקרת יציבות אלקטרונית ברכב, אי-אס-פי (ESP)? תשובה נכונה: לצמצם את סכנת ההחלקה של הרכב. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1004",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1004",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1004: איזו מערכת עוזרת לייצב את הרכב בזמן החלקה ובסכנת התהפכות? תשובה נכונה: מערכת בקרת יציבות אי-אס- פי-. (ESP). קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1009",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1009",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1009: מה הקשר בין תפקוד כריות אוויר לחגורות הבטיחות ברכב בעת תאונה? תשובה נכונה: אי חגירת חגורות בטיחות עלולה לגרום לכריות לסכן את הנוסעים בעת התנפחותן. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1011",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1011",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1011: מהי מערכת בטיחות מסוג כריות אוויר מתנפחות, אס-אר-אס (SRS)? תשובה נכונה: זו מערכת למיתון הפגיעות בנוסעי הרכב על ידי ניפוח כריות בזמן התנגשות. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1012",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1012",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1012: מה עלול לפגוע ביעילותן ובתפקודן של חגורות הבטיחות בזמן נסיעה ברכב? תשובה נכונה: הטיית גב המושב לאחור במידה מוגזמת. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1082",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1082",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1082: אביזרים הממתנים את חומרת הפגיעה בנוסעים בתאונת דרכים הם: תשובה נכונה: חגורות בטיחות, כריות אוויר ומשענות ראש. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-1691",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1691",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1691: חגירת חגורת בטיחות כנדרש: תשובה נכונה: מצמצמת את הפגיעה בחוגר בעת תאונה. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "traffic-regs-83א",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "83א",
+      "section_title": "חובת חגירת ילדים ברכב [תיקון: תשמ״ד-2, תשנ״א, תשנ״א-2, תשס״ה, תשס״ח-4, תשע״ה]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#83%D7%90",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "חובת חגירת ילדים ברכב [תיקון: תשמ״ד-2, תשנ״א, תשנ״א-2, תשס״ה, תשס״ח-4, תשע״ה] - (א) בתקנה זו ובתקנה 83ב - ”מושב אחורי“ - כל מושב שאינו מושב קדמי ברכב; ”מושב בטיחות“ - מושב הרתום לרכב באמצעות חגורת בטיחות המיועד להסעת ילדים ברכב, שמותקנות בו חגורות המיועדות לרתימת הילד אליו, העומד בתקן המפורט בפרט 4 לחלק ג׳ בתוספת השניה ; ”מושב מגביה“ - מושב המיועד להסעת ילדים ברכב כשהילד היושב עליו רתום בחגורת הבטיחות ..."
+    },
+    {
+      "source_id": "traffic-regs-282-part-7",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "282",
+      "section_title": "בדיקה ואישור של מפרטי רכב [תיקון: תשל״ז-7, תשמ״ג-2, תשנ״ד-4, תשנ״ה-4, תשנ״ה-7, תשנ״ז-8, תשנ״ט-8, תשס״ג-4, תשס״ה-4, תשס״ה-19, תשס״ח-5, תשס״ט-3, תשס״ט-11, תש״ע, תש״ע-17, תשע״ב, תשע״ב-6, תשע״ג-3, תשע״ד-8, תשע״ה-4, תשע״ה-6, תשע״ז, תשע״ט-8, תש״ף-2, תש״ף-8, תש״ף-14, תש״ף-15, תשפ״ג, תשפ״ג-3, תשפ״ד-8, תשפ״ד-10, תשפ״ה-2, תשפ״ו-4]",
+      "chapter": "פרק שני: רישום ורישוי רכב מנועי",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#282",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "בדיקה ואישור של מפרטי רכב [תיקון: תשל״ז-7, תשמ״ג-2, תשנ״ד-4, תשנ״ה-4, תשנ״ה-7, תשנ״ז-8, תשנ״ט-8, תשס״ג-4, תשס״ה-4, תשס״ה-19, תשס״ח-5, תשס״ט-3, תשס״ט-11, תש״ע, תש״ע-17, תשע״ב, תשע״ב-6, תשע״ג-3, תשע״ד-8, תשע״ה-4, תשע״ה-6, תשע״ז, תשע״ט-8, תש״ף-2, תש״ף-8, תש״ף-14, תש״ף-15, תשפ״ג, תשפ״ג-3, תשפ״ד-8, תשפ״ד-10, תשפ״ה-2, תשפ״ו-4] - (22) נורות רכב - End-Outline, Front-Position (side), Rear-Position (side), Stop ..."
+    },
+    {
+      "source_id": "traffic-regs-324-part-2",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "324",
+      "section_title": "הגדרות [תיקון: תשכ״א, תשל״ח-5, תשנ״א-11, תשנ״ב-8, תשס״ח-7, תשס״ט-11, תשע״ה-6]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#324",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הגדרות [תיקון: תשכ״א, תשל״ח-5, תשנ״א-11, תשנ״ב-8, תשס״ח-7, תשס״ט-11, תשע״ה-6] - ”מכשיר אזהרה“ - מכשיר הגורם ברכב בעל מערכת בלמים הידראוליים להשמעת קול או להפצת אור שהנוהג ברכב יוכל להבחין בו במקרה שגובה פני הנוזל של הבלמים ירד מתחת לגובה שקבע יצרן הרכב או שלחץ הנוזל של הבלמים באחת המערכות הכפולות ירד בהשואה למערכת השניה או מכשיר הגורם ברכב בעל מערכת בלמי אויר להשמעת קול ולהפצת אור שהנוהג ברכב יוכל להב ..."
+    },
+    {
+      "source_id": "traffic-regs-330ב-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "330ב",
+      "section_title": "מערכת בקרת יציבות [תיקון: תשס״ח-7, תשס״ט-11, תש״ע-17, תשע״א-2, תשע״ב-3, תשע״ג-8, תשע״ה-4, תשע״ה-6]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#330%D7%91",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מערכת בקרת יציבות [תיקון: תשס״ח-7, תשס״ט-11, תש״ע-17, תשע״א-2, תשע״ב-3, תשע״ג-8, תשע״ה-4, תשע״ה-6] - (א) לא יירשם רכב שמועד עלייתו לכביש הוא מיום ט״ו בטבת התש״ע (1 בינואר 2010) (להלן - המועד הקובע), אלא אם כן הותקנה בו מערכת בקרת יציבות. (ב) על אף האמור בתקנת משנה (א), רשות הרישוי רשאית לרשום רכב כאמור שלא הותקנה בו מערכת בקרת יציבות, אם הוא - (1) רכב שיובא לישראל עד יום 31 באוקטובר בשנה שקדמה למועד ה ..."
+    },
+    {
+      "source_id": "traffic-regs-330ב-part-2",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "330ב",
+      "section_title": "מערכת בקרת יציבות [תיקון: תשס״ח-7, תשס״ט-11, תש״ע-17, תשע״א-2, תשע״ב-3, תשע״ג-8, תשע״ה-4, תשע״ה-6]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#330%D7%91",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מערכת בקרת יציבות [תיקון: תשס״ח-7, תשס״ט-11, תש״ע-17, תשע״א-2, תשע״ב-3, תשע״ג-8, תשע״ה-4, תשע״ה-6] - (1) רכב מסוג N1 מתוצר שניתן עליו אישור מנהל אגף הרכב על פי אישור היצרן כי אותו תוצר איננו מיוצר עם מערכת בקרת יציבות - כ׳ בטבת התשע״ו (1 בינואר 2016); (2) רכב מסוג N2 או N3 שהוא בעל 2 או 3 סרנים או תומך בעל הנעה 4×6 - ו׳ בטבת התשע״ב (1 בינואר 2012); (2א) על אף האמור בפסקה (2) - (א) רכב מסוג N2 מדגם שני ..."
+    },
+    {
+      "source_id": "traffic-regs-364א-part-2",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "364א",
+      "section_title": "נקודות עיגון וחגורות בטיחות [תיקון: תשכ״ז-4, תשל״א-2, תשל״ו-3, תשל״ט, תשמ״ג, תשמ״ג-2, תשנ״א, תשנ״ה-4, תשנ״ו-2, תשנ״ט-2, תשס״ד-7, תשס״ו-9, תשס״ח-7, תשע״ח-3, תשע״ט-4]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#364%D7%90",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "נקודות עיגון וחגורות בטיחות [תיקון: תשכ״ז-4, תשל״א-2, תשל״ו-3, תשל״ט, תשמ״ג, תשמ״ג-2, תשנ״א, תשנ״ה-4, תשנ״ו-2, תשנ״ט-2, תשס״ד-7, תשס״ו-9, תשס״ח-7, תשע״ח-3, תשע״ט-4] - חגורות 3 נקודות נצמדות למושבים שליד דופן הרכב 2. חגורות 3 נקודות או חגורת מותניים נצמדות למושבים אמצעיים 2003 ואחריה אוטובוס, למעט אוטובוס זעיר ואוטובוס שניתן לו רישיון קו כהגדרתו בתקנה 386 בכל המושבים ברכב 1. חגורת 3 נקודות נצמדות במושב ..."
+    }
+  ],
+  "visual_family": "vehicle_lights"
+}

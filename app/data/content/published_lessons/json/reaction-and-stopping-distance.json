@@ -1,0 +1,617 @@
+{
+  "version": 1,
+  "lesson_id": "reaction-and-stopping-distance",
+  "title": "זמן תגובה ומרחק עצירה",
+  "subject": "בטיחות ונהיגה מונעת",
+  "subject_id": "safety_defensive_driving",
+  "subtopic_id": "reaction_distance_and_stopping",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:43:14.940Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-654",
+        "message": "supported\nהמקור מצטט בדיוק את אותה ההגדרה: מרחק הבלימה הוא המרחק שהרכב עובר מרגע הפעלת הבלמים ועד לעצירתו הסופית."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-660",
+        "message": "supported\n\nהמקור מצטט במפורש: \"מרחק העצירה גדול תמיד ממרחק הבלימה\", בדיוק כפי שנכתב בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-805",
+        "message": "supported\nהמקור מצטט בדיוק את אותה קביעה: בנסיעה במהירות נמוכה במצבים מסוכנים מרחקי התגובה, הבלימה והעצירה כולם קצרים יותר."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-166",
+        "message": "supported\n\nהמקור מציין במפורש: \"באיזה אמצעי יינתן אות לבלימה? ... בהדלקת אורות הבלימה\", וזה תואם בדיוק לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-342",
+        "message": "supported\nהמקור קובע במפורש כי ברכב, למעט החריגים המנויים בו, יותקנו שני פנסי בלימה בשני צדי הרכב ושאורם אדום."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-342",
+        "message": "supported\nהמקור מציין במפורש שפנסי הבלימה \"ייראו באור היום במזג אוויר נאה ממרחק של 30 מטרים לפחות\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-342",
+        "message": "supported\nהמקור מצטט במפורש שפנסי הבלימה \"ייראו ... בזמן תאורה במזג אוויר נאה ממרחק של 150 מטרים לפחות\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-146",
+        "message": "supported\nהמקור תואם במדויק את הטענה: מותר לבלום בלימת חירום שלא לצורך מניעת תאונה לצורך ניסוי בלמים בלבד, בתנאי שלא יפריע או יסכן עוברי דרך אחרים."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-146",
+    "official-question-166",
+    "official-question-198",
+    "official-question-223",
+    "official-question-249",
+    "official-question-654",
+    "official-question-660",
+    "official-question-805",
+    "traffic-regs-136",
+    "traffic-regs-168א-part-1",
+    "traffic-regs-266-part-2",
+    "traffic-regs-28",
+    "traffic-regs-324-part-1",
+    "traffic-regs-331",
+    "traffic-regs-339",
+    "traffic-regs-342",
+    "traffic-regs-344-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-56",
+    "traffic-regs-64-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-146",
+    "official-question-166",
+    "official-question-654",
+    "official-question-660",
+    "official-question-805",
+    "traffic-regs-342"
+  ],
+  "official_question_ids": [
+    "654",
+    "660",
+    "805",
+    "166",
+    "146"
+  ],
+  "goal": "להבין מהו זמן/מרחק תגובה, מהו מרחק בלימה ומהו מרחק עצירה, ולדעת איך נהיגה מונעת ומהירות נמוכה יותר מסייעות לעצור בבטחה.",
+  "plain_explanation": [
+    {
+      "text": "מרחק הבלימה הוא המרחק שהרכב עובר מרגע הפעלת הבלמים ועד לעצירה הסופית.",
+      "source_ids": [
+        "official-question-654"
+      ]
+    },
+    {
+      "text": "מרחק העצירה גדול תמיד ממרחק הבלימה.",
+      "source_ids": [
+        "official-question-660"
+      ]
+    },
+    {
+      "text": "במצבים מסוכנים, נסיעה במהירות נמוכה נותנת יתרון כי מרחקי התגובה, הבלימה והעצירה קצרים יותר.",
+      "source_ids": [
+        "official-question-805"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "מרחק הבלימה מתחיל רק מרגע שהבלמים הופעלו, לא מרגע זיהוי הסכנה.",
+      "source_ids": [
+        "official-question-654"
+      ]
+    },
+    {
+      "text": "מרחק העצירה תמיד גדול ממרחק הבלימה, כי העצירה כוללת יותר מאשר רק את שלב הבלימה.",
+      "source_ids": [
+        "official-question-660"
+      ]
+    },
+    {
+      "text": "ככל שנוסעים לאט יותר במצב מסוכן, מרחקי התגובה, הבלימה והעצירה קצרים יותר.",
+      "source_ids": [
+        "official-question-805"
+      ]
+    },
+    {
+      "text": "אות לבלימה ניתן באמצעות אורות הבלימה.",
+      "source_ids": [
+        "official-question-166",
+        "traffic-regs-342"
+      ]
+    },
+    {
+      "text": "בלימת חירום שלא לצורך מניעת תאונה מותרת רק לצורך ניסוי בלמים, ורק אם אין בכך הפרעה או סיכון לאחרים.",
+      "source_ids": [
+        "official-question-146"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "זהה מוקדם ככל האפשר מצב מסוכן או שינוי בתנועה לפניך.",
+      "source_ids": [
+        "official-question-805"
+      ]
+    },
+    {
+      "text": "הבן שהרכב ימשיך להתקדם גם לפני תחילת הבלימה וגם בזמן הבלימה עצמה.",
+      "source_ids": [
+        "official-question-654",
+        "official-question-660"
+      ]
+    },
+    {
+      "text": "הפחת מהירות מוקדם, במיוחד כשיש סיכון, כדי לקצר את מרחקי התגובה, הבלימה והעצירה.",
+      "source_ids": [
+        "official-question-805"
+      ]
+    },
+    {
+      "text": "בעת בלימה, ודא שאות הבלימה ניתן לרכב שמאחור באמצעות אורות הבלימה.",
+      "source_ids": [
+        "official-question-166",
+        "traffic-regs-342"
+      ]
+    },
+    {
+      "text": "אל תבצע בלימת חירום לניסוי או לבדיקה אם הדבר עלול להפריע לעוברי דרך או לסכן אותם.",
+      "source_ids": [
+        "official-question-146"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה נוסע בכביש עירוני ורואה לפתע האטה לפניך. אם תזהה מוקדם את הסכנה ותפחית מהירות, מרחקי התגובה, הבלימה והעצירה יהיו קצרים יותר, והרכב שמאחוריך יקבל אות לבלימה דרך אורות הבלימה.",
+    "source_ids": [
+      "official-question-805",
+      "official-question-166",
+      "traffic-regs-342"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שהרכב נעצר מיד כשנוגעים בבלם, או שמרחק הבלימה שווה למרחק העצירה. בפועל, מרחק הבלימה נמשך עד העצירה הסופית, ומרחק העצירה תמיד גדול יותר.",
+    "source_ids": [
+      "official-question-654",
+      "official-question-660"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "מרחק הבלימה הוא המרחק שהרכב עובר מרגע הפעלת הבלמים ועד לעצירתו הסופית של הרכב.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-654"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מרחק העצירה גדול תמיד ממרחק הבלימה.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-660"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בנסיעה במהירות נמוכה במצבים מסוכנים, מרחקי התגובה, הבלימה והעצירה כולם קצרים יותר.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-805"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אות לבלימה ניתן בהדלקת אורות הבלימה.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-166"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב, למעט החריגים המנויים בתקנה, יותקנו שני פנסי בלימה אדומים בשני צדי הרכב.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-342"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "פנסי הבלימה ייראו באור היום במזג אוויר נאה ממרחק של 30 מטרים לפחות.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-342"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "פנסי הבלימה ייראו בזמן תאורה במזג אוויר נאה ממרחק של 150 מטרים לפחות.",
+      "type": "numeric",
+      "source_ids": [
+        "traffic-regs-342"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בלימת חירום שלא לצורך מניעת תאונת דרכים מותרת לצורך ניסוי בלמים בלבד, ובלבד שהדבר לא יפריע לעוברי דרך אחרים ולא יסכן אותם.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-146"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_timeline_interaction",
+    "scenario": "המחשה של שלבי עצירה של רכב: זיהוי סכנה, תגובת הנהג, הפעלת בלמים, עצירה סופית.",
+    "task": "להציג קו זמן אופקי עם רכב שנע משמאל לימין. המשתמש לוחץ על כפתור 'מהירות נמוכה' או 'מהירות גבוהה' ורואה שהמקטעים של תגובה, בלימה ועצירה מתארכים או מתקצרים בהתאם.",
+    "objects": [
+      {
+        "id": "road",
+        "kind": "line",
+        "x1": 40,
+        "y1": 180,
+        "x2": 760,
+        "y2": 180
+      },
+      {
+        "id": "car",
+        "kind": "rect",
+        "x": 60,
+        "y": 150,
+        "width": 70,
+        "height": 30
+      },
+      {
+        "id": "hazard",
+        "kind": "triangle",
+        "x": 260,
+        "y": 140,
+        "size": 24
+      },
+      {
+        "id": "reaction_segment",
+        "kind": "line",
+        "x1": 260,
+        "y1": 210,
+        "x2": 360,
+        "y2": 210
+      },
+      {
+        "id": "braking_segment",
+        "kind": "line",
+        "x1": 360,
+        "y1": 210,
+        "x2": 520,
+        "y2": 210
+      },
+      {
+        "id": "stop_marker",
+        "kind": "line",
+        "x1": 520,
+        "y1": 130,
+        "x2": 520,
+        "y2": 190
+      },
+      {
+        "id": "brake_lights",
+        "kind": "circle_pair",
+        "attached_to": "car"
+      },
+      {
+        "id": "labels",
+        "kind": "text_group"
+      },
+      {
+        "id": "speed_toggle",
+        "kind": "button_group",
+        "options": [
+          "מהירות נמוכה",
+          "מהירות גבוהה"
+        ]
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "הרכב נע עד לנקודת זיהוי הסכנה."
+      },
+      {
+        "step": 2,
+        "action": "מקטע 'מרחק תגובה' נצבע בצהוב בזמן שהרכב ממשיך לנוע בלי בלימה."
+      },
+      {
+        "step": 3,
+        "action": "אורות הבלימה נדלקים באדום ומקטע 'מרחק בלימה' נצבע באדום."
+      },
+      {
+        "step": 4,
+        "action": "הרכב נעצר בקו העצירה הסופי, ומופיעה כותרת: 'מרחק העצירה = תגובה + בלימה'."
+      },
+      {
+        "step": 5,
+        "action": "בבחירת 'מהירות גבוהה' שני המקטעים מתארכים; בבחירת 'מהירות נמוכה' הם מתקצרים."
+      }
+    ],
+    "visual_family": "vehicle_lights"
+  },
+  "official_questions": [
+    {
+      "id": "654",
+      "official_id": "0654",
+      "category": "בטיחות",
+      "question": "מרחק הבלימה הוא המרחק שהרכב עובר:",
+      "answers": [
+        "במשך זמן התגובה של הנהג.",
+        "מרגע שהנהג מבחין בסכנה ועד לעצירתו הסופית של הרכב.",
+        "מרגע הפעלת הבלמים ועד לעצירתו הסופית של הרכב.",
+        "מרגע שהנהג מבחין בסכנה ועד התחלת הבלימה."
+      ],
+      "correct_answer": "מרגע הפעלת הבלמים ועד לעצירתו הסופית של הרכב.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלימה",
+        "מרחק",
+        "בלמים",
+        "ועד",
+        "מרגע",
+        "בסכנה",
+        "הבלימה",
+        "הסופית",
+        "הרכב",
+        "לעצירתו",
+        "מבחין",
+        "שהנהג"
+      ]
+    },
+    {
+      "id": "660",
+      "official_id": "0660",
+      "category": "בטיחות",
+      "question": "בחר במשפט הנכון והיחיד:",
+      "answers": [
+        "מרחק העצירה גדול תמיד ממרחק הבלימה.",
+        "מרחק התגובה ארוך תמיד ממרחק הבלימה.",
+        "מרחק הבלימה גדול תמיד ממרחק העצירה.",
+        "מרחק הבלימה שווה תמיד למרחק התגובה."
+      ],
+      "correct_answer": "מרחק העצירה גדול תמיד ממרחק הבלימה.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מרחק",
+        "בלימה",
+        "עצירה",
+        "הבלימה",
+        "תמיד",
+        "ממרחק",
+        "גדול",
+        "העצירה",
+        "התגובה",
+        "ארוך",
+        "בחר",
+        "בטיחות"
+      ]
+    },
+    {
+      "id": "805",
+      "official_id": "0805",
+      "category": "בטיחות",
+      "question": "מהו היתרון שיש לנהג בנסיעה במהירות נמוכה במצבים מסוכנים?",
+      "answers": [
+        "מרחק התגובה יהיה ארוך יותר ויספיק לעצירה.",
+        "מרחק התגובה, הבלימה והעצירה ארוכים יותר, ולכן הבטיחות משתפרת.",
+        "מרחקי התגובה, הבלימה והעצירה כולם קצרים יותר.",
+        "זמן התגובה יהיה ארוך יותר והנהג יספיק להחליט נכון."
+      ],
+      "correct_answer": "מרחקי התגובה, הבלימה והעצירה כולם קצרים יותר.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלימה",
+        "מרחק",
+        "עצירה",
+        "מהירות",
+        "התגובה",
+        "יותר",
+        "נסיעה",
+        "ארוך",
+        "הבלימה",
+        "והעצירה",
+        "יהיה",
+        "ארוכים"
+      ]
+    },
+    {
+      "id": "166",
+      "official_id": "0166",
+      "category": "חוקי התנועה",
+      "question": "באיזה אמצעי יינתן אות לבלימה?",
+      "answers": [
+        "בהוצאת יד ימין דרך החלון השמאלי.",
+        "בהוצאת יד ימין דרך החלון הימני.",
+        "בהפעלתם של ארבעת מחווני הכיוון.",
+        "בהדלקת אורות הבלימה."
+      ],
+      "correct_answer": "בהדלקת אורות הבלימה.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלימה",
+        "ימין",
+        "אורות",
+        "בהוצאת",
+        "החלון",
+        "אות",
+        "אמצעי",
+        "ארבעת",
+        "באיזה",
+        "בהדלקת",
+        "בהפעלתם",
+        "הבלימה"
+      ]
+    },
+    {
+      "id": "146",
+      "official_id": "0146",
+      "category": "חוקי התנועה",
+      "question": "האם מותר לבלום בלימת חירום שלא לצורך מניעת תאונת דרכים?",
+      "answers": [
+        "כן, אבל רק בדרך סלולה, במרחק 200 מטרים מבניינים.",
+        "כן, לאחר מתן איתות מצוקה לרכב שמאחוריך.",
+        "כן, לצורך ניסוי בלמים, ובלבד שהדבר לא יפריע לעוברי דרך אחרים ולא יסכן אותם.",
+        "כן, אבל רק בדרך עפר, במרחק 200 מטרים מבניינים."
+      ],
+      "correct_answer": "כן, לצורך ניסוי בלמים, ובלבד שהדבר לא יפריע לעוברי דרך אחרים ולא יסכן אותם.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מרחק",
+        "בלמים",
+        "תאונת דרכים",
+        "200",
+        "אבל",
+        "בדרך",
+        "במרחק",
+        "לצורך",
+        "מבניינים",
+        "מטרים",
+        "אותם",
+        "אחרים"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-146",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0146",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0146: האם מותר לבלום בלימת חירום שלא לצורך מניעת תאונת דרכים? תשובה נכונה: כן, לצורך ניסוי בלמים, ובלבד שהדבר לא יפריע לעוברי דרך אחרים ולא יסכן אותם. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-166",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0166",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0166: באיזה אמצעי יינתן אות לבלימה? תשובה נכונה: בהדלקת אורות הבלימה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-654",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0654",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0654: מרחק הבלימה הוא המרחק שהרכב עובר: תשובה נכונה: מרגע הפעלת הבלמים ועד לעצירתו הסופית של הרכב. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-660",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0660",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0660: בחר במשפט הנכון והיחיד: תשובה נכונה: מרחק העצירה גדול תמיד ממרחק הבלימה. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-805",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0805",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0805: מהו היתרון שיש לנהג בנסיעה במהירות נמוכה במצבים מסוכנים? תשובה נכונה: מרחקי התגובה, הבלימה והעצירה כולם קצרים יותר. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "traffic-regs-342",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "342",
+      "section_title": "פנס בלימה [תיקון: תשכ״ו-7, תשמ״ד-5, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״ג-6, תשנ״ד, תשנ״ד-4, תשס״ו-8, תשס״ט-4, תשע״ח-3]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#342",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פנס בלימה [תיקון: תשכ״ו-7, תשמ״ד-5, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״ג-6, תשנ״ד, תשנ״ד-4, תשס״ו-8, תשס״ט-4, תשע״ח-3] - (א) ברכב, למעט אופניים, אופנוע שנפח מנועו עד 50 סמ״ק ששנת ייצורו עד 1993 ועגלה, יותקנו שני פנסי בלימה בשני צדי הרכב שאורם אדום והם ייראו באור היום במזג אוויר נאה ממרחק של 30 מטרים לפחות ובזמן תאורה במזג אוויר נאה ממרחק של 150 מטרים לפחות; פנסי הבלימה יותקנו במרחק מפני הקרקע, כאמור בתקנה 339 ..."
+    }
+  ],
+  "visual_family": "vehicle_lights"
+}

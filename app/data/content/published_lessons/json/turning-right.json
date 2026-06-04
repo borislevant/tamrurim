@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "lesson_id": "turning-right",
+  "title": "פנייה ימינה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "subject_id": "road_rules_behavior",
+  "subtopic_id": "turns_lane_changes_and_reversing",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:15:07.410Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-42",
+        "message": "supported\n\nהמקור מצטט במפורש את אותו נוסח: נהג המתכוון לפנות ימינה יפנה רק כשהוא סמוך ככל האפשר לשפה הימנית של הכביש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-42",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: נהג המתכוון לפנות ימינה לא יפנה כשיש בצדו הימני רכב אחר בתנועה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-42",
+        "message": "supported\nהמקור אומר במפורש שפנייה ימינה תיעשה \"פניה חדה\", אלא אם סומן אחרת על פני הכביש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-36",
+        "message": "supported\n\nהמקור אומר במפורש שבכביש עם נתיבים שסומנו בהם חצים המובילים לצומת, הנהג לא ייכנס לצומת, לא יעבור בו ולא יצא ממנו אלא בכיוון החץ שסומן בנתיב שממנו נכנס לצומת."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-47-part-1",
+        "message": "supported\n\nהמקור קובע במפורש שבמקרה שבו נוהג הרכב נוסע בנתיב המיועד לפנייה ימינה בלבד, מותר לעקוף רכב אחר מצדו הימני."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-40",
+        "message": "supported\nהמקור מצטט במפורש: \"לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון\", וזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-109",
+        "message": "supported\n\nהמקור מצטט במפורש את שאלת המבחן הרשמית \"מה עלי לבדוק לפני תחילת הפנייה ימינה?\" ואת התשובה \"שאין רכב בתנועה מימיני\", ולכן תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-783",
+        "message": "supported\nהמקור אומר במפורש שמותר לרכב נוסעים פרטי לפנות ימינה שלא מהנתיב הימני כאשר בכביש מסומן יותר מנתיב אחד לפנייה ימינה, וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "official-question-932",
+        "message": "supported\nהמקור אומר במפורש שבשאלה הרשמית הנהג הפונה ימינה חייב להיזהר מאוד כי יש רכב בתנועה מימינו בשטח המת, ולכן הטענה נתמכת."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-109",
+    "official-question-128",
+    "official-question-752",
+    "official-question-783",
+    "official-question-932",
+    "traffic-regs-145",
+    "traffic-regs-36",
+    "traffic-regs-361-part-1",
+    "traffic-regs-364א-part-1",
+    "traffic-regs-40",
+    "traffic-regs-42",
+    "traffic-regs-43",
+    "traffic-regs-44",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-64-part-1",
+    "traffic-regs-99"
+  ],
+  "used_source_ids": [
+    "official-question-109",
+    "official-question-128",
+    "official-question-783",
+    "official-question-932",
+    "traffic-regs-36",
+    "traffic-regs-40",
+    "traffic-regs-42",
+    "traffic-regs-47-part-1"
+  ],
+  "official_question_ids": [
+    "109",
+    "128",
+    "783",
+    "932"
+  ],
+  "goal": "להבין איך מבצעים פנייה ימינה כחוק ובבטחה: מאיזה מקום בכביש פונים, מה חייבים לבדוק מימין, ומתי מותר לפנות גם מנתיב שאינו הימני ביותר.",
+  "plain_explanation": [
+    {
+      "text": "בדרך כלל פנייה ימינה נעשית כשאתה קרוב ככל האפשר לשפה הימנית של הכביש, ורק אם אין רכב אחר בתנועה בצד ימין שלך.",
+      "source_ids": [
+        "traffic-regs-42"
+      ]
+    },
+    {
+      "text": "הפנייה עצמה צריכה להיות חדה ימינה, אלא אם על פני הכביש מסומן אחרת.",
+      "source_ids": [
+        "traffic-regs-42"
+      ]
+    },
+    {
+      "text": "אם בכביש מסומן יותר מנתיב אחד לפנייה ימינה, מותר גם לרכב פרטי לפנות ימינה שלא מהנתיב הימני ביותר, אבל עדיין חייבים לציית לכיוון החץ שבנתיב.",
+      "source_ids": [
+        "official-question-783",
+        "traffic-regs-36"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "לפני תחילת פנייה ימינה חייבים לבדוק שאין רכב בתנועה מימין.",
+      "source_ids": [
+        "traffic-regs-42",
+        "official-question-109"
+      ]
+    },
+    {
+      "text": "יש להתקרב ככל האפשר לשפה הימנית של הכביש לפני הפנייה, אלא אם סומן אחרת על פני הכביש.",
+      "source_ids": [
+        "traffic-regs-42"
+      ]
+    },
+    {
+      "text": "יש לפנות ימינה בפנייה חדה, אלא אם יש סימון כביש שמורה אחרת.",
+      "source_ids": [
+        "traffic-regs-42"
+      ]
+    },
+    {
+      "text": "אם בנתיב שלך מסומן חץ לפנייה ימינה, אסור להיכנס לצומת או לצאת ממנו בכיוון אחר.",
+      "source_ids": [
+        "traffic-regs-36"
+      ]
+    },
+    {
+      "text": "מותר לעבור על פני רכב אחר מימין כשנוסעים בנתיב המיועד לפנייה ימינה בלבד.",
+      "source_ids": [
+        "traffic-regs-47-part-1",
+        "official-question-128"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "בדוק באיזה נתיב מותר לך לפנות לפי הסימון על הכביש.",
+      "source_ids": [
+        "traffic-regs-36"
+      ]
+    },
+    {
+      "text": "אם אין סימון מיוחד, התקרב ככל האפשר לשפה הימנית של הכביש.",
+      "source_ids": [
+        "traffic-regs-42"
+      ]
+    },
+    {
+      "text": "לפני תחילת הפנייה, ודא שאין רכב בתנועה מימינך.",
+      "source_ids": [
+        "traffic-regs-42",
+        "official-question-109"
+      ]
+    },
+    {
+      "text": "אל תסטה לנתיב אחר אם הדבר עלול לגרום להפרעה או לסיכון.",
+      "source_ids": [
+        "traffic-regs-40"
+      ]
+    },
+    {
+      "text": "בצע את הפנייה ימינה בפנייה חדה, אלא אם הסימון על הכביש מורה אחרת.",
+      "source_ids": [
+        "traffic-regs-42"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מתקרב לצומת ורוצה לפנות ימינה. אם אין סימון מיוחד, אתה מתקרב לשפה הימנית, בודק שאין רכב בתנועה מימינך, ואז פונה ימינה בפנייה חדה. אם יש שני נתיבים שמסומנים לפנייה ימינה, מותר לפנות גם מהנתיב שאינו הימני ביותר, אבל רק לפי החץ המסומן בנתיב שלך.",
+    "source_ids": [
+      "traffic-regs-42",
+      "traffic-regs-36",
+      "official-question-783",
+      "official-question-109"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא להתחיל פנייה ימינה בלי לבדוק את הצד הימני, במיוחד כשיש שם רכב שנמצא בתנועה או בשטח מת. גם אם אתה כבר בנתיב לפנייה ימינה, עדיין חייבים להיזהר מרכב מימין.",
+    "source_ids": [
+      "traffic-regs-42",
+      "official-question-932",
+      "official-question-109"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "נוהג רכב המתכוון לפנות ימינה לא יפנה אלא כשהוא נמצא עד כמה שאפשר סמוך לשפה הימנית של הכביש.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-42"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נוהג רכב המתכוון לפנות ימינה לא יפנה אם יש בצדו הימני רכב אחר בתנועה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-42"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "פנייה ימינה תיעשה בפנייה חדה, אלא אם סומן אחרת על פני הכביש.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-42"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בכביש שבו סומנו חצים המובילים לצומת, הנהג חייב להיכנס לצומת ולצאת ממנו רק בכיוון החץ שסומן בנתיב שלו.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-36"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מותר לעקוף או לעבור על פני רכב אחר מצדו הימני כאשר נוהגים בנתיב המיועד לפנייה ימינה בלבד.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-47-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לסטות מנתיב הנסיעה אם הסטייה עלולה לגרום להפרעה או לסיכון.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-40"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי נשאל במפורש שלפני תחילת פנייה ימינה צריך לבדוק שאין רכב בתנועה מימין.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-109"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי מופיע שמותר לרכב פרטי לפנות ימינה שלא מהנתיב הימני כאשר בכביש מסומן יותר מנתיב אחד לפנייה ימינה.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-783"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי מודגשת סכנת רכב הנמצא בתנועה מימין ובשטח מת בעת פנייה ימינה.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-932"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_intersection_diagram",
+    "scenario": "צומת בצורת T עם כביש ראשי אופקי וכביש מתקרב מלמטה. רכב הלומד מתקרב מלמטה ורוצה לפנות ימינה. בגרסה אחת יש נתיב ימני יחיד לפנייה ימינה; בגרסה שנייה יש שני נתיבים עם חצים ימינה. רכב קטן נוסף נע מימין לרכב הלומד לאורך שפת הכביש כדי להמחיש סכנה מימין.",
+    "task": "המשתמש לוחץ על הנתיב החוקי שממנו מותר לפנות ימינה, ואז מסמן אם בטוח להתחיל בפנייה לפי הימצאות רכב בתנועה מימין.",
+    "objects": [
+      {
+        "kind": "road",
+        "id": "approach_road",
+        "lanes": 2
+      },
+      {
+        "kind": "road",
+        "id": "cross_road",
+        "lanes": 2
+      },
+      {
+        "kind": "lane_arrows",
+        "id": "arrows_set",
+        "variants": [
+          "right_only_single_lane",
+          "two_right_turn_lanes"
+        ]
+      },
+      {
+        "kind": "vehicle",
+        "id": "student_car",
+        "color": "blue",
+        "position": "approach_bottom"
+      },
+      {
+        "kind": "vehicle",
+        "id": "right_side_vehicle",
+        "color": "red",
+        "position": "student_right_side"
+      },
+      {
+        "kind": "curb",
+        "id": "right_curb"
+      },
+      {
+        "kind": "highlight",
+        "id": "danger_zone_right"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "הצג את רכב הלומד מתקרב לצומת ואת השפה הימנית מודגשת."
+      },
+      {
+        "step": 2,
+        "action": "הצג חצים על הנתיבים: פעם אחת נתיב ימני יחיד, ופעם אחת שני נתיבים לפנייה ימינה."
+      },
+      {
+        "step": 3,
+        "action": "הזז את הרכב האדום בתנועה מימין לרכב הלומד והדגש את אזור הסכנה."
+      },
+      {
+        "step": 4,
+        "action": "אם יש רכב מימין, הצג סימון X אדום על תחילת הפנייה; אם אין רכב מימין, הצג מסלול פנייה חדה ימינה."
+      }
+    ],
+    "visual_family": "interactive_junction"
+  },
+  "official_questions": [
+    {
+      "id": "109",
+      "official_id": "0109",
+      "category": "חוקי התנועה",
+      "question": "מה עלי לבדוק לפני תחילת הפנייה ימינה?",
+      "answers": [
+        "שלא חונה כל רכב בצד שמאל של הדרך.",
+        "שאין רכב בתנועה מצדי השמאלי.",
+        "שאין רכב בתנועה מימיני.",
+        "כיוון נכון של המראה השמאלית."
+      ],
+      "correct_answer": "שאין רכב בתנועה מימיני.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ימינה",
+        "פנייה",
+        "בתנועה",
+        "שאין",
+        "בצד",
+        "הדרך",
+        "המראה",
+        "הפנייה",
+        "השמאלי",
+        "השמאלית",
+        "התנועה",
+        "חונה"
+      ]
+    },
+    {
+      "id": "128",
+      "official_id": "0128",
+      "category": "חוקי התנועה",
+      "question": "באילו מקרים מותר לך לעבור על פני רכב אחר מצדו הימני?",
+      "answers": [
+        "רק כשאתה רוכב על אופנוע.",
+        "כשאתה נוהג בנתיב המיועד רק לפנייה ימינה.",
+        "כאשר בנתיב השמאלי נוסע מלפניך רכב במהירות נמוכה משלך.",
+        "כשאתה נוהג בנתיב המיועד רק לפנייה שמאלה."
+      ],
+      "correct_answer": "כשאתה נוהג בנתיב המיועד רק לפנייה ימינה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נתיב",
+        "מהירות",
+        "פנייה",
+        "ימינה",
+        "שמאלה",
+        "בנתיב",
+        "כשאתה",
+        "המיועד",
+        "לפנייה",
+        "אופנוע",
+        "אחר",
+        "באילו"
+      ]
+    },
+    {
+      "id": "783",
+      "official_id": "0783",
+      "category": "חוקי התנועה",
+      "question": "באיזה מצב מותר לרכב נוסעים פרטי לפנות ימינה שלא מהנתיב הימני?",
+      "answers": [
+        "בכביש שבו מסומן יותר מנתיב אחד לפנייה ימינה.",
+        "הדבר מותר כאשר התנועה בדרך דלילה מאוד.",
+        "בשום מצב. החוק מתיר רק לרכב כבד וארוך לפנות ימינה שלא מהנתיב הימני",
+        "הפנייה מותרת לכלי רכב שמהירותם גבוהה מכלי הרכב הנמצאים בנתיב הימני."
+      ],
+      "correct_answer": "בכביש שבו מסומן יותר מנתיב אחד לפנייה ימינה.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "ימינה",
+        "נתיב",
+        "מהירות",
+        "פנייה",
+        "נוסעים",
+        "הימני",
+        "לילה",
+        "התנועה",
+        "לפנות",
+        "לרכב",
+        "מהנתיב",
+        "מצב"
+      ]
+    },
+    {
+      "id": "932",
+      "official_id": "0932",
+      "category": "בטיחות",
+      "question": "מהי המגבלה של הטנדר הירוק (המסחרי), הרוצה לפנות ימינה, על פי הנראה בתמונה?",
+      "answers": [
+        "נהג הטנדר חייב לנהוג בזהירות רבה, כי יש רכב אחר בשטח המת בתנועה מימינו.",
+        "הנתיב שבו נמצא הטנדר אינו מיועד לפנייה ימינה.",
+        "הקטנוע מתכוון לנסוע ישר, ולכן אין סכנה בעת פניית הטנדר ימינה.",
+        "הטנדר רשאי לפנות ימינה, למרות רוכב האופניים מימינו, כי החוק אינו אוסר זאת."
+      ],
+      "correct_answer": "נהג הטנדר חייב לנהוג בזהירות רבה, כי יש רכב אחר בשטח המת בתנועה מימינו.",
+      "correct_answer_index": 0,
+      "image": "/questions/3932.jpg",
+      "image_id": "3932",
+      "keywords": [
+        "ימינה",
+        "הטנדר",
+        "לנהוג",
+        "אופניים",
+        "נתיב",
+        "פנייה",
+        "אינו",
+        "לפנות",
+        "מימינו",
+        "אוסר",
+        "אחר",
+        "בזהירות"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-109",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0109",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0109: מה עלי לבדוק לפני תחילת הפנייה ימינה? תשובה נכונה: שאין רכב בתנועה מימיני. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-128",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0128",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0128: באילו מקרים מותר לך לעבור על פני רכב אחר מצדו הימני? תשובה נכונה: כשאתה נוהג בנתיב המיועד רק לפנייה ימינה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-783",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0783",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0783: באיזה מצב מותר לרכב נוסעים פרטי לפנות ימינה שלא מהנתיב הימני? תשובה נכונה: בכביש שבו מסומן יותר מנתיב אחד לפנייה ימינה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-932",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0932",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0932: מהי המגבלה של הטנדר הירוק (המסחרי), הרוצה לפנות ימינה, על פי הנראה בתמונה? תשובה נכונה: נהג הטנדר חייב לנהוג בזהירות רבה, כי יש רכב אחר בשטח המת בתנועה מימינו. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "traffic-regs-36",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "36",
+      "section_title": "דרך מחולקת [תיקון: תש״ל-3, תשל״ט, תשנ״א, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשס״ה-4, תשס״ח-4, תשע״ה]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#36",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "דרך מחולקת [תיקון: תש״ל-3, תשל״ט, תשנ״א, תשנ״ה-4, תשנ״ו-7, תשנ״ז-8, תשס״ה-4, תשס״ח-4, תשע״ה] - (א) בדרך המחולקת לארכה על ידי שטח הפרדה, יראו כל אחד מהכבישים משני צדי שטח ההפרדה ככביש חד-סטרי. (ב) בדרך המחולקת על ידי שטח הפרדה, ישתמש הנוהג ברכב או בבעל-חיים בצד שמימין לשטח ההפרדה, לא יעבור אותו ולא יעמיד בו רכב או בעל-חיים אלא אם הותר הדבר על-פי תמרור ובמקום שהותר. (ג) בכביש המחולק על ידי קו הפרדה רצוף ..."
+    },
+    {
+      "source_id": "traffic-regs-40",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "40",
+      "section_title": "סטיה מנתיב נסיעה [תיקון: תש״ל-3]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#40",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "סטיה מנתיב נסיעה [תיקון: תש״ל-3] - (א) לא יסטה נוהג רכב מנתיב נסיעתו אם עלול הדבר לגרום להפרעה או לסיכון. (ב) בכביש שאינו חד-סטרי המחולק לשלושה או לחמישה נתיבים לא ינהג אדם רכב בנתיב המרכזי אלא כשהוא עוקף רכב אחר, או כשהוא מתכונן לפנות שמאלה, או כשהנתיב יוחד על ידי תמרור רק לתנועה בכיוון שהוא נוסע בו. (ג) נוהג רכב בכביש כאמור בתקנת משנה (ב) לא יעבור לנתיב הנמצא משמאל לנתיב המרכזי."
+    },
+    {
+      "source_id": "traffic-regs-42",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "42",
+      "section_title": "פניה ימינה [תיקון: תש״ל-3]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#42",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פניה ימינה [תיקון: תש״ל-3] - נוהג רכב המתכוון לפנות ימינה, לא יפנה אלא כשהוא נמצא עד כמה שאפשר סמוך לשפה הימנית של הכביש ואין בצדו הימני רכב אחר בתנועה, ויפנה ימינה פניה חדה, זולת אם סומן אחרת על פני הכביש."
+    },
+    {
+      "source_id": "traffic-regs-47-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "47",
+      "section_title": "עקיפה [תיקון: תש״ל-3, תש״ל-10, תשל״ז-6, תשמ״ד-2, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״א-11, תשנ״ה-4, תשס״ה-4, תשס״ח-4, תשע״א, תשע״א-7, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#47",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "עקיפה [תיקון: תש״ל-3, תש״ל-10, תשל״ז-6, תשמ״ד-2, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״א-11, תשנ״ה-4, תשס״ה-4, תשס״ח-4, תשע״א, תשע״א-7, תשע״ח-11] - (א) נוהג רכב לא יעקוף בכביש רכב אחר, בין שהוא באותו נתיב נסיעה ובין אם לאו, אלא מצדו השמאלי. (ב) מותר לנוהג רכב לעקוף רכב אחר מצדו הימני במקרים אלה: (1) נוהג הרכב האחר נמצא בנתיב לפניה שמאלה בלבד או מתכוון לפנות שמאלה ואותת על כך; (2) בפניה שמאלה אל כביש חד-סטרי או א ..."
+    }
+  ],
+  "visual_family": "interactive_junction"
+}

@@ -1,0 +1,317 @@
+{
+  "lesson_id": "vehicle-safety-systems",
+  "title": "מערכות בטיחות ברכב",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "generated_at": "2026-06-01T14:51:44.024Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1002",
+    "official-question-1004",
+    "official-question-1009",
+    "official-question-1011",
+    "official-question-1012",
+    "official-question-1082",
+    "official-question-1691",
+    "official-question-696",
+    "traffic-regs-23-",
+    "traffic-regs-282-part-7",
+    "traffic-regs-31-",
+    "traffic-regs-324-part-2",
+    "traffic-regs-330ב-part-1",
+    "traffic-regs-330ב-part-2",
+    "traffic-regs-364א-part-1",
+    "traffic-regs-364א-part-2",
+    "traffic-regs-4-part-3",
+    "traffic-regs-584א",
+    "traffic-regs-83א",
+    "traffic-regs-83ג-part-1"
+  ],
+  "official_question_ids": [
+    "696",
+    "1002",
+    "1004",
+    "1009",
+    "1011",
+    "1012",
+    "1082",
+    "1691",
+    "1778"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להכיר את מערכות הבטיחות העיקריות ברכב ולדעת איך הן מפחיתות פגיעה או מסייעות ליציבות, ומה חשוב לעשות כדי שלא לפגוע ביעילותן.",
+    "plain_explanation": [
+      {
+        "text": "מערכת בקרת יציבות (ESP) נועדה לשפר את יציבות הרכב בזמן תנועה ולצמצם את סכנת ההחלקה.",
+        "source_ids": [
+          "official-question-1002",
+          "official-question-1004",
+          "traffic-regs-324-part-2"
+        ]
+      },
+      {
+        "text": "כריות אוויר (SRS) הן מערכת שממתנת את הפגיעה בנוסעי הרכב על ידי ניפוח כריות בזמן התנגשות.",
+        "source_ids": [
+          "official-question-1011"
+        ]
+      },
+      {
+        "text": "חגורות בטיחות, כריות אוויר ומשענות ראש הם אביזרים שמקטינים או ממתנים את חומרת הפגיעה בתאונת דרכים.",
+        "source_ids": [
+          "official-question-696",
+          "official-question-1082",
+          "official-question-1691",
+          "traffic-regs-282-part-7"
+        ]
+      },
+      {
+        "text": "מערכות הבטיחות פועלות טוב יותר כשהנוסעים חגורים נכון ויושבים בתנוחה מתאימה; למשל, הטיית גב המושב לאחור במידה מוגזמת עלולה לפגוע ביעילות חגורת הבטיחות.",
+        "source_ids": [
+          "official-question-1012",
+          "official-question-1009"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "חגירת חגורת בטיחות כנדרש מצמצמת את הפגיעה בחוגר בעת תאונה.",
+        "source_ids": [
+          "official-question-1691"
+        ]
+      },
+      {
+        "text": "אי חגירת חגורת בטיחות עלולה לגרום לכריות האוויר לסכן את הנוסעים בעת התנפחותן.",
+        "source_ids": [
+          "official-question-1009"
+        ]
+      },
+      {
+        "text": "חגורות הבטיחות ברכב צריכות להיות בכל עת במצב תקין וראוי לשימוש.",
+        "source_ids": [
+          "traffic-regs-364א-part-2"
+        ]
+      },
+      {
+        "text": "ברכב שמועד עלייתו לכביש הוא מ-1 בינואר 2010, לא יירשם הרכב אלא אם הותקנה בו מערכת בקרת יציבות, בכפוף לחריגים שבתקנה.",
+        "source_ids": [
+          "traffic-regs-330ב-part-1",
+          "traffic-regs-330ב-part-2"
+        ]
+      },
+      {
+        "text": "ילד לא יוסע במושב בטיחות או במושב מגביה במקום שיש מולו כרית אוויר, אלא אם נותק המנגנון להפעלתה.",
+        "source_ids": [
+          "traffic-regs-83א"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "לפני נסיעה, ודא שכל הנוסעים חגורים בחגורות בטיחות.",
+        "source_ids": [
+          "official-question-1691",
+          "official-question-1009"
+        ]
+      },
+      {
+        "text": "כוון את גב המושב כך שלא יהיה מוטה לאחור במידה מוגזמת.",
+        "source_ids": [
+          "official-question-1012"
+        ]
+      },
+      {
+        "text": "אם יש ילד במושב בטיחות או במושב מגביה מול כרית אוויר, ודא שמנגנון כרית האוויר מנותק.",
+        "source_ids": [
+          "traffic-regs-83א"
+        ]
+      },
+      {
+        "text": "הבן ש-ESP מסייע לייצב את הרכב ולהפחית סכנת החלקה, במיוחד במצבי אובדן יציבות.",
+        "source_ids": [
+          "official-question-1002",
+          "official-question-1004",
+          "traffic-regs-324-part-2"
+        ]
+      },
+      {
+        "text": "זכור שכריות אוויר אינן תחליף לחגורות בטיחות אלא אמצעי שממתן פגיעה בזמן התנגשות.",
+        "source_ids": [
+          "official-question-1011",
+          "official-question-1009"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג יוצא לנסיעה, חוגר חגורה, מוודא שגם הנוסעים חגורים, מסדר את גב המושב בזווית תקינה, ויודע שאם הרכב יתחיל להחליק מערכת ESP נועדה לסייע לייצובו. אם יש ילד במושב בטיחות מול כרית אוויר, עליו לוודא שהכרית מנותקת.",
+      "source_ids": [
+        "official-question-1691",
+        "official-question-1012",
+        "official-question-1002",
+        "official-question-1004",
+        "traffic-regs-83א"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שכרית אוויר לבדה מספיקה. לפי השאלות הרשמיות, בלי חגורת בטיחות כרית האוויר עלולה אפילו לסכן את הנוסע בעת התנפחותה.",
+      "source_ids": [
+        "official-question-1009",
+        "official-question-1011"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "696",
+      "1002",
+      "1004",
+      "1009",
+      "1011",
+      "1012",
+      "1082",
+      "1691"
+    ],
+    "claims": [
+      {
+        "text": "תפקידה של מערכת ESP הוא לצמצם את סכנת ההחלקה של הרכב.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1002"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מערכת ESP עוזרת לייצב את הרכב בזמן החלקה ובסכנת התהפכות.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1004"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מערכת בקרת יציבות היא מערכת אלקטרונית המשפרת את יציבות הרכב כשהוא בתנועה, בין השאר באמצעות התערבות בבלמים ובמנוע.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-324-part-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כריות אוויר מסוג SRS הן מערכת למיתון הפגיעות בנוסעי הרכב על ידי ניפוח כריות בזמן התנגשות.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1011"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אי חגירת חגורות בטיחות עלולה לגרום לכריות האוויר לסכן את הנוסעים בעת התנפחותן.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1009"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חגירת חגורת בטיחות כנדרש מצמצמת את הפגיעה בחוגר בעת תאונה.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1691"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אביזרים הממתנים את חומרת הפגיעה בנוסעים בתאונת דרכים הם חגורות בטיחות, כריות אוויר ומשענות ראש.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-696",
+          "official-question-1082"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הטיית גב המושב לאחור במידה מוגזמת עלולה לפגוע ביעילותן ובתפקודן של חגורות הבטיחות.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1012"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חגורות הבטיחות תהיינה בכל עת במצב תקין וראוי לשימוש.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-364א-part-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא יירשם רכב שמועד עלייתו לכביש הוא מ-1 בינואר 2010 אלא אם כן הותקנה בו מערכת בקרת יציבות, בכפוף לחריגים שבתקנה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-330ב-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא יסיע אדם ילד במושב בטיחות או במושב מגביה במקום שיש מולו כרית אוויר, אלא אם כן נותק המנגנון להפעלתה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-83א"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_dashboard",
+      "scenario": "תא נוסעים פשוט של רכב פרטי במבט צד, עם נהג, נוסע קדמי וילד במושב בטיחות; לצד הרכב מופיע אייקון של רכב מחליק עם סימון ESP.",
+      "task": "הלומד לוחץ על פריטים בטוחים ולא בטוחים: חגורה סגורה, גב מושב בזווית תקינה, כרית אוויר מול ילד מנותקת, וסמל ESP. לאחר כל לחיצה מוצג מצב נכון/שגוי.",
+      "objects": [
+        {
+          "id": "driver_seatbelt",
+          "kind": "seatbelt",
+          "state": "fastened"
+        },
+        {
+          "id": "front_passenger_seatbelt",
+          "kind": "seatbelt",
+          "state": "unfastened"
+        },
+        {
+          "id": "seat_back_angle",
+          "kind": "seat",
+          "state": "too_reclined"
+        },
+        {
+          "id": "child_seat",
+          "kind": "child_restraint",
+          "state": "installed_front"
+        },
+        {
+          "id": "airbag_switch",
+          "kind": "toggle",
+          "state": "on"
+        },
+        {
+          "id": "esp_icon",
+          "kind": "indicator",
+          "state": "visible"
+        },
+        {
+          "id": "headrests",
+          "kind": "head_restraints",
+          "state": "present"
+        }
+      ],
+      "animation_steps": [
+        "הצג תחילה את כל האובייקטים במצב התחלתי.",
+        "בלחיצה על חגורת הנוסע הקדמי, החלף בין unfastened ל-fastened וצבע אדום/ירוק בהתאם.",
+        "בלחיצה על גב המושב, החלף בין too_reclined ל-upright והצג טקסט קצר על יעילות החגורה.",
+        "בלחיצה על מתג כרית האוויר, החלף בין on ל-off; אם הילד במושב קדמי והמתג on, הצג שגיאה.",
+        "בלחיצה על אייקון ESP, הפעל אנימציה קצרה של רכב שמתחיל להחליק ואז מתייצב."
+      ]
+    }
+  }
+}

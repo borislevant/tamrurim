@@ -1,0 +1,824 @@
+{
+  "version": 1,
+  "lesson_id": "engine-fuel-transmission",
+  "title": "מנוע, דלק ותיבת הילוכים",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "subject_id": "vehicle_safe_operation",
+  "subtopic_id": "maintenance_test_and_vehicle_condition",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:52:51.053Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-48",
+        "message": "supported\nהמקור מצטט במפורש את ההגדרה: \"רכב המונע בכוח מכני מכל צורה שהיא\", שזהה לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-319",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: ברכב מנועי תותקן תיבת הילוכים המאפשרת תנועה קדימה ואחורה בכוח המנוע."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-319",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה שתיבת ההילוכים תהיה במצב תקין וניתנת להפעלה בתוך תא הנהג בלי שהנהג יעזוב את מושבו."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-285",
+        "message": "supported\nהמקור אומר במפורש: \"אסור בכל מקרה\" לנהוג בירידה בהילוך סרק (ניוטרל), ולכן הוא תומך באופן מלא בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-285",
+        "message": "supported\nהמקור מצטט במפורש: \"אסור בכל מקרה\" לנסוע בירידה בניוטרל, ו\"שאחד ההילוכים חייב להיות משולב ומופעל\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-286",
+        "message": "supported\nהמקור אומר במפורש: \"עלינו לוודא כי אחד ההילוכים משולב ומופעל\" בעת נהיגה בירידה, וזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-738",
+        "message": "supported\nהמקור מציין במפורש שלפני הזזת ידית תיבת ההילוכים האוטומטית לצורך התחלת הנסיעה יש ללחוץ על דוושת בלם הרגל כדי למנוע את תזוזת הרכב."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-739",
+        "message": "supported\nהמקור מציין במפורש שלפני שחרור בלם העזר ברכב אוטומטי יש ללחוץ על דוושת בלם הרגל כדי למנוע את תזוזת הרכב."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-742",
+        "message": "supported\nהמקור תואם במדויק לטענה: הוא מציין הורדת הילוכים בעלייה ברכב אוטומטי ללא שימוש בידית, באמצעות קיק-דאון או מתג חשמלי ייעודי."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "official-question-288",
+        "message": "supported\nהמקור מצטט במפורש את אותה שאלה וקובע: \"תשובה נכונה: אסור בהחלט\", ולכן תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "traffic-regs-74-part-1",
+        "message": "supported\nהנוסח בציטוט תואם במדויק את הטענה ומופיע כלשונו בתקנת משנה (א)."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-147",
+    "official-question-285",
+    "official-question-286",
+    "official-question-288",
+    "official-question-48",
+    "official-question-738",
+    "official-question-739",
+    "official-question-742",
+    "traffic-regs-1-part-1",
+    "traffic-regs-1-part-11",
+    "traffic-regs-1-part-14",
+    "traffic-regs-1-part-6",
+    "traffic-regs-2--part-4",
+    "traffic-regs-316א",
+    "traffic-regs-317",
+    "traffic-regs-318א-part-1",
+    "traffic-regs-319",
+    "traffic-regs-364ב",
+    "traffic-regs-364ג",
+    "traffic-regs-74-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-48",
+    "official-question-147",
+    "official-question-285",
+    "official-question-286",
+    "official-question-288",
+    "official-question-738",
+    "official-question-739",
+    "official-question-742",
+    "traffic-regs-74-part-1",
+    "traffic-regs-319"
+  ],
+  "official_question_ids": [
+    "48",
+    "285",
+    "286",
+    "288",
+    "738",
+    "739",
+    "742",
+    "147"
+  ],
+  "goal": "להבין את עקרונות היסוד של מנוע, דלק ותיבת הילוכים לצורך תפעול בטוח של רכב פרטי, במיוחד בתחילת נסיעה, בירידות ובתדלוק.",
+  "plain_explanation": [
+    {
+      "text": "רכב מנועי הוא רכב המונע בכוח מכני מכל צורה שהיא.",
+      "source_ids": [
+        "official-question-48"
+      ]
+    },
+    {
+      "text": "תיבת ההילוכים נועדה לאפשר לרכב לנוע קדימה ואחורה בכוח המנוע, והיא צריכה להיות תקינה וניתנת להפעלה מתוך תא הנהג בלי שהנהג יעזוב את מושבו.",
+      "source_ids": [
+        "traffic-regs-319"
+      ]
+    },
+    {
+      "text": "בירידה לא נוסעים בניוטרל: צריך לוודא שאחד ההילוכים משולב ומופעל, כדי להיעזר במנוע ולא להסתמך רק על הבלמים.",
+      "source_ids": [
+        "official-question-285",
+        "official-question-286"
+      ]
+    },
+    {
+      "text": "בעת תדלוק המנוע חייב להיות כבוי; תדלוק כשהמנוע פועל אסור בהחלט.",
+      "source_ids": [
+        "official-question-288",
+        "traffic-regs-74-part-1"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "אסור לנהוג בירידה בהילוך סרק (ניוטרל) בכל מקרה.",
+      "source_ids": [
+        "official-question-285"
+      ]
+    },
+    {
+      "text": "בירידה אחד ההילוכים חייב להיות משולב ומופעל.",
+      "source_ids": [
+        "official-question-286"
+      ]
+    },
+    {
+      "text": "לפני הזזת ידית תיבת ההילוכים האוטומטית לצורך התחלת נסיעה, לוחצים על דוושת בלם הרגל.",
+      "source_ids": [
+        "official-question-738"
+      ]
+    },
+    {
+      "text": "לפני שחרור בלם עזר (חנייה) ברכב אוטומטי לצורך התחלת נסיעה, לוחצים על דוושת בלם הרגל.",
+      "source_ids": [
+        "official-question-739"
+      ]
+    },
+    {
+      "text": "אסור בהחלט למלא דלק כשהמנוע פועל.",
+      "source_ids": [
+        "official-question-288"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "לפני התחלת נסיעה ברכב אוטומטי, לחץ על דוושת בלם הרגל.",
+      "source_ids": [
+        "official-question-738",
+        "official-question-739"
+      ]
+    },
+    {
+      "text": "רק אחר כך הזז את ידית ההילוכים או שחרר את בלם החנייה, כדי למנוע תזוזת רכב לא רצויה.",
+      "source_ids": [
+        "official-question-738",
+        "official-question-739"
+      ]
+    },
+    {
+      "text": "כשאתה מגיע לירידה, ודא שהילוך משולב ומופעל; אל תעבור לניוטרל.",
+      "source_ids": [
+        "official-question-285",
+        "official-question-286"
+      ]
+    },
+    {
+      "text": "אם אתה עוצר לתדלוק, כבה את המנוע לפני מילוי הדלק.",
+      "source_ids": [
+        "official-question-288",
+        "traffic-regs-74-part-1"
+      ]
+    },
+    {
+      "text": "אם אתה משאיר רכב בלי השגחה, הפסק את פעולת המנוע והפעל את הבלמים המיועדים לבלימת קבע.",
+      "source_ids": [
+        "traffic-regs-74-part-1"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג ברכב אוטומטי עומד לצאת מחניה בתחנת דלק. קודם הוא לוחץ על דוושת הבלם, משלב להילוך נסיעה, ורק אז משחרר את בלם החנייה. כשהוא מגיע למשאבה, הוא מכבה את המנוע לפני התדלוק. בהמשך, בירידה ארוכה, הוא משאיר הילוך משולב ולא נוסע בניוטרל.",
+    "source_ids": [
+      "official-question-738",
+      "official-question-739",
+      "official-question-288",
+      "official-question-285",
+      "official-question-286"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שבירידה כדאי לעבור לניוטרל כדי לחסוך בדלק. לפי השאלות הרשמיות זה אסור בכל מקרה, ואחד ההילוכים חייב להיות משולב ומופעל.",
+    "source_ids": [
+      "official-question-285",
+      "official-question-286"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "רכב מנועי הוא רכב המונע בכוח מכני מכל צורה שהיא.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-48"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב מנועי תותקן תיבת הילוכים המאפשרת תנועתו של הרכב קדימה ואחורה בכוח המנוע.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-319"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "תיבת ההילוכים צריכה להיות במצב תקין וניתנת להפעלה מתוך תא הנהג בלי שהנהג יעזוב את מושבו.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-319"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור בכל מקרה לנהוג בירידה בהילוך סרק (ניוטרל).",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-285"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בנהיגה בירידה אחד ההילוכים חייב להיות משולב ומופעל.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-285",
+        "official-question-286"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לפני הזזת ידית תיבת ההילוכים האוטומטית לצורך התחלת נסיעה יש ללחוץ על דוושת בלם הרגל כדי למנוע את תזוזת הרכב.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-738"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לפני שחרור בלם עזר (חנייה) ברכב בעל תיבת הילוכים אוטומטית לצורך התחלת נסיעה יש ללחוץ על דוושת בלם הרגל כדי למנוע את תזוזת הרכב.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-739"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "ברכב אוטומטי אפשר לבצע הורדת הילוכים בעלייה ללא עזרת ידית ההילוכים באמצעות לחיצה חזקה ומהירה (קיק-דאון) על דוושת הדלק או באמצעות מתג חשמלי המיועד לכך.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-742"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור בהחלט למלא דלק בעת שהמנוע ברכב פועל.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-288"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לא יחנה ולא יעמיד אדם רכב אלא לאחר שנקט באמצעי הזהירות הדרושים כדי להבטיח שהרכב לא יזוז ולא ינוע בהעדר נהג.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-74-part-1"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_sequence",
+    "scenario": "תפעול בטוח של רכב אוטומטי בתחילת נסיעה, תדלוק וירידה",
+    "task": "להציג לומד שלושה מצבים ולבקש ממנו לבחור את הפעולה הבטוחה בכל שלב",
+    "objects": [
+      {
+        "id": "car",
+        "shape": "side-view-car",
+        "labels": [
+          "מנוע",
+          "דוושת בלם",
+          "ידית הילוכים",
+          "בלם חנייה"
+        ]
+      },
+      {
+        "id": "gear_panel",
+        "shape": "automatic-gear-selector",
+        "labels": [
+          "P",
+          "R",
+          "N",
+          "D"
+        ]
+      },
+      {
+        "id": "fuel_pump",
+        "shape": "fuel-pump",
+        "labels": [
+          "דלק"
+        ]
+      },
+      {
+        "id": "slope_road",
+        "shape": "inclined-road",
+        "labels": [
+          "ירידה"
+        ]
+      },
+      {
+        "id": "status_lights",
+        "shape": "indicator-panel",
+        "labels": [
+          "מנוע פועל",
+          "מנוע כבוי",
+          "בלם לחוץ",
+          "הילוך משולב",
+          "ניוטרל"
+        ]
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "show": [
+          "car",
+          "gear_panel",
+          "status_lights"
+        ],
+        "highlight": [
+          "דוושת בלם",
+          "P"
+        ],
+        "caption": "לפני הזזת הידית או שחרור בלם חנייה: לוחצים על דוושת הבלם."
+      },
+      {
+        "step": 2,
+        "show": [
+          "car",
+          "fuel_pump",
+          "status_lights"
+        ],
+        "highlight": [
+          "מנוע כבוי"
+        ],
+        "caption": "לפני תדלוק: מכבים מנוע."
+      },
+      {
+        "step": 3,
+        "show": [
+          "car",
+          "slope_road",
+          "gear_panel",
+          "status_lights"
+        ],
+        "highlight": [
+          "D",
+          "הילוך משולב"
+        ],
+        "caption": "בירידה: הילוך משולב ומופעל, לא ניוטרל."
+      }
+    ],
+    "visual_family": "generic_sequence"
+  },
+  "official_questions": [
+    {
+      "id": "48",
+      "official_id": "0048",
+      "category": "חוקי התנועה",
+      "question": "הגדר \"רכב מנועי\":",
+      "answers": [
+        "רכב המונע בכוח מכני מכל צורה שהיא.",
+        "רק רכב המונע במנוע בנזין.",
+        "רק רכב המונע במנוע דיזל.",
+        "כל רכב הנע על שני גלגלים לפחות."
+      ],
+      "correct_answer": "רכב המונע בכוח מכני מכל צורה שהיא.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "המונע",
+        "במנוע",
+        "\"רכב",
+        "בכוח",
+        "בנזין",
+        "גלגלים",
+        "דיזל",
+        "הגדר",
+        "הנע",
+        "התנועה",
+        "חוקי",
+        "לפחות"
+      ]
+    },
+    {
+      "id": "285",
+      "official_id": "0285",
+      "category": "חוקי התנועה",
+      "question": "באילו מקרים מותר לנהוג ברכב בירידה בהילוך סרק (ניוטרל)?",
+      "answers": [
+        "בדרך שאינה עירונית שיש בה ירידות מתונות מותר לשלב להילוך סרק כדי לחסוך בדלק.",
+        "בירידה מתונה שאין בה סכנה של חימום הבלמים אפשר לנהוג בהילוך סרק כדי לחסוך בדלק.",
+        "ברכב ציבורי, באוטובוס ובמונית מותר לשלב להילוך סרק בירידה בדרך שאינה עירונית בלבד.",
+        "אסור בכל מקרה. בנהיגה בירידה אחד ההילוכים חייב להיות משולב ומופעל."
+      ],
+      "correct_answer": "אסור בכל מקרה. בנהיגה בירידה אחד ההילוכים חייב להיות משולב ומופעל.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "לנהוג",
+        "בירידה",
+        "סרק",
+        "אוטובוס",
+        "בלמים",
+        "שול",
+        "בדלק",
+        "בדרך",
+        "בהילוך",
+        "כדי",
+        "להילוך",
+        "לחסוך"
+      ]
+    },
+    {
+      "id": "286",
+      "official_id": "0286",
+      "category": "חוקי התנועה",
+      "question": "כיצד עלינו לנהוג בירידה?",
+      "answers": [
+        "עלינו לוודא כי אחד ההילוכים משולב ומופעל.",
+        "בהילוך גבוה ובלחיצה רצופה על דוושת הבלם להגברת הבטיחות.",
+        "בהילוך סרק, כדי לחסוך בדלק.",
+        "בהילוך משולב ובלחיצה רצופה על דוושת המצמד."
+      ],
+      "correct_answer": "עלינו לוודא כי אחד ההילוכים משולב ומופעל.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "שול",
+        "לנהוג",
+        "בהילוך",
+        "בלם",
+        "דוושת",
+        "ובלחיצה",
+        "משולב",
+        "עלינו",
+        "רצופה",
+        "אחד",
+        "בדלק",
+        "בירידה"
+      ]
+    },
+    {
+      "id": "288",
+      "official_id": "0288",
+      "category": "חוקי התנועה",
+      "question": "האם מותר למלא דלק בעת שהמנוע ברכב פועל?",
+      "answers": [
+        "אסור בהחלט.",
+        "מותר, בתדלוק עצמי.",
+        "מותר, כשהרכב עומד בעמדת כיבוי אש.",
+        "מותר, אם יש מטפה כיבוי ברכב."
+      ],
+      "correct_answer": "אסור בהחלט.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "כיבוי",
+        "מטפה",
+        "בהחלט",
+        "בעמדת",
+        "בעת",
+        "בתדלוק",
+        "דלק",
+        "התנועה",
+        "חוקי",
+        "כשהרכב",
+        "למלא",
+        "עומד"
+      ]
+    },
+    {
+      "id": "738",
+      "official_id": "0738",
+      "category": "בטיחות",
+      "question": "מהי הפעולה שעל הנהג לבצע לפני הזזת ידית תיבת ההילוכים האוטומטית לצורך התחלת הנסיעה?",
+      "answers": [
+        "שחרור הלחיצה מדוושת המצמד, כדי לחבר בין המנוע לבין תיבת ההילוכים.",
+        "לחיצה על דוושת הדלק, כדי ליצור התחלת נסיעה מידית.",
+        "שחרור בלם עזר (חנייה), כדי לשחרר את נעילת ידית ההילוכים.",
+        "לחיצה על דוושת בלם הרגל, כדי למנוע את תזוזת הרכב."
+      ],
+      "correct_answer": "לחיצה על דוושת בלם הרגל, כדי למנוע את תזוזת הרכב.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בלם",
+        "נסיעה",
+        "חנייה",
+        "כדי",
+        "ההילוכים",
+        "דוושת",
+        "התחלת",
+        "ידית",
+        "לחיצה",
+        "שחרור",
+        "תיבת",
+        "בטיחות"
+      ]
+    },
+    {
+      "id": "739",
+      "official_id": "0739",
+      "category": "בטיחות",
+      "question": "מהי הפעולה שעל הנהג לבצע לפני שחרור בלם עזר (חנייה) ברכב בעל תיבת הילוכים אוטומטית לצורך התחלת נסיעה?",
+      "answers": [
+        "לחיצה על דוושת בלם הרגל, כדי למנוע את תזוזת הרכב.",
+        "לחיצה על כפתור נעילת ידית ההילוכים במצב חנייה (P).",
+        "שילוב ידית ההילוכים ממצב חנייה (P) למצב סרק (N).",
+        "שילוב ידית ההילוכים למצב סרק (N)."
+      ],
+      "correct_answer": "לחיצה על דוושת בלם הרגל, כדי למנוע את תזוזת הרכב.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "חנייה",
+        "בלם",
+        "נסיעה",
+        "ההילוכים",
+        "ידית",
+        "לחיצה",
+        "למצב",
+        "סרק",
+        "שילוב",
+        "אוטומטית",
+        "בטיחות",
+        "במצב"
+      ]
+    },
+    {
+      "id": "742",
+      "official_id": "0742",
+      "category": "הכרת הרכב",
+      "question": "כיצד תבצע הורדת הילוכים בעלייה ברכב בעל תיבת הילוכים אוטומטית, ללא עזרת ידית ההילוכים?",
+      "answers": [
+        "בלחיצה הדרגתית על דוושת הדלק, עד לקבלת התוצאה הרצויה.",
+        "על ידי לחיצה חזקה ומהירה (קיק-דאון) על דוושת הדלק או על ידי הפעלת מתג חשמלי המיועד לכך.",
+        "בלחיצה חזקה על דוושת הבלם.",
+        "על ידי הורדת הרגל מדוושת הדלק ללא מתן דלק, לקבלת מהירות רצויה."
+      ],
+      "correct_answer": "על ידי לחיצה חזקה ומהירה (קיק-דאון) על דוושת הדלק או על ידי הפעלת מתג חשמלי המיועד לכך.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "מהירות",
+        "בלם",
+        "דוושת",
+        "הדלק",
+        "ידי",
+        "בלחיצה",
+        "הורדת",
+        "הילוכים",
+        "חזקה",
+        "ללא",
+        "לקבלת",
+        "אוטומטית"
+      ]
+    },
+    {
+      "id": "147",
+      "official_id": "0147",
+      "category": "חוקי התנועה",
+      "question": "לאילו כלי רכב מותר להיכנס לדרך מהירה?",
+      "answers": [
+        "לכל רכב מנועי ושאינו מנועי .",
+        "לכלי רכב מנועיים פרטיים בלבד.",
+        "לרכב מנועי המורשה והמסוגל לנוע במהירות שצוינה בתמרור או מהר ממנה.",
+        "לכל רכב מנועי, למעט משאיות כבדות שמהירות נסיעתן עלולה להפריע לתנועה."
+      ],
+      "correct_answer": "לרכב מנועי המורשה והמסוגל לנוע במהירות שצוינה בתמרור או מהר ממנה.",
+      "correct_answer_index": 2,
+      "image": "/questions/3567.jpg",
+      "image_id": "3567",
+      "keywords": [
+        "מהירות",
+        "תמרור",
+        "מנועי",
+        "דרך מהירה",
+        "לכל",
+        "בלבד",
+        "במהירות",
+        "בתמרור",
+        "המורשה",
+        "התנועה",
+        "והמסוגל",
+        "ושאינו"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-48",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0048",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0048: הגדר \"רכב מנועי\": תשובה נכונה: רכב המונע בכוח מכני מכל צורה שהיא. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-147",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0147",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0147: לאילו כלי רכב מותר להיכנס לדרך מהירה? תשובה נכונה: לרכב מנועי המורשה והמסוגל לנוע במהירות שצוינה בתמרור או מהר ממנה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-285",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0285",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0285: באילו מקרים מותר לנהוג ברכב בירידה בהילוך סרק (ניוטרל)? תשובה נכונה: אסור בכל מקרה. בנהיגה בירידה אחד ההילוכים חייב להיות משולב ומופעל. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-286",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0286",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0286: כיצד עלינו לנהוג בירידה? תשובה נכונה: עלינו לוודא כי אחד ההילוכים משולב ומופעל. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-288",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0288",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0288: האם מותר למלא דלק בעת שהמנוע ברכב פועל? תשובה נכונה: אסור בהחלט. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-738",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0738",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0738: מהי הפעולה שעל הנהג לבצע לפני הזזת ידית תיבת ההילוכים האוטומטית לצורך התחלת הנסיעה? תשובה נכונה: לחיצה על דוושת בלם הרגל, כדי למנוע את תזוזת הרכב. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-739",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0739",
+      "section_title": "בטיחות",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0739: מהי הפעולה שעל הנהג לבצע לפני שחרור בלם עזר (חנייה) ברכב בעל תיבת הילוכים אוטומטית לצורך התחלת נסיעה? תשובה נכונה: לחיצה על דוושת בלם הרגל, כדי למנוע את תזוזת הרכב. קטגוריה: בטיחות"
+    },
+    {
+      "source_id": "official-question-742",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0742",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0742: כיצד תבצע הורדת הילוכים בעלייה ברכב בעל תיבת הילוכים אוטומטית, ללא עזרת ידית ההילוכים? תשובה נכונה: על ידי לחיצה חזקה ומהירה (קיק-דאון) על דוושת הדלק או על ידי הפעלת מתג חשמלי המיועד לכך. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "traffic-regs-74-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "74",
+      "section_title": "רכב שנשאר בלי השגחה [תיקון: תש״ל-3, תשס״א-2, תשע״ה, תשפ״ה-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#74",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכב שנשאר בלי השגחה [תיקון: תש״ל-3, תשס״א-2, תשע״ה, תשפ״ה-9] - (א) לא יחנה ולא יעמיד אדם רכב אלא לאחר שנקט באמצעי הזהירות הדרושים כדי להבטיח שהרכב לא יזוז ולא ינוע בהעדר נהג. (ב) לא יחנה ולא יעמיד אדם רכב בלי השגחה אלא לאחר שהופסקה פעולת המנוע ומנגנון ההדלקה, הוצא מפתח ההצתה והופעלו הבלמים המיועדים לבלימת קבע. (הוראת שעה מיום 1.9.2025 עד יום 31.8.2028): לא יחנה ולא יעמיד אדם רכב בלי השגחה אלא לאחר שהו ..."
+    },
+    {
+      "source_id": "traffic-regs-319",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "319",
+      "section_title": "תיבת הילוכים",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#319",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "תיבת הילוכים - (א) ברכב מנועי תותקן תיבת הילוכים המאפשרת תנועתו של הרכב קדימה ואחורה בכוח המנוע. תיבת ההילוכים תהיה במצב תקין וניתנת להפעלה בתוך תא הנהג מבלי שהנוהג ברכב יצטרך לעזוב את מושבו. (ב) תיבת ההילוכים תותקן בצורה יציבה שתאפשר החלפה יעילה של ההילוכים ונסיעה בהילוך מתאים בכל תנאי הדרך. (ג) הוראות תקנה זו לא יחולו על רכב אשר משקלו העצמי אינו עולה על 400 ק״ג."
+    }
+  ],
+  "visual_family": "generic_sequence"
+}

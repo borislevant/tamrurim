@@ -1,0 +1,317 @@
+{
+  "lesson_id": "vehicle-test-roadworthiness",
+  "title": "טסט, תחזוקה ומצב הרכב",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "generated_at": "2026-06-01T14:52:19.662Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1021",
+    "official-question-1046",
+    "official-question-1056",
+    "official-question-1057",
+    "official-question-1058",
+    "official-question-1289",
+    "official-question-149",
+    "official-question-95",
+    "traffic-regs-1-part-8",
+    "traffic-regs-1-part-9",
+    "traffic-regs-273ד",
+    "traffic-regs-281",
+    "traffic-regs-282-part-5",
+    "traffic-regs-308-part-1",
+    "traffic-regs-318א-part-1",
+    "traffic-regs-324-part-2",
+    "traffic-regs-364ז",
+    "traffic-regs-364ח",
+    "traffic-regs-4-part-1",
+    "traffic-regs-585-part-2"
+  ],
+  "official_question_ids": [
+    "95",
+    "149",
+    "1021",
+    "1046",
+    "1056",
+    "1057",
+    "1058",
+    "1289"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מה חייבים לדעת על טסט, תחזוקה שוטפת, תיקון ליקויי בטיחות ומצב רכב שאסור להשתמש בו.",
+    "plain_explanation": [
+      {
+        "text": "טסט הוא מבחן רישוי לרכב, והוא נדרש כל שנה או בכל תקופה אחרת שנקבעה בחוק.",
+        "source_ids": [
+          "official-question-149"
+        ]
+      },
+      {
+        "text": "תחזוקה מונעת היא תחזוקה סדירה ומתוכננת ששומרת על תקינות הרכב ומערכותיו, וצריך לבצע אותה לפי המלצת יצרן הרכב.",
+        "source_ids": [
+          "official-question-1057",
+          "official-question-1058"
+        ]
+      },
+      {
+        "text": "ליקויי בטיחות ברכב אינם עניין לתיקון עצמי: לפי חומר המבחן, רק בעל מקצוע מוסמך במוסך מורשה רשאי לתקן אותם.",
+        "source_ids": [
+          "official-question-1056"
+        ]
+      },
+      {
+        "text": "אם נמסרה לרכב הודעת אי-שימוש בגלל ליקוי או תאונה, אסור להשתמש בו כרגיל עד לתיקון ובדיקה נוספת לפי ההוראות.",
+        "source_ids": [
+          "official-question-95",
+          "traffic-regs-308-part-1"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "מבחן רישוי (טסט) לרכב נדרש כל שנה או בכל תקופה אחרת שנקבעה בחוק.",
+        "source_ids": [
+          "official-question-149"
+        ]
+      },
+      {
+        "text": "בדיקת זיהום האוויר של הרכב נעשית בבדיקת הרישוי השנתית (טסט) במכון רישוי.",
+        "source_ids": [
+          "official-question-1046"
+        ]
+      },
+      {
+        "text": "כשמחליפים נורה ברכב, בוחרים נורה מתאימה לפי הוראות יצרן הרכב.",
+        "source_ids": [
+          "official-question-1021"
+        ]
+      },
+      {
+        "text": "ליקויי בטיחות ברכב יתוקנו רק בידי בעל מקצוע מוסמך במוסך מורשה.",
+        "source_ids": [
+          "official-question-1056"
+        ]
+      },
+      {
+        "text": "תחזוקה שוטפת צריכה להתבצע לפי התדירות שעליה ממליץ יצרן הרכב.",
+        "source_ids": [
+          "official-question-1058"
+        ]
+      },
+      {
+        "text": "ברכב שנמסרה עליו הודעת אי-שימוש אסור להשתמש, אלא רק למטרות שהותרו בהודעה, כמו נסיעה לתיקון או לבדיקה נוספת.",
+        "source_ids": [
+          "traffic-regs-308-part-1"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם הגיע מועד הטסט לפי רישיון הרכב והחוק.",
+        "source_ids": [
+          "official-question-149"
+        ]
+      },
+      {
+        "text": "לפני הטסט ובשגרה, בצע תחזוקה מונעת סדירה ומתוכננת.",
+        "source_ids": [
+          "official-question-1057"
+        ]
+      },
+      {
+        "text": "בצע את התחזוקה לפי המלצות יצרן הרכב, כולל חלקים כמו נורות.",
+        "source_ids": [
+          "official-question-1058",
+          "official-question-1021"
+        ]
+      },
+      {
+        "text": "אם יש ליקוי בטיחות, פנה לבעל מקצוע מוסמך במוסך מורשה.",
+        "source_ids": [
+          "official-question-1056"
+        ]
+      },
+      {
+        "text": "אם נמסרה הודעת אי-שימוש, אל תשתמש ברכב כרגיל.",
+        "source_ids": [
+          "traffic-regs-308-part-1"
+        ]
+      },
+      {
+        "text": "השתמש ברכב רק אם ההודעה מתירה זאת, ורק לצורך תיקון, מילוי התנאים או הגעה לבדיקה נוספת.",
+        "source_ids": [
+          "traffic-regs-308-part-1"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג מגלה שנורה ברכב נשרפה סמוך לטסט. הפעולה הנכונה היא להחליף לנורה המתאימה לפי הוראות היצרן, להמשיך בתחזוקה לפי המלצות היצרן, ולהגיע לטסט שבו תיבדק גם עמידת הרכב בדרישות זיהום האוויר. אם במהלך בדיקה נמסרה הודעת אי-שימוש בגלל ליקוי, אסור להמשיך להשתמש ברכב כרגיל.",
+      "source_ids": [
+        "official-question-1021",
+        "official-question-1058",
+        "official-question-1046",
+        "traffic-regs-308-part-1"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאפשר לבחור כל נורה דומה, לדחות תחזוקה עד שתופיע תקלה, או להמשיך לנסוע ברכב שקיבל הודעת אי-שימוש. במבחן ובחוק הדגש הוא על הוראות היצרן, תחזוקה סדירה, ותיקון ושימוש רק לפי הכללים.",
+      "source_ids": [
+        "official-question-1021",
+        "official-question-1057",
+        "official-question-1058",
+        "traffic-regs-308-part-1"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "95",
+      "149",
+      "1021",
+      "1046",
+      "1056",
+      "1057",
+      "1058",
+      "1289"
+    ],
+    "claims": [
+      {
+        "text": "מבחן רישוי (טסט) לרכב נדרש כל שנה או כל תקופה אחרת שנקבעה בחוק.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-149"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדיקת זיהום האוויר הנפלט מן הרכב נעשית בבדיקת הרישוי השנתית לרכב (טסט) במכון רישוי.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-1046"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כשנדרש להחליף נורה ברכב, יש לבחור נורה מתאימה על פי הוראות יצרן הרכב.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-1021"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי חומר המבחן, רק בעל מקצוע מוסמך במוסך מורשה רשאי לתקן ליקויי בטיחות ברכב.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-1056"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תחזוקה מונעת ברכב היא תחזוקה סדירה ומתוכננת, השומרת על תקינות הרכב ומערכותיו.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-1057"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "התדירות הנכונה לביצוע תחזוקה ברכב היא התדירות שעליה ממליץ יצרן הרכב.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-1058"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תחזוקת רכב סדירה בהתאם להנחיות יצרן הרכב תקטין את צריכת הדלק ואת הבלאי של הרכב.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-1289"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הודעת אי-שימוש היא הודעה שנמסרת לנהג על ידי שוטר, שמאי או בוחן עקב ליקוי או תאונה ברכב.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-95"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם שוטר או בוחן סבורים שהרכב עלול לסכן את התנועה או שלא מולאו בו תנאים שנקבעו כדין, הם ימסרו הודעת אי-שימוש.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-308-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא ישתמש אדם ברכב שעליו נמסרה הודעת אי-שימוש, אלא לשם נסיעה לתיקונו או למילוי התנאים שפורטו בה, וכן כדי להביאו למשרד הרישוי לבדיקה נוספת, ככל שהשימוש הותר בהודעה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-308-part-1"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_flowchart",
+      "scenario": "החלטה מה לעשות כשמתקרב טסט או כשמתגלה ליקוי ברכב",
+      "task": "התלמיד לוחץ על שלבים לפי הסדר הנכון: בדיקת מועד טסט -> תחזוקה לפי יצרן -> טיפול בליקוי בטיחות במוסך מורשה -> הגעה לטסט -> תגובה להודעת אי-שימוש",
+      "objects": [
+        {
+          "id": "car",
+          "shape": "rect",
+          "label": "רכב"
+        },
+        {
+          "id": "step1",
+          "shape": "rect",
+          "label": "האם הגיע מועד טסט?"
+        },
+        {
+          "id": "step2",
+          "shape": "rect",
+          "label": "תחזוקה לפי יצרן"
+        },
+        {
+          "id": "step3",
+          "shape": "rect",
+          "label": "יש ליקוי בטיחות?"
+        },
+        {
+          "id": "step4",
+          "shape": "rect",
+          "label": "מוסך מורשה"
+        },
+        {
+          "id": "step5",
+          "shape": "rect",
+          "label": "מכון רישוי: טסט + זיהום אוויר"
+        },
+        {
+          "id": "step6",
+          "shape": "diamond",
+          "label": "הודעת אי-שימוש?"
+        },
+        {
+          "id": "step7",
+          "shape": "rect",
+          "label": "רק לתיקון/בדיקה נוספת אם הותר"
+        }
+      ],
+      "animation_steps": [
+        "הדגש את step1 בצבע כחול.",
+        "אם המשתמש בוחר כן, חבר קו ל-step2 ואז ל-step5.",
+        "אם המשתמש מסמן ליקוי בטיחות ב-step3, חבר קו ל-step4.",
+        "לאחר step5, הדגש את step6.",
+        "אם המשתמש בוחר כן ב-step6, הצג באדום את step7."
+      ]
+    }
+  }
+}

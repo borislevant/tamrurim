@@ -1,0 +1,270 @@
+{
+  "lesson_id": "overtaking-forbidden",
+  "title": "מתי אסור לעקוף",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:17:44.276Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-130",
+    "official-question-134",
+    "official-question-1762",
+    "official-question-516",
+    "traffic-regs-1-part-4",
+    "traffic-regs-1-part-8",
+    "traffic-regs-110",
+    "traffic-regs-117",
+    "traffic-regs-145",
+    "traffic-regs-36",
+    "traffic-regs-47-part-1",
+    "traffic-regs-47-part-2",
+    "traffic-regs-55",
+    "traffic-regs-67",
+    "traffic-regs-72-part-1",
+    "traffic-regs-99"
+  ],
+  "official_question_ids": [
+    "130",
+    "134",
+    "516",
+    "1762"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי אסור לעקוף רכב אחר, במיוחד ליד מעבר חצייה, צומת, מפגש מסילת ברזל ובמצבים של ראות מוגבלת.",
+    "plain_explanation": [
+      {
+        "text": "עקיפה מותרת רק כשהדרך פנויה ובטוחה. אם הראות לקויה או ששדה הראייה חסום או מוגבל, אסור לעקוף או אפילו לנסות לעקוף.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "יש מקומות שבהם עצם ההתקרבות אליהם אוסרת עקיפה, כמו מעבר חצייה ומפגש מסילת ברזל, וגם בתוך צומת או אם לא תספיק להשלים את העקיפה לפני הצומת.",
+        "source_ids": [
+          "traffic-regs-47-part-1",
+          "traffic-regs-47-part-2"
+        ]
+      },
+      {
+        "text": "אם רכב עצר לפני צומת, לפני מעבר חצייה או לפני מפגש מסילת ברזל כדי לציית לחוקי הדרך, אסור לעקוף אותו או לעבור על פניו.",
+        "source_ids": [
+          "traffic-regs-47-part-2"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "אסור לעקוף, לנסות לעקוף או לסטות כדי לעקוף כשהראות לקויה או כששדה הראייה חסום או מוגבל.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעקוף כאשר מתקרבים למעבר חצייה, ועד שעוברים את מקום מעבר החצייה.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעקוף אחרי התמרור א-30 לפני מפגש מסילת ברזל, ועד אחרי המפגש.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אסור לעקוף בתוך צומת, וגם אסור להתחיל עקיפה אם לא משלימים אותה לפני הצומת.",
+        "source_ids": [
+          "traffic-regs-47-part-2"
+        ]
+      },
+      {
+        "text": "אסור לעקוף רכב שעצר לפני צומת, לפני מעבר חצייה או לפני מפגש מסילת ברזל לשם מילוי הוראות התקנות.",
+        "source_ids": [
+          "traffic-regs-47-part-2"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק קודם אם הדרך פנויה במרחק מספיק לביצוע עקיפה בטוחה וללא הפרעה או סיכון.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אם הראות לקויה או ששדה הראייה חסום או מוגבל — אל תעקוף ואל תנסה לעקוף.",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ]
+      },
+      {
+        "text": "אם אתה מתקרב למעבר חצייה, למפגש מסילת ברזל או לצומת — בדוק אם העקיפה אסורה במקום הזה.",
+        "source_ids": [
+          "traffic-regs-47-part-1",
+          "traffic-regs-47-part-2"
+        ]
+      },
+      {
+        "text": "אם רכב לפניך עצר לפני צומת, מעבר חצייה או מפגש מסילת ברזל — אל תעקוף אותו ואל תעבור על פניו.",
+        "source_ids": [
+          "traffic-regs-47-part-2"
+        ]
+      },
+      {
+        "text": "אם לצורך העקיפה תצטרך לחצות קו הפרדה רצוף — העקיפה אסורה.",
+        "source_ids": [
+          "traffic-regs-47-part-2",
+          "traffic-regs-36"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע בכביש דו-סטרי ורואה רכב לפניך מאט ועוצר לפני מעבר חצייה מסומן. גם אם אינך רואה הולך רגל, אסור לך לעקוף את הרכב הזה או לעבור על פניו.",
+      "source_ids": [
+        "traffic-regs-47-part-2",
+        "traffic-regs-67",
+        "official-question-516"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם אין הולך רגל נראה לעין, מותר לעקוף ליד מעבר חצייה או רכב שעצר לפניו. בפועל, עצם ההתקרבות למעבר החצייה ועצירת הרכב לפניו אוסרות עקיפה.",
+      "source_ids": [
+        "traffic-regs-47-part-1",
+        "traffic-regs-47-part-2",
+        "official-question-516"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "130",
+      "134",
+      "516",
+      "1762"
+    ],
+    "claims": [
+      {
+        "text": "נוהג רכב לא יעקוף רכב אלא אם הדרך פנויה במרחק מספיק כדי לאפשר עקיפה והמשך נסיעה בבטיחות, ללא הפרעה וללא סיכון.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף, לנסות לעקוף או לסטות שמאלה או ימינה כדי לעקוף כאשר הראות לקויה או שדה הראייה חסום או מוגבל.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף אחרי התמרור א-30 לפני מפגש מסילת ברזל ועד אחרי מפגש מסילת הברזל.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף כאשר מתקרבים אל מעבר חצייה להולכי רגל המסומן על פני הכביש או על ידי תמרור, ועד שעוברים את מקום מעבר החצייה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף אם לצורך העקיפה חוצים קו הפרדה רצוף, אלא אם בצד ימין של קו ההפרדה נמצא קו קטעים סמוך לו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעקוף רכב או לעבור על פני רכב שעצר לפני צומת, לפני מעבר חצייה או לפני מפגש מסילת ברזל לשם מילוי הוראות התקנות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-47-part-2"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר מתקרבים למעבר חצייה ורכב בנתיב אחר האט לפניו, יש להאט; ואם הרכב האחר עצר, יש לעצור אף אתה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-67"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "נוהג רכב המתקרב למפגש מסילת ברזל חייב להאט עד כדי אפשרות לעצור על אתר לפני המסילה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-55"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_road_scene",
+      "scenario": "כביש דו-סטרי עם רכב תלמיד מאחור, רכב קדמי, מעבר חצייה, צומת ומפגש מסילת ברזל בשלושה מצבים מתחלפים.",
+      "task": "המשתמש לוחץ על כל מצב ומסמן אם מותר או אסור לעקוף; לאחר הלחיצה מוצג X אדום על אזור האיסור והסבר קצר.",
+      "objects": [
+        {
+          "id": "road",
+          "shape": "rect",
+          "position": "center",
+          "details": "כביש אפור עם קו אמצע"
+        },
+        {
+          "id": "student_car",
+          "shape": "car_icon",
+          "position": "lower_center",
+          "details": "רכב כחול מאחור"
+        },
+        {
+          "id": "lead_car",
+          "shape": "car_icon",
+          "position": "upper_center",
+          "details": "רכב אפור מלפנים"
+        },
+        {
+          "id": "crosswalk_scene",
+          "shape": "zebra_crossing",
+          "position": "upper_third",
+          "details": "מעבר חצייה מסומן"
+        },
+        {
+          "id": "junction_scene",
+          "shape": "intersection",
+          "position": "middle",
+          "details": "צומת ארבעה כיוונים"
+        },
+        {
+          "id": "rail_scene",
+          "shape": "rail_crossing",
+          "position": "upper_third",
+          "details": "מסילה, מחסום ותמרור אזהרה כללי לפני מפגש"
+        },
+        {
+          "id": "no_overtake_mark",
+          "shape": "red_x_overlay",
+          "position": "dynamic",
+          "details": "מופיע על אזור שבו העקיפה אסורה"
+        }
+      ],
+      "animation_steps": [
+        "מצב 1: הרכב הקדמי עוצר לפני מעבר חצייה; מופיע X אדום והטקסט 'אסור לעקוף'.",
+        "מצב 2: הרכב הקדמי עוצר לפני צומת; מופיע X אדום והטקסט 'אסור לעקוף'.",
+        "מצב 3: הרכב הקדמי עוצר לפני מפגש מסילת ברזל; מופיע X אדום והטקסט 'אסור לעקוף'.",
+        "מצב 4: הדרך מתעקלת ושדה הראייה נחסם; מופיע X אדום והטקסט 'שדה ראייה מוגבל'."
+      ]
+    }
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "version": 1,
+  "lesson_id": "pedestrian-crossings",
+  "title": "הולכי רגל ומעברי חצייה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "subject_id": "road_rules_behavior",
+  "subtopic_id": "pedestrians_and_crosswalks",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:34:30.648Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-1-part-8",
+        "message": "supported\n\nהמקור מגדיר במפורש: „מעבר חציה - חלק הכביש המסומן כמיועד לחצייתו על ידי הולכי רגל”, וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-23",
+        "message": "supported\n\nהמקור מצטט בדיוק את ההגדרה: \"חלק מהכביש המסומן כמיועד לחצייה של הולכי רגל\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-67",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: נהג המתקרב למעבר חצייה כשיש הולכי רגל חוצים חייב לאפשר להם להשלים את החצייה בבטחה, ואם צריך אף לעצור."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-189",
+        "message": "supported\nהמקור אומר במפורש: \"האט תמיד את נסיעתך ואף עצור אם צריך, ואפשר להולכי הרגל להשלים את החצייה בבטחה\" בעת התקרבות למעבר חצייה שבו הולכי רגל חוצים, ולכן הוא תומך במלוא הטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-67",
+        "message": "supported\n\nהמקור מצטט במפורש את תקנה (א1): הנהג המתקרב למעבר חצייה חייב להאט אם הולך רגל עומד סמוך למעבר וניכר שבכוונתו לחצות, ולתת לו זכות קדימה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-67",
+        "message": "supported\n\nהמקור מצטט במפורש: \"ובנתיב אחר האט רכב לפני מעבר החצייה, יאט את רכבו... ואם הרכב בנתיב האחר עצר - יעצור אף הוא\", ולכן הטענה נתמכת במלואה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-47-part-1",
+        "message": "supported\n\nהמקור מצטט במפורש: \"לא יעקוף, לא ינסה לעקוף ולא יסיט את רכבו שמאלה או ימינה כדי לעקוף... כשהוא מתקרב אל מעבר חציה... ועד שעבר את מקום מעבר החציה\", וזה תואם לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-67",
+        "message": "supported\n\nהמקור אומר במפורש: \"מעבר החציה המחולק על ידי שטח הפרדה, יראו כל חלק ממעבר החציה כמעבר נפרד\", וזה תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-190",
+        "message": "supported\nהמקור אומר במפורש: \"מעבר חצייה המחולק על ידי שטח הפרדה, יראו אותו כשני מעברי חצייה נפרדים\", וזה תואם בדיוק לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-64-part-1",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה: נהג היוצא מחצרים או ממקום שאינו דרך \"יאט ואף יעצור, במידת הצורך, כדי לאפשר להולכי רגל לעבור בבטחה לפני שיעלה על המדרכה או על שול הדרך\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-87",
+        "message": "supported\n\nהמקור מצטט בדיוק את אותו הכלל: מותר לנהוג על המדרכה רק לשם חצייתה לצורך כניסה לחצרים או יציאה מהם."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "official-question-6",
+        "message": "supported\nהמקור מציין במפורש שקצין משטרה רשאי לפסול רישיון נהיגה ל־30 יום אם הנהג עבר עבירה של סיכון הולך רגל במעבר חצייה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-132",
+    "official-question-163",
+    "official-question-189",
+    "official-question-190",
+    "official-question-23",
+    "official-question-42",
+    "official-question-6",
+    "official-question-87",
+    "traffic-regs-1-part-15",
+    "traffic-regs-1-part-7",
+    "traffic-regs-1-part-8",
+    "traffic-regs-110",
+    "traffic-regs-113",
+    "traffic-regs-129",
+    "traffic-regs-36",
+    "traffic-regs-47-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-64-part-2",
+    "traffic-regs-67",
+    "traffic-regs-72-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-6",
+    "official-question-23",
+    "official-question-87",
+    "official-question-132",
+    "official-question-189",
+    "official-question-190",
+    "traffic-regs-1-part-8",
+    "traffic-regs-47-part-1",
+    "traffic-regs-64-part-1",
+    "traffic-regs-67",
+    "traffic-regs-72-part-1"
+  ],
+  "official_question_ids": [
+    "6",
+    "23",
+    "87",
+    "132",
+    "189",
+    "190"
+  ],
+  "goal": "להבין איך נוהגים נכון ובטוח ליד הולכי רגל ומעברי חצייה: מתי מאטים, מתי עוצרים, מתי נותנים זכות קדימה, ומה אסור לעשות ליד מעבר חצייה.",
+  "plain_explanation": [
+    {
+      "text": "מעבר חצייה הוא חלק מהכביש המסומן כמיועד לחצייה של הולכי רגל.",
+      "source_ids": [
+        "traffic-regs-1-part-8",
+        "official-question-23"
+      ]
+    },
+    {
+      "text": "כאשר מתקרבים למעבר חצייה, הנהג חייב לשים לב לא רק להולך רגל שכבר חוצה, אלא גם להולך רגל שעומד סמוך למעבר וניכר שהוא עומד לחצות.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    {
+      "text": "אם מעבר החצייה מחולק על ידי שטח הפרדה, מתייחסים לכל חלק שלו כאל מעבר נפרד.",
+      "source_ids": [
+        "traffic-regs-67",
+        "official-question-190"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "בהתקרבות למעבר חצייה שבו הולכי רגל חוצים, יש לאפשר להם להשלים את החצייה בבטחה, ואם צריך גם לעצור.",
+      "source_ids": [
+        "traffic-regs-67",
+        "official-question-189"
+      ]
+    },
+    {
+      "text": "אם הולך רגל עומד על המדרכה סמוך למעבר החצייה וניכר שהוא מתכוון לחצות, יש להאט ולתת לו זכות קדימה.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    {
+      "text": "אם רכב בנתיב אחר האט לפני מעבר חצייה, גם אתה חייב להאט; ואם הוא עצר, גם אתה חייב לעצור.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    {
+      "text": "אסור לעקוף, לנסות לעקוף, או לסטות כדי לעקוף רכב כאשר מתקרבים למעבר חצייה ועד שעוברים אותו.",
+      "source_ids": [
+        "traffic-regs-47-part-1",
+        "official-question-132"
+      ]
+    },
+    {
+      "text": "אסור לעצור, להעמיד או להחנות רכב בתוך מעבר חצייה או בתחום 12 מטרים לפניו, אלא אם הדבר נדרש למניעת תאונה או לקיום הוראה מהתקנות או אם סומן אחרת בתמרור.",
+      "source_ids": [
+        "traffic-regs-72-part-1"
+      ]
+    },
+    {
+      "text": "כאשר יוצאים מחצרים או ממקום שאינו דרך וחוצים מדרכה, יש להאט ואף לעצור במידת הצורך כדי לאפשר להולכי רגל לעבור בבטחה.",
+      "source_ids": [
+        "traffic-regs-64-part-1",
+        "official-question-87"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "זהה אם לפניך מעבר חצייה מסומן על הכביש.",
+      "source_ids": [
+        "traffic-regs-1-part-8",
+        "official-question-23"
+      ]
+    },
+    {
+      "text": "האט בהתקרבות למעבר ובדוק אם יש הולך רגל שחוצה או עומד סמוך למעבר וניכר שהוא מתכוון לחצות.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    {
+      "text": "אם הולך רגל חוצה, אפשר לו להשלים את החצייה בבטחה; אם צריך, עצור.",
+      "source_ids": [
+        "traffic-regs-67",
+        "official-question-189"
+      ]
+    },
+    {
+      "text": "אם רכב בנתיב אחר האט או עצר לפני המעבר, פעל בהתאם: האט, ואם הוא עצר גם אתה עצור.",
+      "source_ids": [
+        "traffic-regs-67"
+      ]
+    },
+    {
+      "text": "אל תעקוף ואל תנסה לעקוף רכב אחר לפני מעבר החצייה ועד לאחר שעברת אותו.",
+      "source_ids": [
+        "traffic-regs-47-part-1",
+        "official-question-132"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה מתקרב למעבר חצייה. בנתיב שלידך רכב מאט לפני המעבר, ועל המדרכה עומד הולך רגל סמוך למעבר ונראה שהוא עומד לחצות. עליך להאט, להיות מוכן לעצירה, ואם הרכב האחר עצר גם אתה חייב לעצור, ולתת להולך הרגל זכות קדימה.",
+    "source_ids": [
+      "traffic-regs-67"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שאם אין כרגע הולך רגל בתוך הסימון, מותר להמשיך כרגיל או לעקוף רכב שעצר לפני המעבר. בפועל, גם הולך רגל שעומד סמוך למעבר ומתכוון לחצות מחייב האטה ומתן זכות קדימה, ואסור לעקוף לפני המעבר.",
+    "source_ids": [
+      "traffic-regs-67",
+      "traffic-regs-47-part-1",
+      "official-question-132"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "מעבר חצייה הוא חלק מהכביש המסומן כמיועד לחצייה של הולכי רגל.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-1-part-8",
+        "official-question-23"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נוהג רכב המתקרב למעבר חצייה והולכי רגל חוצים בו חייב לאפשר להם להשלים את החצייה בבטחה, ואם יש צורך בכך יעצור את רכבו.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-67",
+        "official-question-189"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "נוהג רכב המתקרב למעבר חצייה חייב להאט אם הולך רגל עומד על המדרכה סמוך למעבר וניכר שבכוונתו לחצות, ולתת לו זכות קדימה.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-67"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם רכב בנתיב אחר האט לפני מעבר חצייה, גם הנהג המתקרב חייב להאט; ואם הרכב האחר עצר, עליו לעצור גם כן.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-67"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אסור לעקוף, לנסות לעקוף, או לסטות שמאלה או ימינה כדי לעקוף רכב כאשר מתקרבים אל מעבר חצייה ועד שעוברים את מקום מעבר החצייה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-47-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מעבר חצייה המחולק על ידי שטח הפרדה נחשב לשני מעברי חצייה נפרדים.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-67",
+        "official-question-190"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כאשר נהג יוצא מחצרים או ממקום שאינו דרך ועומד לעלות על מדרכה או על שול הדרך, עליו להאט ואף לעצור במידת הצורך כדי לאפשר להולכי רגל לעבור בבטחה.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-64-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "מותר לנהוג על המדרכה רק לשם חצייתה לצורך כניסה לחצרים או יציאה מהם.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-87"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "סיכון הולך רגל במעבר חצייה הוא עבירה שבגינה קצין משטרה רשאי לפסול רישיון נהיגה ל-30 יום.",
+      "type": "numeric",
+      "source_ids": [
+        "official-question-6"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interactive",
+    "scenario": "כביש דו-נתיבי עם מעבר חצייה מסומן, מדרכה משני הצדדים, רכב תלמיד בנתיב ימין, רכב נוסף בנתיב שמאל, והולך רגל עומד סמוך למעבר.",
+    "task": "הלומד לוחץ לפי סדר הפעולות הנכון: האטה, בדיקת הולך רגל, עצירה אם צריך, ומתן זכות קדימה. לאחר מכן מוצג מצב נוסף שבו רכב בנתיב השני עוצר לפני המעבר, והלומד צריך לבחור שגם רכבו יעצור.",
+    "objects": [
+      {
+        "id": "road",
+        "kind": "rectangle",
+        "position": "center"
+      },
+      {
+        "id": "crosswalk",
+        "kind": "zebra_marking",
+        "position": "mid_road"
+      },
+      {
+        "id": "median_optional",
+        "kind": "divider_island",
+        "position": "center_variant"
+      },
+      {
+        "id": "student_car",
+        "kind": "car",
+        "position": "right_lane_approach"
+      },
+      {
+        "id": "other_car",
+        "kind": "car",
+        "position": "left_lane_approach"
+      },
+      {
+        "id": "pedestrian",
+        "kind": "person",
+        "position": "sidewalk_near_crosswalk"
+      },
+      {
+        "id": "labels",
+        "kind": "text_annotations",
+        "position": "top_and_bottom"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "הולך הרגל מופיע על המדרכה סמוך למעבר."
+      },
+      {
+        "step": 2,
+        "action": "הרכב בנתיב האחר מאט ואז עוצר לפני המעבר."
+      },
+      {
+        "step": 3,
+        "action": "אם הלומד בוחר האטה ועצירה, הולך הרגל מתחיל לחצות."
+      },
+      {
+        "step": 4,
+        "action": "מוצג סימון טקסטואלי: 'אפשר להולך הרגל להשלים את החצייה בבטחה'."
+      },
+      {
+        "step": 5,
+        "action": "בגרסה נוספת נוסף שטח הפרדה, והמעבר מוצג כשני חלקים נפרדים."
+      }
+    ],
+    "visual_family": "interactive_junction"
+  },
+  "official_questions": [
+    {
+      "id": "6",
+      "official_id": "0006",
+      "category": "חוקי התנועה",
+      "question": "קצין משטרה רשאי לפסול רישיון נהיגה של נהג למשך 30 יום:",
+      "answers": [
+        "אם עבר הנהג עבירה בכך שתוקף רישיון הנהיגה שלו פג לפני עשרה ימים ויותר.",
+        "אם עבר הנהג עבירה של סיכון הולך רגל במעבר חצייה.",
+        "אם הוצא צו מעצר נגד בעל הרכב.",
+        "אם עבר הנהג עבירה בכך שהנוסע לצדו לא חגר חגורת בטיחות."
+      ],
+      "correct_answer": "אם עבר הנהג עבירה של סיכון הולך רגל במעבר חצייה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "סיכון",
+        "חצייה",
+        "משטרה",
+        "בעל הרכב",
+        "הולך רגל",
+        "הנהג",
+        "חגורת בטיחות",
+        "מעבר חצייה",
+        "עבירה",
+        "עבר",
+        "קצין משטרה",
+        "רישיון נהיגה"
+      ]
+    },
+    {
+      "id": "23",
+      "official_id": "0023",
+      "category": "חוקי התנועה",
+      "question": "מהו \"מעבר חצייה\"?",
+      "answers": [
+        "חלק מהמדרכה שסומן כמיועד לחצייה של הולכי רגל.",
+        "חלק מהכביש המסומן כמיועד לחצייה של הולכי רגל.",
+        "חלק מהדרך המיועד לחצייה של הולכי רגל, כולל מדרכה.",
+        "חלק מהשול שסומן כמיועד לחצייה של הולכי רגל."
+      ],
+      "correct_answer": "חלק מהכביש המסומן כמיועד לחצייה של הולכי רגל.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "הולכי רגל",
+        "חצייה",
+        "מדרכה",
+        "הולכי",
+        "חלק",
+        "לחצייה",
+        "רגל",
+        "כמיועד",
+        "מעבר חצייה",
+        "שול",
+        "שסומן",
+        "\"מעבר"
+      ]
+    },
+    {
+      "id": "87",
+      "official_id": "0087",
+      "category": "חוקי התנועה",
+      "question": "מתי מותר לנהוג על מדרכה?",
+      "answers": [
+        "מותר לנהוג על המדרכה כשאין עליה הולכי רגל.",
+        "מותר לנהוג על המדרכה כשיש הפרעה או חסימה בנתיב הנסיעה.",
+        "אסור בשום אופן לנהוג על המדרכה.",
+        "מותר לנהוג על המדרכה לשם חצייתה לצורך כניסה לחצרים או יציאה מהם."
+      ],
+      "correct_answer": "מותר לנהוג על המדרכה לשם חצייתה לצורך כניסה לחצרים או יציאה מהם.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "לנהוג",
+        "מדרכה",
+        "הולכי רגל",
+        "המדרכה",
+        "נסיעה",
+        "נתיב",
+        "אופן",
+        "בנתיב",
+        "בשום",
+        "הולכי",
+        "הנסיעה",
+        "הפרעה"
+      ]
+    },
+    {
+      "id": "132",
+      "official_id": "0132",
+      "category": "חוקי התנועה",
+      "question": "השלם: בהתקרבך למעבר חצייה להולכי רגל:",
+      "answers": [
+        "אל תעקוף ואל תנסה לעקוף רכב אחר הנמצא לפני המעבר.",
+        "מותר לך לעקוף אם אין הולכי רגל במעבר החצייה.",
+        "מותר לך לעקוף בכביש חד-סטרי.",
+        "מותר לך לעקוף לפני מעבר החצייה בדרך עירונית בלבד."
+      ],
+      "correct_answer": "אל תעקוף ואל תנסה לעקוף רכב אחר הנמצא לפני המעבר.",
+      "correct_answer_index": 0,
+      "image": "/questions/3132.jpg",
+      "image_id": "3132",
+      "keywords": [
+        "לעקוף",
+        "הולכי רגל",
+        "חצייה",
+        "דרך עירונית",
+        "כביש חד",
+        "מעבר חצייה",
+        "החצייה",
+        "רגל",
+        "אחר",
+        "בדרך",
+        "בהתקרבך",
+        "בכביש"
+      ]
+    },
+    {
+      "id": "189",
+      "official_id": "0189",
+      "category": "חוקי התנועה",
+      "question": "כיצד תנהג בהתקרבך למעבר חצייה שחוצים בו הולכי רגל?",
+      "answers": [
+        "האט את נסיעתך, צפור והזהר את הולכי הרגל על כוונתך להמשיך בנסיעתך.",
+        "האט תמיד את נסיעתך ואף עצור אם צריך, ואפשר להולכי הרגל להשלים את החצייה בבטחה.",
+        "האץ ועבור לפני הולכי הרגל או מאחוריהם, בלי לסכן אותם.",
+        "עצור ותן זכות קדימה להולכי הרגל החוצים את הכביש משמאל לימין בלבד."
+      ],
+      "correct_answer": "האט תמיד את נסיעתך ואף עצור אם צריך, ואפשר להולכי הרגל להשלים את החצייה בבטחה.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עצור",
+        "חצייה",
+        "הולכי רגל",
+        "זכות קדימה",
+        "תן זכות קדימה",
+        "הרגל",
+        "הולכי",
+        "ימין",
+        "מעבר חצייה",
+        "האט",
+        "להולכי",
+        "נסיעתך"
+      ]
+    },
+    {
+      "id": "190",
+      "official_id": "0190",
+      "category": "חוקי התנועה",
+      "question": "כיצד יש להתייחס למעבר חצייה המחולק על ידי שטח הפרדה?",
+      "answers": [
+        "מעבר חצייה המחולק על ידי שטח הפרדה, יראו אותו כשני מעברי חצייה נפרדים.",
+        "אין הבדל בין מעבר חצייה מחולק למעבר חצייה לא מחולק. שניהם נחשבים מעבר אחד.",
+        "מעבר חצייה המחולק על ידי שטח הפרדה הוא מעבר חצייה אחד ארוך.",
+        "יש להתייחס למעבר החצייה כאל שני מעברים, רק אם יש גינה המפרידה ביניהם."
+      ],
+      "correct_answer": "מעבר חצייה המחולק על ידי שטח הפרדה, יראו אותו כשני מעברי חצייה נפרדים.",
+      "correct_answer_index": 0,
+      "image": "/questions/3190.jpg",
+      "image_id": "3190",
+      "keywords": [
+        "חצייה",
+        "מעבר חצייה",
+        "שטח הפרדה",
+        "מעבר",
+        "המחולק",
+        "הפרדה",
+        "ידי",
+        "למעבר",
+        "שטח",
+        "אחד",
+        "להתייחס",
+        "מחולק"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-6",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0006",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0006: קצין משטרה רשאי לפסול רישיון נהיגה של נהג למשך 30 יום: תשובה נכונה: אם עבר הנהג עבירה של סיכון הולך רגל במעבר חצייה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-23",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0023",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0023: מהו \"מעבר חצייה\"? תשובה נכונה: חלק מהכביש המסומן כמיועד לחצייה של הולכי רגל. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-87",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0087",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0087: מתי מותר לנהוג על מדרכה? תשובה נכונה: מותר לנהוג על המדרכה לשם חצייתה לצורך כניסה לחצרים או יציאה מהם. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-132",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0132",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0132: השלם: בהתקרבך למעבר חצייה להולכי רגל: תשובה נכונה: אל תעקוף ואל תנסה לעקוף רכב אחר הנמצא לפני המעבר. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-189",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0189",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0189: כיצד תנהג בהתקרבך למעבר חצייה שחוצים בו הולכי רגל? תשובה נכונה: האט תמיד את נסיעתך ואף עצור אם צריך, ואפשר להולכי הרגל להשלים את החצייה בבטחה. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-190",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0190",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0190: כיצד יש להתייחס למעבר חצייה המחולק על ידי שטח הפרדה? תשובה נכונה: מעבר חצייה המחולק על ידי שטח הפרדה, יראו אותו כשני מעברי חצייה נפרדים. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-1-part-8",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "1",
+      "section_title": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14, תשס״ו-18, תשס״ז-4, תשס״ז-5, תשס״ז-10, תשס״ח-3, תשס״ח-4, תשס״ח-7, תשס״ח-9, תשס״ט-11, תשס״ט-14, תש״ע-6, תשע״א, תשע״ב-9, תשע״ג-11, תשע״ד-6, תשע״ד-12, תשע״ה-2, תשע״ה-4, תשע״ו-5, תשע״ו-7, תשע״ז-3, תשע״ז-6, תשע״ח-3, תשע״ח-8, תשע״ח-9, תשע״ט-8, תשפ״א-11, תשפ״א-14, תשפ״ב-4, תשפ״ג-7, תשפ״ג-9, תשפ״ד-9, תשפ״ד-16, תשפ״ה-6, תשפ״ו]",
+      "chapter": "פרק ראשון: פרשנות",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#1",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הגדרות [תיקון: תש״ל-3, תשל״א-2, תשל״ב-4, תשל״ה-4, תשל״ה-7, תשל״ו-2, תשל״ו-3, תשל״ח-2, תשל״ח-3, תשל״ח-4, תש״ם-7, תשמ״ב-2, תשמ״ב-4, תשמ״ה, תשמ״ו, תשמ״ז, תשמ״ח, תשמ״ט-2, תשמ״ט-5, תשמ״ט-6, תשמ״ט-7, תשנ״א, תשנ״א-11, תשנ״ב-3, תשנ״ב-8, תשנ״ג-10, תשנ״ד, תשנ״ד-3, תשנ״ד-6, תשנ״ה-4, תשנ״ו-7, תשנ״ח, תשנ״ט-7, תש״ס-3, תשס״א-4, תשס״א-5, תשס״ב, תשס״ה-4, תשס״ה-6, תשס״ה-7, תשס״ה-14, תשס״ה-18, תשס״ו-8, תשס״ו-9, תשס״ו-14 ..."
+    },
+    {
+      "source_id": "traffic-regs-47-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "47",
+      "section_title": "עקיפה [תיקון: תש״ל-3, תש״ל-10, תשל״ז-6, תשמ״ד-2, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״א-11, תשנ״ה-4, תשס״ה-4, תשס״ח-4, תשע״א, תשע״א-7, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#47",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "עקיפה [תיקון: תש״ל-3, תש״ל-10, תשל״ז-6, תשמ״ד-2, תשמ״ז, תשמ״ט-6, תשנ״א, תשנ״א-11, תשנ״ה-4, תשס״ה-4, תשס״ח-4, תשע״א, תשע״א-7, תשע״ח-11] - (א) נוהג רכב לא יעקוף בכביש רכב אחר, בין שהוא באותו נתיב נסיעה ובין אם לאו, אלא מצדו השמאלי. (ב) מותר לנוהג רכב לעקוף רכב אחר מצדו הימני במקרים אלה: (1) נוהג הרכב האחר נמצא בנתיב לפניה שמאלה בלבד או מתכוון לפנות שמאלה ואותת על כך; (2) בפניה שמאלה אל כביש חד-סטרי או א ..."
+    },
+    {
+      "source_id": "traffic-regs-64-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "64",
+      "section_title": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#64",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "רכב המתקרב או נכנס לצומת או דרך [תיקון: תש״ל-3, תש״ל-10, תשל״ט, תשמ״ח, תשמ״ט-6, תשנ״א, תשנ״ה-4, תשנ״ו-7, תש״ס-3, תשס״ח-4, תשע״ח-11] - (א) לא הוצב תמרור המורה על מתן זכות קדימה בצומת או על עצירה לפני הצומת בכיוון הנסיעה של נוהג הרכב, יחולו הוראות אלה: (1) נתקרבו לצומת כמה כלי רכב מצדדים שונים, יתן נוהג רכב את זכות הקדימה לכלי רכב הבאים מימין; (2) נוהג רכב המתקרב לצומת או הנמצא בצומת ועומד לפנות שמאלה א ..."
+    },
+    {
+      "source_id": "traffic-regs-67",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "67",
+      "section_title": "הולכי רגל במעבר חציה [תיקון: תש״ל-3, תשע״ה-2]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#67",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הולכי רגל במעבר חציה [תיקון: תש״ל-3, תשע״ה-2] - (א) נוהג רכב המתקרב למעבר חציה, והולכי רגל חוצים במעבר, יאפשר להם להשלים את החציה בבטחה ואם יש צורך בכך יעצור את רכבו לשם כך. (א1) נוהג רכב המתקרב למעבר חצייה, יאט את רכבו אם הולך רגל עומד על המדרכה בסמוך למעבר החצייה ואם ניכר שבכוונתו של הולך הרגל לחצות את הכביש, ייתן לו זכות קדימה. (א2) התקרב נוהג רכב למעבר חצייה ובנתיב אחר האט רכב לפני מעבר החצייה, יא ..."
+    },
+    {
+      "source_id": "traffic-regs-72-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "72",
+      "section_title": "מקומות אסורים בעצירה, בהעמדה ובחניה [תיקון: תש״ל-3, תש״ל-10, תשל״א-2, תשל״ח-4, תשמ״א-5, תשמ״ד-2, תשמ״ח, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-4, תשס״ח-4, תש״ע-14, תשע״ב-9, תשע״ה, תשע״ח-11, תשפ״א-13, תשפ״ב-9]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#72",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מקומות אסורים בעצירה, בהעמדה ובחניה [תיקון: תש״ל-3, תש״ל-10, תשל״א-2, תשל״ח-4, תשמ״א-5, תשמ״ד-2, תשמ״ח, תשנ״א, תשנ״ה-4, תשס״א-6, תשס״ה-4, תשס״ח-4, תש״ע-14, תשע״ב-9, תשע״ה, תשע״ח-11, תשפ״א-13, תשפ״ב-9] - (א) לא יעצור אדם רכב, לא יעמידנו, לא יחנהו ולא ישאירנו עומד, כולו או חלק ממנו, באחד המקומות המנויים להלן, אלא לשם מניעת תאונה או לשם מילוי אחרי הוראה מהוראות תקנות אלה או אם סומן בתמרור אחרת; ואלה המקו ..."
+    }
+  ],
+  "visual_family": "interactive_junction"
+}

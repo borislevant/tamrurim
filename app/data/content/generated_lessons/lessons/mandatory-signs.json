@@ -1,0 +1,373 @@
+{
+  "lesson_id": "mandatory-signs",
+  "title": "תמרורי הוריה",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "generated_at": "2026-06-01T14:40:02.629Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-10",
+    "official-question-100",
+    "official-question-22",
+    "official-question-227",
+    "official-question-254",
+    "official-question-255",
+    "official-question-353",
+    "official-question-38",
+    "sign-board-123",
+    "sign-board-213",
+    "sign-board-214",
+    "sign-board-215",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "sign-board-308",
+    "sign-board-633",
+    "traffic-regs-364א-part-1",
+    "traffic-regs-47-part-1",
+    "traffic-regs-84-part-1"
+  ],
+  "official_question_ids": [
+    "10",
+    "22",
+    "38",
+    "100",
+    "227",
+    "254",
+    "255",
+    "353",
+    "382",
+    "412",
+    "414",
+    "440",
+    "445",
+    "447",
+    "489",
+    "497",
+    "498",
+    "539",
+    "540",
+    "544",
+    "545",
+    "547",
+    "553",
+    "555",
+    "570",
+    "572",
+    "616",
+    "624",
+    "641",
+    "642",
+    "652",
+    "785",
+    "788",
+    "964",
+    "965",
+    "1022",
+    "1572",
+    "1763"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להכיר את תמרורי ההוריה שמורים כיצד לעבור מקום מסומן, ולהבדיל בין מעבר מימין, משמאל, או משני הצדדים.",
+    "plain_explanation": [
+      {
+        "text": "תמרורי הוריה הם תמרורים מחייבים שמורים לנהג איך לנהוג במקום המסומן.",
+        "source_ids": [
+          "sign-board-213",
+          "sign-board-214",
+          "sign-board-215"
+        ]
+      },
+      {
+        "text": "בתמרורים 213, 214 ו-215 ההוראה עוסקת בדרך המעבר סביב מקום מסומן או מכשול בדרך.",
+        "source_ids": [
+          "sign-board-213",
+          "sign-board-214",
+          "sign-board-215"
+        ]
+      },
+      {
+        "text": "ההבדל העיקרי ביניהם הוא אם מותר לעבור מימין או משמאל, או שחייבים לעבור רק מצד אחד.",
+        "source_ids": [
+          "sign-board-213",
+          "sign-board-214",
+          "sign-board-215"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "תמרור 213 מורה: עבור את המקום המסומן מימין או משמאל.",
+        "source_ids": [
+          "sign-board-213"
+        ]
+      },
+      {
+        "text": "תמרור 214 מורה: עבור את המקום המסומן מצדו הימני.",
+        "source_ids": [
+          "sign-board-214"
+        ]
+      },
+      {
+        "text": "תמרור 215 מורה: עבור את המקום המסומן השמאלי בלבד.",
+        "source_ids": [
+          "sign-board-215"
+        ]
+      },
+      {
+        "text": "כאשר מופיע חץ בצבע צהוב בתמרורים האלה, הוא מורה על כוון הנסיעה לתחבורה ציבורית בלבד.",
+        "source_ids": [
+          "sign-board-213",
+          "sign-board-214",
+          "sign-board-215"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה אם התמרור הוא 213, 214 או 215.",
+        "source_ids": [
+          "sign-board-213",
+          "sign-board-214",
+          "sign-board-215"
+        ]
+      },
+      {
+        "text": "בדוק אם ההוראה מאפשרת מעבר משני הצדדים או מחייבת צד אחד בלבד.",
+        "source_ids": [
+          "sign-board-213",
+          "sign-board-214",
+          "sign-board-215"
+        ]
+      },
+      {
+        "text": "אם זה תמרור 214, עבור רק מימין למקום המסומן.",
+        "source_ids": [
+          "sign-board-214"
+        ]
+      },
+      {
+        "text": "אם זה תמרור 215, עבור רק משמאל למקום המסומן.",
+        "source_ids": [
+          "sign-board-215"
+        ]
+      },
+      {
+        "text": "אם זה תמרור 213, מותר לעבור מימין או משמאל לפי הסימון והמצב בדרך.",
+        "source_ids": [
+          "sign-board-213"
+        ]
+      },
+      {
+        "text": "אם יש חץ צהוב, זכור שהוא מיועד לתחבורה ציבורית בלבד.",
+        "source_ids": [
+          "sign-board-213",
+          "sign-board-214",
+          "sign-board-215"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לאי תנועה ועליו תמרור 214. המשמעות היא שעליך לעבור את המקום המסומן מצדו הימני, ולא משמאלו.",
+      "source_ids": [
+        "sign-board-214"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לבלבל בין 213 לבין 214 או 215: ב-213 מותר לעבור משני הצדדים, אבל ב-214 וב-215 יש צד מעבר מחייב.",
+      "source_ids": [
+        "sign-board-213",
+        "sign-board-214",
+        "sign-board-215"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "213",
+        "name": "עבור את המקום המסומן מימין או משמאל",
+        "source_ids": [
+          "sign-board-213"
+        ]
+      },
+      {
+        "sign_id": "214",
+        "name": "עבור את המקום המסומן מצדו הימני",
+        "source_ids": [
+          "sign-board-214"
+        ]
+      },
+      {
+        "sign_id": "215",
+        "name": "עבור את המקום המסומן השמאלי",
+        "source_ids": [
+          "sign-board-215"
+        ]
+      },
+      {
+        "sign_id": "303",
+        "name": "מעגל תנועה",
+        "source_ids": [
+          "sign-board-303"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "382",
+      "555",
+      "540"
+    ],
+    "claims": [
+      {
+        "text": "תמרור 213 הוא תמרור הוריה.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-213"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 214 הוא תמרור הוריה.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-214"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 215 הוא תמרור הוריה.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-215"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בתמרור 213 מותר לעבור את המקום המסומן מימין או משמאל.",
+        "type": "obligation",
+        "source_ids": [
+          "sign-board-213"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בתמרור 214 חייבים לעבור את המקום המסומן מצדו הימני.",
+        "type": "obligation",
+        "source_ids": [
+          "sign-board-214"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "חץ בצבע צהוב בתמרורים 213, 214 או 215 מורה על כוון הנסיעה לתחבורה ציבורית בלבד.",
+        "type": "obligation",
+        "source_ids": [
+          "sign-board-213"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במעגל תנועה יש לעבור את המעגל מצידו הימני.",
+        "type": "obligation",
+        "source_ids": [
+          "sign-board-303"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_sign_comparison",
+      "scenario": "השוואה בין שלושה איי תנועה קטנים, שלפני כל אחד מהם מוצב תמרור אחר: 213, 214, 215.",
+      "task": "התלמיד לוחץ על כל תמרור ובוחר מסלול נסיעה נכון סביב האי: מימין, משמאל, או אחד משניהם לפי התמרור.",
+      "objects": [
+        {
+          "kind": "road",
+          "x": 0,
+          "y": 120,
+          "width": 900,
+          "height": 180
+        },
+        {
+          "kind": "traffic_island",
+          "x": 180,
+          "y": 210,
+          "width": 60,
+          "height": 30
+        },
+        {
+          "kind": "traffic_island",
+          "x": 450,
+          "y": 210,
+          "width": 60,
+          "height": 30
+        },
+        {
+          "kind": "traffic_island",
+          "x": 720,
+          "y": 210,
+          "width": 60,
+          "height": 30
+        },
+        {
+          "kind": "sign",
+          "sign_id": "213",
+          "x": 210,
+          "y": 150
+        },
+        {
+          "kind": "sign",
+          "sign_id": "214",
+          "x": 480,
+          "y": 150
+        },
+        {
+          "kind": "sign",
+          "sign_id": "215",
+          "x": 750,
+          "y": 150
+        },
+        {
+          "kind": "car",
+          "x": 60,
+          "y": 240,
+          "heading": "east"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight_sign",
+          "target": "213"
+        },
+        {
+          "step": 2,
+          "action": "show_two_valid_paths",
+          "target": "around_island_1"
+        },
+        {
+          "step": 3,
+          "action": "highlight_sign",
+          "target": "214"
+        },
+        {
+          "step": 4,
+          "action": "show_only_right_path",
+          "target": "around_island_2"
+        },
+        {
+          "step": 5,
+          "action": "highlight_sign",
+          "target": "215"
+        },
+        {
+          "step": 6,
+          "action": "show_only_left_path",
+          "target": "around_island_3"
+        }
+      ]
+    }
+  }
+}

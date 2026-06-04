@@ -1,0 +1,276 @@
+{
+  "lesson_id": "young-driver-passenger-limit",
+  "title": "הגבלת נוסעים לנהג צעיר",
+  "subject": "רישוי, אחריות ומסמכים",
+  "generated_at": "2026-06-01T14:07:14.501Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-1681",
+    "official-question-268",
+    "official-question-653",
+    "traffic-regs-1-part-14",
+    "traffic-regs-189-part-1",
+    "traffic-regs-221",
+    "traffic-regs-26--part-1",
+    "traffic-regs-329-part-1",
+    "traffic-regs-361-part-1",
+    "traffic-regs-364א-part-1",
+    "traffic-regs-74-part-1",
+    "traffic-regs-82",
+    "traffic-regs-83א",
+    "traffic-regs-84-part-1",
+    "traffic-regs-84-part-2"
+  ],
+  "official_question_ids": [
+    "268",
+    "653",
+    "1681"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי נהג חדש שטרם מלאו לו 21 שנים מוגבל במספר הנוסעים שהוא רשאי להסיע, ומה בודקים בשאלות הרשמיות בנושא.",
+    "plain_explanation": [
+      {
+        "text": "בשאלות הרשמיות למבחן נאמר שנהג חדש שטרם מלאו לו 21 שנים לא יסיע יותר משני נוסעים מלבדו, אלא אם כן יושב לצדו מלווה.",
+        "source_ids": [
+          "official-question-1681",
+          "official-question-653"
+        ]
+      },
+      {
+        "text": "אחת השאלות הרשמיות מדגישה שהמלווה יושב במושב הקדמי לצד הנהג.",
+        "source_ids": [
+          "official-question-268",
+          "traffic-regs-82"
+        ]
+      },
+      {
+        "text": "הנושא נבחן בעיקר כרעיון פשוט: סופרים כמה נוסעים יש מלבד הנהג, ואם יש יותר משניים צריך מלווה שיושב ליד הנהג.",
+        "source_ids": [
+          "official-question-1681",
+          "official-question-268",
+          "official-question-653"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "נהג חדש שטרם מלאו לו 21 שנים לא יסיע יותר משני נוסעים מלבדו, אלא אם כן יושב לצדו מלווה.",
+        "source_ids": [
+          "official-question-1681",
+          "official-question-653"
+        ]
+      },
+      {
+        "text": "לפי השאלה הרשמית 0268, אם יש יותר משני נוסעים מלבד הנהג, המלווה צריך לשבת במושב הקדמי לצד הנהג.",
+        "source_ids": [
+          "official-question-268",
+          "traffic-regs-82"
+        ]
+      },
+      {
+        "text": "ברכב עם הגה שמאלי, הסעה לצד הנהג היא במושב הימני של הנהג, ולא יותר מאדם אחד לצד הנהג אלא בהיתר.",
+        "source_ids": [
+          "traffic-regs-82"
+        ]
+      },
+      {
+        "text": "גם כשמותר להסיע נוסעים, אסור לעבור את מספר הנוסעים המרבי המותר לרכב לפי התקנות או לפי רישיון הרכב.",
+        "source_ids": [
+          "traffic-regs-84-part-1",
+          "traffic-regs-1-part-14"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק אם מדובר בנהג חדש שטרם מלאו לו 21 שנים.",
+        "source_ids": [
+          "official-question-1681",
+          "official-question-268",
+          "official-question-653"
+        ]
+      },
+      {
+        "text": "בדוק אם מדובר ברכב נוסעים פרטי.",
+        "source_ids": [
+          "official-question-653",
+          "official-question-1681",
+          "traffic-regs-1-part-14"
+        ]
+      },
+      {
+        "text": "ספור את הנוסעים מלבד הנהג.",
+        "source_ids": [
+          "official-question-1681",
+          "official-question-268",
+          "official-question-653"
+        ]
+      },
+      {
+        "text": "אם יש עד שני נוסעים מלבד הנהג, לפי השאלות הרשמיות אין בעיית הגבלת נוסעים זו.",
+        "source_ids": [
+          "official-question-1681",
+          "official-question-268",
+          "official-question-653"
+        ]
+      },
+      {
+        "text": "אם יש יותר משני נוסעים מלבד הנהג, בדוק אם יושב מלווה לצד הנהג במושב הקדמי.",
+        "source_ids": [
+          "official-question-268",
+          "official-question-1681",
+          "traffic-regs-82"
+        ]
+      },
+      {
+        "text": "בנוסף, ודא שמספר הנוסעים הכולל אינו עולה על המותר לרכב לפי התקנות או לפי רישיון הרכב.",
+        "source_ids": [
+          "traffic-regs-84-part-1",
+          "traffic-regs-1-part-14"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג חדש בן 20 נוהג ברכב נוסעים פרטי ורוצה להסיע שלושה חברים. לפי השאלות הרשמיות, הוא לא רשאי לעשות זאת אלא אם כן יושב לצדו מלווה; בשאלה 0268 מודגש שהמלווה יושב במושב הקדמי.",
+      "source_ids": [
+        "official-question-268",
+        "official-question-1681",
+        "official-question-653"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שההגבלה היא על יותר מנוסע אחד או על יותר משלושה/ארבעה נוסעים. בשאלות הרשמיות המספר הקובע הוא יותר משני נוסעים מלבד הנהג.",
+      "source_ids": [
+        "official-question-1681",
+        "official-question-268",
+        "official-question-653"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "268",
+      "653",
+      "1681"
+    ],
+    "claims": [
+      {
+        "text": "בשאלות הרשמיות למבחן, נהג חדש שטרם מלאו לו 21 שנים לא יסיע יותר משני נוסעים מלבדו, אלא אם כן יושב לצדו מלווה.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-1681",
+          "official-question-653"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בשאלה רשמית 0268 נאמר שהמלווה יושב במושב הקדמי לצד הנהג.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-268"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ברכב מנועי לא יסיע הנהג לצדו יותר מאדם אחד, אלא בהיתר מטעם רשות הרישוי ובהתאם לתנאי ההיתר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-82"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר ההגה הוא שמאלי, ההסעה לצד הנהג היא בצדו הימני של הנהג.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-82"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רכב נוסעים פרטי הוא רכב מנועי פרטי המיועד להסיע נוסעים ואשר צוין ברישיון הרכב שלו סיווג ראשי M1.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-1-part-14"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ללומד נהיגה ברכב אחר מאופנוע או מכונה ניידת נקבע גיל 18 שנים, ובמקרים מסוימים ניתן ללמוד לנהוג לפי תקנה 181(א)(1) מגיל 17, אך רישיון יינתן רק אם מלאו למבקש 18 שנים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-221"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הנושא במבחן מתמקד בספירת הנוסעים מלבד הנהג ובבדיקה אם יש מלווה לצד הנהג.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-1681",
+          "official-question-268",
+          "official-question-653"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "interactive_svg",
+      "scenario": "מבט צד פשוט של רכב פרטי עם 5 מושבים: נהג, מושב קדמי ליד הנהג, ושלושה מושבים אחוריים. מעל הרכב מוצג טקסט: 'נהג חדש מתחת לגיל 21'.",
+      "task": "המשתמש לוחץ כדי להוסיף או להסיר נוסעים מהמושבים ולסמן אם היושב ליד הנהג הוא 'מלווה'. המערכת מציגה פלט דטרמיניסטי: 'מותר' כאשר יש עד שני נוסעים מלבד הנהג, או כאשר יש יותר משני נוסעים ויש מלווה ליד הנהג; אחרת 'אסור'.",
+      "objects": [
+        {
+          "id": "car_outline",
+          "shape": "rect_and_wheels",
+          "label": "רכב נוסעים פרטי"
+        },
+        {
+          "id": "driver_seat",
+          "shape": "seat",
+          "label": "נהג"
+        },
+        {
+          "id": "front_passenger_seat",
+          "shape": "seat_toggle",
+          "label": "מושב קדמי ליד הנהג"
+        },
+        {
+          "id": "rear_left_seat",
+          "shape": "seat_toggle",
+          "label": "מושב אחורי שמאל"
+        },
+        {
+          "id": "rear_middle_seat",
+          "shape": "seat_toggle",
+          "label": "מושב אחורי אמצע"
+        },
+        {
+          "id": "rear_right_seat",
+          "shape": "seat_toggle",
+          "label": "מושב אחורי ימין"
+        },
+        {
+          "id": "escort_toggle",
+          "shape": "checkbox",
+          "label": "היושב ליד הנהג הוא מלווה"
+        },
+        {
+          "id": "result_panel",
+          "shape": "text_box",
+          "label": "מותר/אסור + נימוק קצר"
+        }
+      ],
+      "animation_steps": [
+        "מצב פתיחה: רק הנהג מסומן.",
+        "לחיצה על מושב מוסיפה או מסירה נוסע באותו מושב.",
+        "כאשר מספר הנוסעים מלבד הנהג עולה על 2, תיבת התוצאה מתעדכנת אוטומטית.",
+        "אם מסומן נוסע במושב הקדמי וגם תיבת 'מלווה' מסומנת, התוצאה משתנה ל'מותר' כל עוד לא עוברים את קיבולת הרכב המוצגת.",
+        "אם אין נוסע במושב הקדמי, סימון 'מלווה' מתאפס אוטומטית."
+      ]
+    }
+  }
+}

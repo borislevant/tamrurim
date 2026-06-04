@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "lesson_id": "narrow-road-and-hill-meeting",
+  "title": "פגישה בדרך צרה ובדרך תלולה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "subject_id": "road_rules_behavior",
+  "subtopic_id": "lanes_and_positioning",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:16:41.338Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-46",
+        "message": "supported\nהמקור אומר במפורש שכאשר שני כלי רכב באים מכיוונים נגדיים בכביש שאינו רחב דיו למעבר חופשי, הנהגים יפחיתו את מהירות נסיעתם."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "traffic-regs-46",
+        "message": "supported\nהמקור קובע במפורש שבמפגש בכביש שאינו רחב דיו, הנהגים \"יימינו את רכבם ככל האפשר לשפת הכביש\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "traffic-regs-46",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה שמותר לנהגים “להימינו את רכבם ככל האפשר לשפת הכביש ולפי הצורך אף מעבר לשפת הכביש, עד כדי בטחון מפני התנגשות”."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "traffic-regs-46",
+        "message": "supported\n\nהמקור מצטט במפורש: \"בדרך תלולה... אם הנסיבות מחייבות עצירתו של אחד מהם, חייב הרכב היורד להיעצר\", וזה תואם ישירות לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-122",
+        "message": "supported\nהמקור מצטט במפורש את אותה שאלה ואת אותה תשובה נכונה: אם צריך, נהג הרכב היורד יעצור ויאפשר לרכב העולה להמשיך."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-122",
+        "message": "supported\nהמקור מציג במפורש את הניסוח: \"בדרך צרה ותלולה (עלייה חדה)\", ולכן הביטוי \"עלייה חדה\" נלמד בהקשר של דרך צרה ותלולה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-46",
+        "message": "supported\n\nהמקור קובע שבדרך צרה שני הנהגים חייבים להאט ולימין ככל האפשר, ובדרך תלולה אם הנסיבות מחייבות עצירה של אחד מהם — הרכב היורד חייב לעצור; זה תומך במלוא הטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-122",
+        "message": "supported\nהמקור קובע שבדרך צרה ותלולה, אם צריך, נהג הרכב היורד יעצור ויאפשר לרכב העולה להמשיך; זה תומך בטענה שלא די רק לסטות ימינה ובמקרה כזה היורד חייב לעצור."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-122",
+    "traffic-regs-1-part-10",
+    "traffic-regs-180",
+    "traffic-regs-28",
+    "traffic-regs-290",
+    "traffic-regs-308-part-1",
+    "traffic-regs-329-part-1",
+    "traffic-regs-46",
+    "traffic-regs-54-part-1",
+    "traffic-regs-62",
+    "traffic-regs-83",
+    "traffic-regs-84-part-1",
+    "traffic-regs-85א-part-1"
+  ],
+  "used_source_ids": [
+    "official-question-122",
+    "traffic-regs-46"
+  ],
+  "official_question_ids": [
+    "122"
+  ],
+  "goal": "להבין איך נוהגים כששני כלי רכב נפגשים בדרך צרה, ובמיוחד בדרך צרה ותלולה, ומי חייב לעצור כשאין מעבר חופשי לשניהם.",
+  "plain_explanation": [
+    {
+      "text": "כששני כלי רכב באים זה מול זה בכביש צר שאין בו מקום למעבר חופשי של שניהם, שני הנהגים צריכים להאט ולהיצמד ככל האפשר לימין, עד כדי מניעת התנגשות.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "אם המפגש קורה בדרך תלולה והמצב מחייב שאחד מכלי הרכב יעצור, הרכב היורד הוא שחייב להיעצר.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "בשאלות המבחן הרשמי הנקודה המרכזית היא שבעלייה חדה, אם צריך לעצור, נותנים זכות המשך לרכב העולה.",
+      "source_ids": [
+        "official-question-122",
+        "traffic-regs-46"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "בדרך צרה ללא מעבר חופשי לשני כלי רכב: מפחיתים מהירות.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "בדרך צרה: מטים את הרכב ימינה ככל האפשר לשפת הכביש.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "לפי הצורך, אפשר אף לעבור מעבר לשפת הכביש, כל עוד נשמר ביטחון מפני התנגשות.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "בדרך תלולה, אם אחד הרכבים חייב לעצור, הרכב היורד חייב להיעצר.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "זהה אם הכביש צר עד שאין מעבר חופשי לשני כלי הרכב יחד.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "הפחת מהירות מיד כשאתה מתקרב לרכב הבא ממול.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "היצמד לימין ככל האפשר לשפת הכביש, ואם צריך אף מעבר לשפה, בלי לסכן.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "אם זו דרך תלולה ונדרשת עצירה של אחד הרכבים, קבע מי יורד ומי עולה.",
+      "source_ids": [
+        "traffic-regs-46"
+      ]
+    },
+    {
+      "text": "אם אתה הרכב היורד — עצור ואפשר לרכב העולה להמשיך.",
+      "source_ids": [
+        "traffic-regs-46",
+        "official-question-122"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "אתה יורד בכביש הררי צר, ומולך מגיע רכב בעלייה. אין מקום למעבר חופשי של שניכם. עליך להאט, להיצמד לימין, ואם יש צורך בעצירה — אתה, כרכב היורד, חייב לעצור ולאפשר לרכב העולה להמשיך.",
+    "source_ids": [
+      "traffic-regs-46",
+      "official-question-122"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שמי שהגיע ראשון עובר ראשון, או שמספיק ששני הנהגים רק יימינו. בדרך תלולה, אם יש צורך בעצירה, החובה היא על הרכב היורד לעצור.",
+    "source_ids": [
+      "traffic-regs-46",
+      "official-question-122"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "כאשר שני כלי רכב באים מכיוונים נגדיים בכביש שאינו רחב במידה מספקת למעבר חופשי של שניהם, על הנהגים להפחית את מהירות נסיעתם.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-46"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במפגש בדרך צרה, על הנהגים להימין ככל האפשר לשפת הכביש.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-46"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לפי הצורך, מותר להימין אף מעבר לשפת הכביש, עד כדי ביטחון מפני התנגשות.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-46"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בדרך תלולה, אם הנסיבות מחייבות עצירת אחד מכלי הרכב, הרכב היורד חייב להיעצר.",
+      "type": "obligation",
+      "source_ids": [
+        "traffic-regs-46"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי על דרך צרה ותלולה, התשובה הנכונה היא שאם צריך, נהג הרכב היורד יעצור ויאפשר לרכב העולה להמשיך בנסיעתו.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-122"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "הביטוי 'עלייה חדה' בשאלה הרשמית נלמד בהקשר של דרך צרה ותלולה.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-122"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לא די בכך ששני הנהגים רק יימינו, אם הנסיבות מחייבות עצירה בדרך תלולה; במקרה כזה הרכב היורד חייב לעצור.",
+      "type": "explanatory",
+      "source_ids": [
+        "traffic-regs-46",
+        "official-question-122"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_interaction",
+    "scenario": "כביש צר הררי עם שיפוע ברור: רכב אחד עולה מצד ימין-למטה לשמאל-למעלה, ורכב אחד יורד מהכיוון הנגדי. רוחב הכביש מצויר כך שאין מעבר חופשי לשניהם יחד.",
+    "task": "הלומד לוחץ על הרכב שחייב לעצור. לאחר הלחיצה, מוצגת תשובה נכונה: הרכב היורד נעצר, הרכב העולה ממשיך.",
+    "objects": [
+      {
+        "id": "road",
+        "kind": "narrow_sloped_road",
+        "position": "center",
+        "labels": [
+          "דרך צרה",
+          "דרך תלולה"
+        ]
+      },
+      {
+        "id": "car_uphill",
+        "kind": "car",
+        "position": "bottom_right",
+        "direction": "uphill",
+        "label": "רכב עולה"
+      },
+      {
+        "id": "car_downhill",
+        "kind": "car",
+        "position": "top_left",
+        "direction": "downhill",
+        "label": "רכב יורד"
+      },
+      {
+        "id": "right_edge_guides",
+        "kind": "road_edge_markers",
+        "position": "both_sides",
+        "label": "היצמדות לימין"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "action": "שני הרכבים מתקרבים זה לזה והמהירות שלהם מואטת."
+      },
+      {
+        "step": 2,
+        "action": "שני הרכבים זזים מעט ימינה לשפת הכביש."
+      },
+      {
+        "step": 3,
+        "action": "הרכב היורד נעצר, והרכב העולה ממשיך לעבור."
+      },
+      {
+        "step": 4,
+        "action": "מופיע כיתוב סופי: 'בדרך תלולה, אם צריך לעצור — הרכב היורד עוצר'."
+      }
+    ],
+    "visual_family": "speed_risk"
+  },
+  "official_questions": [
+    {
+      "id": "122",
+      "official_id": "0122",
+      "category": "חוקי התנועה",
+      "question": "כיצד ינהגו הנוהגים ברכב בדרך צרה ותלולה (עלייה חדה)?",
+      "answers": [
+        "מי שהגיע ראשון ייכנס ראשון לקטע הצר.",
+        "אם צריך, יעצור נהג הרכב היורד את רכבו, ויאפשר לרכב העולה להמשיך בנסיעתו.",
+        "די אם שניהם יימינו לשפת הכביש, כדי למנוע התנגשות.",
+        "אם צריך, יעצור נוהג הרכב העולה את רכבו, ויאפשר לרכב היורד להמשיך בנסיעתו."
+      ],
+      "correct_answer": "אם צריך, יעצור נהג הרכב היורד את רכבו, ויאפשר לרכב העולה להמשיך בנסיעתו.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "עצור",
+        "בנסיעתו",
+        "היורד",
+        "העולה",
+        "הרכב",
+        "ויאפשר",
+        "יעצור",
+        "להמשיך",
+        "לרכב",
+        "צריך",
+        "ראשון",
+        "רכבו"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-122",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0122",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0122: כיצד ינהגו הנוהגים ברכב בדרך צרה ותלולה (עלייה חדה)? תשובה נכונה: אם צריך, יעצור נהג הרכב היורד את רכבו, ויאפשר לרכב העולה להמשיך בנסיעתו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-46",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "46",
+      "section_title": "פגישה בדרך צרה ובדרך תלולה [תיקון: תש״ל-3]",
+      "chapter": "פרק שני: התנהגות בדרך",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#46",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "פגישה בדרך צרה ובדרך תלולה [תיקון: תש״ל-3] - (א) שני כלי רכב הבאים מכיוונים נגדיים בכביש שאינו רחב במידה מספקת למעבר חפשי של שניהם, יפחיתו הנוהגים ברכב את מהירות נסיעתם ויימינו את רכבם ככל האפשר לשפת הכביש ולפי הצורך אף מעבר לשפת הכביש, עד כדי בטחון מפני התנגשות. (ב) נפגשו כלי הרכב כאמור בדרך תלולה והנסיבות מחייבות עצירתו של אחד מהם, חייב הרכב היורד להיעצר."
+    }
+  ],
+  "visual_family": "speed_risk"
+}

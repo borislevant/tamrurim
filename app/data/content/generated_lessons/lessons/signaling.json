@@ -1,0 +1,380 @@
+{
+  "lesson_id": "signaling",
+  "title": "איתות ומתן אות",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:14:10.777Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-105",
+    "official-question-165",
+    "official-question-167",
+    "official-question-168",
+    "official-question-170",
+    "official-question-171",
+    "official-question-188",
+    "official-question-43",
+    "traffic-regs-28",
+    "traffic-regs-344-part-1",
+    "traffic-regs-43",
+    "traffic-regs-47-part-1",
+    "traffic-regs-56",
+    "traffic-regs-58",
+    "traffic-regs-59",
+    "traffic-regs-60",
+    "traffic-regs-63",
+    "traffic-regs-64-part-1",
+    "traffic-regs-69",
+    "traffic-regs-74-part-1"
+  ],
+  "official_question_ids": [
+    "43",
+    "105",
+    "165",
+    "167",
+    "168",
+    "170",
+    "171",
+    "188",
+    "748",
+    "761",
+    "768",
+    "866",
+    "871",
+    "1515",
+    "1739"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין מתי חייבים לאותת, איך נותנים אות נכון, מתי משתמשים ביד או בצופר, ולזכור שאיתות אינו מתיר פעולה אם היא מסכנת או מפריעה.",
+    "plain_explanation": [
+      {
+        "text": "איתות נועד להזהיר עוברי דרך אחרים מראש על כוונתך לנוע, לסטות, לפנות או לעצור, ובזמן ובמקום שבהם יוכלו להבחין באות.",
+        "source_ids": [
+          "traffic-regs-58",
+          "official-question-165"
+        ]
+      },
+      {
+        "text": "בדרך כלל נותנים אות לפנייה, לסטייה או להתחלת נסיעה באמצעות מחוון הכיוון, ולעצירה באמצעות אור הבלימה.",
+        "source_ids": [
+          "traffic-regs-59"
+        ]
+      },
+      {
+        "text": "אם מחווני הכיוון התקלקלו או אינם קיימים, חייבים לתת את האות ביד, לפי הצורה שנקבעה בחוק.",
+        "source_ids": [
+          "traffic-regs-59",
+          "traffic-regs-60",
+          "official-question-167",
+          "official-question-168"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "חובה לאותת לפני התחלת נסיעה, לפני פנייה, לפני סטייה מנתיב ולפני עצירה.",
+        "source_ids": [
+          "traffic-regs-58"
+        ]
+      },
+      {
+        "text": "האות חייב להינתן בזמן וממרחק מספיקים, ובצורה שנראית לעוברי הדרך.",
+        "source_ids": [
+          "traffic-regs-58",
+          "official-question-165"
+        ]
+      },
+      {
+        "text": "יש להפסיק את האיתות מיד לאחר שהושלמה הפעולה שלשמה ניתן האות.",
+        "source_ids": [
+          "traffic-regs-58"
+        ]
+      },
+      {
+        "text": "אם מערכת האיתות החשמלית אינה פועלת, חובה לאותת ביד שמאל לפי האותות הקבועים בחוק.",
+        "source_ids": [
+          "traffic-regs-59",
+          "traffic-regs-60",
+          "official-question-167",
+          "official-question-168"
+        ]
+      },
+      {
+        "text": "איתות אינו מספיק לבדו: מותר לסטות מנתיב או להשתלב רק אם לא נגרם סיכון או הפרעה לעוברי דרך אחרים.",
+        "source_ids": [
+          "official-question-105",
+          "official-question-188"
+        ]
+      },
+      {
+        "text": "בדרך עירונית מותר להשתמש בצופר רק כדי למנוע סכנה קרובה שאי אפשר למנוע בדרך אחרת, והאות לא יהיה ממושך או חוזר יותר מן הדרוש.",
+        "source_ids": [
+          "traffic-regs-63",
+          "official-question-170",
+          "official-question-171"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה אם אתה עומד להתחיל נסיעה, לפנות, לסטות מנתיב או לעצור.",
+        "source_ids": [
+          "traffic-regs-58"
+        ]
+      },
+      {
+        "text": "תן את האות מראש, בזמן ובמרחק מספיקים כך שעוברי דרך אחרים יוכלו לראותו.",
+        "source_ids": [
+          "traffic-regs-58",
+          "official-question-165"
+        ]
+      },
+      {
+        "text": "אם מחוון הכיוון אינו פועל, תן את האות ביד שמאל לפי הצורה המתאימה לפנייה, לסטייה או לעצירה.",
+        "source_ids": [
+          "traffic-regs-59",
+          "traffic-regs-60"
+        ]
+      },
+      {
+        "text": "ודא שהפעולה לא תגרום סיכון או הפרעה לעוברי דרך אחרים לפני שאתה מבצע אותה.",
+        "source_ids": [
+          "official-question-105",
+          "official-question-188"
+        ]
+      },
+      {
+        "text": "בצע את הפעולה ורק לאחר שהשלמת אותה הפסק את האיתות.",
+        "source_ids": [
+          "traffic-regs-58"
+        ]
+      },
+      {
+        "text": "אם יש סכנה קרובה בדרך עירונית שאי אפשר למנוע אחרת, אפשר להוסיף אות בצופר, קצר ורק לפי הצורך.",
+        "source_ids": [
+          "traffic-regs-63",
+          "official-question-170",
+          "official-question-171"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה עומד בצד ימין של הכביש אחרי חניה ורוצה להשתלב בתנועה. עליך לאותת על כוונתך, לוודא שתוכל להשתלב בלי לסכן או להפריע לאחרים, ואז לצאת. אם מחוון הכיוון התקלקל, תיתן את האות ביד שמאל לפי החוק.",
+      "source_ids": [
+        "traffic-regs-58",
+        "traffic-regs-59",
+        "traffic-regs-60",
+        "official-question-188"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם אותתת, מותר לך מיד לסטות או לצאת מהמקום. האיתות רק מודיע על כוונה; עדיין אסור לבצע את הפעולה אם היא מסכנת או מפריעה לעוברי דרך אחרים.",
+      "source_ids": [
+        "official-question-105",
+        "official-question-188"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "105",
+      "165",
+      "167",
+      "168",
+      "170",
+      "171",
+      "188"
+    ],
+    "claims": [
+      {
+        "text": "נוהג רכב המתכונן לנוע, להפנות את רכבו, לסטות מנתיב נסיעתו או לעצור את רכבו חייב לתת אות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-58"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "האות חייב להינתן בזמן וממרחק מספיקים כדי להזהיר עוברי דרך אחרים ובצורה המבטיחה שהאות ייראה לעיניהם.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-58"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לאחר שהושלמה הפעולה שלשמה ניתן האות, יש להפסיק את מתן האות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-58"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אות לפנייה או לסטייה מנתיב ניתן באמצעות מחוון כיוון, ואות לעצירה ניתן באמצעות אור הבלימה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-59"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם מכשירי האיתות התקלקלו או אינם קיימים ברכב, הנהג חייב לתת את האות בידו.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-59",
+          "official-question-167"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "האות להנעת רכב העומד מצד ימין של הכביש, וכן לפנייה או לסטייה שמאלה, ניתן ביד על ידי הוצאת הזרוע השמאלית עד למרפק מחוץ לרכב בקו אפקי.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-60"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "האות לפנייה או לסטייה ימינה ניתן ביד על ידי הנעת כף היד השמאלית והזרוע במעגל מחוץ לרכב בכיוון מהלך השעון.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-60"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "האות לעצירה או להאטת מהירות ניתן ביד על ידי נענוע כף היד השמאלית והזרוע למעלה ולמטה מחוץ לרכב.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-60"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר לסטות מנתיב הנסיעה רק בתנאי שלא ייגרם סיכון או הפרעה לעוברי דרך.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-105"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר מתחילים בנסיעה לאחר עצירה או חניה בצד הכביש, צריך לאותת על הכוונה ולהבטיח השתלבות בתנועה בלי לסכן את עוברי הדרך האחרים.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-188"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אות בצופר לא יהיה ממושך או חוזר יותר מן הדרוש לפי הנסיבות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-63"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך עירונית מותר להשמיע אות אזהרה בצופר רק למניעת סכנה קרובה שאין למנוע אותה באופן אחר.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-63",
+          "official-question-171"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_sequence",
+      "scenario": "רכב פרטי עומד בצד ימין של כביש עירוני ורוצה להשתלב שמאלה לנתיב הנסיעה.",
+      "task": "להציג מתי להדליק איתות, מתי לבדוק אם אפשר להשתלב, ומה לעשות אם מחוון הכיוון התקלקל.",
+      "objects": [
+        {
+          "id": "road",
+          "kind": "two_lane_road",
+          "x": 0,
+          "y": 120,
+          "w": 800,
+          "h": 180
+        },
+        {
+          "id": "parked_car",
+          "kind": "car",
+          "x": 120,
+          "y": 220,
+          "direction": "up"
+        },
+        {
+          "id": "moving_car",
+          "kind": "car",
+          "x": 260,
+          "y": 170,
+          "direction": "up"
+        },
+        {
+          "id": "left_indicator",
+          "kind": "blink_overlay",
+          "target": "parked_car",
+          "side": "left"
+        },
+        {
+          "id": "driver_arm_signal",
+          "kind": "arm_line",
+          "target": "parked_car",
+          "side": "left_window"
+        },
+        {
+          "id": "warning_text",
+          "kind": "label",
+          "x": 420,
+          "y": 60
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "parked_car",
+          "label": "רכב עומד בצד ימין ורוצה להתחיל בנסיעה"
+        },
+        {
+          "step": 2,
+          "action": "blink",
+          "target": "left_indicator",
+          "duration_ms": 1500,
+          "label": "איתות שמאלה מראש"
+        },
+        {
+          "step": 3,
+          "action": "show_label",
+          "target": "warning_text",
+          "label": "משתלבים רק בלי לסכן או להפריע"
+        },
+        {
+          "step": 4,
+          "action": "move",
+          "target": "parked_car",
+          "to_x": 180,
+          "to_y": 180,
+          "label": "השתלבות לנתיב"
+        },
+        {
+          "step": 5,
+          "action": "stop_blink",
+          "target": "left_indicator",
+          "label": "מפסיקים איתות לאחר השלמת הפעולה"
+        },
+        {
+          "step": 6,
+          "action": "show",
+          "target": "driver_arm_signal",
+          "label": "אם המחוון התקלקל: אות ביד שמאל"
+        }
+      ]
+    }
+  }
+}

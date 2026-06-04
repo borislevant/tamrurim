@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "lesson_id": "vehicle-test-roadworthiness",
+  "title": "טסט, תחזוקה ומצב הרכב",
+  "subject": "הכרת הרכב ותפעול בטוח",
+  "subject_id": "vehicle_safe_operation",
+  "subtopic_id": "maintenance_test_and_vehicle_condition",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:52:19.662Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "official-question-149",
+        "message": "supported\nהמקור מצטט בדיוק את אותה קביעה: מבחן רישוי נדרש \"כל שנה או כל תקופה אחרת שנקבעה בחוק\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-1046",
+        "message": "supported\nהמקור מצטט במפורש: \"בבדיקת הרישוי השנתית לרכב (טסט) במכון רישוי\", וזה תואם בדיוק לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-1021",
+        "message": "supported\n\nהמקור מצטט במפורש את אותה תשובה: יש לבחור נורה מתאימה לפי הוראות יצרן הרכב."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-1056",
+        "message": "supported\n\nהמקור מצטט במפורש: \"רק בעל מקצוע מוסמך במוסך מורשה\", וזה תואם בדיוק לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "official-question-1057",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את ההגדרה שבטענה: \"תחזוקה סדירה ומתוכננת, השומרת על תקינות הרכב ומערכותיו\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "official-question-1058",
+        "message": "supported\nהמקור מצטט במפורש את אותה תשובה בדיוק: התדירות הנכונה היא זו שעליה ממליץ יצרן הרכב."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "official-question-1289",
+        "message": "supported\nהמקור מצטט במפורש שתחזוקת רכב סדירה בהתאם להנחיות היצרן \"תקטין את צריכת הדלק ואת הבלאי של הרכב\", שזהה לטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "official-question-95",
+        "message": "supported\nהמקור תואם במדויק את נוסח הטענה: הודעת אי-שימוש נמסרת לנהג על ידי שוטר, שמאי או בוחן עקב ליקוי או תאונה ברכב."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-308-part-1",
+        "message": "supported\n\nהמקור אומר במפורש שאם בוחן או שוטר בעלי תעודה סבורים שהרכב עלול לסכן את התנועה או שלא מולאו בו תנאים שנקבעו כדין, הם ימסרו הודעת אי-שימוש."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "traffic-regs-308-part-1",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את נוסח הטענה, כולל החריגים: נסיעה לתיקון, למילוי התנאים, ולהבאה למשרד הרישוי לבדיקה נוספת, ככל שהשימוש הותר בהודעה."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-1021",
+    "official-question-1046",
+    "official-question-1056",
+    "official-question-1057",
+    "official-question-1058",
+    "official-question-1289",
+    "official-question-149",
+    "official-question-95",
+    "traffic-regs-1-part-8",
+    "traffic-regs-1-part-9",
+    "traffic-regs-273ד",
+    "traffic-regs-281",
+    "traffic-regs-282-part-5",
+    "traffic-regs-308-part-1",
+    "traffic-regs-318א-part-1",
+    "traffic-regs-324-part-2",
+    "traffic-regs-364ז",
+    "traffic-regs-364ח",
+    "traffic-regs-4-part-1",
+    "traffic-regs-585-part-2"
+  ],
+  "used_source_ids": [
+    "official-question-95",
+    "official-question-149",
+    "official-question-1021",
+    "official-question-1046",
+    "official-question-1056",
+    "official-question-1057",
+    "official-question-1058",
+    "official-question-1289",
+    "traffic-regs-308-part-1"
+  ],
+  "official_question_ids": [
+    "95",
+    "149",
+    "1021",
+    "1046",
+    "1056",
+    "1057",
+    "1058",
+    "1289"
+  ],
+  "goal": "להבין מה חייבים לדעת על טסט, תחזוקה שוטפת, תיקון ליקויי בטיחות ומצב רכב שאסור להשתמש בו.",
+  "plain_explanation": [
+    {
+      "text": "טסט הוא מבחן רישוי לרכב, והוא נדרש כל שנה או בכל תקופה אחרת שנקבעה בחוק.",
+      "source_ids": [
+        "official-question-149"
+      ]
+    },
+    {
+      "text": "תחזוקה מונעת היא תחזוקה סדירה ומתוכננת ששומרת על תקינות הרכב ומערכותיו, וצריך לבצע אותה לפי המלצת יצרן הרכב.",
+      "source_ids": [
+        "official-question-1057",
+        "official-question-1058"
+      ]
+    },
+    {
+      "text": "ליקויי בטיחות ברכב אינם עניין לתיקון עצמי: לפי חומר המבחן, רק בעל מקצוע מוסמך במוסך מורשה רשאי לתקן אותם.",
+      "source_ids": [
+        "official-question-1056"
+      ]
+    },
+    {
+      "text": "אם נמסרה לרכב הודעת אי-שימוש בגלל ליקוי או תאונה, אסור להשתמש בו כרגיל עד לתיקון ובדיקה נוספת לפי ההוראות.",
+      "source_ids": [
+        "official-question-95",
+        "traffic-regs-308-part-1"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "מבחן רישוי (טסט) לרכב נדרש כל שנה או בכל תקופה אחרת שנקבעה בחוק.",
+      "source_ids": [
+        "official-question-149"
+      ]
+    },
+    {
+      "text": "בדיקת זיהום האוויר של הרכב נעשית בבדיקת הרישוי השנתית (טסט) במכון רישוי.",
+      "source_ids": [
+        "official-question-1046"
+      ]
+    },
+    {
+      "text": "כשמחליפים נורה ברכב, בוחרים נורה מתאימה לפי הוראות יצרן הרכב.",
+      "source_ids": [
+        "official-question-1021"
+      ]
+    },
+    {
+      "text": "ליקויי בטיחות ברכב יתוקנו רק בידי בעל מקצוע מוסמך במוסך מורשה.",
+      "source_ids": [
+        "official-question-1056"
+      ]
+    },
+    {
+      "text": "תחזוקה שוטפת צריכה להתבצע לפי התדירות שעליה ממליץ יצרן הרכב.",
+      "source_ids": [
+        "official-question-1058"
+      ]
+    },
+    {
+      "text": "ברכב שנמסרה עליו הודעת אי-שימוש אסור להשתמש, אלא רק למטרות שהותרו בהודעה, כמו נסיעה לתיקון או לבדיקה נוספת.",
+      "source_ids": [
+        "traffic-regs-308-part-1"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "בדוק אם הגיע מועד הטסט לפי רישיון הרכב והחוק.",
+      "source_ids": [
+        "official-question-149"
+      ]
+    },
+    {
+      "text": "לפני הטסט ובשגרה, בצע תחזוקה מונעת סדירה ומתוכננת.",
+      "source_ids": [
+        "official-question-1057"
+      ]
+    },
+    {
+      "text": "בצע את התחזוקה לפי המלצות יצרן הרכב, כולל חלקים כמו נורות.",
+      "source_ids": [
+        "official-question-1058",
+        "official-question-1021"
+      ]
+    },
+    {
+      "text": "אם יש ליקוי בטיחות, פנה לבעל מקצוע מוסמך במוסך מורשה.",
+      "source_ids": [
+        "official-question-1056"
+      ]
+    },
+    {
+      "text": "אם נמסרה הודעת אי-שימוש, אל תשתמש ברכב כרגיל.",
+      "source_ids": [
+        "traffic-regs-308-part-1"
+      ]
+    },
+    {
+      "text": "השתמש ברכב רק אם ההודעה מתירה זאת, ורק לצורך תיקון, מילוי התנאים או הגעה לבדיקה נוספת.",
+      "source_ids": [
+        "traffic-regs-308-part-1"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג מגלה שנורה ברכב נשרפה סמוך לטסט. הפעולה הנכונה היא להחליף לנורה המתאימה לפי הוראות היצרן, להמשיך בתחזוקה לפי המלצות היצרן, ולהגיע לטסט שבו תיבדק גם עמידת הרכב בדרישות זיהום האוויר. אם במהלך בדיקה נמסרה הודעת אי-שימוש בגלל ליקוי, אסור להמשיך להשתמש ברכב כרגיל.",
+    "source_ids": [
+      "official-question-1021",
+      "official-question-1058",
+      "official-question-1046",
+      "traffic-regs-308-part-1"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שאפשר לבחור כל נורה דומה, לדחות תחזוקה עד שתופיע תקלה, או להמשיך לנסוע ברכב שקיבל הודעת אי-שימוש. במבחן ובחוק הדגש הוא על הוראות היצרן, תחזוקה סדירה, ותיקון ושימוש רק לפי הכללים.",
+    "source_ids": [
+      "official-question-1021",
+      "official-question-1057",
+      "official-question-1058",
+      "traffic-regs-308-part-1"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "מבחן רישוי (טסט) לרכב נדרש כל שנה או כל תקופה אחרת שנקבעה בחוק.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-149"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "בדיקת זיהום האוויר הנפלט מן הרכב נעשית בבדיקת הרישוי השנתית לרכב (טסט) במכון רישוי.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-1046"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "כשנדרש להחליף נורה ברכב, יש לבחור נורה מתאימה על פי הוראות יצרן הרכב.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-1021"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לפי חומר המבחן, רק בעל מקצוע מוסמך במוסך מורשה רשאי לתקן ליקויי בטיחות ברכב.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-1056"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "תחזוקה מונעת ברכב היא תחזוקה סדירה ומתוכננת, השומרת על תקינות הרכב ומערכותיו.",
+      "type": "explanatory",
+      "source_ids": [
+        "official-question-1057"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "התדירות הנכונה לביצוע תחזוקה ברכב היא התדירות שעליה ממליץ יצרן הרכב.",
+      "type": "obligation",
+      "source_ids": [
+        "official-question-1058"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "תחזוקת רכב סדירה בהתאם להנחיות יצרן הרכב תקטין את צריכת הדלק ואת הבלאי של הרכב.",
+      "type": "safety",
+      "source_ids": [
+        "official-question-1289"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "הודעת אי-שימוש היא הודעה שנמסרת לנהג על ידי שוטר, שמאי או בוחן עקב ליקוי או תאונה ברכב.",
+      "type": "legal",
+      "source_ids": [
+        "official-question-95"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם שוטר או בוחן סבורים שהרכב עלול לסכן את התנועה או שלא מולאו בו תנאים שנקבעו כדין, הם ימסרו הודעת אי-שימוש.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-308-part-1"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "לא ישתמש אדם ברכב שעליו נמסרה הודעת אי-שימוש, אלא לשם נסיעה לתיקונו או למילוי התנאים שפורטו בה, וכן כדי להביאו למשרד הרישוי לבדיקה נוספת, ככל שהשימוש הותר בהודעה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-308-part-1"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "svg_flowchart",
+    "scenario": "החלטה מה לעשות כשמתקרב טסט או כשמתגלה ליקוי ברכב",
+    "task": "התלמיד לוחץ על שלבים לפי הסדר הנכון: בדיקת מועד טסט -> תחזוקה לפי יצרן -> טיפול בליקוי בטיחות במוסך מורשה -> הגעה לטסט -> תגובה להודעת אי-שימוש",
+    "objects": [
+      {
+        "id": "car",
+        "shape": "rect",
+        "label": "רכב"
+      },
+      {
+        "id": "step1",
+        "shape": "rect",
+        "label": "האם הגיע מועד טסט?"
+      },
+      {
+        "id": "step2",
+        "shape": "rect",
+        "label": "תחזוקה לפי יצרן"
+      },
+      {
+        "id": "step3",
+        "shape": "rect",
+        "label": "יש ליקוי בטיחות?"
+      },
+      {
+        "id": "step4",
+        "shape": "rect",
+        "label": "מוסך מורשה"
+      },
+      {
+        "id": "step5",
+        "shape": "rect",
+        "label": "מכון רישוי: טסט + זיהום אוויר"
+      },
+      {
+        "id": "step6",
+        "shape": "diamond",
+        "label": "הודעת אי-שימוש?"
+      },
+      {
+        "id": "step7",
+        "shape": "rect",
+        "label": "רק לתיקון/בדיקה נוספת אם הותר"
+      }
+    ],
+    "animation_steps": [
+      "הדגש את step1 בצבע כחול.",
+      "אם המשתמש בוחר כן, חבר קו ל-step2 ואז ל-step5.",
+      "אם המשתמש מסמן ליקוי בטיחות ב-step3, חבר קו ל-step4.",
+      "לאחר step5, הדגש את step6.",
+      "אם המשתמש בוחר כן ב-step6, הצג באדום את step7."
+    ],
+    "visual_family": "decision_flow"
+  },
+  "official_questions": [
+    {
+      "id": "95",
+      "official_id": "0095",
+      "category": "חוקי התנועה",
+      "question": "מהי הודעת אי שימוש ברכב (\"הורדה מהכביש\")?",
+      "answers": [
+        "הודעה על אי שימוש ברכב שנמסרה לנהג על ידי שוטר כאשר הנהג עבר עבירת תעבורה כלשהי.",
+        "הודעה על אי שימוש ברכב שנמסרה לנהג על ידי שוטר, שמאי או בוחן עקב ליקוי או תאונה ברכב.",
+        "הודעה על אי שימוש ברכב שנמסרה לבעל הרכב על ידי מנהל מוסך מורשה לאחר שהתגלתה תקלה ברכב.",
+        "הודעה על אי שימוש ברכב שנמסרה לבעל הרכב על ידי בוחן נהיגה כשהתגלתה תקלה ברכב."
+      ],
+      "correct_answer": "הודעה על אי שימוש ברכב שנמסרה לנהג על ידי שוטר, שמאי או בוחן עקב ליקוי או תאונה ברכב.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "הודעה",
+        "שוטר",
+        "תקלה",
+        "בעל הרכב",
+        "שימוש",
+        "ידי",
+        "שנמסרה",
+        "תאונה",
+        "בוחן",
+        "הרכב",
+        "לבעל",
+        "לנהג"
+      ]
+    },
+    {
+      "id": "149",
+      "official_id": "0149",
+      "category": "חוקי התנועה",
+      "question": "מתי נדרש לפי החוק לבצע מבחן רישוי (טסט) לרכב?",
+      "answers": [
+        "כל שנה או כל תקופה אחרת שנקבעה בחוק.",
+        "כל שנתיים לכל סוגי כלי-הרכב.",
+        "כל שנתיים לרכב מסחרי וכל שנה לאופנועים.",
+        "כל שנתיים לכל רכב נוסעים פרטי, ללא הגבלת גיל הרכב."
+      ],
+      "correct_answer": "כל שנה או כל תקופה אחרת שנקבעה בחוק.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "טסט",
+        "נוסעים",
+        "מבחן רישוי",
+        "שנתיים",
+        "לכל",
+        "לרכב",
+        "שנה",
+        "אחרת",
+        "בחוק",
+        "גיל",
+        "הגבלת",
+        "החוק"
+      ]
+    },
+    {
+      "id": "1021",
+      "official_id": "1021",
+      "category": "הכרת הרכב",
+      "question": "איזו נורה תבחר כשאתה נדרש להחליף נורה ברכב?",
+      "answers": [
+        "נורה מתאימה על פי הוראות יצרן הרכב.",
+        "סוג הנורה אינו חשוב, העיקר שתתאים לתושבת הנורה הקודמת.",
+        "כל נורה שצבעה זהה לצבע הנורה המקורית.",
+        "כל נורה שהספקה שווה להספקה של הנורה המקורית."
+      ],
+      "correct_answer": "נורה מתאימה על פי הוראות יצרן הרכב.",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "נורה",
+        "הנורה",
+        "ראות",
+        "המקורית",
+        "הרכב",
+        "איזו",
+        "אינו",
+        "הוראות",
+        "הכרת",
+        "העיקר",
+        "הקודמת",
+        "זהה"
+      ]
+    },
+    {
+      "id": "1046",
+      "official_id": "1046",
+      "category": "הכרת הרכב",
+      "question": "מתי חייבים לעשות את בדיקת זיהום האוויר הנפלט מן הרכב?",
+      "answers": [
+        "אחת לחצי שנה, במוסך המטפל.",
+        "בבדיקת הרישוי השנתית לרכב (טסט) במכון רישוי.",
+        "אחת לחודש, בכל מוסך המתמחה בחשמלאות רכב.",
+        "כלי הרכב אינם מזהמים את האוויר, ולכן אין צורך בבדיקה כלל."
+      ],
+      "correct_answer": "בבדיקת הרישוי השנתית לרכב (טסט) במכון רישוי.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "טסט",
+        "הרכב",
+        "אחת",
+        "האוויר",
+        "אינם",
+        "בבדיקה",
+        "בבדיקת",
+        "בדיקת",
+        "בחשמלאות",
+        "במוסך",
+        "במכון",
+        "הכרת"
+      ]
+    },
+    {
+      "id": "1056",
+      "official_id": "1056",
+      "category": "הכרת הרכב",
+      "question": "מי רשאי לתקן ליקויי בטיחות ברכב?",
+      "answers": [
+        "כל נהג, ובלבד שיפעל בהתאם להוראות היצרן.",
+        "כל נהג בעל ידע וניסיון בתחום מכונאות רכב או הכרת הרכב.",
+        "רק בעל מקצוע מוסמך במוסך מורשה.",
+        "כל בעל מקצוע בכל מוסך לתיקון כלי רכב."
+      ],
+      "correct_answer": "רק בעל מקצוע מוסמך במוסך מורשה.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בעל",
+        "ראות",
+        "הכרת",
+        "הרכב",
+        "מקצוע",
+        "בהתאם",
+        "בטיחות",
+        "במוסך",
+        "בתחום",
+        "היצרן",
+        "ובלבד",
+        "וניסיון"
+      ]
+    },
+    {
+      "id": "1057",
+      "official_id": "1057",
+      "category": "הכרת הרכב",
+      "question": "מהי \"תחזוקה מונעת\" ברכב?",
+      "answers": [
+        "תחזוקה המונעת מהרכב נסיעה תקינה.",
+        "תחזוקה המונעת אפשרות נהיגה במהירות מופרזת.",
+        "תחזוקה על פי שיקול דעתו של הנהג, שנועדה למניעת תאונות.",
+        "תחזוקה סדירה ומתוכננת, השומרת על תקינות הרכב ומערכותיו."
+      ],
+      "correct_answer": "תחזוקה סדירה ומתוכננת, השומרת על תקינות הרכב ומערכותיו.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "תחזוקה",
+        "מהירות",
+        "נסיעה",
+        "המונעת",
+        "הרכב",
+        "\"תחזוקה",
+        "אפשרות",
+        "במהירות",
+        "דעתו",
+        "הכרת",
+        "הנהג",
+        "השומרת"
+      ]
+    },
+    {
+      "id": "1058",
+      "official_id": "1058",
+      "category": "הכרת הרכב",
+      "question": "מהי התדירות הנכונה לביצוע תחזוקה ברכב?",
+      "answers": [
+        "התדירות שעליה ממליץ בעל המוסך המטפל ברכב.",
+        "התדירות נקבעת בהתאם לצורך ולקצב גילוין של תקלות ברכב.",
+        "התדירות שעליה ממליץ יצרן הרכב.",
+        "התדירות שעליה ממליצה חברת הביטוח."
+      ],
+      "correct_answer": "התדירות שעליה ממליץ יצרן הרכב.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "התדירות",
+        "תחזוקה",
+        "ביטוח",
+        "שעליה",
+        "הרכב",
+        "ממליץ",
+        "בהתאם",
+        "בעל",
+        "גילוין",
+        "הביטוח",
+        "הכרת",
+        "המוסך"
+      ]
+    },
+    {
+      "id": "1289",
+      "official_id": "1289",
+      "category": "הכרת הרכב",
+      "question": "תחזוקת רכב סדירה בהתאם להנחיות יצרן הרכב:",
+      "answers": [
+        "תקטין את צריכת הדלק ואת הבלאי של הרכב",
+        "נחוצה רק אם מרבים לנסוע ברכב.",
+        "מבטלת את הצורך במבחן רישוי שנתי.",
+        "אינה נדרשת כלל ברכב חדיש."
+      ],
+      "correct_answer": "תקטין את צריכת הדלק ואת הבלאי של הרכב",
+      "correct_answer_index": 0,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "הרכב",
+        "מבחן רישוי",
+        "אינה",
+        "בהתאם",
+        "במבחן",
+        "הבלאי",
+        "הדלק",
+        "הכרת",
+        "הצורך",
+        "ואת",
+        "חדיש",
+        "יצרן"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-95",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0095",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0095: מהי הודעת אי שימוש ברכב (\"הורדה מהכביש\")? תשובה נכונה: הודעה על אי שימוש ברכב שנמסרה לנהג על ידי שוטר, שמאי או בוחן עקב ליקוי או תאונה ברכב. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-149",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0149",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0149: מתי נדרש לפי החוק לבצע מבחן רישוי (טסט) לרכב? תשובה נכונה: כל שנה או כל תקופה אחרת שנקבעה בחוק. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-1021",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1021",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1021: איזו נורה תבחר כשאתה נדרש להחליף נורה ברכב? תשובה נכונה: נורה מתאימה על פי הוראות יצרן הרכב. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1046",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1046",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1046: מתי חייבים לעשות את בדיקת זיהום האוויר הנפלט מן הרכב? תשובה נכונה: בבדיקת הרישוי השנתית לרכב (טסט) במכון רישוי. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1056",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1056",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1056: מי רשאי לתקן ליקויי בטיחות ברכב? תשובה נכונה: רק בעל מקצוע מוסמך במוסך מורשה. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1057",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1057",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1057: מהי \"תחזוקה מונעת\" ברכב? תשובה נכונה: תחזוקה סדירה ומתוכננת, השומרת על תקינות הרכב ומערכותיו. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1058",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1058",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1058: מהי התדירות הנכונה לביצוע תחזוקה ברכב? תשובה נכונה: התדירות שעליה ממליץ יצרן הרכב. קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "official-question-1289",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1289",
+      "section_title": "הכרת הרכב",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1289: תחזוקת רכב סדירה בהתאם להנחיות יצרן הרכב: תשובה נכונה: תקטין את צריכת הדלק ואת הבלאי של הרכב קטגוריה: הכרת הרכב"
+    },
+    {
+      "source_id": "traffic-regs-308-part-1",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "308",
+      "section_title": "הודעת אי- שימוש [תיקון: תשכ״א, תשכ״ו-7, תשל״ב-4, תשל״ג-3, תשל״ז-6, תשל״ח-4, תש״ם-3, תשמ״א-5, תשמ״ב-4, תשמ״ד-4, תשמ״ו, תשנ״ט-4, תשס״ט-13, תשע״ט-10]",
+      "chapter": "פרק שלישי: מבנה הרכב",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#308",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הודעת אי- שימוש [תיקון: תשכ״א, תשכ״ו-7, תשל״ב-4, תשל״ג-3, תשל״ז-6, תשל״ח-4, תש״ם-3, תשמ״א-5, תשמ״ב-4, תשמ״ד-4, תשמ״ו, תשנ״ט-4, תשס״ט-13, תשע״ט-10] - (א) סבור בוחן או שוטר הנושאים עמם תעודה כאמור בתקנה 307(א) כי רכב שניתן עליו רשיון רכב עלול לסכן את התנועה או לא נתמלאו בו תנאים שנקבעו לגביו כדין, ימסור לנוהג בו או למי שמחזיק בפועל ברכב הודעה (להלן - הודעת אי שימוש), בה יפורטו הפגמים ברכב או התנאים שלא ..."
+    }
+  ],
+  "visual_family": "decision_flow"
+}

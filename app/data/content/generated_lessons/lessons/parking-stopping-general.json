@@ -1,0 +1,367 @@
+{
+  "lesson_id": "parking-stopping-general",
+  "title": "חניה, עצירה ועמידה",
+  "subject": "חוקי הדרך והתנהגות בתנועה",
+  "generated_at": "2026-06-01T14:35:05.593Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-202",
+    "official-question-218",
+    "official-question-219",
+    "official-question-766",
+    "official-question-773",
+    "official-question-888",
+    "official-question-896",
+    "official-question-916",
+    "traffic-regs-28",
+    "traffic-regs-324-part-1",
+    "traffic-regs-339",
+    "traffic-regs-47-part-1",
+    "traffic-regs-56",
+    "traffic-regs-64-part-1",
+    "traffic-regs-69",
+    "traffic-regs-72-part-1",
+    "traffic-regs-72-part-2",
+    "traffic-regs-74-part-1",
+    "traffic-regs-75",
+    "traffic-regs-76"
+  ],
+  "official_question_ids": [
+    "202",
+    "218",
+    "219",
+    "766",
+    "773",
+    "888",
+    "896",
+    "916",
+    "919",
+    "926",
+    "928",
+    "1553"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין היכן מותר ואסור לעצור, להעמיד ולהחנות רכב, איך לבצע חניה בצורה בטוחה, ואילו פעולות חובה לעשות לאחר החניה.",
+    "plain_explanation": [
+      {
+        "text": "לפני עצירה או חניה צריך קודם לבדוק אם הדבר מותר במקום, לבצע בדיקה היקפית, ואז להאט בזהירות.",
+        "source_ids": [
+          "official-question-766"
+        ]
+      },
+      {
+        "text": "יש מקומות שבהם אסור לעצור, להעמיד או להחנות רכב, כמו בתוך צומת או בתחום 12 מטר ממנו, על מדרכה, בתוך מעבר חציה או 12 מטר לפניו, ובצד רכב אחר העומד או חונה.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "אחרי שהחנית את הרכב, צריך לוודא שהוא לא יזוז: לכבות מנוע, להוציא מפתח הצתה אם קיים, ולהפעיל את הבלמים המיועדים לבלימת קבע.",
+        "source_ids": [
+          "traffic-regs-74-part-1"
+        ]
+      },
+      {
+        "text": "כשיוצאים מחניה או כשנוסעים ליד רכב שיוצא מחניה, נוהגים בזהירות: מאטים, ובמידת הצורך אף עוצרים, כדי לאפשר השתלבות בטוחה ולמנוע סיכון.",
+        "source_ids": [
+          "official-question-888",
+          "official-question-896",
+          "traffic-regs-64-part-1"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "אסור להחנות רכב בתוך תחום צומת, אלא אם כן הותרה חניה על פי תמרור.",
+        "source_ids": [
+          "traffic-regs-72-part-1",
+          "traffic-regs-76"
+        ]
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות בתוך 12 מטר מצומת, בתוך מעבר חציה או 12 מטר לפניו, ובתחום 12 מטר לפני קו עצירה.",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ]
+      },
+      {
+        "text": "במקום שבו מותר לחנות, יש להעמיד את הרכב במקביל לשפת הכביש, כשהגלגלים הקרובים לשפה במרחק של לא יותר מ-40 ס\"מ, אלא אם הותרה חניה זוויתית וסומנה לכך.",
+        "source_ids": [
+          "traffic-regs-75"
+        ]
+      },
+      {
+        "text": "אין להחנות או להעמיד רכב בלי השגחה לפני שכיבית את המנוע, הפסקת את מנגנון ההדלקה, הוצאת את מפתח ההצתה אם קיים, והפעלת את בלם החניה.",
+        "source_ids": [
+          "traffic-regs-74-part-1"
+        ]
+      },
+      {
+        "text": "במורד הדרך יש לבלום את הרכב כראוי, להפנות את הגלגלים הקדמיים לשפת הכביש או לאבן השפה הקרובה, ולשלב להילוך אחורי.",
+        "source_ids": [
+          "traffic-regs-74-part-1"
+        ]
+      },
+      {
+        "text": "רכב ללא תווית חניה מתאימה אינו רשאי לחנות בחניית נכים, גם אם כל המקומות פנויים.",
+        "source_ids": [
+          "official-question-773"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "בדוק קודם אם מותר לעצור או לחנות במקום הזה.",
+        "source_ids": [
+          "official-question-766",
+          "traffic-regs-72-part-1",
+          "traffic-regs-76"
+        ]
+      },
+      {
+        "text": "בצע בדיקה היקפית וודא שאינך מסכן הולכי רגל או כלי רכב אחרים.",
+        "source_ids": [
+          "official-question-766",
+          "traffic-regs-64-part-1"
+        ]
+      },
+      {
+        "text": "האט בזהירות והתקרב לשפת הכביש.",
+        "source_ids": [
+          "official-question-766",
+          "traffic-regs-75"
+        ]
+      },
+      {
+        "text": "העמד את הרכב במקביל לשפת הכביש ובמרחק של עד 40 ס\"מ ממנה, אם לא סומן אחרת.",
+        "source_ids": [
+          "traffic-regs-75"
+        ]
+      },
+      {
+        "text": "לאחר החניה, כבה מנוע, הוצא מפתח הצתה אם קיים, והפעל את בלם החניה.",
+        "source_ids": [
+          "traffic-regs-74-part-1",
+          "official-question-218"
+        ]
+      },
+      {
+        "text": "אם הדרך בשיפוע, כוון את הגלגלים לפי כיוון השיפוע ובלום את הרכב כראוי.",
+        "source_ids": [
+          "traffic-regs-74-part-1",
+          "official-question-219"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג מחפש חניה ליד צומת. גם אם נראה שיש מקום פנוי, אסור לו להחנות בתוך הצומת או בתחום 12 מטר ממנו, אלא אם יש תמרור המתיר זאת. עליו להמשיך למקום מותר, להחנות במקביל לשפת הכביש, ואז לכבות מנוע, להוציא מפתח אם קיים ולהפעיל בלם חניה.",
+      "source_ids": [
+        "traffic-regs-72-part-1",
+        "traffic-regs-75",
+        "traffic-regs-74-part-1",
+        "traffic-regs-76"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם עוצרים \"רק לרגע\" או אם המקום פנוי, מותר לעמוד ליד צומת, מעבר חציה או בחניית נכים. בפועל, האיסור נשאר בתוקף אלא אם יש היתר מפורש בתמרור או חריג שמופיע בתקנות.",
+      "source_ids": [
+        "traffic-regs-72-part-1",
+        "traffic-regs-76",
+        "official-question-773"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "202",
+      "218",
+      "219",
+      "766",
+      "773",
+      "888",
+      "896",
+      "916"
+    ],
+    "claims": [
+      {
+        "text": "אסור להחנות רכב בתוך תחום צומת, אלא אם כן הותרה חניה על פי תמרור.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בתוך צומת או בתחום 12 מטר ממנו אסור לעצור, להעמיד, להחנות או להשאיר רכב עומד, אלא אם סומן אחרת בתמרור.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות בתוך מעבר חציה או בתחום 12 מטר לפניו.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לעצור, להעמיד או להחנות בתחום 12 מטר לפני קו עצירה.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-72-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במקום שבו החניה מותרת, יש להעמיד את הרכב במקביל לשפת הכביש.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-75"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הגלגלים הקרובים לשפת הכביש צריכים להיות במרחק של לא יותר מ-40 ס\"מ ממנה, אלא אם הותרה חניה זוויתית וסומנה לכך.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-75"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אין להחנות או להעמיד רכב בלי השגחה לפני שהופסקה פעולת המנוע ומנגנון ההדלקה, הוצא מפתח ההצתה אם קיים, והופעלו הבלמים המיועדים לבלימת קבע.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-74-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדרך בעלת שיפוע יש לנקוט אמצעי זהירות כדי שהרכב לא ינוע; במורד יש להטות את הגלגלים הקדמיים לאבן השפה או לשפת הכביש הקרובה ולשלב להילוך אחורי.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-74-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "סדר הפעולות הבטוח לעצירה או לחניה הוא: לבדוק אם מותר, לבצע בדיקה היקפית ולהאט בזהירות.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-766"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "רכב היוצא ממקום חניה אל הדרך צריך להאט ולתת זכות קדימה לכלי רכב המתקרבים בכביש, ובמידת הצורך גם לעצור כדי לאפשר להולכי רגל לעבור בבטחה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-64-part-1"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר רכב יוצא מחניה והמצב אינו ברור, נהג בדרך צריך להאט, ובמידת הצורך אף עד כדי עצירה, כדי לוודא התנהגות בטוחה.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-896"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לרכב ללא תווית חניה מתאימה אסור לחנות בחניית נכים, גם אם כל המקומות המיועדים לנכים פנויים.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-773"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_street_layout",
+      "scenario": "מבט על כביש עירוני עם צומת, מעבר חציה, קו עצירה, מדרכה, מפרץ חניה, וחניה מסומנת לנכים.",
+      "task": "הלומד לוחץ על אזורים שבהם מותר או אסור לחנות. לאחר מכן מוצגת הדגמה של רכב שמתקרב, בודק אם מותר, מאט, נצמד לשפת הכביש, מחנה במקביל, ואז מכבה מנוע ומפעיל בלם חניה.",
+      "objects": [
+        {
+          "id": "road_main",
+          "shape": "rect",
+          "label": "כביש"
+        },
+        {
+          "id": "intersection",
+          "shape": "crossroads",
+          "label": "צומת"
+        },
+        {
+          "id": "crosswalk",
+          "shape": "zebra",
+          "label": "מעבר חציה"
+        },
+        {
+          "id": "stop_line",
+          "shape": "line",
+          "label": "קו עצירה"
+        },
+        {
+          "id": "curb",
+          "shape": "line",
+          "label": "שפת כביש"
+        },
+        {
+          "id": "parking_bay",
+          "shape": "rect",
+          "label": "מקום חניה מותר"
+        },
+        {
+          "id": "disabled_parking",
+          "shape": "rect",
+          "label": "חניית נכים"
+        },
+        {
+          "id": "car",
+          "shape": "car_top_view",
+          "label": "רכב"
+        },
+        {
+          "id": "pedestrian",
+          "shape": "person",
+          "label": "הולך רגל"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight_forbidden_zones",
+          "details": "צביעת הצומת, 12 מטר לפני מעבר חציה, 12 מטר לפני קו עצירה, והמדרכה באדום."
+        },
+        {
+          "step": 2,
+          "action": "move_car_slowly",
+          "details": "הרכב מתקרב למקום חניה מותר לאחר בדיקה היקפית."
+        },
+        {
+          "step": 3,
+          "action": "align_parallel",
+          "details": "הרכב מסתדר במקביל לשפת הכביש עם מרווח קטן וקבוע."
+        },
+        {
+          "step": 4,
+          "action": "secure_vehicle",
+          "details": "מופיעים סמלים של כיבוי מנוע, הוצאת מפתח והפעלת בלם חניה."
+        },
+        {
+          "step": 5,
+          "action": "yield_to_parking_exit",
+          "details": "רכב אחר יוצא מחניה, והרכב הנוסע מאט כדי לאפשר השתלבות בטוחה."
+        }
+      ]
+    }
+  }
+}

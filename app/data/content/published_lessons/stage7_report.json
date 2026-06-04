@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "generated_at": "2026-06-01T22:05:45.200Z",
+  "status": "ok",
+  "lesson_count": 61,
+  "source_count": 564,
+  "validation_gate": {
+    "status": "strict_pass",
+    "strict_pass": true,
+    "report_path": "data/content/generated_lessons/validation/validation_report.json",
+    "generated_at": "2026-06-01T22:04:21.873Z",
+    "covered_lessons": 61,
+    "expected_lessons": 61,
+    "accepted_lessons": 61,
+    "pending_lessons": 0,
+    "missing_lessons": [],
+    "rejected_lessons": 0,
+    "error_count": 0,
+    "partial_report_rejected_lessons": 0,
+    "partial_report_error_count": 0,
+    "warning_count": 651,
+    "judge_enabled": true,
+    "judge_model": "gpt-5.4",
+    "full_report_summary": {
+      "lesson_count": 61,
+      "accepted": 61,
+      "rejected": 0,
+      "errors": 0,
+      "warnings": 651
+    }
+  },
+  "outputs": {
+    "index": "data/content/published_lessons/index.json",
+    "source_refs": "data/content/published_lessons/source_refs.json",
+    "mdx_dir": "data/content/published_lessons/lessons",
+    "json_dir": "data/content/published_lessons/json"
+  },
+  "issues": []
+}

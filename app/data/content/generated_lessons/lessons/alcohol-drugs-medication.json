@@ -1,0 +1,403 @@
+{
+  "lesson_id": "alcohol-drugs-medication",
+  "title": "אלכוהול, סמים ותרופות",
+  "subject": "בטיחות ונהיגה מונעת",
+  "generated_at": "2026-06-01T14:44:59.652Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-295",
+    "official-question-297",
+    "official-question-298",
+    "official-question-299",
+    "official-question-300",
+    "official-question-301",
+    "official-question-302",
+    "official-question-72",
+    "traffic-regs-169א",
+    "traffic-regs-169ב",
+    "traffic-regs-169ג",
+    "traffic-regs-169ד",
+    "traffic-regs-169ה",
+    "traffic-regs-169ו",
+    "traffic-regs-169ז",
+    "traffic-regs-180",
+    "traffic-regs-221",
+    "traffic-regs-26",
+    "traffic-regs-585א-part-1",
+    "traffic-regs-585א-part-2"
+  ],
+  "official_question_ids": [
+    "72",
+    "295",
+    "297",
+    "298",
+    "299",
+    "300",
+    "301",
+    "302",
+    "303",
+    "305",
+    "306",
+    "307",
+    "308",
+    "309",
+    "311",
+    "312",
+    "313",
+    "314",
+    "317",
+    "318",
+    "319",
+    "1389",
+    "1525",
+    "1552",
+    "1554",
+    "1720",
+    "1790"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין שאסור לנהוג תחת השפעת אלכוהול, סמים או תרופות המשפיעות על הנהיגה, ולהכיר את חובת הציות לבדיקות שכרות.",
+    "plain_explanation": [
+      {
+        "text": "נהיגה תחת השפעת אלכוהול או סמים אסורה. גם מי שנמצא תחת השפעת סמים משכרים או מסוכנים נחשב שיכור לעניין הנהיגה.",
+        "source_ids": [
+          "traffic-regs-169ב",
+          "traffic-regs-26"
+        ]
+      },
+      {
+        "text": "גם תרופות עלולות לפגוע בכושר הנהיגה, ולכן אסור לנהוג מיד לאחר נטילת תרופות המשפיעות על כושר הנהיגה.",
+        "source_ids": [
+          "official-question-72"
+        ]
+      },
+      {
+        "text": "בדיקת נשיפה היא בדיקת אוויר שננשף לתוך מכשיר, והמכשיר נותן מידע על ריכוז האלכוהול.",
+        "source_ids": [
+          "traffic-regs-169א",
+          "official-question-298"
+        ]
+      },
+      {
+        "text": "אם שוטר דורש בדיקת שכרות, הנהג חייב להיבדק. סירוב להיבדק נחשב בחומרה, ובשאלות הרשמיות הוא מוצג כמצב שבו הנהג ייחשב כשיכור.",
+        "source_ids": [
+          "official-question-299",
+          "official-question-300",
+          "traffic-regs-169ו"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "אסור לחלוטין לנהוג כשהנהג תחת השפעת סמים או אלכוהול.",
+        "source_ids": [
+          "official-question-295",
+          "traffic-regs-26",
+          "traffic-regs-169ב"
+        ]
+      },
+      {
+        "text": "אסור לנהוג מיד לאחר נטילת תרופות המשפיעות על כושר הנהיגה.",
+        "source_ids": [
+          "official-question-72"
+        ]
+      },
+      {
+        "text": "שוטר רשאי לדרוש מנהג לעבור בדיקת שכרות.",
+        "source_ids": [
+          "official-question-297",
+          "traffic-regs-169ג",
+          "traffic-regs-169ד",
+          "traffic-regs-169ה"
+        ]
+      },
+      {
+        "text": "אם שוטר דורש בדיקת נשיפה, חייבים לציית.",
+        "source_ids": [
+          "official-question-299",
+          "traffic-regs-169ג",
+          "traffic-regs-169ד"
+        ]
+      },
+      {
+        "text": "סירוב להיבדק לפי דרישת שוטר הוא מצב חמור, ובשאלות הרשמיות הנהג ייחשב כנוהג בשכרות.",
+        "source_ids": [
+          "official-question-300",
+          "traffic-regs-169ו"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "לפני נהיגה, שאל את עצמך אם שתית אלכוהול, השתמשת בסמים או נטלת תרופה שעלולה להשפיע על הנהיגה.",
+        "source_ids": [
+          "official-question-295",
+          "official-question-72",
+          "traffic-regs-26"
+        ]
+      },
+      {
+        "text": "אם התשובה היא כן — אל תנהג.",
+        "source_ids": [
+          "official-question-295",
+          "official-question-72",
+          "traffic-regs-169ב",
+          "traffic-regs-26"
+        ]
+      },
+      {
+        "text": "אם שוטר עוצר אותך ודורש בדיקת נשיפה או בדיקת מעבדה, עליך לשתף פעולה.",
+        "source_ids": [
+          "traffic-regs-169ג",
+          "traffic-regs-169ד",
+          "traffic-regs-169ה",
+          "official-question-299"
+        ]
+      },
+      {
+        "text": "זכור שבדיקת נשיפה בודקת את ריכוז האלכוהול באמצעות אוויר נשוף לתוך מכשיר.",
+        "source_ids": [
+          "traffic-regs-169א",
+          "official-question-298"
+        ]
+      },
+      {
+        "text": "אל תסרב לבדיקה; סירוב יוצר תוצאה משפטית חמורה.",
+        "source_ids": [
+          "official-question-300",
+          "traffic-regs-169ו"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "נהג שתה בירה אחת וחושב שזה לא נחשב כמו משקה חריף אחר. זה מסוכן: בירה היא משקה אלכוהולי, והשפעתה דומה להשפעת משקה אלכוהולי אחר. אם הנהג תחת השפעת אלכוהול — אסור לו לנהוג.",
+      "source_ids": [
+        "official-question-301",
+        "official-question-302",
+        "official-question-295"
+      ]
+    },
+    "common_trap": {
+      "text": "הטעות הנפוצה היא לחשוב שבירה \"לא באמת נחשבת\" או שפחית בירה משפיעה פחות מכוסית ויסקי. לפי השאלות הרשמיות, זה לא נכון.",
+      "source_ids": [
+        "official-question-301",
+        "official-question-302"
+      ]
+    },
+    "related_signs": [],
+    "official_question_ids": [
+      "72",
+      "295",
+      "297",
+      "298",
+      "299",
+      "300",
+      "301",
+      "302"
+    ],
+    "claims": [
+      {
+        "text": "אדם לא ינהג רכב אם הוא נתון תחת השפעת סמים משכרים או משקאות משכרים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-26"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לא ינהג אדם רכב בדרך או במקום ציבורי ולא יניעו אם הוא שיכור.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-169ב"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אדם יראו שיכור אם הוא נתון תחת השפעה של סמים משכרים או מסוכנים או אם ריכוז האלכוהול אצלו עולה על המידה הקבועה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-169ב"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "ריכוז האלכוהול הקבוע הוא מעל 240 מיקרוגרם אלכוהול בליטר אוויר נשוף או 50 מיליגרם אלכוהול במאה מיליליטר דם.",
+        "type": "numeric",
+        "source_ids": [
+          "traffic-regs-169א"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בדיקת נשיפה היא בדיקת אוויר נשוף באמצעות מכשיר מאושר, המראה את ריכוז האלכוהול באוויר הנשוף או את שווה ערכו בדם.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-169א"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "שוטר רשאי לדרוש מנוהג רכב להיבדק בבדיקת נשיפה או למסור דוגמה של דם או שתן לבדיקת מעבדה כאשר יש לו חשד סביר שהוא שיכור.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-169ג"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "שוטר רשאי לדרוש בדיקת נשיפה גם אם הנהג מעורב בתאונת דרכים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-169ד"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם נהג מסרב להיבדק לפי דרישת שוטר בבדיקת נשיפה או למסור דוגמה של דם או שתן, דינו מאסר שנה או קנס עשרת אלפים שקלים, ובית המשפט רשאי לפסול את רישיון הנהיגה לתקופה של שנתיים.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-169ו"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "שוטר שמונה לכך רשאי להתלות את רישיון הנהיגה של מי שסירב להיבדק או של מי שתוצאות הבדיקה הראו כי ריכוז הסם או האלכוהול בגופו עולה על המידה הקבועה, לתקופה שלא תעלה על 24 שעות.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-169ו"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אסור לנהוג ברכב מיד לאחר נטילת תרופות המשפיעות על כושר הנהיגה.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-72"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "פחית בירה וכוסית ויסקי משפיעות, פחות או יותר, במידה שווה על יכולת הנהיגה.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-301"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בירה נחשבת למשקה אלכוהולי, והשפעתה דומה להשפעת כל משקה אלכוהולי אחר.",
+        "type": "safety",
+        "source_ids": [
+          "official-question-302"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg-sequence",
+      "scenario": "השוואה בין שלושה מצבים לפני נהיגה: אלכוהול, תרופה משפיעה, ודרישת שוטר לבדיקה.",
+      "task": "התלמיד לוחץ על כל מצב ובוחר אם מותר לנהוג, אסור לנהוג, או חייבים להיבדק.",
+      "objects": [
+        {
+          "id": "car",
+          "shape": "rect_with_wheels",
+          "x": 40,
+          "y": 140,
+          "label": "רכב"
+        },
+        {
+          "id": "beer",
+          "shape": "cup",
+          "x": 180,
+          "y": 60,
+          "label": "בירה"
+        },
+        {
+          "id": "pill",
+          "shape": "capsule",
+          "x": 300,
+          "y": 60,
+          "label": "תרופה"
+        },
+        {
+          "id": "police",
+          "shape": "person_with_badge",
+          "x": 420,
+          "y": 60,
+          "label": "שוטר"
+        },
+        {
+          "id": "breath_device",
+          "shape": "small_device",
+          "x": 520,
+          "y": 60,
+          "label": "נשיפון"
+        },
+        {
+          "id": "result_panel",
+          "shape": "rounded_rect",
+          "x": 180,
+          "y": 180,
+          "label": "תוצאה"
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "beer"
+        },
+        {
+          "step": 2,
+          "action": "show_text",
+          "target": "result_panel",
+          "text": "אלכוהול + נהיגה = אסור",
+          "source_ids": [
+            "traffic-regs-169ב"
+          ]
+        },
+        {
+          "step": 3,
+          "action": "highlight",
+          "target": "pill"
+        },
+        {
+          "step": 4,
+          "action": "show_text",
+          "target": "result_panel",
+          "text": "תרופה המשפיעה על הנהיגה = אסור לנהוג",
+          "source_ids": [
+            "official-question-72"
+          ]
+        },
+        {
+          "step": 5,
+          "action": "highlight",
+          "target": "police"
+        },
+        {
+          "step": 6,
+          "action": "move",
+          "target": "breath_device",
+          "to_x": 470,
+          "to_y": 110
+        },
+        {
+          "step": 7,
+          "action": "show_text",
+          "target": "result_panel",
+          "text": "שוטר דורש בדיקה = חייבים לציית",
+          "source_ids": [
+            "traffic-regs-169ג",
+            "traffic-regs-169ו"
+          ]
+        }
+      ]
+    }
+  }
+}

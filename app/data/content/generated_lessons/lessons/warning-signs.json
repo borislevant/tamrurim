@@ -1,0 +1,495 @@
+{
+  "lesson_id": "warning-signs",
+  "title": "תמרורי אזהרה",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "generated_at": "2026-06-01T14:38:28.890Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-356",
+    "official-question-360",
+    "official-question-361",
+    "official-question-365",
+    "official-question-367",
+    "official-question-368",
+    "official-question-369",
+    "official-question-370",
+    "sign-board-101",
+    "sign-board-107",
+    "sign-board-114",
+    "sign-board-115",
+    "sign-board-117",
+    "sign-board-118",
+    "sign-board-119",
+    "sign-board-121",
+    "sign-board-122",
+    "sign-board-123",
+    "sign-board-124",
+    "sign-board-126"
+  ],
+  "official_question_ids": [
+    "356",
+    "360",
+    "361",
+    "365",
+    "367",
+    "368",
+    "369",
+    "370",
+    "371",
+    "372",
+    "373",
+    "375",
+    "376",
+    "378",
+    "384",
+    "390",
+    "391",
+    "397",
+    "405",
+    "406",
+    "407",
+    "408",
+    "409",
+    "410",
+    "411",
+    "413",
+    "417",
+    "439",
+    "441",
+    "462",
+    "466",
+    "470",
+    "484",
+    "485",
+    "566",
+    "568",
+    "606",
+    "686",
+    "690",
+    "1204",
+    "1278",
+    "1477",
+    "1507",
+    "1556",
+    "1569",
+    "1570",
+    "1760",
+    "1769",
+    "1803"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להכיר תמרורי אזהרה נפוצים בנושא תמרורים, רמזורים וסימוני דרך, ולדעת לזהות מה הם מזהירים עליו ומה המשמעות המעשית שלהם בנהיגה.",
+    "plain_explanation": [
+      {
+        "text": "תמרורי אזהרה מודיעים לנהג על מצב דרך או מצב תנועה שלפניו, כדי שייערך מראש.",
+        "source_ids": [
+          "sign-board-101",
+          "sign-board-114",
+          "sign-board-122"
+        ]
+      },
+      {
+        "text": "יש תמרורי אזהרה שמזהירים על מצב הכביש עצמו, למשל כביש משובש, ויש כאלה שמזהירים על מבנה הדרך או הצומת, למשל צומת, מעגל תנועה, רמזור או התמזגות.",
+        "source_ids": [
+          "sign-board-101",
+          "sign-board-114",
+          "sign-board-121",
+          "sign-board-122",
+          "sign-board-124",
+          "sign-board-126"
+        ]
+      },
+      {
+        "text": "בחלק מהשאלות במבחן בודקים גם קשר בין תמרור אזהרה מוקדם לבין התמרור או המצב שיופיע בהמשך הדרך.",
+        "source_ids": [
+          "official-question-360",
+          "official-question-369",
+          "official-question-370"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "תמרור 101 מזהיר על כביש משובש.",
+        "source_ids": [
+          "sign-board-101"
+        ]
+      },
+      {
+        "text": "תמרור 122 מזהיר על רמזור לפניך.",
+        "source_ids": [
+          "sign-board-122"
+        ]
+      },
+      {
+        "text": "תמרור 121 מזהיר על מעגל תנועה.",
+        "source_ids": [
+          "sign-board-121"
+        ]
+      },
+      {
+        "text": "תמרור 115 מזהיר על צומת קמץ ימינה.",
+        "source_ids": [
+          "sign-board-115"
+        ]
+      },
+      {
+        "text": "תמרור 124 מזהיר על התמזגות של כביש שבו זכות קדימה עם דרך צדדית משמאל, בלי פנייה לדרך הצדדית.",
+        "source_ids": [
+          "sign-board-124"
+        ]
+      },
+      {
+        "text": "תמרור 126 מזהיר שאתה מתמזג עם כביש שבו זכות קדימה משמאל, ואין פנייה שמאלה.",
+        "source_ids": [
+          "sign-board-126"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה קודם אם התמרור מזהיר על מצב כביש, צומת, רמזור, מעגל תנועה או התמזגות.",
+        "source_ids": [
+          "sign-board-101",
+          "sign-board-114",
+          "sign-board-121",
+          "sign-board-122",
+          "sign-board-124",
+          "sign-board-126"
+        ]
+      },
+      {
+        "text": "קרא את כיוון הסכנה או המבנה: ימינה, משמאל, או התמזגות אל הדרך שבה אתה נוסע.",
+        "source_ids": [
+          "sign-board-115",
+          "sign-board-123",
+          "sign-board-124",
+          "sign-board-126"
+        ]
+      },
+      {
+        "text": "אם מדובר בתמרור אזהרה והדרכה, שים לב גם לכיוון החיצים שעל התמרור.",
+        "source_ids": [
+          "sign-board-107",
+          "sign-board-118"
+        ]
+      },
+      {
+        "text": "בשאלות מבחן, בדוק אם שואלים על התמרור שלפני הצומת או על התמרור שיופיע בדרך שאליה מתמזגים.",
+        "source_ids": [
+          "official-question-360",
+          "official-question-370"
+        ]
+      },
+      {
+        "text": "כאשר התמרור מזהיר על מצב הדרך, נהג בהתאם למצב שלפניך ולא לפי ניחוש על תמרור אחר דומה.",
+        "source_ids": [
+          "official-question-356",
+          "sign-board-101"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה נוסע ורואה תמרור 122. המשמעות היא שרמזור לפניך, ולכן עליך להבין שאתה מתקרב לצומת מרומזר.",
+      "source_ids": [
+        "sign-board-122",
+        "official-question-367"
+      ]
+    },
+    "common_trap": {
+      "text": "בלבול בין תמרורי התמזגות: תמרור 124 מזהיר שכביש אחר מתמזג אל הכביש שבו אתה נוסע, ואילו תמרור 126 מזהיר שאתה מתמזג אל כביש אחר שבו זכות קדימה משמאל.",
+      "source_ids": [
+        "sign-board-124",
+        "sign-board-126",
+        "official-question-361",
+        "official-question-370"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "101",
+        "name": "כביש משובש",
+        "source_ids": [
+          "sign-board-101"
+        ]
+      },
+      {
+        "sign_id": "115",
+        "name": "צומת קמץ ימינה",
+        "source_ids": [
+          "sign-board-115"
+        ]
+      },
+      {
+        "sign_id": "117",
+        "name": "צומת קמץ",
+        "source_ids": [
+          "sign-board-117"
+        ]
+      },
+      {
+        "sign_id": "118",
+        "name": "אזהרה והדרכה בצומת קמץ",
+        "source_ids": [
+          "sign-board-118"
+        ]
+      },
+      {
+        "sign_id": "121",
+        "name": "מעגל תנועה",
+        "source_ids": [
+          "sign-board-121"
+        ]
+      },
+      {
+        "sign_id": "122",
+        "name": "רמזור",
+        "source_ids": [
+          "sign-board-122"
+        ]
+      },
+      {
+        "sign_id": "123",
+        "name": "התמזגות של כביש שבו זכות קדימה עם דרך צדדית מימין, אין פניה לדרך הצדדית",
+        "source_ids": [
+          "sign-board-123"
+        ]
+      },
+      {
+        "sign_id": "124",
+        "name": "התמזגות של כביש שבו זכות קדימה עם דרך צדדית משמאל, אין פניה לדרך הצדדית",
+        "source_ids": [
+          "sign-board-124"
+        ]
+      },
+      {
+        "sign_id": "126",
+        "name": "התמזגות עם כביש שבו זכות קדימה משמאל, אין פניה שמאלה",
+        "source_ids": [
+          "sign-board-126"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "356",
+      "360",
+      "361",
+      "365",
+      "367",
+      "369",
+      "370"
+    ],
+    "claims": [
+      {
+        "text": "תמרור 101 הוא תמרור אזהרה על כביש משובש.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-101"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "במאגר השאלות הרשמי, התשובה הנכונה לשאלה איזה תמרור מזהיר את הנהג לנהוג בהתאם למצבו של הכביש היא 101.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-356"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 117 הוא תמרור אזהרה על צומת קמץ.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-117"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר בצומת הוצב תמרור 118, במרחק סביר לפני הצומת יוצב תמרור 117.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-360"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 124 מזהיר על התמזגות של כביש שבו זכות קדימה עם דרך צדדית משמאל, ואין פנייה לדרך הצדדית.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-124"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 115 מזהיר על צומת קמץ ימינה.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-115"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 122 מזהיר על רמזור לפניך.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-122",
+          "official-question-367"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 121 הוא תמרור אזהרה על מעגל תנועה.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-121"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי המאגר הרשמי, לפני תמרור 303 יוצב לפעמים תמרור 121.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-369"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "תמרור 126 מזהיר על התמזגות עם כביש שבו זכות קדימה משמאל, ואין פנייה שמאלה.",
+        "type": "explanatory",
+        "source_ids": [
+          "sign-board-126"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "לפי המאגר הרשמי, כאשר לפניך תמרור 126, בדרך שאליה אתה מתמזג מוצב תמרור 123.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-370"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_sequence",
+      "scenario": "השוואה בין תמרורי אזהרה נפוצים: כביש משובש, צומת קמץ ימינה, רמזור, מעגל תנועה, התמזגות משמאל, והתמזגות אל כביש עם זכות קדימה משמאל.",
+      "task": "הלומד לוחץ על כל תמרור משולש, ומתחתיו מופיע טקסט קבוע עם שם התמרור ומשפט קצר: 'מה מזהיר?' לאחר מכן מוצגת שאלה אמריקאית קצרה על התאמה בין מספר התמרור למשמעותו.",
+      "objects": [
+        {
+          "id": "sign101",
+          "shape": "triangle_warning",
+          "label": "101",
+          "position": {
+            "x": 80,
+            "y": 80
+          }
+        },
+        {
+          "id": "sign115",
+          "shape": "triangle_warning",
+          "label": "115",
+          "position": {
+            "x": 220,
+            "y": 80
+          }
+        },
+        {
+          "id": "sign122",
+          "shape": "triangle_warning",
+          "label": "122",
+          "position": {
+            "x": 360,
+            "y": 80
+          }
+        },
+        {
+          "id": "sign121",
+          "shape": "triangle_warning",
+          "label": "121",
+          "position": {
+            "x": 500,
+            "y": 80
+          }
+        },
+        {
+          "id": "sign124",
+          "shape": "triangle_warning",
+          "label": "124",
+          "position": {
+            "x": 170,
+            "y": 220
+          }
+        },
+        {
+          "id": "sign126",
+          "shape": "triangle_warning",
+          "label": "126",
+          "position": {
+            "x": 410,
+            "y": 220
+          }
+        },
+        {
+          "id": "infoBox",
+          "shape": "rect",
+          "label": "פירוש התמרור",
+          "position": {
+            "x": 80,
+            "y": 330
+          }
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "highlight",
+          "target": "sign101"
+        },
+        {
+          "step": 2,
+          "action": "show_text",
+          "target": "infoBox",
+          "text": "101 - כביש משובש"
+        },
+        {
+          "step": 3,
+          "action": "highlight",
+          "target": "sign122"
+        },
+        {
+          "step": 4,
+          "action": "show_text",
+          "target": "infoBox",
+          "text": "122 - רמזור"
+        },
+        {
+          "step": 5,
+          "action": "highlight",
+          "target": "sign124"
+        },
+        {
+          "step": 6,
+          "action": "show_text",
+          "target": "infoBox",
+          "text": "124 - כביש אחר מתמזג אל הכביש שבו אתה נוסע"
+        },
+        {
+          "step": 7,
+          "action": "highlight",
+          "target": "sign126"
+        },
+        {
+          "step": 8,
+          "action": "show_text",
+          "target": "infoBox",
+          "text": "126 - אתה מתמזג אל כביש שבו זכות קדימה משמאל"
+        }
+      ]
+    }
+  }
+}

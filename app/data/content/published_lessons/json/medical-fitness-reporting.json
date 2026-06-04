@@ -1,0 +1,550 @@
+{
+  "version": 1,
+  "lesson_id": "medical-fitness-reporting",
+  "title": "כשירות רפואית וחובת דיווח",
+  "subject": "רישוי, אחריות ומסמכים",
+  "subject_id": "licensing_responsibility_documents",
+  "subtopic_id": "medical_fitness_and_reporting",
+  "exported_at": "2026-06-01T22:05:45.200Z",
+  "generated_at": "2026-06-01T14:09:04.935Z",
+  "generation_model": "gpt-5.4",
+  "validation": {
+    "status": "accepted",
+    "issues": [],
+    "warnings": [
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 0,
+        "source_id": "traffic-regs-13",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה, כולל החובה להודיע מיד במכתב רשום לרשות הרישוי על מחלות לב או מגבלות במערכות שצוינו."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 1,
+        "source_id": "official-question-337",
+        "message": "supported\n\nהמקור מצטט במפורש את שאלת המבחן הרשמית ואת התשובה: נהג שחל שינוי במצב בריאותו צריך להודיע מיד לרשות הרישוי."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 2,
+        "source_id": "official-question-1311",
+        "message": "supported\nהמקור מצטט במפורש: \"להודיע מיד למשרד הרישוי במכתב רשום\", ולכן תומך ישירות בטענה."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 3,
+        "source_id": "official-question-57",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה את הטענה: יש חובה לדווח על מחלת לב ועל מגבלות במערכת העצבים, העצמות, הראייה או השמיעה שהתגלו."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 4,
+        "source_id": "traffic-regs-190א2",
+        "message": "supported\n\nהמקור אומר במפורש: \"רשות הרישוי תמנה רופא מוסמך ... לשם בדיקת בעל רישיון נהיגה או מבקש רישיון נהיגה\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 5,
+        "source_id": "traffic-regs-190א2",
+        "message": "supported\nהמקור מצטט כמעט מילה במילה כי \"רופא מוסמך ימלא את תפקידו לעניין אישור כשירות רפואית לנהיגה... ובכלל זה לעניין קביעת תנאים והגבלות באישור\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 6,
+        "source_id": "traffic-regs-190א2",
+        "message": "supported\nהמקור אומר במפורש ש\"רופא מוסמך רשאי להפנות נבדק לבדיקה רפואית או לבקש ממנו מסמך רפואי... לצורך בירור מצבו הרפואי\"."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 7,
+        "source_id": "traffic-regs-190א2",
+        "message": "supported\nהמקור מצטט במפורש כי רופא מוסמך \"רשאי... שלא לתת החלטה\" אם לא הומצאו מסמכים, לא בוצעה בדיקה או לא ניתנה הסכמה כאמור."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 8,
+        "source_id": "traffic-regs-212",
+        "message": "supported\n\nהמקור מצטט כמעט מילה במילה את הטענה: רשות הרישוי רשאית \"בכל עת\" להזמין מבקש או בעל רישיון נהיגה לבדיקה רפואית, לרבות בדיקת כושר, ולבחינה עיונית ומעשית."
+      },
+      {
+        "code": "judge_supported_claim",
+        "claim_index": 9,
+        "source_id": "traffic-regs-212",
+        "message": "supported\nהמקור מצטט במפורש: אם בעל רישיון נהיגה נכשל בבדיקה או בבחינה, רשות הרישוי רשאית לפסלו מהחזיק רישיון נהיגה או לכלול ברישיון תנאים."
+      }
+    ]
+  },
+  "source_chunk_ids": [
+    "official-question-1311",
+    "official-question-242",
+    "official-question-337",
+    "official-question-57",
+    "traffic-regs-10-",
+    "traffic-regs-13",
+    "traffic-regs-189-part-1",
+    "traffic-regs-190א2",
+    "traffic-regs-190א4-part-1",
+    "traffic-regs-190א4-part-2",
+    "traffic-regs-191א-part-1",
+    "traffic-regs-201ד",
+    "traffic-regs-212",
+    "traffic-regs-308-part-1",
+    "traffic-regs-549",
+    "traffic-regs-587ב-part-2"
+  ],
+  "used_source_ids": [
+    "official-question-57",
+    "official-question-337",
+    "official-question-1311",
+    "traffic-regs-13",
+    "traffic-regs-190א2",
+    "traffic-regs-212"
+  ],
+  "official_question_ids": [
+    "57",
+    "337",
+    "1311"
+  ],
+  "goal": "להבין מתי נהג חייב לדווח על שינוי במצבו הרפואי, למי מדווחים, ובאילו מקרים רשות הרישוי או רופא מוסמך יכולים לדרוש בדיקות או לקבוע תנאים לרישיון.",
+  "plain_explanation": [
+    {
+      "text": "אם התגלו אצל בעל רישיון נהיגה מחלות לב או מגבלות במערכת העצבים, העצמות, הראייה או השמיעה, הוא חייב להודיע על כך מיד לרשות הרישוי במכתב רשום.",
+      "source_ids": [
+        "traffic-regs-13"
+      ]
+    },
+    {
+      "text": "כשירות רפואית לנהיגה נבדקת בידי רופא מוסמך שמינתה רשות הרישוי, והוא יכול גם לקבוע תנאים והגבלות באישור הרפואי.",
+      "source_ids": [
+        "traffic-regs-190א2"
+      ]
+    },
+    {
+      "text": "רשות הרישוי רשאית להזמין גם בעל רישיון נהיגה לבדיקה רפואית, לבדיקת כושר ולבחינה, ואם הוא נכשל היא יכולה לפסול את הרישיון או להוסיף בו תנאים.",
+      "source_ids": [
+        "traffic-regs-212"
+      ]
+    }
+  ],
+  "must_remember_rules": [
+    {
+      "text": "נהג חייב לדווח מיד על שינוי רפואי מהסוגים שנקבעו: מחלות לב או מגבלות במערכת העצבים, העצמות, הראייה או השמיעה.",
+      "source_ids": [
+        "traffic-regs-13"
+      ]
+    },
+    {
+      "text": "הדיווח על שינוי רפואי כזה נעשה לרשות הרישוי במכתב רשום.",
+      "source_ids": [
+        "traffic-regs-13"
+      ]
+    },
+    {
+      "text": "רופא מוסמך רשאי לדרוש בדיקה רפואית נוספת או מסמך רפואי כדי לברר את המצב הרפואי.",
+      "source_ids": [
+        "traffic-regs-190א2"
+      ]
+    },
+    {
+      "text": "אם לא הומצאו המסמכים, לא בוצעה בדיקה או לא ניתנה הסכמה נדרשת, הרופא המוסמך רשאי שלא לתת החלטה על אישור כשירות רפואית לנהיגה.",
+      "source_ids": [
+        "traffic-regs-190א2"
+      ]
+    },
+    {
+      "text": "רשות הרישוי יכולה בכל עת לזמן בעל רישיון לבדיקה רפואית ולבחינה.",
+      "source_ids": [
+        "traffic-regs-212"
+      ]
+    }
+  ],
+  "decision_steps": [
+    {
+      "text": "שאל את עצמך אם התגלה אצלך מצב רפואי כמו מחלת לב או מגבלה במערכת העצבים, העצמות, הראייה או השמיעה.",
+      "source_ids": [
+        "traffic-regs-13"
+      ]
+    },
+    {
+      "text": "אם כן, דווח מיד לרשות הרישוי במכתב רשום.",
+      "source_ids": [
+        "traffic-regs-13"
+      ]
+    },
+    {
+      "text": "אם רשות הרישוי או רופא מוסמך מבקשים מסמכים או בדיקות, המצא את המסמכים ובצע את הבדיקות שנדרשו.",
+      "source_ids": [
+        "traffic-regs-190א2"
+      ]
+    },
+    {
+      "text": "אם זומנת לבדיקה רפואית, לבדיקת כושר או לבחינה, התייחס אל הזימון כחלק מהליך הרישוי ופעל לפי הדרישה.",
+      "source_ids": [
+        "traffic-regs-212"
+      ]
+    },
+    {
+      "text": "זכור שאם תיכשל בבדיקה או בבחינה, רשות הרישוי רשאית לפסול את הרישיון או לקבוע בו תנאים.",
+      "source_ids": [
+        "traffic-regs-212"
+      ]
+    }
+  ],
+  "example_scenario": {
+    "text": "נהג בעל רישיון B גילה אצלו בעיית ראייה חדשה. עליו להודיע מיד לרשות הרישוי במכתב רשום. לאחר מכן ייתכן שרופא מוסמך יבקש מסמכים רפואיים או בדיקה נוספת כדי להחליט על כשירותו הרפואית לנהיגה.",
+    "source_ids": [
+      "traffic-regs-13",
+      "traffic-regs-190א2"
+    ]
+  },
+  "common_trap": {
+    "text": "טעות נפוצה היא לחשוב שמספיק להודיע לרופא האישי או למשרד הבריאות, או שאפשר לחכות כמה ימים. לפי המקורות כאן, הדיווח הוא מיד לרשות הרישוי, ובמקרה שנקבע בתקנה 13 - במכתב רשום.",
+    "source_ids": [
+      "traffic-regs-13",
+      "official-question-337",
+      "official-question-1311"
+    ]
+  },
+  "related_signs": [],
+  "claims": [
+    {
+      "text": "בעל רישיון נהיגה שנתגלו אצלו מחלות לב או מגבלות במערכת העצבים, העצמות, הראייה או השמיעה, חייב להודיע על כך מיד במכתב רשום לרשות הרישוי.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-13"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי נשאלים על כך שנהג שחל שינוי במצב בריאותו צריך להודיע מיד לרשות הרישוי.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-337"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי מופיעה גם הנוסחה שלפיה יש להודיע מיד למשרד הרישוי במכתב רשום.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-1311"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "במבחן הרשמי מודגש שהדיווח נוגע למחלת לב ולמגבלות במערכת העצבים, העצמות, הראייה או השמיעה שהתגלו.",
+      "type": "exam_pattern",
+      "source_ids": [
+        "official-question-57"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רשות הרישוי ממנה רופא מוסמך לשם בדיקת בעל רישיון נהיגה או מבקש רישיון נהיגה.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-190א2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רופא מוסמך ממלא את תפקידו לעניין אישור כשירות רפואית לנהיגה, ובכלל זה לעניין קביעת תנאים והגבלות באישור.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-190א2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רופא מוסמך רשאי להפנות נבדק לבדיקה רפואית או לבקש ממנו מסמך רפואי לצורך בירור מצבו הרפואי.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-190א2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם לא הומצאו מסמכים, לא בוצעה בדיקה או לא ניתנה הסכמה נדרשת, רופא מוסמך רשאי שלא לתת החלטה בדבר אישור כשירות רפואית לנהיגה או תנאים ומגבלות באישור.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-190א2"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "רשות הרישוי רשאית בכל עת להזמין מבקש רישיון נהיגה או בעל רישיון נהיגה לבדיקה רפואית, לרבות בדיקת כושר, ולבחינה עיונית ומעשית.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-212"
+      ],
+      "needs_source": false
+    },
+    {
+      "text": "אם בעל רישיון נהיגה נכשל בבדיקה או בבחינה, רשות הרישוי רשאית לפסלו מהחזיק רישיון נהיגה או לכלול ברישיון תנאים.",
+      "type": "legal",
+      "source_ids": [
+        "traffic-regs-212"
+      ],
+      "needs_source": false
+    }
+  ],
+  "visual_spec": {
+    "type": "flowchart",
+    "scenario": "תרשים החלטה על דיווח רפואי של נהג בעל רישיון B",
+    "task": "הסטודנט לוחץ על תשובות כן/לא ומתקדם במסלול הנכון עד לפעולה הנדרשת.",
+    "objects": [
+      {
+        "id": "start",
+        "shape": "rounded_rect",
+        "text": "חל שינוי במצב הבריאות?"
+      },
+      {
+        "id": "q1",
+        "shape": "diamond",
+        "text": "האם מדובר במחלת לב או מגבלה במערכת העצבים, העצמות, הראייה או השמיעה?"
+      },
+      {
+        "id": "action1",
+        "shape": "rect",
+        "text": "להודיע מיד לרשות הרישוי במכתב רשום"
+      },
+      {
+        "id": "action2",
+        "shape": "rect",
+        "text": "ייתכן שתידרש בדיקה רפואית או מסמכים רפואיים"
+      },
+      {
+        "id": "action3",
+        "shape": "rect",
+        "text": "אם זומנת לבדיקה או לבחינה - להתייצב ולפעול לפי הדרישה"
+      },
+      {
+        "id": "end",
+        "shape": "rounded_rect",
+        "text": "רשות הרישוי מחליטה על המשך הרישוי או תנאים"
+      }
+    ],
+    "animation_steps": [
+      {
+        "step": 1,
+        "highlight": [
+          "start"
+        ]
+      },
+      {
+        "step": 2,
+        "highlight": [
+          "q1"
+        ],
+        "on_yes_show": [
+          "action1"
+        ]
+      },
+      {
+        "step": 3,
+        "highlight": [
+          "action2"
+        ]
+      },
+      {
+        "step": 4,
+        "highlight": [
+          "action3",
+          "end"
+        ]
+      }
+    ],
+    "visual_family": "decision_flow"
+  },
+  "official_questions": [
+    {
+      "id": "57",
+      "official_id": "0057",
+      "category": "חוקי התנועה",
+      "question": "על אילו שינויי בריאות חייב הנהג לדווח למשרד הרישוי?",
+      "answers": [
+        "הנהג אינו חייב להודיע על שינוי כלשהו בבריאות.",
+        "הנהג אינו חייב לדווח מאומה למשרד הרישוי, אלא למשרד הבריאות בלבד.",
+        "הנהג אינו חייב לדווח מאומה למשרד הרישוי, אלא הדיווח נעשה על ידי רופאו האישי.",
+        "על מחלת לב ועל מגבלות במערכת העצבים, העצמות, הראייה או השמיעה שהתגלו."
+      ],
+      "correct_answer": "על מחלת לב ועל מגבלות במערכת העצבים, העצמות, הראייה או השמיעה שהתגלו.",
+      "correct_answer_index": 3,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בריאות",
+        "הנהג",
+        "למשרד",
+        "אינו",
+        "הרישוי",
+        "לדווח",
+        "אלא",
+        "מאומה",
+        "אילו",
+        "בבריאות",
+        "בלבד",
+        "במערכת"
+      ]
+    },
+    {
+      "id": "337",
+      "official_id": "0337",
+      "category": "חוקי התנועה",
+      "question": "מה צריך לעשות נהג כאשר חל שינוי במצב בריאותו?",
+      "answers": [
+        "יש להודיע מיד למשרד הבריאות.",
+        "להודיע מיד על כך לרשות הרישוי.",
+        "יודיע למשרד הרישוי רק אם השינוי נגרם בתאונת דרכים.",
+        "יש להודיע למשרד הרישוי בתוך 20 יום."
+      ],
+      "correct_answer": "להודיע מיד על כך לרשות הרישוי.",
+      "correct_answer_index": 1,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בריאות",
+        "הרישוי",
+        "להודיע",
+        "למשרד",
+        "תאונת דרכים",
+        "מיד",
+        "במצב",
+        "בריאותו",
+        "בתאונת",
+        "בתוך",
+        "דרכים",
+        "הבריאות"
+      ]
+    },
+    {
+      "id": "1311",
+      "official_id": "1311",
+      "category": "חוקי התנועה",
+      "question": "מה צריך לעשות נהג שחל שינוי במצב בריאותו?",
+      "answers": [
+        "להודיע למשרד הרישוי, אך רק אם מדובר בתאונת דרכים.",
+        "להודיע מיד למשרד הבריאות.",
+        "להודיע מיד למשרד הרישוי במכתב רשום.",
+        "להודיע על כך לרשות הרישוי בתוך 15 יום."
+      ],
+      "correct_answer": "להודיע מיד למשרד הרישוי במכתב רשום.",
+      "correct_answer_index": 2,
+      "image": null,
+      "image_id": null,
+      "keywords": [
+        "בריאות",
+        "להודיע",
+        "הרישוי",
+        "למשרד",
+        "תאונת דרכים",
+        "מיד",
+        "במכתב",
+        "במצב",
+        "בריאותו",
+        "בתאונת",
+        "בתוך",
+        "דרכים"
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_id": "official-question-57",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0057",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0057: על אילו שינויי בריאות חייב הנהג לדווח למשרד הרישוי? תשובה נכונה: על מחלת לב ועל מגבלות במערכת העצבים, העצמות, הראייה או השמיעה שהתגלו. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-337",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 0337",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 0337: מה צריך לעשות נהג כאשר חל שינוי במצב בריאותו? תשובה נכונה: להודיע מיד על כך לרשות הרישוי. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "official-question-1311",
+      "parent_source_id": "official-theory-question-bank-he",
+      "title": "מאגר השאלות והתשובות הרשמי למבחן נהיגה עיוני ממוחשב",
+      "section": "שאלה 1311",
+      "section_title": "חוקי התנועה",
+      "chapter": "",
+      "url": "https://data.gov.il/dataset/tqhe",
+      "source_status": "official_data_gov_il_question_bank",
+      "claim_types": [
+        "official_question",
+        "answer_key",
+        "exam_category"
+      ],
+      "text_excerpt": "שאלה 1311: מה צריך לעשות נהג שחל שינוי במצב בריאותו? תשובה נכונה: להודיע מיד למשרד הרישוי במכתב רשום. קטגוריה: חוקי התנועה"
+    },
+    {
+      "source_id": "traffic-regs-13",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "13",
+      "section_title": "חובה להודיע על שינוי [תיקון: תש״ל-3, תשל״ג-3, תשל״ז-6, תשמ״ו, תשס״ז-11]",
+      "chapter": "פרק שני: הוראות כלליות",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#13",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "חובה להודיע על שינוי [תיקון: תש״ל-3, תשל״ג-3, תשל״ז-6, תשמ״ו, תשס״ז-11] - (א) בעל תעודה יודיע על כל שינוי שחל בכל פרט מן הפרטים הרשומים בתעודה וימציא לרשות לפי דרישתה את התעודה לשם רישום השינוי בה; שלחה הרשות לבעל התעודה תעודה נוספת שנכללו בה השינויים, יחזיר בעל התעודה את התעודה הקודמת לרשות. (א1) על אף האמור בתקנת משנה (א), על שינוי שחל בכתובת למשלוח דואר, יודיע בעל תעודה שהוא תושב כהגדרתו בחוק מרשם ..."
+    },
+    {
+      "source_id": "traffic-regs-190א2",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "190א2",
+      "section_title": "מינוי רופא מוסמך [תיקון: תשפ״ו-10]",
+      "chapter": "פרק שני: רישוי נהגים",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#190%D7%902",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "מינוי רופא מוסמך [תיקון: תשפ״ו-10] - (א) רשות הרישוי תמנה רופא מוסמך כמשמעותו בסעיף 55א לפקודה לשם בדיקת בעל רישיון נהיגה או מבקש רישיון נהיגה (בתקנה זו - נבדקים), דרך כלל או לעניין בדיקות של סוגי נבדקים. (ב) לא תמנה רשות הרישוי רופא שאינו עובד ציבור לרופא מוסמך, אלא אם כן מתקיימים בו כל אלה: (1) הוא עורך בדיקות רפואיות במסגרת מרכז בדיקות רפואיות כאמור בתקנה 190א4 ; (2) הוא עומד בתנאים שנקבעו בהסכם שב ..."
+    },
+    {
+      "source_id": "traffic-regs-212",
+      "parent_source_id": "traffic-regulations-wikisource",
+      "title": "תקנות התעבורה",
+      "section": "212",
+      "section_title": "הזמנת בעל רשיון נהיגה לבדיקה ולבחינה [תיקון: תשכ״ח, תשל״ז-6, תשע״ט-9, תש״ף, תש״ף-7, תשפ״ב-8]",
+      "chapter": "פרק שני: רישוי נהגים",
+      "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94#212",
+      "source_status": "public_legal_text_mirror_pending_official_gov_il_full_text_ingestion",
+      "claim_types": [
+        "legal",
+        "traffic_behavior",
+        "vehicle_operation"
+      ],
+      "text_excerpt": "הזמנת בעל רשיון נהיגה לבדיקה ולבחינה [תיקון: תשכ״ח, תשל״ז-6, תשע״ט-9, תש״ף, תש״ף-7, תשפ״ב-8] - (א) רשות הרישוי רשאית בכל עת להזמין מבקש רישיון נהיגה או בעל רשיון נהיגה לבדיקה רפואית לרבות בדיקת כושר ולבחינה עיונית ומעשית, והוראות חלק זה - למעט תקנה 209 - יחולו על המוזמן כאילו הוא מבקש רשיון נהיגה. (ב) נכשל בעל רשיון נהיגה בבדיקה או בבחינה, רשאית רשות הרישוי לפסלו מהחזיק רשיון נהיגה או לכלול ברשיון תנא ..."
+    }
+  ],
+  "visual_family": "decision_flow"
+}

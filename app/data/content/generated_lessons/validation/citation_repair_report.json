@@ -1,0 +1,1008 @@
+{
+  "version": 1,
+  "generated_at": "2026-06-01T22:03:55.544Z",
+  "source_report": "data/content/generated_lessons/validation/validation_report.json",
+  "lesson_count": 38,
+  "repaired_claims": 48,
+  "removed_claims": 34,
+  "removed_source_ids": 120,
+  "lessons": [
+    {
+      "lesson_id": "documents-insurance-vehicle-license",
+      "removed_claims": [
+        {
+          "claim_index": 6,
+          "text": "במקרה כזה הנהג חייב להודיע לתחנת המשטרה הקרובה בתוך 24 שעות ממועד התאונה או הפגיעה.",
+          "removed_source_ids": [
+            "traffic-regs-145"
+          ]
+        },
+        {
+          "claim_index": 8,
+          "text": "בוחן או שוטר הנושא עמו תעודה מתאימה רשאים לבדוק רכב, ואם הרכב עלול לסכן את התנועה או לא מולאו בו תנאים שנקבעו כדין, למסור הודעת אי-שימוש.",
+          "removed_source_ids": [
+            "official-question-346",
+            "traffic-regs-307",
+            "traffic-regs-308-part-1"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "emergency-vehicles",
+      "removed_claims": [
+        {
+          "claim_index": 1,
+          "text": "בשאלות הרשמיות, רכב ביטחון כולל אמבולנס של מד\"א, רכב משטרה, רכב כיבוי אש, ולעיתים גם רכב צה\"ל, רכב שיטור משולב או רכב אחר שאושר, בזמן שהוא מפעיל אור מהבהב ומשמיע אות אזעקה.",
+          "removed_source_ids": [
+            "official-question-247",
+            "official-question-37"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 8,
+          "text": "בעל רישיון נהיגה דרגה B רשאי לנהוג באמבולנס, ברכב לכיבוי שריפות, ברכב שב\"ס מבצעי, ברכב חילוץ וברכב אחר שאישרה רשות הרישוי כרכב ביטחון, רק בתנאים המפורטים ובכפוף להיתר לפי תקנה 190(2).",
+          "kept_source_ids": [
+            "traffic-regs-180"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-190"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "engine-fuel-transmission",
+      "removed_claims": [
+        {
+          "claim_index": 9,
+          "text": "לא יחנה ולא יעמיד אדם רכב בלי השגחה אלא לאחר שהופסקה פעולת המנוע והופעלו הבלמים המיועדים לבלימת קבע.",
+          "removed_source_ids": [
+            "traffic-regs-74-part-1"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "following-distance",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 3,
+          "text": "כאשר נוסעים מאחורי משאית גדולה, יש לשמור מרחק המאפשר עצירה בטוחה, ולא פחות ממרחק שנייה אחת של נסיעה.",
+          "kept_source_ids": [
+            "official-question-1707"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-49"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "general-road-user-duty",
+      "removed_claims": [
+        {
+          "claim_index": 3,
+          "text": "עובר דרך חייב לציית להוראות שנותן שוטר במדים, שוטר שהזדהה בתעודת מינוי, שוטר צבאי במדים, פקח עירוני במדים, ועובדים מוסמכים נוספים המנויים בתקנה.",
+          "removed_source_ids": [
+            "traffic-regs-23"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 7,
+          "text": "במבחן הרשמי בודקים הבחנה בין המושגים \"דרך\" ו\"כביש\" באיור.",
+          "kept_source_ids": [
+            "official-question-82"
+          ],
+          "removed_source_ids": [
+            "official-question-172"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "info-guidance-signs",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 4,
+          "text": "לפי השאלה הרשמית, המשותף לתמרורים 101 ו-144 הוא ששניהם ממליצים לנהג להאט את נסיעתו ולהגביר את הערנות.",
+          "kept_source_ids": [
+            "official-question-363"
+          ],
+          "removed_source_ids": [
+            "sign-board-101",
+            "sign-board-144"
+          ]
+        },
+        {
+          "claim_index": 6,
+          "text": "לפי השאלה הרשמית, תמרור 424 הוא התמרור שתוקפו לא יפוג בצומת הקרוב.",
+          "kept_source_ids": [
+            "official-question-396"
+          ],
+          "removed_source_ids": [
+            "sign-board-424"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "lane-change-and-deviation",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 9,
+          "text": "כאשר יש קו הפרדה רצוף כפול, אסור לסטות לנתיב הנגדי.",
+          "kept_source_ids": [
+            "official-question-882"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-36"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "mandatory-signs",
+      "removed_claims": [
+        {
+          "claim_index": 5,
+          "text": "בתמרור 215 חייבים לעבור את המקום המסומן מצדו השמאלי.",
+          "removed_source_ids": [
+            "sign-board-215"
+          ]
+        },
+        {
+          "claim_index": 8,
+          "text": "בשאלות מבחן נוהגים לבדוק אם הנהג יודע להבחין בין מעבר מימין בלבד, משמאל בלבד, או משני הצדדים.",
+          "removed_source_ids": [
+            "sign-board-213",
+            "sign-board-214",
+            "sign-board-215"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 6,
+          "text": "חץ בצבע צהוב בתמרורים 213, 214 או 215 מורה על כוון הנסיעה לתחבורה ציבורית בלבד.",
+          "kept_source_ids": [
+            "sign-board-213"
+          ],
+          "removed_source_ids": [
+            "sign-board-214",
+            "sign-board-215"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "narrow-road-and-hill-meeting",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 5,
+          "text": "הביטוי 'עלייה חדה' בשאלה הרשמית נלמד בהקשר של דרך צרה ותלולה.",
+          "kept_source_ids": [
+            "official-question-122"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-46"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "new-driver-rules",
+      "removed_claims": [
+        {
+          "claim_index": 6,
+          "text": "אם בית המשפט הטיל פסילה לתקופה העולה על שלושה חודשים, נדרשים מבחן עיוני ומבחן מעשי.",
+          "removed_source_ids": [
+            "traffic-regs-207ב"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "overtaking-forbidden",
+      "removed_claims": [
+        {
+          "claim_index": 4,
+          "text": "אסור לעקוף בתוך צומת, ואסור להתחיל עקיפה אם לא משלימים אותה לפני ההגעה לצומת.",
+          "removed_source_ids": [
+            "traffic-regs-47-part-2"
+          ]
+        },
+        {
+          "claim_index": 9,
+          "text": "בשאלות הרשמיות בודקים במיוחד שלושה מצבים של איסור עקיפה: ראות לקויה או שדה ראייה מוגבל, התקרבות למעבר חצייה, ורכב שעצר לפני צומת/מעבר חצייה/מפגש מסילת ברזל.",
+          "removed_source_ids": [
+            "official-question-130",
+            "official-question-134",
+            "official-question-1762",
+            "official-question-516"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 5,
+          "text": "אסור לעקוף אם לצורך העקיפה חוצים קו הפרדה רצוף, אלא אם בצד ימין של קו ההפרדה נמצא קו קטעים סמוך לו.",
+          "kept_source_ids": [
+            "traffic-regs-47-part-2"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-36"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "overtaking-rules",
+      "removed_claims": [
+        {
+          "claim_index": 7,
+          "text": "אסור לעקוף בתוך צומת, או אם לא משלימים את העקיפה לפני ההגעה לצומת.",
+          "removed_source_ids": [
+            "traffic-regs-47-part-2"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 10,
+          "text": "כדי להשלים עקיפה בבטיחות, צריך להתחיל בה רק אם הדרך פנויה במרחק מספיק, ולהמשיך לוודא במשך כל העקיפה שהדרך פנויה.",
+          "kept_source_ids": [
+            "official-question-772"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-47-part-1"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "owner-responsibility",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 10,
+          "text": "אם השימוש ברכב הופסק למשך יותר מחודש, בעל הרכב חייב להודיע על כך לרשות הרישוי.",
+          "kept_source_ids": [
+            "official-question-343"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-290א-part-1"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "parking-forbidden-distances",
+      "removed_claims": [
+        {
+          "claim_index": 6,
+          "text": "בתחנת אוטובוסים, אם אין סימון על פני הכביש, האיסור הוא בתוך 20 מטרים לפני תמרור תחנת אוטובוסים ו-20 מטרים אחריו, בשני צדי הדרך.",
+          "removed_source_ids": [
+            "traffic-regs-72-part-2"
+          ]
+        },
+        {
+          "claim_index": 10,
+          "text": "במבחן נוטים לשאול על ההבדל בין 12 מטרים לפני מעבר חצייה או קו עצירה לבין 20 מטרים ליד מסילת ברזל או תחנת אוטובוס.",
+          "removed_source_ids": [
+            "official-question-205",
+            "official-question-207",
+            "official-question-208",
+            "official-question-212"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 5,
+          "text": "מותר להעמיד או להחנות רכב ליד מפגש מסילת ברזל רק אם הוא לפחות 20 מטרים מן המפגש.",
+          "kept_source_ids": [
+            "official-question-208"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-72-part-1"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "parking-stopping-general",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 0,
+          "text": "אסור להחנות רכב בתוך תחום צומת, אלא אם כן הותרה חניה על פי תמרור.",
+          "kept_source_ids": [
+            "traffic-regs-72-part-1"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-76"
+          ]
+        },
+        {
+          "claim_index": 10,
+          "text": "כאשר רכב יוצא מחניה והמצב אינו ברור, נהג בדרך צריך להאט, ובמידת הצורך אף עד כדי עצירה, כדי לוודא התנהגות בטוחה.",
+          "kept_source_ids": [
+            "official-question-896"
+          ],
+          "removed_source_ids": [
+            "official-question-888"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "passengers-cargo-towing",
+      "removed_claims": [
+        {
+          "claim_index": 4,
+          "text": "בעל רישיון נהיגה דרגה B רשאי לנהוג ברכב שמשקלו הכולל המותר אינו עולה על 3,500 ק\"ג ושמספר הנוסעים בו מלבד הנהג אינו עולה על 8.",
+          "removed_source_ids": [
+            "traffic-regs-180"
+          ]
+        },
+        {
+          "claim_index": 6,
+          "text": "ברכב מסחרי אחוד שמשקלו הכולל המותר עד 3,500 ק\"ג מותר להסיע כפי שמצוין ברישיון הרכב ולא יותר משמונה נוסעים נוסף לנהג.",
+          "removed_source_ids": [
+            "traffic-regs-84-part-1"
+          ]
+        },
+        {
+          "claim_index": 9,
+          "text": "המטען או מכסהו לא יחסום או יגביל את שדה הראייה של הנהג מלפנים ומן הצדדים, לא יסתיר את המראות, ולא יחסום את הכניסה לתא הנהג והיציאה ממנו.",
+          "removed_source_ids": [
+            "traffic-regs-4-part-1"
+          ]
+        },
+        {
+          "claim_index": 16,
+          "text": "לא יגרור אדם ברכב גרור אלא אם כן מותקנים ברכב ובגרור מיתקני ריתום וגרירה תקינים מסוג מאושר.",
+          "removed_source_ids": [
+            "traffic-regs-91"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "pedestrian-crossings",
+      "removed_claims": [
+        {
+          "claim_index": 6,
+          "text": "אסור לעצור, להעמיד או להחנות רכב בתוך מעבר חצייה או בתחום שנים עשר מטרים לפניו, אלא בחריגים המנויים בתקנה.",
+          "removed_source_ids": [
+            "traffic-regs-72-part-1"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 4,
+          "text": "אסור לעקוף, לנסות לעקוף, או לסטות שמאלה או ימינה כדי לעקוף רכב כאשר מתקרבים אל מעבר חצייה ועד שעוברים את מקום מעבר החצייה.",
+          "kept_source_ids": [
+            "traffic-regs-47-part-1"
+          ],
+          "removed_source_ids": [
+            "official-question-132"
+          ]
+        },
+        {
+          "claim_index": 5,
+          "text": "מעבר חצייה המחולק על ידי שטח הפרדה נחשב לשני מעברי חצייה נפרדים.",
+          "kept_source_ids": [
+            "traffic-regs-67",
+            "official-question-190"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-36"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "priority-signs",
+      "removed_claims": [
+        {
+          "claim_index": 10,
+          "text": "תמרור 309 מציין שלך זכות קדימה בדרך, ותמרור 310 מציין את קצה הדרך שבה יש לך זכות קדימה.",
+          "removed_source_ids": [
+            "sign-board-309",
+            "sign-board-310"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 3,
+          "text": "ביציאה מחצרים, מדרך גישה לבית, מתחנת דלק או ממקום שאינו דרך, יש להאט ואף לעצור במידת הצורך כדי לאפשר להולכי רגל לעבור בבטחה לפני העלייה על המדרכה או על שול הדרך.",
+          "kept_source_ids": [
+            "traffic-regs-64-part-1"
+          ],
+          "removed_source_ids": [
+            "official-question-173",
+            "official-question-177"
+          ]
+        },
+        {
+          "claim_index": 6,
+          "text": "תמרור 302 מורה: עצור ותן זכות קדימה לתנועה בדרך החוצה.",
+          "kept_source_ids": [
+            "sign-board-302"
+          ],
+          "removed_source_ids": [
+            "official-question-184"
+          ]
+        },
+        {
+          "claim_index": 8,
+          "text": "בצומת עם תמרור עצור, מקום העצירה הוא במקום שבו אפשר לראות את התנועה בדרך החוצה בלי להיכנס לצומת; אם סומן קו עצירה, עוצרים לפני קו העצירה.",
+          "kept_source_ids": [
+            "traffic-regs-64-part-1"
+          ],
+          "removed_source_ids": [
+            "official-question-183"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "public-transport-signs",
+      "removed_claims": [
+        {
+          "claim_index": 4,
+          "text": "אם אין סימון תחנה על פני הכביש, האיסור חל בתוך עשרים מטר לפני תמרור תחנת אוטובוסים ועשרים מטר אחריו, בשני צדי הדרך.",
+          "removed_source_ids": [
+            "traffic-regs-72-part-2"
+          ]
+        },
+        {
+          "claim_index": 10,
+          "text": "במבחן הרשמי שואלים שוב ושוב על שלושה מצבים: מעבר מימין בנתיב תחבורה ציבורית, פירוש החץ הצהוב, וחניה בתחנת אוטובוס.",
+          "removed_source_ids": [
+            "official-question-125",
+            "official-question-294",
+            "official-question-513",
+            "official-question-554",
+            "official-question-560",
+            "official-question-561"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "railway-crossings",
+      "removed_claims": [
+        {
+          "claim_index": 6,
+          "text": "מקום העצירה הוא לפני קו העצירה; באין קו עצירה - לפני המחסום הקרוב; ובאין מחסום - במרחק של לא פחות מארבעה מטרים לפני פס המסילה הקרוב.",
+          "removed_source_ids": [
+            "official-question-157",
+            "traffic-regs-1-part-11",
+            "traffic-regs-56"
+          ]
+        },
+        {
+          "claim_index": 9,
+          "text": "אסור לעקוף אחרי התמרור א-30 לפני מפגש מסילת ברזל ועד אחרי המפגש, ואסור לעבור על פני רכב שעצר לפני מפגש לשם מילוי ההוראות.",
+          "removed_source_ids": [
+            "traffic-regs-47-part-1",
+            "traffic-regs-47-part-2"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "reaction-and-stopping-distance",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 3,
+          "text": "אות לבלימה ניתן בהדלקת אורות הבלימה.",
+          "kept_source_ids": [
+            "official-question-166"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-342"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "right-of-way-general",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 1,
+          "text": "מתן זכות קדימה הוא מתן אפשרות לעוברי דרך אחרים להתקדם בלי לעצור, להמתין, לשנות את מהירותם או לסטות מקו התקדמותם.",
+          "kept_source_ids": [
+            "traffic-regs-1-part-9"
+          ],
+          "removed_source_ids": [
+            "official-question-27"
+          ]
+        },
+        {
+          "claim_index": 5,
+          "text": "נוהג רכב היוצא מחצרים, מדרך גישה לבית, מתחנת דלק או ממקום שאינו דרך חייב לתת זכות קדימה לכלי הרכב המתקרבים בכביש לפני שייכנס אליו.",
+          "kept_source_ids": [
+            "traffic-regs-64-part-1"
+          ],
+          "removed_source_ids": [
+            "official-question-174",
+            "official-question-178"
+          ]
+        },
+        {
+          "claim_index": 6,
+          "text": "ביציאה ממקום שאינו דרך, הנהג חייב להאט ואף לעצור לפי הצורך כדי לאפשר להולכי רגל לעבור בבטחה לפני שיעלה על המדרכה או על שול הדרך.",
+          "kept_source_ids": [
+            "traffic-regs-64-part-1"
+          ],
+          "removed_source_ids": [
+            "official-question-178"
+          ]
+        },
+        {
+          "claim_index": 7,
+          "text": "כאשר מוצב תמרור 301, הנהג יאט ובמקרה הצורך יעצור כדי לתת זכות קדימה לתנועה בדרך החוצה.",
+          "kept_source_ids": [
+            "traffic-regs-64-part-1"
+          ],
+          "removed_source_ids": [
+            "sign-board-301"
+          ]
+        },
+        {
+          "claim_index": 8,
+          "text": "כאשר מוצב תמרור 302, הנהג חייב לעצור במקום שממנו אפשר לראות את התנועה בדרך החוצה, ואם סומן קו עצירה - לפני קו העצירה.",
+          "kept_source_ids": [
+            "traffic-regs-64-part-1"
+          ],
+          "removed_source_ids": [
+            "sign-board-302"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "road-language-basic-definitions",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 3,
+          "text": "צומת הוא השטח המתהווה על ידי פגישתם של שני כבישים או יותר.",
+          "kept_source_ids": [
+            "official-question-32"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-1-part-10"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "road-markings",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 0,
+          "text": "אם סומן קו עצירה, יש לעצור לפני הקו וסמוך לו.",
+          "kept_source_ids": [
+            "official-question-535"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-64-part-1"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "seatbelts-child-restraints",
+      "removed_claims": [
+        {
+          "claim_index": 8,
+          "text": "במבחן הרשמי שואלים להבחין בין מושב בטיחות לבין מושב מגביה, ולדעת להתאים את אמצעי הריסון לגיל הילד.",
+          "removed_source_ids": [
+            "official-question-230",
+            "official-question-231",
+            "official-question-232",
+            "official-question-233",
+            "official-question-46",
+            "official-question-47"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 7,
+          "text": "מושב בטיחות ומושב מגביה צריכים לעמוד בתקן המפורט בתוספת השניה.",
+          "kept_source_ids": [
+            "traffic-regs-83א"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-4-"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "signaling",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 1,
+          "text": "האות חייב להינתן בזמן וממרחק מספיקים כדי להזהיר עוברי דרך אחרים ובצורה המבטיחה שהאות ייראה לעיניהם.",
+          "kept_source_ids": [
+            "traffic-regs-58"
+          ],
+          "removed_source_ids": [
+            "official-question-165"
+          ]
+        },
+        {
+          "claim_index": 5,
+          "text": "האות להנעת רכב העומד מצד ימין של הכביש, וכן לפנייה או לסטייה שמאלה, ניתן ביד על ידי הוצאת הזרוע השמאלית עד למרפק מחוץ לרכב בקו אפקי.",
+          "kept_source_ids": [
+            "traffic-regs-60"
+          ],
+          "removed_source_ids": [
+            "official-question-168"
+          ]
+        },
+        {
+          "claim_index": 10,
+          "text": "אות בצופר לא יהיה ממושך או חוזר יותר מן הדרוש לפי הנסיבות.",
+          "kept_source_ids": [
+            "traffic-regs-63"
+          ],
+          "removed_source_ids": [
+            "official-question-170"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "special-vehicles",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 10,
+          "text": "בשאלות מבחן על טרקטורון, התשובה הנכונה לגבי נוסע נוסף מדגישה גם היתר מרשות הרישוי וגם רישום ברישיון הרכב.",
+          "kept_source_ids": [
+            "official-question-96",
+            "traffic-regs-39ג"
+          ],
+          "removed_source_ids": [
+            "official-question-1650"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "speed-limits",
+      "removed_claims": [
+        {
+          "claim_index": 0,
+          "text": "דרך מהירה היא דרך שאינה עירונית, עם שני כבישים לפחות, שני נתיבים לפחות לכל כיוון, שטח הפרדה, וללא צמתים רגילים; בכניסה אליה מוצב תמרור דרך מהירה.",
+          "removed_source_ids": [
+            "traffic-regs-1-part-4"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 2,
+          "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך עירונית היא 50 קמ\"ש.",
+          "kept_source_ids": [
+            "official-question-152"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-54-part-1"
+          ]
+        },
+        {
+          "claim_index": 3,
+          "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך שאינה עירונית היא 80 קמ\"ש.",
+          "kept_source_ids": [
+            "official-question-152"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-54-part-1"
+          ]
+        },
+        {
+          "claim_index": 4,
+          "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך שאינה עירונית עם שטח הפרדה בנוי היא 90 קמ\"ש.",
+          "kept_source_ids": [
+            "official-question-151"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-54-part-1"
+          ]
+        },
+        {
+          "claim_index": 5,
+          "text": "ברכב נוסעים פרטי, אם לא הוצב תמרור המורה אחרת, המהירות המרבית בדרך מהירה היא 110 קמ\"ש.",
+          "kept_source_ids": [
+            "official-question-150"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-54-part-1"
+          ]
+        },
+        {
+          "claim_index": 9,
+          "text": "כאשר רכב עוקף אותך, עליך להסיט את הרכב ככל האפשר לשפת הכביש ולא להגדיל את מהירותך עד לאחר שהרכב העוקף עבר.",
+          "kept_source_ids": [
+            "traffic-regs-48"
+          ],
+          "removed_source_ids": [
+            "official-question-135"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "stop-and-yield-intersections",
+      "removed_claims": [
+        {
+          "claim_index": 4,
+          "text": "בתמרור 301 יש להאט, ובמקרה הצורך לעצור, כדי לתת זכות קדימה לרכב אחר המתקרב או הנכנס לצומת מכביש אחר.",
+          "removed_source_ids": [
+            "sign-board-301",
+            "traffic-regs-64-part-1"
+          ]
+        }
+      ],
+      "repaired_claims": [
+        {
+          "claim_index": 0,
+          "text": "תמרור 302 מחייב עצירה ומתן זכות קדימה לתנועה בדרך החוצה.",
+          "kept_source_ids": [
+            "sign-board-302"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-64-part-1"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "turning-left",
+      "removed_claims": [
+        {
+          "claim_index": 9,
+          "text": "בשאלות מבחן על פנייה שמאלה בודקים בדרך כלל שלושה דברים: מאיזה נתיב מתחילים, למי נותנים זכות קדימה, ולאיזה נתיב נכנסים.",
+          "removed_source_ids": [
+            "official-question-716",
+            "official-question-791",
+            "traffic-regs-43",
+            "traffic-regs-64-part-1"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "u-turn-and-reversing",
+      "removed_claims": [
+        {
+          "claim_index": 1,
+          "text": "פניית פרסה מותרת רק בנסיבות שאין בהן הפרעה לתנועה או סיכון לעוברי דרך.",
+          "removed_source_ids": [
+            "official-question-117",
+            "traffic-regs-44"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "vehicle-control-visibility",
+      "removed_claims": [
+        {
+          "claim_index": 10,
+          "text": "ברכב כאמור ששנת ייצורו 1990 או לאחריה יותקנו שלוש מראות תשקיף: אחת בתוך הרכב ושתיים משני צדיו.",
+          "removed_source_ids": [
+            "traffic-regs-361-part-1"
+          ]
+        },
+        {
+          "claim_index": 11,
+          "text": "המראות יותקנו בצורה יציבה אך ניתנות לכיוון בידי הנהג, ויאפשרו לנהג לראות ממושבו בבהירות ולסקור את הדרך מאחורי הרכב למרחק של 100 מטרים לפחות.",
+          "removed_source_ids": [
+            "traffic-regs-361-part-2"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "vehicle-lights-lamps",
+      "removed_claims": [
+        {
+          "claim_index": 1,
+          "text": "ברכב מנועי שרחבו עולה על מטר אחד, למעט אופנוע, יותקנו שני פנסי חזית לפחות, עם אור גבוה ואור נמוך, או ארבעה פנסי חזית בהתאם לתקנה.",
+          "removed_source_ids": [
+            "traffic-regs-334"
+          ]
+        },
+        {
+          "claim_index": 4,
+          "text": "בזמן תאורה אסור לנהוג ברכב מנועי אלא כשפנסי החזית והפנסים האחוריים מאירים ולוחית הזיהוי האחורית מוארת.",
+          "removed_source_ids": [
+            "traffic-regs-97"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "vehicle-safety-systems",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 9,
+          "text": "לא יירשם רכב שמועד עלייתו לכביש הוא מ-1 בינואר 2010 אלא אם כן הותקנה בו מערכת בקרת יציבות, בכפוף לחריגים שבתקנה.",
+          "kept_source_ids": [
+            "traffic-regs-330ב-part-1"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-330ב-part-2"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "vulnerable-road-users",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 1,
+          "text": "רוכב אופניים ינהג קרוב ככל האפשר לשפתו הימנית.",
+          "kept_source_ids": [
+            "official-question-272"
+          ],
+          "removed_source_ids": [
+            "traffic-regs-129"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "warning-signs",
+      "removed_claims": [],
+      "repaired_claims": [
+        {
+          "claim_index": 0,
+          "text": "תמרור 101 הוא תמרור אזהרה על כביש משובש.",
+          "kept_source_ids": [
+            "sign-board-101"
+          ],
+          "removed_source_ids": [
+            "official-question-356"
+          ]
+        },
+        {
+          "claim_index": 3,
+          "text": "כאשר בצומת הוצב תמרור 118, במרחק סביר לפני הצומת יוצב תמרור 117.",
+          "kept_source_ids": [
+            "official-question-360"
+          ],
+          "removed_source_ids": [
+            "sign-board-117",
+            "sign-board-118"
+          ]
+        },
+        {
+          "claim_index": 4,
+          "text": "תמרור 124 מזהיר על התמזגות של כביש שבו זכות קדימה עם דרך צדדית משמאל, ואין פנייה לדרך הצדדית.",
+          "kept_source_ids": [
+            "sign-board-124"
+          ],
+          "removed_source_ids": [
+            "official-question-361"
+          ]
+        },
+        {
+          "claim_index": 5,
+          "text": "תמרור 115 מזהיר על צומת קמץ ימינה.",
+          "kept_source_ids": [
+            "sign-board-115"
+          ],
+          "removed_source_ids": [
+            "official-question-365"
+          ]
+        },
+        {
+          "claim_index": 7,
+          "text": "תמרור 121 הוא תמרור אזהרה על מעגל תנועה.",
+          "kept_source_ids": [
+            "sign-board-121"
+          ],
+          "removed_source_ids": [
+            "official-question-369"
+          ]
+        },
+        {
+          "claim_index": 8,
+          "text": "לפי המאגר הרשמי, לפני תמרור 303 יוצב לפעמים תמרור 121.",
+          "kept_source_ids": [
+            "official-question-369"
+          ],
+          "removed_source_ids": [
+            "sign-board-121"
+          ]
+        },
+        {
+          "claim_index": 9,
+          "text": "תמרור 126 מזהיר על התמזגות עם כביש שבו זכות קדימה משמאל, ואין פנייה שמאלה.",
+          "kept_source_ids": [
+            "sign-board-126"
+          ],
+          "removed_source_ids": [
+            "official-question-370"
+          ]
+        },
+        {
+          "claim_index": 10,
+          "text": "לפי המאגר הרשמי, כאשר לפניך תמרור 126, בדרך שאליה אתה מתמזג מוצב תמרור 123.",
+          "kept_source_ids": [
+            "official-question-370"
+          ],
+          "removed_source_ids": [
+            "sign-board-123",
+            "sign-board-126"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson_id": "work-zone-signs",
+      "removed_claims": [
+        {
+          "claim_index": 4,
+          "text": "במאגר השאלות הרשמי קיימת הבחנה בין תמרור שמשמעותו \"עבודות בדרך\" לבין תמרורי אתר עבודה.",
+          "removed_source_ids": [
+            "official-question-416",
+            "sign-board-901",
+            "sign-board-902"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    },
+    {
+      "lesson_id": "young-driver-passenger-limit",
+      "removed_claims": [
+        {
+          "claim_index": 5,
+          "text": "אסור להסיע ברכב נוסעים במספר העולה על המספר המרבי המותר לפי סוג הרכב, ואם צוין ברישיון הרכב מספר נמוך יותר יש לפעול לפיו.",
+          "removed_source_ids": [
+            "traffic-regs-84-part-1"
+          ]
+        }
+      ],
+      "repaired_claims": []
+    }
+  ]
+}

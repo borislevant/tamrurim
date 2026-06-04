@@ -1,0 +1,532 @@
+{
+  "lesson_id": "road-markings",
+  "title": "סימוני דרך",
+  "subject": "תמרורים, רמזורים וסימוני דרך",
+  "generated_at": "2026-06-01T14:42:49.176Z",
+  "model": "gpt-5.4",
+  "source_chunk_ids": [
+    "official-question-535",
+    "official-question-634",
+    "official-question-636",
+    "official-question-637",
+    "official-question-639",
+    "official-question-640",
+    "official-question-643",
+    "official-question-645",
+    "sign-board-301",
+    "sign-board-302",
+    "sign-board-303",
+    "traffic-regs-1-part-15",
+    "traffic-regs-19ב",
+    "traffic-regs-36",
+    "traffic-regs-383א",
+    "traffic-regs-43",
+    "traffic-regs-64-part-1",
+    "traffic-regs-72-part-1",
+    "traffic-regs-72-part-2",
+    "traffic-regs-74-part-1"
+  ],
+  "official_question_ids": [
+    "535",
+    "634",
+    "636",
+    "637",
+    "639",
+    "640",
+    "643",
+    "645",
+    "646",
+    "656",
+    "683",
+    "684",
+    "792",
+    "1743"
+  ],
+  "citation_repair": {
+    "repaired": false,
+    "removed_count": 0,
+    "removals": []
+  },
+  "lesson": {
+    "goal": "להבין את סימוני הדרך הבסיסיים שנשאלים במבחן: איפה עוצרים, מה אומר קו קטעים, מה אומר קו הפרדה רצוף או כפול, מתי מותר לחצות קו משולב, מה מסמן קו צהוב, ואיך חצים על הכביש מחייבים את כיוון הנסיעה.",
+    "plain_explanation": [
+      {
+        "text": "סימוני דרך על הכביש משלימים את התמרורים והרמזורים, ולעיתים הם עצמם קובעים איך מותר לנסוע.",
+        "source_ids": [
+          "traffic-regs-36"
+        ]
+      },
+      {
+        "text": "קו קטעים לבן יכול לסמן את ציר הכביש או קו נתיב, ולכן צריך לזהות אם הוא רק מפריד נתיבים או גם קשור לכיוון הנסיעה.",
+        "source_ids": [
+          "official-question-634"
+        ]
+      },
+      {
+        "text": "קו הפרדה רצוף, ובוודאי קו הפרדה רצוף כפול, נועד למנוע מעבר לצד השמאלי או חצייה של הקו, חוץ מהמקרה המיוחד שבו יש קו קטעים בצד ימין של הקו הרצוף.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-637",
+          "official-question-640"
+        ]
+      },
+      {
+        "text": "חצים המסומנים בנתיב לפני צומת מחייבים להיכנס לצומת, לעבור בו ולצאת ממנו רק בכיוון שסומן בנתיב שלך.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-645"
+        ]
+      }
+    ],
+    "must_remember_rules": [
+      {
+        "text": "לפני תמרור עצור: אם יש קו עצירה, עוצרים לפני הקו וסמוך לו; אם אין קו עצירה, עוצרים במקום שממנו אפשר לראות את התנועה בדרך החוצה.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-535"
+        ]
+      },
+      {
+        "text": "בכביש עם קו הפרדה רצוף יש לנסוע מימין לקו, ולא לעבור אותו.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-636"
+        ]
+      },
+      {
+        "text": "בקו הפרדה רצוף כפול יש לנסוע מימין לקווים ולא לחצות אותם.",
+        "source_ids": [
+          "official-question-637"
+        ]
+      },
+      {
+        "text": "בקו משולב של רצוף וקטעים, מותר לחצות רק אם קו הקטעים נמצא מצד ימין שלך, סמוך לקו הרצוף.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-640"
+        ]
+      },
+      {
+        "text": "קו צהוב מסמן את שפת הכביש במקום שאין בו אבני שפה.",
+        "source_ids": [
+          "official-question-643"
+        ]
+      },
+      {
+        "text": "חץ בנתיב קובע את כיוון ההמשך המותר מהנתיב הזה בצומת.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-645"
+        ]
+      }
+    ],
+    "decision_steps": [
+      {
+        "text": "זהה קודם איזה סימון יש לפניך: קו קטעים, קו רצוף, קו רצוף כפול, קו משולב, קו צהוב או חץ בנתיב.",
+        "source_ids": [
+          "official-question-634",
+          "official-question-636",
+          "official-question-637",
+          "official-question-640",
+          "official-question-643",
+          "official-question-645"
+        ]
+      },
+      {
+        "text": "אם יש תמרור עצור, חפש קו עצירה. אם הוא קיים, עצור לפניו; אם לא, עצור במקום שממנו תוכל לראות את התנועה.",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-535"
+        ]
+      },
+      {
+        "text": "אם יש קו הפרדה רצוף או כפול, הישאר מימין ואל תחצה.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-637"
+        ]
+      },
+      {
+        "text": "אם יש קו משולב רצוף וקטעים, בדוק באיזה צד נמצא קו הקטעים ביחס אליך: רק כשהוא מימין לך מותר לחצות.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-640"
+        ]
+      },
+      {
+        "text": "אם אתה רואה סימון שמבשר על קו הפרדה רצוף כפול בקרוב, הכן את עצמך להישאר בנתיב ולא לתכנן חצייה בהמשך.",
+        "source_ids": [
+          "official-question-639"
+        ]
+      },
+      {
+        "text": "לפני צומת, בדוק את החץ המסומן בנתיב שלך והמשך רק בכיוון שהוא מתיר.",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-645"
+        ]
+      }
+    ],
+    "example_scenario": {
+      "text": "אתה מתקרב לצומת עם תמרור 302. על הכביש מסומן קו עצירה. עליך לעצור לפני הקו וסמוך לו, לתת זכות קדימה, ואז להמשיך רק אם הדרך פנויה. אם בנתיב שלך מסומן חץ ישר ושמאלה, מותר לך להמשיך קדימה או לפנות שמאלה בלבד.",
+      "source_ids": [
+        "sign-board-302",
+        "traffic-regs-64-part-1",
+        "official-question-535",
+        "official-question-645"
+      ]
+    },
+    "common_trap": {
+      "text": "טעות נפוצה היא לחשוב שאם רואים קו קטעים ליד קו רצוף תמיד מותר לחצות. זה לא נכון: מותר לחצות רק כאשר קו הקטעים נמצא מצד ימין שלך. אם קו הקטעים משמאל לקו הרצוף, אסור לחצות.",
+      "source_ids": [
+        "traffic-regs-36",
+        "official-question-640"
+      ]
+    },
+    "related_signs": [
+      {
+        "sign_id": "301",
+        "name": "תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+        "source_ids": [
+          "sign-board-301"
+        ]
+      },
+      {
+        "sign_id": "302",
+        "name": "עצור! תן זכות קדימה לתנועה בדרך החוצה לרבות מסילה",
+        "source_ids": [
+          "sign-board-302"
+        ]
+      },
+      {
+        "sign_id": "303",
+        "name": "מעגל תנועה",
+        "source_ids": [
+          "sign-board-303"
+        ]
+      }
+    ],
+    "official_question_ids": [
+      "535",
+      "634",
+      "636",
+      "637",
+      "639",
+      "640",
+      "643",
+      "645"
+    ],
+    "claims": [
+      {
+        "text": "אם סומן קו עצירה, יש לעצור לפני הקו וסמוך לו.",
+        "type": "obligation",
+        "source_ids": [
+          "official-question-535"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "אם אין קו עצירה לפני תמרור עצור, יש לעצור במקום שבו אפשר לראות את התנועה בדרך החוצה.",
+        "type": "obligation",
+        "source_ids": [
+          "traffic-regs-64-part-1",
+          "official-question-535"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "קו קטעים לבן מסמן את ציר הכביש או קו נתיב.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-634"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "הנסיעה משמאל לקו הפרדה רצוף אסורה.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-636"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בקו הפרדה רצוף כפול יש לנסוע מצדו הימני ולא לחצות אותו.",
+        "type": "legal",
+        "source_ids": [
+          "official-question-637"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "מותר לחצות קו משולב של רצוף וקטעים רק אם קו הקטעים מסומן מצד ימין של קו ההפרדה הרצוף.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-36",
+          "official-question-640"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "יש סימון שמתריע כי בקרוב יסומן קו הפרדה רצוף כפול.",
+        "type": "exam_pattern",
+        "source_ids": [
+          "official-question-639"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "קו צהוב על פני הדרך מסמן את קו שפת הכביש במקום שאין בו אבני שפה.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-643"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "בכביש שבו סומנו חצים המובילים לצומת, אסור להיכנס לצומת, לעבור בו או לצאת ממנו אלא בכיוון החץ שסומן בנתיב שממנו נכנסת.",
+        "type": "legal",
+        "source_ids": [
+          "traffic-regs-36"
+        ],
+        "needs_source": false
+      },
+      {
+        "text": "כאשר הסימון בנתיב מראה ישר ושמאלה, מותר להמשיך ישר או שמאלה.",
+        "type": "explanatory",
+        "source_ids": [
+          "official-question-645"
+        ],
+        "needs_source": false
+      }
+    ],
+    "visual_spec": {
+      "type": "svg_interactive_road_markings",
+      "scenario": "מבט על כביש המתקרב לצומת, עם שלושה מצבים מתחלפים: תמרור עצור עם קו עצירה, קו הפרדה רצוף/כפול/משולב, ונתיב עם חץ ישר-שמאלה.",
+      "task": "הלומד לוחץ על כל סימון דרך, והמערכת מציגה את הפעולה הנכונה: היכן לעצור, האם מותר לחצות, ולאיזה כיוון מותר להמשיך.",
+      "objects": [
+        {
+          "id": "road",
+          "shape": "rect",
+          "position": {
+            "x": 0,
+            "y": 80
+          },
+          "size": {
+            "w": 800,
+            "h": 240
+          },
+          "style": {
+            "fill": "#4a4a4a"
+          }
+        },
+        {
+          "id": "stop_line",
+          "shape": "rect",
+          "position": {
+            "x": 180,
+            "y": 100
+          },
+          "size": {
+            "w": 8,
+            "h": 200
+          },
+          "style": {
+            "fill": "#ffffff"
+          }
+        },
+        {
+          "id": "sign_302",
+          "shape": "octagon",
+          "position": {
+            "x": 130,
+            "y": 60
+          },
+          "size": {
+            "r": 24
+          },
+          "style": {
+            "fill": "#c00000",
+            "stroke": "#ffffff",
+            "strokeWidth": 3
+          }
+        },
+        {
+          "id": "solid_line",
+          "shape": "rect",
+          "position": {
+            "x": 390,
+            "y": 90
+          },
+          "size": {
+            "w": 6,
+            "h": 220
+          },
+          "style": {
+            "fill": "#ffffff"
+          }
+        },
+        {
+          "id": "double_solid_line",
+          "shape": "group",
+          "children": [
+            {
+              "shape": "rect",
+              "position": {
+                "x": 500,
+                "y": 90
+              },
+              "size": {
+                "w": 5,
+                "h": 220
+              },
+              "style": {
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "shape": "rect",
+              "position": {
+                "x": 510,
+                "y": 90
+              },
+              "size": {
+                "w": 5,
+                "h": 220
+              },
+              "style": {
+                "fill": "#ffffff"
+              }
+            }
+          ]
+        },
+        {
+          "id": "combined_line",
+          "shape": "group",
+          "children": [
+            {
+              "shape": "rect",
+              "position": {
+                "x": 620,
+                "y": 90
+              },
+              "size": {
+                "w": 5,
+                "h": 220
+              },
+              "style": {
+                "fill": "#ffffff"
+              }
+            },
+            {
+              "shape": "dashed_line",
+              "position": {
+                "x": 632,
+                "y": 90
+              },
+              "size": {
+                "w": 5,
+                "h": 220
+              },
+              "style": {
+                "fill": "#ffffff",
+                "dash": [
+                  18,
+                  12
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "yellow_edge_line",
+          "shape": "rect",
+          "position": {
+            "x": 760,
+            "y": 90
+          },
+          "size": {
+            "w": 4,
+            "h": 220
+          },
+          "style": {
+            "fill": "#ffd400"
+          }
+        },
+        {
+          "id": "lane_arrow",
+          "shape": "path",
+          "position": {
+            "x": 250,
+            "y": 170
+          },
+          "size": {
+            "w": 90,
+            "h": 90
+          },
+          "style": {
+            "fill": "#ffffff"
+          }
+        },
+        {
+          "id": "car",
+          "shape": "rect",
+          "position": {
+            "x": 90,
+            "y": 170
+          },
+          "size": {
+            "w": 44,
+            "h": 24
+          },
+          "style": {
+            "fill": "#2d6cdf"
+          }
+        }
+      ],
+      "animation_steps": [
+        {
+          "step": 1,
+          "action": "move",
+          "target": "car",
+          "to": {
+            "x": 145,
+            "y": 170
+          },
+          "label": "התקרבות לתמרור עצור"
+        },
+        {
+          "step": 2,
+          "action": "highlight",
+          "target": "stop_line",
+          "label": "עצור לפני הקו וסמוך לו"
+        },
+        {
+          "step": 3,
+          "action": "highlight",
+          "target": "solid_line",
+          "label": "אסור לעבור משמאל לקו רצוף"
+        },
+        {
+          "step": 4,
+          "action": "highlight",
+          "target": "double_solid_line",
+          "label": "אסור לחצות קו רצוף כפול"
+        },
+        {
+          "step": 5,
+          "action": "highlight",
+          "target": "combined_line",
+          "label": "מותר לחצות רק מצד קו הקטעים"
+        },
+        {
+          "step": 6,
+          "action": "highlight",
+          "target": "lane_arrow",
+          "label": "מותר ישר או שמאלה בלבד"
+        }
+      ]
+    }
+  }
+}
